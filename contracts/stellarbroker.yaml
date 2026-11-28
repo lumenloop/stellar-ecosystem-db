@@ -4,3 +4,9 @@
   tags:
     - defi
     - infra
+- id: CASH5JQCCHHKSZXFTDP7V2FLUJYMENUXZJTE65ORQLKJPFZLEZ5FRNGA
+  label: StellarBroker Router
+  is_pool: false
+  tags:
+    - defi
+    - application
