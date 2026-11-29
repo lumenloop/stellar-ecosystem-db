@@ -77,9 +77,9 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 524 | 524 |
-| Active last week | 144 | 103 |
-| Active last month | 211 | 266 |
-| Active last 3 months | 271 | 319 |
+| Active last week | 148 | 99 |
+| Active last month | 210 | 265 |
+| Active last 3 months | 271 | 318 |
 | Active last year | 363 | 410 |
 
 ## Audit Data
@@ -133,8 +133,8 @@ How many data points each contributor provides across the directory:
 - soroban-optimistic-oracle
 - timed-transactions-api
 - paysapp
-- relax
 - octo
+- relax
 - frost-implementation
 - net-sdk
 - wally
