@@ -77,10 +77,10 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 524 | 524 |
-| Active last week | 144 | 104 |
+| Active last week | 144 | 103 |
 | Active last month | 211 | 266 |
 | Active last 3 months | 271 | 319 |
-| Active last year | 364 | 410 |
+| Active last year | 363 | 410 |
 
 ## Audit Data
 
@@ -131,8 +131,8 @@ How many data points each contributor provides across the directory:
 
 **SCF project missing website** (11):
 - soroban-optimistic-oracle
-- paysapp
 - timed-transactions-api
+- paysapp
 - relax
 - octo
 - frost-implementation
