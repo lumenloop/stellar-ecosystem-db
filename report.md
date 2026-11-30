@@ -121,7 +121,7 @@ How many data points each contributor provides across the directory:
 |--------|------:|
 | Lumen Loop | 4438 |
 | SCF | 3411 |
-| Stellar Expert | 409 |
+| Stellar Expert | 411 |
 | Soroban Security | 81 |
 | DeFiLlama | 28 |
 

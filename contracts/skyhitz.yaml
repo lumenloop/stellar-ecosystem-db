@@ -1,0 +1,10 @@
+- id: CBAPZAZNNB4X3VPXV2LYA5RMV7XHXIVREES2GG7R5GUXDZ4R4CKOY4EU
+  label: Hitz Token
+  is_pool: false
+  tags:
+    - defi
+- id: CDEISYZM526FZJ4PDWNVKD7UHXFO4ATT46K47YTUQAOLWZQV64ANNBWU
+  label: HITZ Vault
+  is_pool: false
+  tags:
+    - defi
