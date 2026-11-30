@@ -19,7 +19,7 @@
 | website | 829/841 | 98.6% |
 | blog | 254/841 | 30.2% |
 | x | 581/841 | 69.1% |
-| linkedin | 408/841 | 48.5% |
+| linkedin | 409/841 | 48.6% |
 | discord | 215/841 | 25.6% |
 | telegram | 151/841 | 18% |
 | youtube | 173/841 | 20.6% |
@@ -27,7 +27,7 @@
 | reddit | 16/841 | 1.9% |
 | tiktok | 39/841 | 4.6% |
 | linktree | 7/841 | 0.8% |
-| github | 577/841 | 68.6% |
+| github | 578/841 | 68.7% |
 | category | 840/841 | 99.9% |
 | tags | 823/841 | 97.9% |
 | operating_region | 796/841 | 94.6% |
@@ -41,9 +41,9 @@ Per-project comparison of our **841** projects (incl. **134** community projects
 |-------|------:|------:|
 | description | +209 | 628 |
 | website | +217 | 612 |
-| github | +203 | 374 |
+| github | +204 | 374 |
 | x | +288 | 293 |
-| linkedin | +201 | 207 |
+| linkedin | +202 | 207 |
 | discord | +105 | 110 |
 | based_in | +264 | 481 |
 | blog | +254 | 0 |
@@ -76,11 +76,11 @@ Of **701** SCF-funded projects:
 
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
-| Tracked projects | 524 | 524 |
-| Active last week | 148 | 81 |
-| Active last month | 210 | 263 |
-| Active last 3 months | 271 | 317 |
-| Active last year | 363 | 410 |
+| Tracked projects | 525 | 524 |
+| Active last week | 149 | 80 |
+| Active last month | 211 | 263 |
+| Active last 3 months | 272 | 317 |
+| Active last year | 364 | 410 |
 
 ## Audit Data
 
@@ -92,13 +92,13 @@ Of **701** SCF-funded projects:
 |---------|---------:|
 | Veridise | 25 |
 | OtterSec | 10 |
-| Runtime Verification | 9 |
 | certora | 9 |
+| Runtime Verification | 9 |
 | OpenZeppelin | 7 |
 | Halborn | 6 |
 | Quarkslab | 3 |
-| CoinFabrik | 2 |
 | Code4rena | 2 |
+| CoinFabrik | 2 |
 | Zellic | 2 |
 | Oak Security | 2 |
 | Сoinspect | 2 |
@@ -119,7 +119,7 @@ How many data points each contributor provides across the directory:
 
 | Source | Contributions |
 |--------|------:|
-| Lumen Loop | 4436 |
+| Lumen Loop | 4438 |
 | SCF | 3411 |
 | Stellar Expert | 409 |
 | Soroban Security | 81 |
