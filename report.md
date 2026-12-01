@@ -1,6 +1,6 @@
 # Stellar Ecosystem Data Report
 
-> Auto-generated on 2026-11-30
+> Auto-generated on 2026-12-01
 
 ## Summary
 
@@ -77,8 +77,8 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 153 | 7 |
-| Active last month | 214 | 262 |
+| Active last week | 146 | 0 |
+| Active last month | 213 | 261 |
 | Active last 3 months | 273 | 317 |
 | Active last year | 364 | 410 |
 
