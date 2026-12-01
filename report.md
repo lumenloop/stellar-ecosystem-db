@@ -131,8 +131,8 @@ How many data points each contributor provides across the directory:
 
 **SCF project missing website** (11):
 - paysapp
-- soroban-optimistic-oracle
 - timed-transactions-api
+- soroban-optimistic-oracle
 - frost-implementation
 - octo
 - relax
