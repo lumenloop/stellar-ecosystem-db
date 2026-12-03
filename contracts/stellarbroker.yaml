@@ -1,12 +1,12 @@
-- id: CASH5JQCCHHKSZXFTDP7V2FLUJYMENUXZJTE65ORQLKJPFZLEZ5FRNGA
-  label: StellarBroker Router
-  is_pool: false
-  tags:
-    - defi
-    - application
 - id: CBWP275BNGLHWFTQVB6QHA67MLX7WTX6YZ5LNSUVOK7W2TMKWX7OPYOJ
   label: StellarBroker Router
   is_pool: false
   tags:
     - defi
     - infra
+- id: CASH5JQCCHHKSZXFTDP7V2FLUJYMENUXZJTE65ORQLKJPFZLEZ5FRNGA
+  label: StellarBroker Router
+  is_pool: false
+  tags:
+    - defi
+    - application
