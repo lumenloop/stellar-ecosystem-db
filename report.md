@@ -134,8 +134,8 @@ How many data points each contributor provides across the directory:
 - timed-transactions-api
 - soroban-optimistic-oracle
 - frost-implementation
-- relax
 - octo
+- relax
 - net-sdk
 - wally
 - the-starship-soroban
