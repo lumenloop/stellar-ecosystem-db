@@ -1,6 +1,6 @@
 # Stellar Ecosystem Data Report
 
-> Auto-generated on 2026-12-04
+> Auto-generated on 2026-12-05
 
 ## Summary
 
@@ -77,10 +77,10 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 134 | 0 |
-| Active last month | 209 | 254 |
+| Active last week | 139 | 0 |
+| Active last month | 208 | 254 |
 | Active last 3 months | 271 | 316 |
-| Active last year | 364 | 410 |
+| Active last year | 363 | 410 |
 
 ## Audit Data
 
@@ -97,11 +97,11 @@ Of **701** SCF-funded projects:
 | OpenZeppelin | 7 |
 | Halborn | 6 |
 | Quarkslab | 3 |
+| Сoinspect | 2 |
 | Code4rena | 2 |
 | Zellic | 2 |
 | Oak Security | 2 |
 | CoinFabrik | 2 |
-| Сoinspect | 2 |
 | Hacken | 1 |
 | Hashlock | 1 |
 
@@ -130,12 +130,12 @@ How many data points each contributor provides across the directory:
 15 items need attention.
 
 **SCF project missing website** (11):
-- paysapp
 - timed-transactions-api
 - soroban-optimistic-oracle
+- paysapp
 - frost-implementation
-- octo
 - relax
+- octo
 - net-sdk
 - wally
 - the-starship-soroban
