@@ -1,6 +1,6 @@
 # Stellar Ecosystem Data Report
 
-> Auto-generated on 2026-12-05
+> Auto-generated on 2026-12-06
 
 ## Summary
 
@@ -9,7 +9,7 @@
 | Total projects | **841** |
 | SCF-funded projects | 701 |
 | Community projects | 140 |
-| Audited projects | 56 |
+| Audited projects | 61 |
 
 ## Data Coverage
 
@@ -77,25 +77,25 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 139 | 0 |
-| Active last month | 208 | 254 |
+| Active last week | 140 | 0 |
+| Active last month | 207 | 251 |
 | Active last 3 months | 271 | 316 |
-| Active last year | 363 | 410 |
+| Active last year | 362 | 410 |
 
 ## Audit Data
 
-**56** projects audited with **81** reports.
+**61** projects audited with **87** reports.
 
 *Audit data provided by [Soroban Security](https://sorobansecurity.com).*
 
 | Auditor | Reports |
 |---------|---------:|
 | Veridise | 25 |
-| OtterSec | 10 |
+| OtterSec | 12 |
+| Runtime Verification | 10 |
 | certora | 9 |
-| Runtime Verification | 9 |
+| Halborn | 9 |
 | OpenZeppelin | 7 |
-| Halborn | 6 |
 | Quarkslab | 3 |
 | Сoinspect | 2 |
 | Code4rena | 2 |
@@ -122,7 +122,7 @@ How many data points each contributor provides across the directory:
 | Lumen Loop | 4438 |
 | SCF | 3411 |
 | Stellar Expert | 411 |
-| Soroban Security | 81 |
+| Soroban Security | 87 |
 | DeFiLlama | 28 |
 
 ## Needs Review

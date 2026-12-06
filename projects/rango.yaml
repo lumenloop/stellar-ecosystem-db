@@ -43,5 +43,9 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recg8QhGImWoK3n1g
 mainnet:
-  audits: []
+  audits:
+    - name: Rango Exchange
+      url: sorobansecurity.com/report/93
+      date: '2026-07-29T07:36:34.46Z'
+      auditor: OtterSec
   tokens: []
