@@ -132,8 +132,8 @@ How many data points each contributor provides across the directory:
 **SCF project missing website** (11):
 - timed-transactions-api
 - soroban-optimistic-oracle
-- paysapp
 - frost-implementation
+- paysapp
 - relax
 - octo
 - net-sdk
@@ -143,8 +143,8 @@ How many data points each contributor provides across the directory:
 - sendit
 
 **description empty** (4):
-- stellar-atlas
 - kast
+- stellar-atlas
 - stellar-vrf
 - yolat
 

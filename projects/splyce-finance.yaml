@@ -41,5 +41,13 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4mRJOzPnutvKtX
 mainnet:
-  audits: []
+  audits:
+    - name: concord (fixed-term peer-topeer lending protocol) Splyce
+      url: sorobansecurity.com/report/98
+      date: '2026-07-01T03:24:04.013Z'
+      auditor: Halborn
+    - name: Smart Contract Assessment Splyce
+      url: sorobansecurity.com/report/97
+      date: '2026-07-08T03:16:01.36Z'
+      auditor: Halborn
   tokens: []

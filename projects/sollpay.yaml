@@ -42,5 +42,9 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4UmgGhnkyFyr2q
 mainnet:
-  audits: []
+  audits:
+    - name: Mercury Labs Sollpay
+      url: sorobansecurity.com/report/92
+      date: '2026-08-06T07:26:54.98Z'
+      auditor: OtterSec
   tokens: []

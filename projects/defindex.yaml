@@ -43,5 +43,9 @@ scf:
     - communityfund.stellar.org/submissions/reci3pJoBT0YYPpSF
     - communityfund.stellar.org/submissions/reckfq6k2nbFdORy0
 mainnet:
-  audits: []
+  audits:
+    - name: DeFindex APY Stabilizer
+      url: sorobansecurity.com/report/100
+      date: '2026-07-03T08:52:19.815Z'
+      auditor: Runtime Verification
   tokens: []

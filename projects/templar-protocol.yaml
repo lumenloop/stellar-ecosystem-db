@@ -33,5 +33,9 @@ attributes:
 images:
   avatar: https://media.lumenloop.com/projects/templar-protocol/github_avatar.gif
 mainnet:
-  audits: []
+  audits:
+    - name: Smart Contract Assessment Templar Protocol
+      url: sorobansecurity.com/report/99
+      date: '2026-05-11T08:04:58.575Z'
+      auditor: Halborn
   tokens: []
