@@ -35,7 +35,7 @@ images: null
 scf:
   awarded_round:
     - 45
-  awarded_total: 12400
+  awarded_total: 37200
   submission_urls:
     - communityfund.stellar.org/submissions/recTMTs7sqkQJZdgc
 mainnet:

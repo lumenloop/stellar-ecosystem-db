@@ -1,6 +1,6 @@
 # Stellar Ecosystem Data Report
 
-> Auto-generated on 2026-12-06
+> Auto-generated on 2026-12-07
 
 ## Summary
 
@@ -77,10 +77,10 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 140 | 0 |
-| Active last month | 207 | 251 |
+| Active last week | 144 | 0 |
+| Active last month | 209 | 247 |
 | Active last 3 months | 271 | 316 |
-| Active last year | 362 | 410 |
+| Active last year | 361 | 410 |
 
 ## Audit Data
 
@@ -130,8 +130,8 @@ How many data points each contributor provides across the directory:
 15 items need attention.
 
 **SCF project missing website** (11):
-- timed-transactions-api
 - soroban-optimistic-oracle
+- timed-transactions-api
 - frost-implementation
 - paysapp
 - relax
