@@ -1,6 +1,6 @@
 # Stellar Ecosystem Data Report
 
-> Auto-generated on 2026-12-07
+> Auto-generated on 2026-12-08
 
 ## Summary
 
@@ -77,9 +77,9 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 143 | 0 |
-| Active last month | 209 | 247 |
-| Active last 3 months | 271 | 316 |
+| Active last week | 133 | 0 |
+| Active last month | 209 | 245 |
+| Active last 3 months | 271 | 315 |
 | Active last year | 361 | 410 |
 
 ## Audit Data
@@ -93,8 +93,8 @@ Of **701** SCF-funded projects:
 | Veridise | 25 |
 | OtterSec | 12 |
 | Runtime Verification | 10 |
-| certora | 9 |
 | Halborn | 9 |
+| certora | 9 |
 | OpenZeppelin | 7 |
 | Quarkslab | 3 |
 | Сoinspect | 2 |
