@@ -77,7 +77,7 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 133 | 0 |
+| Active last week | 132 | 0 |
 | Active last month | 209 | 245 |
 | Active last 3 months | 271 | 315 |
 | Active last year | 361 | 410 |
@@ -99,9 +99,9 @@ Of **701** SCF-funded projects:
 | Quarkslab | 3 |
 | Сoinspect | 2 |
 | Code4rena | 2 |
+| CoinFabrik | 2 |
 | Zellic | 2 |
 | Oak Security | 2 |
-| CoinFabrik | 2 |
 | Hacken | 1 |
 | Hashlock | 1 |
 
@@ -133,9 +133,9 @@ How many data points each contributor provides across the directory:
 - soroban-optimistic-oracle
 - timed-transactions-api
 - frost-implementation
+- octo
 - paysapp
 - relax
-- octo
 - net-sdk
 - wally
 - the-starship-soroban
@@ -143,8 +143,8 @@ How many data points each contributor provides across the directory:
 - sendit
 
 **description empty** (4):
-- kast
 - stellar-atlas
+- kast
 - stellar-vrf
 - yolat
 
