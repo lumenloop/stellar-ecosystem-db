@@ -1,3 +1,9 @@
+- id: CBOU2RGFYP465TEWUHWYORFIG5JA5K4HZ3JXGJXTYFMERMKYJOTLWB6P
+  label: Matrixdock
+  is_pool: false
+  tags:
+    - defi
+    - issuer
 - id: CC2RBGYNCFBCVENIDL5BFBWPH4OUZM2UA3OD2K2N54GLMWCC4KWPVAGO
   label: Matrixdock - XAUM
   is_pool: false
