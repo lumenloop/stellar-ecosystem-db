@@ -9,3 +9,9 @@
   is_pool: false
   tags:
     - defi
+- id: CD74A3C54EKUVEGUC6WNTUPOTHB624WFKXN3IYTFJGX3EHXDXHCYMXXR
+  label: Yieldblox Oracle Aggregator
+  is_pool: false
+  tags:
+    - defi
+    - infra

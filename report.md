@@ -77,10 +77,10 @@ Of **701** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 525 | 524 |
-| Active last week | 131 | 0 |
-| Active last month | 213 | 245 |
+| Active last week | 132 | 0 |
+| Active last month | 212 | 243 |
 | Active last 3 months | 271 | 315 |
-| Active last year | 360 | 410 |
+| Active last year | 358 | 410 |
 
 ## Audit Data
 
@@ -121,7 +121,7 @@ How many data points each contributor provides across the directory:
 |--------|------:|
 | Lumen Loop | 4438 |
 | SCF | 3411 |
-| Stellar Expert | 412 |
+| Stellar Expert | 428 |
 | Soroban Security | 87 |
 | DeFiLlama | 28 |
 
