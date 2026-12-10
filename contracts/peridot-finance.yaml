@@ -1,14 +1,14 @@
-- id: CB3WLG4QITFRELACDR74N63VEPICMQ35QW3DSAMF4KCFOITKOJSHH6RW
-  label: PeridotFinance
-  is_pool: false
-  tags:
-    - defi
-- id: CCVUFGXKFVPAHWMMDDL6HXKUN2B2G73Z27VRM3WXZBBSQEUTNLI6YPEX
-  label: PeridotFinance
-  is_pool: false
-  tags:
-    - defi
 - id: CANCOWOI6R2FZBDLZKUL6BUZJN3VONPZSUUSWFL3KF3MPG5INAF25EKY
+  label: PeridotFinance
+  is_pool: false
+  tags:
+    - defi
+- id: CBMRS7LK6HIZHHPXZTRJLVWZ4HOKJDMZAZ3FKDNFHZKGHXEGN72IJ7RK
+  label: PeridotFinance
+  is_pool: false
+  tags:
+    - defi
+- id: CB3WLG4QITFRELACDR74N63VEPICMQ35QW3DSAMF4KCFOITKOJSHH6RW
   label: PeridotFinance
   is_pool: false
   tags:
@@ -18,7 +18,7 @@
   is_pool: false
   tags:
     - defi
-- id: CBMRS7LK6HIZHHPXZTRJLVWZ4HOKJDMZAZ3FKDNFHZKGHXEGN72IJ7RK
+- id: CCVUFGXKFVPAHWMMDDL6HXKUN2B2G73Z27VRM3WXZBBSQEUTNLI6YPEX
   label: PeridotFinance
   is_pool: false
   tags:
