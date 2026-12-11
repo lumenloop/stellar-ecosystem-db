@@ -40,6 +40,7 @@ attributes:
     - Global
   based_in: Liechtenstein
 images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-fbcf-70cc-9a8b-41574941899d/icon/4b9437b176f4b15e/2026-12-11T21-02-11-965Z-fb80a9d6bd0ef6e2.jpg
   logo: https://media.lumenloop.com/projects/xoxno/xoxno-logo-tluu78.webp
 mainnet:
   tokens: []
@@ -57,5 +58,19 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recEurBxz99NjcksC
   total_paid_usd: 135000
-parts: []
+parts:
+  -
+    slug: mihai-eremia
+    name: Mihai Eremia
+    kind: team
+    status: active
+    one_liner: Founder
+    parent_part: null
+  -
+    slug: ulyana
+    name: Ulyana
+    kind: team
+    status: active
+    one_liner: Founder
+    parent_part: null
 relations: []
