@@ -1,0 +1,45 @@
+title: BitGo
+type: institution
+other_names: null
+parent: null
+description: Regulated digital asset trust company and institutional custody platform providing qualified custody, multi-signature wallets, and settlement infrastructure for XLM and Stellar-issued assets.
+links:
+  website:
+    - bitgo.com
+  x:
+    - bitgo
+  github:
+    - github.com/bitgo
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - developers.bitgo.com/docs/stellar
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Custody
+    - Institutions
+    - Security
+    - Wallets
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a25ce6-20b7-7425-a4b1-ae09c53ff534/logo/ade71d572a213427/2026-12-09T22-22-34-693Z-ff13cb4237c8f460.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

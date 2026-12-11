@@ -1,0 +1,51 @@
+title: Varial
+type: project
+other_names:
+  - Freighter
+parent: Stellar Development Foundation
+description: Varial is a non-custodial wallet from the Stellar Development Foundation, available as a browser extension and mobile app. Users send and swap tokens, track prices, manage NFTs, and find and connect to apps through its Discover directory.
+links:
+  website:
+    - varialwallet.com
+  x:
+    - varialwallet
+  github:
+    - github.com/stellar/freighter
+    - github.com/stellar/freighter-mobile
+  discord:
+    - discord.gg/stellar-global-761985725453303838
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.varialwallet.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Wallets
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-4c58-798a-a287-07c6a252a88d/logo/0543cfb52fdb8aeb/2026-12-06T08-57-02-253Z-041cc221559b7c34.png
+  og_image: https://media.lumenloop.com/projects/01a1da4c-4c58-798a-a287-07c6a252a88d/og/8b545e465f42fc1c/2026-12-06T17-29-39-274Z-c09dedadc67aac9c.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: stellar-development-foundation
+    target_part: null

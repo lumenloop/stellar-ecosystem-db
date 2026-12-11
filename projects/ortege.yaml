@@ -1,36 +1,44 @@
 title: Ortege
+type: project
 other_names:
   - Ortege AI
 parent: null
 description: AI-powered blockchain analytics & insights for Soroban, making complex data simple and accessible.
 links:
-  website:
-    - ortege.ai
-  blog:
-    - ortege.ai/blog
+  website: []
   x:
     - ortegeai
-  linkedin:
-    - linkedin.com/company/ortege
+  github:
+    - github.com/ortege-xyz
   discord:
     - discord.gg/ortege
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/ortege
+  farcaster: []
+  docs:
+    - docs.ortege.ai
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/ortege-xyz
 attributes:
   category: Infrastructure & Services
   tags:
     - AI
     - Analytics
   operating_region:
-    - Australia
+    - Global
   based_in: Australia
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 18
@@ -41,6 +49,6 @@ scf:
     - communityfund.stellar.org/submissions/rec9DwGpGqqgxK4I4
     - communityfund.stellar.org/submissions/recJwxwdJWnSRqsDR
     - communityfund.stellar.org/submissions/recc4FsstdaSNXXvm
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 151200
+parts: []
+relations: []

@@ -1,38 +1,48 @@
 title: Bloccpay
+type: project
 other_names: null
 parent: null
 description: Bloccpay is a global payroll and payments platform that enables businesses to pay remote contractors worldwide—with a focus on Africa—in USDC on Stellar. It offers automated batch payroll via the Stellar Disbursement Platform (SDP), contractor invoicing payable through Stellar Wallets Kit, and local fiat off-ramp to bank accounts and mobile money in Nigeria, Kenya, and Ghana.
 links:
   website:
     - bloccpay.com
-  blog: []
-  x:
-    - twitter.com
-  linkedin: []
+  x: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payroll
     - Cross-Border Payments
-    - On-Off Ramp
+    - Payments
+    - Payouts
+    - Ramps
   operating_region:
-    - africa
+    - Africa
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-ffe4-729c-acdc-74f0aa691ac0/logo/b11ba59bed30c1da/2026-12-06T09-07-31-304Z-bb348ca0f11d911d.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 60000
+  awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/recay7Oe3yuqGc0nn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

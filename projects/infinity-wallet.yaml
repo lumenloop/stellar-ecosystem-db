@@ -1,47 +1,53 @@
 title: Infinity Wallet
+type: project
 other_names: null
 parent: null
 description: Desktop wallet providing a one-stop solution for payments & seamless use of DeFi with Web3 browser for easy access to Web3.
 links:
   website:
     - infinitywallet.io
-  blog:
-    - infinitywallet.io/blog
   x:
     - infinitywallet
-  linkedin: []
+  github:
+    - github.com/infinitywallet
   discord:
     - discord.gg/nqmnwxjdvy
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/ucpnnmxafczetpnnf1brnghg
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/infinitywallet
 attributes:
   category: Applications
   tags:
-    - Payments
-    - DeFi
-    - Web
     - Cross-Border Payments
-    - Multi-Chain
+    - DeFi
+    - Payments
+    - Wallets
   operating_region:
-    - Latin America & Caribbean
-    - East Asia & Pacific
-    - Europe & Central Asia
+    - Global
   based_in: Spain
 images:
   avatar: https://media.lumenloop.com/projects/infinity-wallet/github_avatar.png
+  icon: https://media.lumenloop.com/projects/infinity-wallet/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
   awarded_total: 130000
   submission_urls:
     - communityfund.stellar.org/submissions/rec19YyUKPo2XVINi
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 130000
+parts: []
+relations: []

@@ -1,0 +1,49 @@
+title: ZKELLA
+type: project
+other_names: null
+parent: null
+description: ZKELLA is an open-source confidential finance layer for Soroban that enables private transfers, confidential asset flows, and compliance-ready selective disclosure using zero-knowledge proofs and opt-in viewing keys.
+links:
+  website:
+    - zkella.com
+  x: []
+  github:
+    - github.com/zkella-org/zkella
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Compliance
+    - Developer Tools
+    - Privacy
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: France
+images:
+  logo: https://media.lumenloop.com/projects/01a25298-37fb-77ec-bc07-4757891146a2/logo/c24d5cded394ae10/2026-12-07T22-22-01-969Z-13157a3134a99396.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 127800
+  submission_urls:
+    - communityfund.stellar.org/submissions/rec9KPsHHPpwSAA64
+  total_paid_usd: 129078
+parts: []
+relations: []

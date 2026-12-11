@@ -1,38 +1,51 @@
 title: BIM
+type: project
 other_names:
-  - 'BIM : Swap, Bridge & Yield on Stellar'
   - BIM Exchange
+  - BIM Finance
 parent: null
-description: |-
-  BIM Exchange is a DeFi infrastructure platform focused on improving on-chain execution efficiency for swaps, bridges, and yield strategies.
-
-  The platform acts as an aggregation layer across multiple routing and liquidity solutions. For swaps and bridges, transactions are automatically split and routed across different sources to optimize execution quality, with the objective of reducing slippage, improving pricing, and increasing reliability.
-
-  BIM Exchange also offers automated staking and yield strategies, based on auto-compounding mechanisms inspired by existing vault models and adapted to its own architecture. Rewards are reinvested programmatically, allowing users to participate in yield generation without requiring active position management.
+description: BIM Exchange is a DeFi aggregator for buying, selling, swapping, bridging and staking crypto from one interface. It compares routes across DEXs, aggregators and bridges to pick the best one for each trade, and offers auto-compounding yield vaults.
 links:
   website:
     - bim.finance
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
+  x:
+    - bim_exchange
+  github:
+    - github.com/bim-finance-org
+  discord:
+    - discord.gg/3SYQe4aWGc
+  telegram:
+    - t.me/+q08t_c_d0-uwotlk
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/bim-exchange
+  farcaster: []
+  docs:
+    - docs.bim.finance
+  blog:
+    - blog.bim.finance
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Bridges
     - DeFi
-    - Bridge
+    - Trading
     - Yield
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-f0e7-796b-8d4a-b43275af4b8e/icon/ffab851455bf65f0/2026-12-10T03-08-31-834Z-602489630e79b9c7.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
@@ -41,6 +54,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recgzZFtZCFOEqJEi
     - communityfund.stellar.org/submissions/recMWcSVJ3u1AoGy2
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 147300
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: tokeshare
+    target_part: null

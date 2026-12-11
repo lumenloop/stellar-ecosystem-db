@@ -1,4 +1,5 @@
 title: DashX
+type: project
 other_names:
   - Cross-border Export Payments Infra
   - DashX Payments
@@ -7,34 +8,43 @@ description: DashX is a technology platform that helps exporters and global cont
 links:
   website:
     - dashx.xyz
-  blog: []
   x:
     - dashxhq
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - APIs
     - Cross-Border Payments
-    - B2B
-    - API
+    - Payments
   operating_region:
-    - Global
+    - Asia Pacific
   based_in: India
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f406-75cf-809e-996460ec9f89/logo/7c362eb476ca8021/2026-12-06T09-10-18-215Z-b185f36da4ef64ea.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-  awarded_total: 24000
+  awarded_total: 80000
   submission_urls:
     - communityfund.stellar.org/submissions/recPjMx3KJcH7n8kc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 48000
+parts: []
+relations: []

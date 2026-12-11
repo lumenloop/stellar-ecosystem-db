@@ -1,45 +1,57 @@
 title: Cede
+type: project
 other_names:
   - Cede Labs
 parent: null
 description: Cede Labs streamlines liquidity flow between Centralized Exchanges (CEX) and Decentralized Finance, offering seamless connectivity with over 15 CEX APIs for asset management since 2021.
 links:
   website:
-    - sdk.cede.store
-  blog: []
+    - cedehub.io
   x:
     - cedehub
-  linkedin:
-    - linkedin.com/company/cede-labs
-  discord:
-    - discord.gg/frygWw8S2v
-  telegram:
-    - t.me/cede_hub_chat
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cedelabs
+    - github.com/cedelabs/sdk-examples
+  discord:
+    - discord.gg/V7hgKf6NWf
+  telegram:
+    - t.me/cede_hub_chat
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/cede-labs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - APIs
+    - Asset Management
+    - SDKs
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: France
 images:
-  icon: https://media.lumenloop.com/projects/cede/apple_touch.png
   avatar: https://media.lumenloop.com/projects/cede/github_avatar.png
+  icon: https://media.lumenloop.com/projects/cede/apple_touch.png
   logo: https://media.lumenloop.com/projects/cede/logo.svg
   og_image: https://media.lumenloop.com/projects/cede/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 31
-  awarded_total: 79867
+  awarded_total: 119800
   submission_urls:
     - communityfund.stellar.org/submissions/recP8ThGTCNqAQIj6
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 79866.66
+parts: []
+relations: []

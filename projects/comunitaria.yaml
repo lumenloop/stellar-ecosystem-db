@@ -1,49 +1,56 @@
 title: Comunitaria
+type: project
 other_names: null
 parent: null
 description: Comunitaria leverages Soroban smart contracts to deploy community currencies, enabling governments and NGOs to distribute funds and boost local commerce with efficiency and simplicity.
 links:
   website:
     - comunitaria.com
-  blog:
-    - comunitaria.com/category/blog
   x:
     - comunitaria_com
-  linkedin:
-    - linkedin.com/company/comunitariacom
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - comunitaria_com
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/comunitaria
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/comunitariacom
+  farcaster: []
+  docs: []
+  blog:
+    - comunitaria.com/category/blog
+  other: []
+  instagram:
+    - comunitaria_com
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
-    - Cross-Border Payments
     - Community
-    - Mobile
-    - Marketplace
+    - Creators
+    - Cross-Border Payments
     - Payments
-    - Art
+    - Stablecoins
   operating_region:
-    - Europe & Central Asia
+    - Europe
   based_in: Argentina
 images:
   icon: https://media.lumenloop.com/projects/comunitaria/apple_touch.png
   logo: https://media.lumenloop.com/projects/comunitaria/logo.png
   og_image: https://media.lumenloop.com/projects/comunitaria/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
   awarded_total: 49000
   submission_urls:
     - communityfund.stellar.org/submissions/recO9eIoSvayjH7mb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 49000
+parts: []
+relations: []

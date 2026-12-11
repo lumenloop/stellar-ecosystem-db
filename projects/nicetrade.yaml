@@ -1,37 +1,43 @@
 title: NiceTrade
+type: project
 other_names: null
 parent: null
 description: NiceTrade is a powerful trading terminal with multi-account, social trading, competitions, and more.
 links:
   website:
     - nicetrade.co
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - DEX
     - Trading
-    - Social
-  operating_region:
-    - Global
+  operating_region: []
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 4
   awarded_total: 30551
   submission_urls:
     - communityfund.stellar.org/submissions/recyhzzgGCQVXFo7r
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 30551.22
+parts: []
+relations: []

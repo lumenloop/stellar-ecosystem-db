@@ -1,41 +1,63 @@
 title: ElementPay
+type: project
 other_names: null
 parent: null
-description: |-
-  ElementPay is building stablecoin payment infrastructure for the Global South. Our vision is to make global payments faster, cheaper, and easier for businesses and everyday users by connecting stablecoins to local financial rails. Today, many businesses struggle with fragmented providers for collections, payouts, FX, settlement, and reconciliation. ElementPay solves this by providing one platform for invoicing, collections, payouts, mobile money and bank settlement, API integrations, transaction tracking, and reconciliation.
-
-  Our objective is to scale ElementPay into a full-stack payment network that serves both enterprises and consumers. Businesses can use our infrastructure to manage cross-border payments, payroll, merchant collections, supplier payouts, and remittances, while users can receive, hold, send, and withdraw stablecoins through familiar local payment channels.
+description: ElementPay is a cross-border payments platform for businesses in Africa. Companies use it to collect, pay out, convert and hold money across mobile money, bank accounts and stablecoins.
 links:
   website:
     - elementpay.net
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - element_pay
   github:
     - github.com/elementpayhq
+  discord: []
+  telegram:
+    - t.me/elementpay
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@elementpay
+  linkedin:
+    - linkedin.com/company/elementpay
+  farcaster: []
+  docs: []
+  blog:
+    - elementpay.net/blog
+  other:
+    - mboka.finance
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Stablecoins
     - Cross-Border Payments
-    - On-Off Ramp
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
   operating_region:
-    - africa
+    - Africa
   based_in: Kenya
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0da2-72e1-aaeb-9e4e3e45d887/logo/67f11b6d5ec469a7/2026-12-06T09-10-25-821Z-d2388a8e0b78891e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
   awarded_total: 89999
   submission_urls:
     - communityfund.stellar.org/submissions/rech5LZCLUxZCNwaa
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 89999
+parts:
+  -
+    slug: mboka
+    name: Mboka
+    kind: product
+    status: active
+    one_liner: A web app that gives businesses in Africa local bank accounts, USD virtual cards, collections, payouts and stablecoin balances in one place.
+    parent_part: null
+relations: []

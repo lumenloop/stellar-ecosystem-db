@@ -1,52 +1,59 @@
 title: Kryptos
+type: project
 other_names: null
 parent: null
 description: Comprehensive platform for cryptocurrency tax reporting, portfolio tracking, and DeFi analytics with Stellar network support.
 links:
   website:
     - kryptos.io
-  blog:
-    - kryptos.io/blog
   x:
     - kryptosconnect
-  linkedin:
-    - linkedin.com/company/hellokryptos
+  github:
+    - github.com/kryptoskatt
   discord:
     - discord.gg/VZPVFBKsRX
   telegram:
     - t.me/hellokryptos
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@hellokryptos
+  linkedin:
+    - linkedin.com/company/hellokryptos
+  farcaster: []
+  docs: []
+  blog:
+    - kryptos.io/blog
+  other: []
   instagram:
     - hellokryptos
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/kryptoskatt
 attributes:
   category: Developer Tooling
   tags:
-    - Accounting
-    - DeFi
-    - B2B
-    - Multi-Chain
+    - Analytics
   operating_region:
-    - Europe & Central Asia
-    - North America (without Mexico)
-    - South Asia
+    - Africa
+    - Asia Pacific
+    - Europe
+    - North America
   based_in: Sweden
 images:
-  icon: https://media.lumenloop.com/projects/kryptos/apple_touch.png
   avatar: https://media.lumenloop.com/projects/kryptos/github_avatar.png
+  icon: https://media.lumenloop.com/projects/kryptos/apple_touch.png
   logo: https://media.lumenloop.com/projects/kryptos/logo.svg
   og_image: https://media.lumenloop.com/projects/kryptos/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 35000
   submission_urls:
     - communityfund.stellar.org/submissions/rec8oYbd5tHsa1sGc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 35000
+parts: []
+relations: []

@@ -1,38 +1,42 @@
 title: BorderDollar
+type: project
 other_names: null
 parent: null
 description: BorderDollar provides investors with opportunities to invest in real-world assets through SME cross-border trade invoice financing.
 links:
-  website:
-    - borderdollar.co
-  blog: []
+  website: []
   x: []
-  linkedin:
-    - linkedin.com/in/jackietanyen
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/randomacy
 attributes:
   category: Applications
   tags:
-    - B2B
+    - Compliance
     - Cross-Border Payments
-    - Liquidity
-    - KYC
-    - Moneygram
-    - Supply-Chain
-    - Lending & Borrowing
-    - Unbanked
-  operating_region:
-    - East Asia & Pacific
+    - Financial Inclusion
+    - Lending
+    - Ramps
+    - Supply Chain
+    - Trading
+  operating_region: []
   based_in: Singapore
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -41,6 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTfc2QWaiOjUbg9
     - communityfund.stellar.org/submissions/recDTKZEE2PaegFTc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 133000
+parts: []
+relations: []

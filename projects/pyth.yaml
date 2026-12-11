@@ -1,32 +1,45 @@
 title: Pyth
+type: project
 other_names: null
 parent: null
 description: Pyth Network is a decentralized oracle that delivers real-time price feeds for financial assets across multiple blockchains, including Stellar.
 links:
   website:
     - pyth.network
-  blog: []
   x:
     - pythnetwork
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Oracle
-    - Infrastructure
-    - Cross-Chain
+    - Oracles
   operating_region:
     - Global
   based_in: Switzerland
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-eec0-7344-b638-e088c577908c/logo/ad18ac333dec4b98/2026-12-06T07-44-54-044Z-352f1a4648a73347.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits:
+    -
+      name: Pyth Pro Stellar Contracts Smart Contract Assessment
+      url: sorobansecurity.com/report/104
+      date: '2026-08-04'
+      auditor: Zellic
+is_scf: false
+scf: null
+parts: []
+relations: []

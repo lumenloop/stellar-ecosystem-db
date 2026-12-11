@@ -1,38 +1,49 @@
 title: WisdomTree
-other_names: null
+type: institution
+other_names:
+  - WisdomTree Prime
 parent: null
-description: WisdomTree Prime is a retail financial app that enables users to invest in digital assets, including 13 digital funds and a Gold token, all tokenized on the Stellar network.
+description: WisdomTree Prime is a retail financial app for investing in WisdomTree's tokenized digital funds and the WisdomTree Gold Token. The fund tokens are issued on several blockchains, including Stellar.
 links:
   website:
     - wisdomtreeprime.com
-  blog:
-    - wisdomtreeprime.com/blog
   x:
-    - wisdomtreeprime
-  linkedin:
-    - linkedin.com/company/wisdomtree-prime
+    - wisdomtreenews
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/wisdomtree-inc
+    - linkedin.com/company/wisdomtree-prime
+  farcaster: []
+  docs: []
+  blog:
+    - wisdomtree.com/onchain/insights/blog
+  other: []
   instagram:
     - wisdomtreeprime
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - RWA
-    - Institutional
   operating_region:
-    - Global
+    - North America
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/wisdomtree/apple_touch.svg
   logo: https://media.lumenloop.com/projects/wisdomtree/logo.png
   og_image: https://media.lumenloop.com/projects/wisdomtree/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

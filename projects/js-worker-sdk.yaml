@@ -1,32 +1,39 @@
 title: JS Worker SDK
+type: project
 other_names: null
 parent: null
 description: The JS Worker SDK is a modern simple JavaScript SDK with a light <10kB footprint that gives easy access to the Horizon API.
 links:
-  website:
-    - github.com/cloudouble/stellar-js-worker-sdk
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cloudouble/stellar-js-worker-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - API
-    - Library
+    - APIs
+    - SDKs
   operating_region:
     - Global
   based_in: Colombia
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
@@ -35,6 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recaEiyFpgJEc9TN2
     - communityfund.stellar.org/submissions/recCOibVGJQ9sVgan
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 47500
+parts: []
+relations: []

@@ -1,37 +1,52 @@
 title: Smart Treasury
-other_names: null
+type: project
+other_names:
+  - Smart Treasury Account
+  - STA
 parent: null
-description: A programmable treasury account on Stellar that helps organizations automate payments, approvals, scheduled operations, and recovery workflows through policy-driven Soroban smart contracts.
+description: Smart Treasury is a programmable treasury account for teams, protocols and platforms that hold stablecoins. It lets organizations run payroll, vendor payments and payouts under shared approval rules, with scheduled payments and recovery controls built in.
 links:
   website:
     - smarttreasury.io
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/smart-treasury-account-sta
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - smarttreasury.io/docs
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Stablecoins
     - Automation
-    - Multi Signatures
-  operating_region: []
+    - Custody
+    - Payouts
+    - Stablecoins
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0d66-7a24-8ede-5519ac51722d/logo/1e0308522b2ff098/2026-12-10T03-19-00-042Z-4dc6a65a58e9d0f5.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 128775
+  awarded_total: 127500
   submission_urls:
     - communityfund.stellar.org/submissions/recmj5cqlrqKyd1Bc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 128775
+parts: []
+relations: []

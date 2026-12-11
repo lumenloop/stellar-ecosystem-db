@@ -1,0 +1,51 @@
+title: Stake Capital
+type: service-provider
+other_names:
+  - Stake Capital Group
+parent: null
+description: Institutional DeFi and staking services group providing validator infrastructure, liquidity strategies, and curated yield vault management, including co-curation of Upshift vaults on Stellar.
+links:
+  website:
+    - stake.capital
+  x:
+    - stakecapital
+  github:
+    - github.com/stake-capital
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/stake-capital
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - DeFi
+    - Institutions
+    - Yield
+  operating_region:
+    - Global
+  based_in: Switzerland
+images:
+  logo: https://media.lumenloop.com/projects/01a25d04-6fa8-7249-baa9-9eba8260483f/logo/502d89ff1903ce97/2026-12-09T22-56-21-679Z-b6a2547400588243.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: uses
+    source_part: null
+    target: upshift
+    target_part: null

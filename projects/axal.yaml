@@ -1,48 +1,59 @@
 title: Axal
+type: project
 other_names: null
 parent: null
 description: AI-powered automation platform expanding into Stellar with Autopilot support, custom ecosystem indices, and agent-powered onboarding.
 links:
   website:
-    - ax.al
-  blog:
-    - axaleng.substack.com
+    - axal.com
   x:
     - getaxal
-  linkedin:
-    - linkedin.com/company/getaxal
+  github:
+    - github.com/getaxal/verified-signer
   discord: []
   telegram: []
-  youtube: []
-  instagram:
-    - getaxal
   reddit:
     - r/axalsavings
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/getaxal
+  farcaster: []
+  docs: []
+  blog:
+    - axal.substack.com
+  other: []
+  instagram:
+    - getaxal
   tiktok:
     - getaxal
   linktree: []
-  github:
-    - github.com/getaxal/verified-signer
 attributes:
   category: Applications
   tags:
     - AI
+    - Asset Management
     - Automation
-    - Multi-Chain
+    - DeFi
+    - Yield
   operating_region:
-    - North America (without Mexico)
+    - North America
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/axal/apple_touch.png
   avatar: https://media.lumenloop.com/projects/axal/github_avatar.png
+  icon: https://media.lumenloop.com/projects/axal/apple_touch.png
   logo: https://media.lumenloop.com/projects/axal/logo.svg
   og_image: https://media.lumenloop.com/projects/axal/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 35
-  awarded_total: 20267
+  awarded_total: 60800
   submission_urls:
     - communityfund.stellar.org/submissions/recNrEDwY9wYbK6fl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 20266.67
+parts: []
+relations: []

@@ -1,49 +1,50 @@
 title: Cartwey
+type: project
 other_names: null
 parent: null
-description: Cartwey is a Stellar-powered self-checkout solution for retailers and shoppers, enabling fast, secure, and contactless payments with credit cards, mobile wallets, and stablecoins.
+description: Grocery delivery app for ordering groceries and everyday essentials from nearby supermarkets and malls, with real-time order tracking, delivery or pickup, and a dashboard for stores to sell online.
 links:
   website:
     - cartwey.com
-  blog: []
   x:
     - cartwey_app
-  linkedin:
-    - linkedin.com/company/cartwey
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram:
-    - cartwey
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/cartwey
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Merchant Payments
     - Payments
-    - Merchant
-    - POS
   operating_region:
-    - Latin America & Caribbean
-    - South Asia
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/cartwey/favicon.png
   logo: https://media.lumenloop.com/projects/cartwey/logo.svg
   og_image: https://media.lumenloop.com/projects/cartwey/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recn3EljVL01RnFJ9
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

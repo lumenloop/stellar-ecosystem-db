@@ -1,4 +1,5 @@
 title: Sorodrop
+type: project
 other_names:
   - Merkle Tree Airdrop Tooling
 parent: null
@@ -6,34 +7,43 @@ description: Open-source tool for efficient Stellar airdrops enabling scalable a
 links:
   website:
     - sorodrop.xyz
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/findolor/sorodrop
   discord: []
   telegram:
     - t.me/findolor
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/findolor/sorodrop
 attributes:
   category: Developer Tooling
   tags:
-    - Airdrop
-    - DevX
+    - Developer Tools
+    - Token Launches
   operating_region:
     - Global
-  based_in: Turkey
-images: null
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-9152-7119-9bf9-5d35a7daffc1/logo/4cbea5f1bb4e3fc0/2026-12-10T04-10-53-522Z-7eebd1cb6a115783.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 48000
   submission_urls:
     - communityfund.stellar.org/submissions/recf8bn219NPAb7rX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 48000
+parts: []
+relations: []

@@ -1,35 +1,48 @@
 title: ScopeX
+type: project
 other_names: null
 parent: null
 description: Simplified fiat remittance app for web2 users without exposing complexity of crypto world.
 links:
   website:
-    - scopex.money
-  blog: []
+    - scopex.com
   x:
     - scopex_money
-  linkedin:
-    - linkedin.com/company/0xscopex
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/0xscopex
+  farcaster: []
+  docs: []
+  blog:
+    - scopex.com/blog
+  other: []
   instagram:
     - scopex.money
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
+    - Payments
+    - Remittances
   operating_region:
-    - India
-    - South Asia
+    - Asia Pacific
+    - Europe
+    - North America
   based_in: India
 images:
   icon: https://media.lumenloop.com/projects/scopex/favicon.ico
   logo: https://media.lumenloop.com/projects/scopex/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -38,6 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recVBPIbN6ojsDcHK
     - communityfund.stellar.org/submissions/recQqSzJ9ggbbyirH
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 78000
+parts: []
+relations: []

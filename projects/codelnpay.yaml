@@ -1,35 +1,47 @@
 title: CodeLnPay
+type: project
 other_names: null
-parent: CodeLn
+parent: null
 description: CodeLnPay offers cross-border salary payments to help African-based remote workers seamlessly collect their income.
 links:
   website:
     - pay.codeln.com
-  blog:
-    - medium.com/codeln
   x:
     - codeln_spaces
-  linkedin:
-    - linkedin.com/company/codeln
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCJc8rd10wkhX2c1Htg4aF0Q
+  linkedin:
+    - linkedin.com/company/codeln
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/codeln
+  other: []
   instagram:
     - codeln_spaces
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payroll
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Stablecoins
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/codelnpay/favicon.ico
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 25
@@ -40,6 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/reco3cXFlyDt53B0u
     - communityfund.stellar.org/submissions/rec5hY727ovjmxujE
     - communityfund.stellar.org/submissions/recizcXIHuujAo1nU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 147223
+parts: []
+relations: []

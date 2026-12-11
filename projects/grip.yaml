@@ -1,45 +1,51 @@
 title: Grip
+type: project
 other_names: null
 parent: null
 description: Grip is a financial platform that consolidates users' bank accounts, fintech wallets, and payment methods into a single application, accessible via a global card and a comprehensive app.
 links:
-  website:
-    - trygrip.co
-  blog: []
+  website: []
   x:
     - trygripapp
-  linkedin:
-    - linkedin.com/in/trygripapp
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/in/trygripapp
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payments
-    - Wallet Infra
+    - APIs
     - Cross-Border Payments
-    - API
-    - Liquidity
-    - Trading
-    - DEX
-    - On-Off Ramp
+    - Payments
+    - Ramps
     - Stablecoins
+    - Trading
+    - Wallet Infrastructure
   operating_region:
-    - Nigeria
+    - Africa
   based_in: Nigeria
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 45285
   submission_urls:
     - communityfund.stellar.org/submissions/rec2D9kaGTaA48vU9
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45285
+parts: []
+relations: []

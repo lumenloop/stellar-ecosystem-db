@@ -1,0 +1,40 @@
+title: StarMaker LATAM
+type: service-provider
+other_names:
+  - StarMaker
+parent: null
+description: Runs the Stellar Ambassador Program chapters across Latin America.
+links:
+  website: []
+  x:
+    - starmaker_latam
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Latin America
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a247c0-90e9-7f07-b648-6182be415050/logo/fa1ecaae9e1bab1b/2026-12-06T00-41-55-478Z-30b0a9307ae8afea.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

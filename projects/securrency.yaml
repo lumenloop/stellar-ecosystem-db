@@ -1,31 +1,46 @@
 title: Securrency
+type: project
 other_names: null
-parent: null
-description: Blockchain-based fintech and regtech company that automates compliance, streamlines financial transactions, and interconnects financial markets with open infrastructure. Provides institutional-grade platforms for the issuance and management of digital securities and tokenized real-world assets, serving large financial institutions in a SaaS/PaaS model. Co-authored Stellar's CAP-35 (asset clawback) feature and works closely with the Stellar Development Foundation.
+parent: DTCC
+description: Fintech and regtech platform for automated compliance, digital securities issuance, and tokenized real-world asset management for financial institutions.
 links:
-  website:
-    - securrency.com
-  blog: []
+  website: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - Asset Management
+    - Compliance
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - Institutional
-    - RWA
   operating_region:
     - Global
   based_in: United States
 images: null
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: dtcc
+    target_part: null

@@ -1,42 +1,52 @@
 title: BitGifty
+type: project
 other_names: null
 parent: null
-description: Enabling crypto gifting and bill payment in Africa.
+description: BitGifty is a crypto utility and payments app for Africa. Users can send crypto gift cards by email and pay for airtime, mobile data, electricity, and TV bills, while businesses can accept crypto payments.
 links:
   website:
     - bitgifty.com
-  blog: []
   x:
     - bitgifty
-  linkedin:
-    - linkedin.com/company/bitgifty
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - bitgifty
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/damzylance/bigiftyxsoroban
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/bitgifty
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - bitgifty
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Merchant Payments
     - Payments
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/bitgifty/favicon.ico
   logo: https://media.lumenloop.com/projects/bitgifty/logo.png
   og_image: https://media.lumenloop.com/projects/bitgifty/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
   awarded_total: 35200
   submission_urls:
     - communityfund.stellar.org/submissions/recUleqROhGvokHEf
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 35200
+parts: []
+relations: []

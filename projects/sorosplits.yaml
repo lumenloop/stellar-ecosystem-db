@@ -1,34 +1,42 @@
 title: SoroSplits
+type: project
 other_names: null
 parent: null
 description: SoroSplits is a set of smart contracts and interfaces that enable trustless, automated, and transparent revenue sharing of Stellar-based assets among multiple parties, eliminating the need for intermediaries.
 links:
   website:
     - sorosplits.xyz
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/findolor/sorosplits
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
+    - Automation
     - Payments
-    - DeFi
-    - Art
-    - Cross-Border Payments
-    - Ecosystem Discovery
+    - Smart Contracts
   operating_region:
     - Global
-  based_in: Turkey
-images: null
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-920c-7f89-a8ac-dcc736f9b1b1/logo/32e61911aa4a52ac/2026-12-10T03-18-02-494Z-8565caa96eb01a3b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
@@ -37,6 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7WPgnHqLHBaH3E
     - communityfund.stellar.org/submissions/receJWYlwJJb00Wrh
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 153700
+parts: []
+relations: []

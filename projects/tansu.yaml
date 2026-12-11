@@ -1,4 +1,5 @@
 title: Tansu
+type: project
 other_names:
   - Tansu - Soroban Versioning
 parent: null
@@ -6,25 +7,30 @@ description: Tansu is a decentralized governance platform built on a smart contr
 links:
   website:
     - tansu.dev
-  blog:
-    - tansu.dev/blog
   x:
     - pamphileroy
-  linkedin:
-    - linkedin.com/in/tupui
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/tupui
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/in/tupui
+  farcaster: []
+  docs: []
+  blog:
+    - tansu.dev/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Governance
+    - Supply Chain
   operating_region:
     - Global
   based_in: Austria
@@ -32,18 +38,27 @@ images:
   icon: https://media.lumenloop.com/projects/tansu/favicon.svg
   logo: https://media.lumenloop.com/projects/tansu/logo.svg
   og_image: https://media.lumenloop.com/projects/tansu/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
     - 30
     - SCF Public Goods - Q3 '26
     - SCF Public Goods - Q4 '26
-  awarded_total: 321720
+  awarded_total: 207480
   submission_urls:
     - communityfund.stellar.org/submissions/recheNDUSZjVVMowM
     - communityfund.stellar.org/submissions/recSDU41kudJLzoXL
     - communityfund.stellar.org/submissions/rec68zLMMEAY5wUcX
     - communityfund.stellar.org/submissions/recQg6inHI2eiqvzT
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 321720
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: aha-labs
+    target_part: null

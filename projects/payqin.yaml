@@ -1,4 +1,5 @@
 title: PayQin
+type: project
 other_names:
   - 'PayQin: Blockchain made simple'
 parent: null
@@ -6,35 +7,47 @@ description: Financial platform powered by USDC on Stellar, offering digital wal
 links:
   website:
     - payqin.com
-  blog: []
   x:
     - payqinn
-  linkedin:
-    - linkedin.com/company/payqin
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - payqin
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/alinkon0207/payqin_stellar-web
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/payqin
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - payqin
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
-    - Moneygram
+    - Financial Inclusion
     - Payments
+    - Ramps
+    - Wallets
   operating_region:
-    - Sub-Saharan Africa
-    - North America (without Mexico)
-    - Europe & Central Asia
-  based_in: Côte d'Ivoire
+    - Africa
+    - Asia Pacific
+    - Europe
+    - Latin America
+    - North America
+  based_in: Côte d’Ivoire
 images:
   icon: https://media.lumenloop.com/projects/payqin/favicon.ico
   logo: https://media.lumenloop.com/projects/payqin/logo.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
@@ -43,6 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recb1pvaETRZUJFAz
     - communityfund.stellar.org/submissions/recQjC4JOmJ9hfjD9
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

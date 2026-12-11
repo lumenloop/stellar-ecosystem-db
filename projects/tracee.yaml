@@ -1,39 +1,56 @@
 title: Tracee
+type: service-provider
 other_names: null
 parent: null
-description: A seamless cross-border payment channel from European SMBs and NGOs to MENA individuals, ensuring quick, secure, and cheap single and bulk transfers.
+description: A consulting firm advising banks, multilateral funds, and digital asset platforms on stablecoins, tokenized products, and settlement rails. It also provides regulatory strategy, payment partner introductions, and applied AI advisory.
 links:
   website:
-    - traceeapp.com
-  blog: []
+    - traceegroup.com
   x: []
-  linkedin:
-    - linkedin.com/company/traceeapp
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/traceeapp
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
-  category: Applications
+  category: Infrastructure & Services
   tags:
-    - SDP
+    - Automation
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Humanitarian Aid
+    - Payments
+    - Payouts
+    - Ramps
   operating_region:
-    - Middle East & North Africa
+    - Africa
+    - Europe
+    - Middle East
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/tracee/favicon.svg
   logo: https://media.lumenloop.com/projects/tracee/logo.svg
   og_image: https://media.lumenloop.com/projects/tracee/og.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
   awarded_total: 128925
   submission_urls:
     - communityfund.stellar.org/submissions/recMi36KGHYwtBcZl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 128925
+parts: []
+relations: []

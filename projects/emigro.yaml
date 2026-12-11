@@ -1,48 +1,58 @@
 title: Emigro
+type: project
 other_names: null
 parent: null
 description: Emigro is the traveler's digital wallet. A fiat stablecoin-based, card-less digital payments wallet for digital nomads, long-term travelers and expats in LatAm.
 links:
   website:
     - emigro.co
-  blog: []
   x:
     - emigrofi
-  linkedin:
-    - linkedin.com/company/emigro-inc
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/emigro
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/emigro-inc
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Merchant Payments
     - Payments
-    - P2P
-    - Software Wallet
-  operating_region:
-    - Latin America & Caribbean
+    - Stablecoins
+    - Wallets
+  operating_region: []
   based_in: Brazil
 images:
-  icon: https://media.lumenloop.com/projects/emigro/apple_touch.png
   avatar: https://media.lumenloop.com/projects/emigro/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/emigro/apple_touch.png
   logo: https://media.lumenloop.com/projects/emigro/logo.png
   og_image: https://media.lumenloop.com/projects/emigro/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
     - 20
     - 25
-  awarded_total: 176320
+  awarded_total: 170320
   submission_urls:
     - communityfund.stellar.org/submissions/recMpM56WpU1AMLd1
     - communityfund.stellar.org/submissions/rec3V2931dtXFcoML
     - communityfund.stellar.org/submissions/recrEOmS40AmR6y25
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 176320
+parts: []
+relations: []

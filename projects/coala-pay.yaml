@@ -1,4 +1,5 @@
 title: Coala Pay
+type: project
 other_names:
   - Coala Pay Billy Wallet
 parent: null
@@ -6,43 +7,51 @@ description: Coala Pay is a platform designed to streamline the last-mile distri
 links:
   website:
     - coalapay.org
-  blog: []
   x:
     - coalapay
-  linkedin:
-    - linkedin.com/company/coalapay
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/pellartech/coala-pay-weather-oracle
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/coalapay
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
-    - On-Off Ramp
-    - Aid
+    - Humanitarian Aid
     - Payments
+    - Ramps
+    - Stablecoins
   operating_region:
-    - Latin America & Caribbean
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Sub-Saharan Africa
+    - Africa
+    - Asia Pacific
+    - Latin America
+    - Middle East
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/coala-pay/favicon.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
     - 35
-  awarded_total: 90000
+  awarded_total: 110000
   submission_urls:
     - communityfund.stellar.org/submissions/recVeAOrdY2HNMbY3
     - communityfund.stellar.org/submissions/recGwDCJwC2pPUGKh
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 90000
+parts: []
+relations: []

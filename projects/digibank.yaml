@@ -1,4 +1,5 @@
 title: Digibank
+type: project
 other_names:
   - Digibank | SDP
 parent: null
@@ -6,43 +7,51 @@ description: Digital banking platform integrating Stellar Disbursement Platform 
 links:
   website:
     - digibankar.com
-  blog: []
   x:
     - digibankar
-  linkedin: []
+  github: []
   discord: []
   telegram:
     - t.me/digibankar
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCBEuiA-azTQ11MPF5XN2mcA
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - digibank.ar
-  reddit: []
   tiktok:
     - digibank.arabic
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - SDP
-    - Unbanked
-    - Aid
     - Cross-Border Payments
-    - On-Off Ramp
+    - Financial Inclusion
+    - Humanitarian Aid
+    - Payouts
+    - Ramps
   operating_region:
-    - Middle East & North Africa
-    - Sub-Saharan Africa
-  based_in: Turkey
+    - Africa
+    - Middle East
+  based_in: Türkiye
 images:
   icon: https://media.lumenloop.com/projects/digibank-sdp/favicon.png
   logo: https://media.lumenloop.com/projects/digibank-sdp/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 35
   awarded_total: 99000
   submission_urls:
     - communityfund.stellar.org/submissions/recPpB5tzu70TzVED
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 99000
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: Beans
+type: project
 other_names:
   - Beans app
 parent: null
@@ -6,41 +7,48 @@ description: Beans is a non-custodial payments and savings app built on the Stel
 links:
   website:
     - beansapp.com
-  blog:
-    - beansapp.com/blog
   x:
     - beansapp
-  linkedin:
-    - linkedin.com/company/beans-bv
+  github:
+    - github.com/beans-bv
   discord:
     - discord.gg/gpanszrcdp
   telegram:
     - t.me/wearebeansapp
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@beansapp
+  linkedin:
+    - linkedin.com/company/beans-bv
+  farcaster: []
+  docs: []
+  blog:
+    - beansapp.com/blog
+  other: []
   instagram:
     - beansapp_
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/beans-bv
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - P2P
     - Cross-Border Payments
     - DeFi
+    - Payments
+    - Wallets
   operating_region:
-    - Netherlands
+    - Global
   based_in: Netherlands
 images:
-  icon: https://media.lumenloop.com/projects/beans/apple_touch.jpg
   avatar: https://media.lumenloop.com/projects/beans/github_avatar.png
+  icon: https://media.lumenloop.com/projects/beans/apple_touch.jpg
   logo: https://media.lumenloop.com/projects/beans/logo.svg
   og_image: https://media.lumenloop.com/projects/beans/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
@@ -53,6 +61,6 @@ scf:
     - communityfund.stellar.org/submissions/recoZCxDJu6l9Sy9S
     - communityfund.stellar.org/submissions/recCm6EsKKmPbx6ow
     - communityfund.stellar.org/submissions/recl9kp1khhJSoxKF
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 490160
+parts: []
+relations: []

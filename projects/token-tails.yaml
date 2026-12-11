@@ -1,41 +1,49 @@
 title: Token Tails
+type: project
 other_names: null
 parent: null
 description: Token Tails is a Web3 play-to-save game where players adopt virtual NFT cats linked to real shelter cats, combining gaming with philanthropy. By caring for their virtual pets and participating in various in-game activities, players earn tokens and contribute to the welfare of real cats in shelters.
 links:
   website:
     - tokentails.com
-  blog:
-    - tokentails.com/feed
   x:
     - tokentails
-  linkedin:
-    - linkedin.com/company/token-tails
+  github:
+    - github.com/zbagdzevicius/tokentails
   discord:
     - discord.gg/4FVYmnd7Hg
   telegram:
     - t.me/+ofypnifnx5w4zjm8
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/token-tails
+  farcaster: []
+  docs: []
+  blog:
+    - tokentails.com/feed
+  other: []
   instagram:
     - tokentails
-  reddit: []
   tiktok:
     - tokentails
   linktree: []
-  github:
-    - github.com/zbagdzevicius/tokentails
 attributes:
   category: Applications
   tags:
     - Gaming
-    - NFT
-    - Multi-Chain
+    - NFTs
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: Lithuania
 images:
   logo: https://media.lumenloop.com/projects/token-tails/logo.webp
   og_image: https://media.lumenloop.com/projects/token-tails/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -44,6 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reco9b4GbncGKoSNb
     - communityfund.stellar.org/submissions/recEC30UHrhQ3h2Ue
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 144000
+parts: []
+relations: []

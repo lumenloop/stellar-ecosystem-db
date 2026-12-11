@@ -1,4 +1,5 @@
 title: Legacy Suite
+type: project
 other_names:
   - Legacy Suite on Stellar
 parent: null
@@ -6,41 +7,49 @@ description: Revolutionizing estate planning with blockchain, making it inclusiv
 links:
   website:
     - legacysuite.com
-  blog:
-    - legacysuite.com/blog
   x:
     - legacy_suite
-  linkedin:
-    - linkedin.com/company/legacysuite
+  github:
+    - github.com/avento-labs/legacy-suite-contracts
   discord:
     - discord.gg/ne6defznt6
   telegram:
     - t.me/legacysuiteofficial
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uc1mgbzhld9bnh57wmortaoa/videos
+  linkedin:
+    - linkedin.com/company/legacysuite
+  farcaster: []
+  docs: []
+  blog:
+    - legacysuite.com/blog
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/avento-labs/legacy-suite-contracts
 attributes:
   category: Applications
   tags:
     - Identity
     - Security
   operating_region:
-    - United States
+    - North America
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/legacy-suite/favicon.ico
   logo: https://media.lumenloop.com/projects/legacy-suite/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
   awarded_total: 49998
   submission_urls:
     - communityfund.stellar.org/submissions/recfvb645h7vv8HYG
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 49998
+parts: []
+relations: []

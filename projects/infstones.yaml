@@ -1,40 +1,48 @@
 title: InfStones
+type: project
 other_names: null
 parent: null
 description: Provide Horizon and Soroban API developer access via an auto-scaling cluster with a freemium endpoint and support structure.
 links:
   website:
     - infstones.com
-  blog:
-    - infstones.com/blog/all
   x:
     - infstones
-  linkedin:
-    - linkedin.com/company/infstones
+  github:
+    - github.com/infstones-com
   discord:
     - discord.gg/infstones
   telegram:
     - t.me/infstones
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/infstones
+  farcaster: []
+  docs: []
+  blog:
+    - infstones.com/blog/all
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/infstones-com
 attributes:
   category: Infrastructure & Services
   tags:
-    - API
-    - Infrastructure
-    - Nodes
+    - APIs
     - Analytics
+    - RPC
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/infstones/infstones-favicon-tdm8b8.svg
   avatar: https://media.lumenloop.com/projects/infstones/github_avatar.png
+  icon: https://media.lumenloop.com/projects/infstones/infstones-favicon-tdm8b8.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -43,6 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rectOzAPw9WZwU8ec
     - communityfund.stellar.org/submissions/rec14mcRMcEixJXEg
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

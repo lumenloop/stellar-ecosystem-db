@@ -1,37 +1,57 @@
 title: Rail402
+type: project
 other_names: null
 parent: null
-description: Rail402 is an Apache-2.0 x402 payment infrastructure suite for Stellar. It provides a facilitator compatible with canonical x402 clients, a Bazaar for discovering and cataloging paid HTTP endpoints and MCP tools, an MCP server enabling AI agents to find and pay for Stellar services, and an SDK and CLI for buyer/seller integrations. Built on the @x402/stellar payment flow with Soroban smart contracts, Rail402 supports both exact fixed-price and metered (upto) payment schemes with sponsored XLM network fees. An on-chain Explorer indexes x402 payment activity across all Stellar facilitators.
+description: Rail402 is open-source x402 payment infrastructure that lets APIs and MCP tools charge per call. It includes a facilitator that verifies and settles payments and covers network fees, a Bazaar where AI agents search for paid services, and an MCP server, SDK and CLI.
 links:
   website:
     - rail402.dev
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/tolgayayci/rail402
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.rail402.dev
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Payments
-    - SDK
     - AI
-  operating_region: []
+    - APIs
+    - Analytics
+    - Indexing
+    - Payments
+    - SDKs
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1451-702e-945c-3a275d705b32/logo/d5d19f8fd8f76e43/2026-12-06T09-18-24-160Z-bc7c81fe105b2994.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
   awarded_total: 125000
   submission_urls:
     - communityfund.stellar.org/submissions/recyHuI44EKGLXgyn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 125000
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: soropass
+    target_part: null

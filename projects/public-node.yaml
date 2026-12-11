@@ -1,37 +1,46 @@
 title: Public Node
+type: project
 other_names: null
 parent: null
 description: A nonprofit organization that supports and brings a trusted and meaningful public voice to open and inclusive blockchain networks.
 links:
   website:
     - publicnode.org
-  blog:
-    - publicnode.org/blog
   x:
     - publicnode
-  linkedin: []
+  github:
+    - github.com/publicnode
   discord:
     - discord.gg/pVR29p5NxK
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - publicnode.org/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/publicnode
 attributes:
   category: Infrastructure & Services
   tags:
-    - Nodes
+    - RPC
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/public-node/apple_touch.png
   avatar: https://media.lumenloop.com/projects/public-node/github_avatar.png
+  icon: https://media.lumenloop.com/projects/public-node/apple_touch.png
   logo: https://media.lumenloop.com/projects/public-node/logo.png
   og_image: https://media.lumenloop.com/projects/public-node/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 3
@@ -40,6 +49,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTji3f3i7o27OUM
     - communityfund.stellar.org/submissions/recyLIn8jG3DJVJz3
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 183223.62
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: reflector
+    target_part: null

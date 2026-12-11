@@ -1,0 +1,43 @@
+title: SMOL
+type: project
+other_names:
+  - smol.xyz
+  - Smol
+parent: null
+description: AI music platform where users generate songs with cover art, build mixtapes, and collect or trade onchain tracks using a passkey wallet.
+links:
+  website:
+    - smol.xyz
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - AI
+    - DeFi
+    - NFTs
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a259cb-0bb0-7403-a39e-42c32478581f/logo/daeef9a4756dd055/2026-12-09T07-54-21-634Z-5330279c5e81e62a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

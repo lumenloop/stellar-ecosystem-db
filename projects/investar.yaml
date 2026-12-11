@@ -1,40 +1,53 @@
 title: InveStar
+type: project
 other_names: null
 parent: null
-description: InveStar is a mobile-first remittance-to-investment platform built on Stellar that connects cross-border USDC transfers directly to brokerage accounts. Targeting the US/MENA–Bangladesh corridor, it enables diaspora users and freelancers to send money home via MoneyGram Ramps (SEP-24) while optionally routing a portion into Dhaka Stock Exchange (DSE) equities or US securities via Alpaca. Custodial Stellar USDC wallets, Horizon SSE event streaming, and a licensed tri-party DSE OMS integration power the remit-to-invest flywheel.
+description: InveStar is a remittance-to-investment mobile app connecting cross-border USDC transfers with brokerage accounts for the Bangladesh diaspora. Users can send money home and route funds into local or US equities.
 links:
   website:
     - investarbd.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/farihanrahman/investar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Custody
+    - Payments
+    - Payouts
+    - Ramps
     - Remittances
-    - On-Off Ramp
-    - Trading
   operating_region:
-    - Bangladesh
-    - United States
-    - MENA
+    - Asia Pacific
+    - Middle East
+    - North America
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-01f0-7f1e-a678-fa6a8e153225/logo/0bba1849d713f303/2026-12-10T03-18-57-636Z-dbcf508a926c3a48.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 84795
+  awarded_total: 141325
   submission_urls:
     - communityfund.stellar.org/submissions/recIJ6oxiU1Oy1fxn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 84795
+parts: []
+relations: []

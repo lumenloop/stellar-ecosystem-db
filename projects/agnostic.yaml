@@ -1,42 +1,53 @@
 title: Agnostic
+type: service-provider
 other_names: null
 parent: null
-description: Real-time blockchain analytics platform providing seamless access to on-chain data across EVM and non-EVM chains including Stellar, with SQL support, visual dashboards, and AI-assisted exploration.
+description: Data and AI engineering firm that builds data platforms, real-time analytics and AI agent systems, and publishes open-source SQL tools, public datasets and a query interface for blockchain data.
 links:
   website:
-    - agnostic.dev
-  blog:
-    - medium.com/agnosticeng
+    - agnostic.tech
   x:
     - agnosticeng
-  linkedin:
-    - linkedin.com/company/agnostic
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/agnosticeng/ch-stellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/agnostic
+  farcaster: []
+  docs:
+    - docs.agnostic.tech
+  blog:
+    - medium.com/agnosticeng
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Analytics
-    - Multi-Chain
     - AI
+    - Analytics
+    - Indexing
   operating_region:
-    - France
+    - Global
   based_in: France
 images:
   avatar: https://media.lumenloop.com/projects/agnostic/github_avatar.png
+  icon: https://media.lumenloop.com/projects/agnostic/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 121000
   submission_urls:
     - communityfund.stellar.org/submissions/recHUylPzwSa61BV8
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 121000
+parts: []
+relations: []

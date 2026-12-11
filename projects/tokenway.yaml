@@ -1,0 +1,52 @@
+title: TokenWay
+type: project
+other_names:
+  - Tauvlo
+parent: null
+description: TokenWay builds DLTBridge, an ISO 20022 API and portal connecting European digital securities registers with banks, investment firms, and fund administrators.
+links:
+  website:
+    - tokenway.io
+  x:
+    - tauvlo
+  github:
+    - github.com/tokenway
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tauvlo-a-tokenized-real-estate-marketplace
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Real Estate
+    - Tokenization
+  operating_region:
+    - Europe
+  based_in: Czechia
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-a3f0-724c-91fb-cf9ca7055698/icon/b343a63049a60736/2026-12-10T03-18-06-916Z-e5e090b8f4b4be57.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 23
+    - 26
+  awarded_total: 145000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recfgOVFwu6cukrrT
+    - communityfund.stellar.org/submissions/rece6tiLTFxaIp9T8
+  total_paid_usd: 145000
+parts: []
+relations: []

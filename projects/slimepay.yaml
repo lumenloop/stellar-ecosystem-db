@@ -1,38 +1,57 @@
 title: Slimepay
-other_names: null
+type: project
+other_names:
+  - Slimepay Finance
 parent: null
-description: Slimepay is a regulated fiat-to-Stellar anchor and merchant settlement rail for Africa. It bridges customer accounts to the Stellar network via SEP-6, SEP-24, and SEP-31, enabling USDC-to-NGN cross-border B2B payments with full KYC, interactive deposits, and programmatic withdrawals.
+description: Slimepay converts crypto to naira and pays it straight into Nigerian bank accounts, supporting coins across 15 networks. Its Merchant SDK lets businesses accept crypto payments in their apps with instant naira settlement.
 links:
   website:
     - slimepay.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - slimepay__
   github:
     - github.com/slimepay
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@Slimepay
+  linkedin:
+    - linkedin.com/company/slimepay-finance
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - slimepayfinance
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Anchor
+    - APIs
     - Cross-Border Payments
-    - Merchant
+    - Merchant Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
   operating_region:
     - Africa
-  based_in: null
-images: null
+  based_in: Nigeria
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-13dd-7a31-b1df-f1047bfe9d73/logo/0361216825c8a08a/2026-12-06T09-17-36-439Z-7829ce20f0ef1484.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 10500
+  awarded_total: 35000
   submission_urls:
     - communityfund.stellar.org/submissions/recTBPJz9WSvB1Gmc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 10500
+parts: []
+relations: []

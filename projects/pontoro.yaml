@@ -1,0 +1,43 @@
+title: Pontoro
+type: project
+other_names: null
+parent: null
+description: Pontoro builds tokenized liquidity and distribution infrastructure for private market funds. Its Automated Liquidity Pools pair liquid money market assets with private fund interests using rules-based pricing and redemption management.
+links:
+  website:
+    - pontoro.com
+  x: []
+  github:
+    - github.com/pontoro
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a259d3-ffb9-774d-af17-f23e9e8b7192/logo/807f7a250565777c/2026-12-09T08-04-37-898Z-eaaf7acd0797b4e7.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

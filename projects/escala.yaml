@@ -1,38 +1,55 @@
 title: Escala
+type: project
 other_names: null
 parent: null
-description: Escala is a B2B platform for building agentic software with ready-to-use financial capabilities on Stellar. Its flagship product, Escala HQ, provides FaaS (Finance-as-a-Service) infrastructure for NGOs and cooperatives, featuring Soroban-powered collective investment contracts, a MoneyGram fiat-to-USDC on-ramp, and Stellar Disbursement Platform milestone-based payouts. A Cloud Studio (MCP-based B2B integration accelerator) lets enterprises embed Stellar primitives into legacy systems. Validated through a live UNDP pilot in Guatemala and backed by Amero, a production B2C platform with 15,000+ users across 8 LATAM countries.
+description: Escala is a B2B platform for building agentic software with embedded financial capabilities. It gives NGOs, cooperatives, and enterprises tools for collective investment contracts, fiat-to-USDC on-ramps, and milestone-based disbursements.
 links:
   website:
     - escalahq.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/escala-dev
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - B2B
-    - SDP
-    - Moneygram
-  operating_region:
-    - latam
-  based_in: null
-images: null
+    - Governance
+    - Institutions
+    - Payments
+    - Payouts
+    - Ramps
+    - Smart Contracts
+  operating_region: []
+  based_in: Dominican Republic
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-17c0-743e-90bf-1bd15eb635b6/logo/7e0e1aff2fcf4e36/2026-12-06T09-10-34-740Z-fa7353959dffbfc7.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 21000
+  awarded_total: 70000
   submission_urls:
     - communityfund.stellar.org/submissions/recTLN53hfYLoLT78
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 21000
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: amero
+    target_part: null

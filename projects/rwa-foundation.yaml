@@ -1,0 +1,43 @@
+title: RWA Foundation
+type: foundation
+other_names:
+  - RWAF
+parent: null
+description: A nonprofit for the onchain economy that publishes education, research, news, jobs and events on real-world assets, and stewards the WALLY NFT collection.
+links:
+  website:
+    - rwaf.xyz
+  x:
+    - rwafoundation_
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+    - Education
+    - Real-World Assets
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a25bdf-89af-70e4-88e2-735083ae8480/logo/425a0f5088609c0e/2026-12-09T23-05-53-883Z-f76e8e59610b8cf2.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

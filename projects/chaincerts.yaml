@@ -1,36 +1,44 @@
 title: Chaincerts
+type: project
 other_names: null
 parent: null
-description: 'Chaincerts: smart contracts-backed credentials.'
+description: Chaincerts is an open-source platform for issuing, storing, and verifying W3C Verifiable Credentials and Decentralized Identifiers (DIDs) backed by Soroban smart contracts.
 links:
-  website:
-    - chaincerts.co
-  blog: []
+  website: []
   x:
     - kommitco
-  linkedin:
-    - linkedin.com/company/kommit-co
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/kommitters
     - github.com/kommitters/chaincerts-smart-contracts
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/kommit-co
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Identity
   operating_region:
-    - Latin America & Caribbean
+    - Global
   based_in: Colombia
 images:
   icon: https://media.lumenloop.com/projects/chaincerts/favicon.ico
   logo: https://media.lumenloop.com/projects/chaincerts/logo.svg
   og_image: https://media.lumenloop.com/projects/chaincerts/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -39,6 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recSJaZLVz2YEGn0b
     - communityfund.stellar.org/submissions/rec49lAtSKVy2QIJp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 178125
+parts: []
+relations: []

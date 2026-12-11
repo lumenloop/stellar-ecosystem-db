@@ -1,35 +1,45 @@
 title: Shiga
+type: project
 other_names: null
 parent: null
 description: Shiga Digital Inc. is a U.S.-based fintech company specializing in blockchain and cloud technology, offering decentralized finance solutions to enhance financial accessibility in Africa. Their services include a decentralized banking platform that allows enterprises to manage wallets and access real-world finance, facilitating seamless transactions between stablecoins and fiat currencies.
 links:
   website:
     - shiga.io
-  blog: []
   x:
     - shigadigital
-  linkedin:
-    - linkedin.com/company/shigadigital
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/shigadigital
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payments
     - DeFi
+    - Payments
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - Middle East
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/shiga/favicon.png
   logo: https://media.lumenloop.com/projects/shiga/logo.svg
   og_image: https://media.lumenloop.com/projects/shiga/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

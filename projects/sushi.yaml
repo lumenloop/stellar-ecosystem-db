@@ -1,4 +1,5 @@
 title: Sushi
+type: project
 other_names:
   - SushiSwap
 parent: null
@@ -6,30 +7,38 @@ description: Sushi (formerly SushiSwap) is a multi-chain DeFi super app offering
 links:
   website:
     - sushi.com
-  blog: []
   x:
     - sushiswap
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/sushiswap
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - DEX
-    - Multi-Chain
+    - Trading
   operating_region:
     - Global
   based_in: Japan
 images:
   avatar: https://media.lumenloop.com/projects/sushi/sushi-github_avatar-tgb1j2.webp
+  icon: https://media.lumenloop.com/projects/sushi/sushi-github_avatar-tgb1j2.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

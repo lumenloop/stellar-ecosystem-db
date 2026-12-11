@@ -1,0 +1,52 @@
+title: Pollar
+type: project
+other_names: null
+parent: null
+description: Pollar is an embedded wallet and payments SDK for Latin American applications. It provides email and Google sign-in, gas and reserve sponsorship, automatic USDC trustlines, and local bank QR and Pix ramps.
+links:
+  website:
+    - pollar.xyz
+  x:
+    - pollar_xyz
+  github:
+    - github.com/pollar-xyz/pollar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.pollar.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Developer Tooling
+  tags:
+    - Developer Tools
+    - Payments
+    - Ramps
+    - SDKs
+    - Wallet Infrastructure
+  operating_region:
+    - Latin America
+  based_in: Bolivia
+images:
+  logo: https://media.lumenloop.com/projects/01a252b0-e976-7235-b843-6f2905ed5e7c/logo/5e21d5ab8c730d42/2026-12-07T22-48-41-930Z-44099de0e75f0592.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 89500
+  submission_urls:
+    - communityfund.stellar.org/submissions/recckTHeXmCZhugyM
+  total_paid_usd: 8950
+parts: []
+relations: []

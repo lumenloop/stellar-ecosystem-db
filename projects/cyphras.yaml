@@ -1,0 +1,44 @@
+title: Cyphras
+type: project
+other_names:
+  - Cyphras Wallet
+parent: null
+description: Cyphras is a non-custodial multi-chain wallet supporting public and zero-knowledge private payments. It lets users manage accounts, sign transactions, connect to decentralized applications, and shield balances through Soroban smart contracts.
+links:
+  website:
+    - cyphras.com
+  x:
+    - cyphraswallet
+  github:
+    - github.com/cyphras
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Payments
+    - Privacy
+    - Wallets
+  operating_region:
+    - Global
+  based_in: Indonesia
+images:
+  logo: https://media.lumenloop.com/projects/01a259d4-003c-7ba8-8d0a-2294b98aef24/logo/8ed8f351909fd9a3/2026-12-09T08-04-51-639Z-2f39f43a3b5b0273.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

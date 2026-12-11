@@ -1,42 +1,47 @@
 title: Payala
+type: project
 other_names: null
 parent: null
-description: Payala enables secure digital payments without internet connectivity, using Smart Cards and NFC-enabled smartphones with a patented cryptographic protocol (US10885519B1) that prevents double-spending. Integrated with Stellar via SEP-10 and Soroban smart contracts, it extends financial access to unbanked and underserved populations in rural and low-connectivity environments across the developing world.
+description: Payala is a digital payment system that works offline. People pay and check balances with smart cards and NFC phones without an internet connection, and it is designed for rural and low-connectivity areas, disaster response, and government or aid payments.
 links:
   website:
     - payala.com
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/financial-empowerment-partners
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/financial-empowerment-partners/impala
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/financial-empowerment-partners
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
+    - Financial Inclusion
     - Payments
-    - Unbanked
-    - Mobile
-  operating_region:
-    - South Pacific
-    - Central Africa
-    - Middle East
-    - South Asia
+  operating_region: []
   based_in: Germany
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-036f-736e-8655-1e766652fa1e/logo/d983275cf06727fd/2026-12-10T03-07-04-276Z-8a842fdd2b383676.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 90000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recEO66YTfib58cnc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 90000
+parts: []
+relations: []

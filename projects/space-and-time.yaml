@@ -1,4 +1,5 @@
 title: Space and Time
+type: project
 other_names:
   - SxT
 parent: null
@@ -6,38 +7,44 @@ description: Verifiable data infrastructure securing onchain finance with zero-k
 links:
   website:
     - spaceandtime.io
-  blog: []
   x:
     - spaceandtimedb
-  linkedin:
-    - linkedin.com/company/space-and-time-db
+  github:
+    - github.com/spaceandtimefdn/sxt-node-op-contracts
   discord:
     - discord.gg/spaceandtimedb
   telegram:
     - t.me/spaceandtimedb
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCXJyE7ahmqCH11aO7L76PBA
+  linkedin:
+    - linkedin.com/company/space-and-time-db
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - spaceandtimedb
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/spaceandtimefdn/sxt-node-op-contracts
 attributes:
   category: Infrastructure & Services
   tags:
-    - Database
-    - ZK
-    - API
+    - Indexing
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/space-and-time/apple_touch.png
   avatar: https://media.lumenloop.com/projects/space-and-time/github_avatar.png
+  icon: https://media.lumenloop.com/projects/space-and-time/apple_touch.png
   logo: https://media.lumenloop.com/projects/space-and-time/logo.svg
   og_image: https://media.lumenloop.com/projects/space-and-time/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

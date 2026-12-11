@@ -1,36 +1,43 @@
 title: PG Atlas
-other_names:
-  - 'Building the Backbone: SCF Public Goods'
+type: project
+other_names: null
 parent: null
-description: |-
-  PG Atlas is the objective, transparent metrics backbone for the SCF Public Goods Maintenance program. Its primary role is to shift public goods funding decisions from noisy, subjective signals to verifiable, data-driven insights by quantifying adoption, criticality, reliability, security/quality, and decentralization (risk) across open-source tools, libraries, explorers, RPC infrastructure, SDKs, and other foundational components in the Stellar/Soroban ecosystem.
-
-  By providing a live dependency graph, transitive impact scoring, pony factor analysis, and an active subgraph projection, PG Atlas directly powers the Metric Gate in the proposed funding decision stack and supplies off-chain context for NQG-weighted voting in the community-led Public Goods decentralization pilot.
+description: PG Atlas is a public metrics dashboard for open-source public goods in the ecosystem. It tracks projects, repositories and their dependencies to inform Stellar Community Fund public goods funding rounds.
 links:
   website:
-    - scf-public-goods-maintenance.github.io/pg-atlas
-  blog: []
+    - pgatlas.xyz
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/scf-public-goods-maintenance
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - scf-public-goods-maintenance.github.io/pg-atlas
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
     - Analytics
+    - Funding
     - Governance
-    - Funding Allocation
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f7ed-7cea-9447-efdc01368e70/logo/41d090522d93c33e/2026-12-06T08-39-21-464Z-41041ba79898eb11.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
@@ -39,6 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recC2cGO6rZSYudtq
     - communityfund.stellar.org/submissions/recnmJqpcbWlvO2nR
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 168500
+parts: []
+relations: []

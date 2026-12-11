@@ -1,34 +1,29 @@
-- id: CAZLXFVW2L7Y3S4VSYXYRNEJQVLAZBMDXJX6CUM2NDN74TNTUXZHLRQ5
-  label: Xoxno
-  is_pool: false
-  tags:
-    - defi
 - id: CAUCMIN5KSXEVZ7NMXR3LZATGD5EFIEUI5XWTFLYRO2R5OTXI22WE5JX
   label: XOXNO - Controller
   is_pool: false
   tags:
-    - defi
-    - application
-- id: CC44PEQW7HSEPKAZ5ZRPH2JS5M5KVJXCUBLJ2ZX4E3WCDKMNFILHC2AD
-  label: XOXNO - Governance
-  is_pool: false
-  tags:
     - application
     - defi
-- id: CDA3XS2HETVCW5GSRN3FH4X3YJ45IA6DNVSZTEOYDFGOCXQK4ZJG22JM
-  label: XOXNO - Oracle Adapter
-  is_pool: false
-  tags:
-    - defi
-    - application
 - id: CAWCSG77AY2W24QZ6ZXLHZU4UXEFHZBM6EI4A4IF7JB5CTY4XND3TI6C
   label: XOXNO - Position NFT
   is_pool: false
   tags:
-    - defi
     - application
+    - defi
 - id: CBGUF2G2Q7HCVCWYISDXBHPVBGMYNXA7PG2VET66YBZX6IKOOV27NSMV
   label: XOXNO - Price Aggregator
+  is_pool: false
+  tags:
+    - application
+    - defi
+- id: CBXRNDQMAJFG4VUKMKFEMFS75UUXE2SPSNV4LEEFCSNBCN66PYRWBKXO
+  label: XOXNO - Central Pool
+  is_pool: true
+  tags:
+    - application
+    - defi
+- id: CC44PEQW7HSEPKAZ5ZRPH2JS5M5KVJXCUBLJ2ZX4E3WCDKMNFILHC2AD
+  label: XOXNO - Governance
   is_pool: false
   tags:
     - application
@@ -39,9 +34,9 @@
   tags:
     - application
     - defi
-- id: CBXRNDQMAJFG4VUKMKFEMFS75UUXE2SPSNV4LEEFCSNBCN66PYRWBKXO
-  label: XOXNO - Central Pool
-  is_pool: true
+- id: CDA3XS2HETVCW5GSRN3FH4X3YJ45IA6DNVSZTEOYDFGOCXQK4ZJG22JM
+  label: XOXNO - Oracle Adapter
+  is_pool: false
   tags:
     - application
     - defi

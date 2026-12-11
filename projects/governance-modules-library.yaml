@@ -1,39 +1,46 @@
 title: Governance Modules Library
+type: project
 other_names: null
-parent: Block Science
+parent: BlockScience
 description: The Governance Modules Library is a curation of new and classic modules for governance in dApps and DAOs, ready for Soroban.
 links:
   website:
     - block.science
-  blog:
-    - blockscience.ghost.io
   x:
-    - block_science
-  linkedin:
-    - linkedin.com/company/blockscience
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/UCPePNv3dJN--aKhFGOa0Rjg
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - dynamicalsg
   github:
     - github.com/blockscience/gov-modules-demos
     - github.com/blockscience/scf-gml-contributions
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UCPePNv3dJN--aKhFGOa0Rjg
+  linkedin:
+    - linkedin.com/company/blockscience
+  farcaster: []
+  docs: []
+  blog:
+    - blog.block.science
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Governance
-    - Library
-    - Ecosystem Discovery
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/governance-modules-library/apple_touch.png
   avatar: https://media.lumenloop.com/projects/governance-modules-library/github_avatar.png
+  icon: https://media.lumenloop.com/projects/governance-modules-library/apple_touch.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
@@ -42,6 +49,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recX7oB3F68rVpdY1
     - communityfund.stellar.org/submissions/reczJIM2hVxOvI44M
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 101000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: blockscience
+    target_part: null

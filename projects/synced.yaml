@@ -1,27 +1,34 @@
 title: Synced
+type: project
 other_names:
   - Synced Geo-Bounties
 parent: null
-description: Crowdfunding geospatial dashboards through Stellar-powered bounties.
+description: Citizen-science app and map dashboards where people record places and observations, and organisations post data requests with USDC bounties for the contributors who collect it.
 links:
   website:
-    - synced.to
-  blog:
-    - blog.synced.to
+    - geo.ai
   x:
     - syncedto
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - blog.geo.ai
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Climate
+    - Community
     - Payments
   operating_region:
     - Global
@@ -29,14 +36,18 @@ attributes:
 images:
   icon: https://media.lumenloop.com/projects/synced/apple_touch.png
   logo: https://media.lumenloop.com/projects/synced/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
     - 39
-  awarded_total: 76125
+  awarded_total: 128375
   submission_urls:
     - communityfund.stellar.org/submissions/reckgIzUF9nRueLhU
     - communityfund.stellar.org/submissions/recL1sSvlyjuSVJxK
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 76125
+parts: []
+relations: []

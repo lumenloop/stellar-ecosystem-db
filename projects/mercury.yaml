@@ -1,35 +1,44 @@
 title: Mercury
+type: project
 other_names: null
 parent: Xycloo Labs
 description: Mercury is a cost-effective and efficient indexing service that specialized both on Soroban and Stellar "Classic/Vanilla" indexing. Mercury also offers a cloud service for deploying advanced network-synced programs that need to work with the Network's data.
 links:
   website:
     - mercurydata.app
-  blog:
-    - blog.xycloo.com
   x:
     - xycloolabs
-  linkedin: []
+  github:
+    - github.com/xycloo
   discord:
     - discord.gg/caqz3mexcv
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - blog.xycloo.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/xycloo
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
+    - Indexing
   operating_region:
-    - Argentina
+    - Global
   based_in: Italy
 images:
-  icon: https://media.lumenloop.com/projects/mercury/favicon.ico
   avatar: https://media.lumenloop.com/projects/mercury/github_avatar.png
+  icon: https://media.lumenloop.com/projects/mercury/favicon.ico
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
@@ -38,10 +47,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwq69g0TVuylMjO
     - communityfund.stellar.org/submissions/reckeu03BF6X1OFq7
-mainnet:
-  audits:
-    - name: xycLoans Audit
-      url: sorobansecurity.com/report/33
-      date: '2024-01-18T15:00:00Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 172000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: xycloo-labs
+    target_part: null

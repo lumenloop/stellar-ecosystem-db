@@ -1,0 +1,45 @@
+title: PayPal
+type: institution
+other_names: null
+parent: null
+description: PayPal is a global digital payments company serving consumers and merchants worldwide. Its U.S. dollar stablecoin, PayPal USD (PYUSD), is issued by Paxos Trust Company for cross-border payments and settlements.
+links:
+  website:
+    - paypal.com
+  x:
+    - paypal
+  github:
+    - github.com/paypal
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Cross-Border Payments
+    - Institutions
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  avatar: https://media.lumenloop.com/projects/01a252c0-5265-7389-b0e4-f8e8b69cd3a9/icon/79dada82763cf439/2026-12-07T23-06-01-752Z-efde135467ab96c6.png
+  icon: https://media.lumenloop.com/projects/01a252c0-5265-7389-b0e4-f8e8b69cd3a9/icon/79dada82763cf439/2026-12-07T23-06-01-752Z-efde135467ab96c6.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

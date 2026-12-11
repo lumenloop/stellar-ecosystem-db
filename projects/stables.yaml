@@ -1,48 +1,52 @@
 title: Stables
+type: project
 other_names: null
 parent: null
 description: Stables has built a global stablecoin payment company bringing stablecoin powered financial services to developers, businesses and individual in 150+ countries.
 links:
   website:
     - stables.money
-  blog: []
   x:
     - stables_money
-  linkedin:
-    - linkedin.com/company/stables-money
+  github: []
   discord:
     - discord.gg/gm6w5TgXWD
   telegram:
     - t.me/stables_money
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/stables-money
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
     - Stablecoins
-    - API
   operating_region:
-    - Latin America & Caribbean
-    - South Asia
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
+    - Global
   based_in: Australia
 images:
   icon: https://media.lumenloop.com/projects/stables/apple_touch.png
   logo: https://media.lumenloop.com/projects/stables/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
-  awarded_total: 100000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recC6Qp9jPM7AIcxy
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

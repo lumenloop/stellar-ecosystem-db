@@ -1,4 +1,5 @@
 title: DappRadar
+type: project
 other_names:
   - Soroban DappRadar Integration
 parent: null
@@ -6,34 +7,43 @@ description: DappRadar is a platform that provides comprehensive data and metric
 links:
   website:
     - dappradar.com
-  blog:
-    - dappradar.com/blog
   x:
     - dappradar
-  linkedin: []
+  github:
+    - github.com/dappradar
   discord:
     - discord.gg/4ybbssrHkm
   telegram:
     - t.me/joinchat/gdhnjq8pmhcz_a0czutmxg
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/c/dappradar
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - dappradar.com/blog
+  other: []
   instagram:
     - dappradar
-  reddit: []
   tiktok:
     - dappradar
   linktree: []
-  github:
-    - github.com/dappradar
 attributes:
   category: Developer Tooling
   tags:
     - Analytics
   operating_region:
-    - Malaysia
+    - Global
   based_in: Lithuania
 images:
   avatar: https://media.lumenloop.com/projects/dappradar/github_avatar.png
+  icon: https://media.lumenloop.com/projects/dappradar/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
@@ -42,6 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recWPirIc6IP4v27v
     - communityfund.stellar.org/submissions/reche5E6aPlHPdP5G
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 145000
+parts: []
+relations: []

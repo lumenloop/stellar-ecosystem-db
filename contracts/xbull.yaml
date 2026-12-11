@@ -4,3 +4,9 @@
   tags:
     - defi
     - infra
+- id: CCKXBE5GKJOCE7IKL64HLYKW3IJSUPVOLC4CS77GQT5QQHDZLDYV3DFT
+  label: xBullSwap
+  is_pool: false
+  tags:
+    - application
+    - defi

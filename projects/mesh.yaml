@@ -1,27 +1,33 @@
 title: Mesh
+type: project
 other_names: null
 parent: null
 description: The first global crypto payments network, enabling merchants and digital wallets to accept crypto from 300+ exchanges and wallets (170M+ users) and settle in stablecoins or local currency. Integrates with Stellar via SEP-24 as anchor infrastructure for seamless on/off-ramps.
 links:
   website:
     - meshpay.com
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - meshpay
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - On-Off Ramp
+    - Merchant Payments
     - Payments
-    - B2B
+    - Ramps
   operating_region:
     - Global
   based_in: United States
@@ -30,5 +36,9 @@ images:
   logo: https://media.lumenloop.com/projects/mesh/mesh-logo-tgb2nw.svg
   og_image: https://media.lumenloop.com/projects/mesh/mesh-og-tgb2nx.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

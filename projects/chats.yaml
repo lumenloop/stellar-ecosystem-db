@@ -1,4 +1,5 @@
 title: CHATS
+type: project
 other_names:
   - Convexity Humanitarian Aid Transfer Solution (CHATS)
 parent: null
@@ -6,44 +7,51 @@ description: CHATS offers blockchain-based cash and voucher solutions to improve
 links:
   website:
     - chats.cash
-  blog: []
   x:
     - withconvexity_
-  linkedin:
-    - linkedin.com/company/convexity
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@withconvexity
-  instagram:
-    - withconvexity
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/convexityteam
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@withconvexity
+  linkedin:
+    - linkedin.com/company/convexity
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - withconvexity
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Aid
     - Cross-Border Payments
-    - Stablecoins
-    - Payment Gateway
+    - Humanitarian Aid
+    - Merchant Payments
     - Remittances
+    - Stablecoins
     - Tokenization
-    - Infrastructure
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/chats/favicon.png
   logo: https://media.lumenloop.com/projects/chats/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 89500
   submission_urls:
     - communityfund.stellar.org/submissions/recsfR7WfhvD7zd8o
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 89499.99
+parts: []
+relations: []

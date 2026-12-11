@@ -1,48 +1,61 @@
 title: Stellar PHP SDK
+type: project
 other_names: null
-parent: null
-description: Easy access to Stellar for PHP developers.
+parent: Soneso
+description: Stellar PHP SDK is an open-source PHP library for building and signing transactions, querying Horizon, calling Soroban smart contracts via RPC, and integrating Stellar Ecosystem Proposals (SEPs).
 links:
-  website:
-    - github.com/soneso/stellar-php-sdk
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/soneso/stellar-php-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - SDKs
   operating_region:
     - Global
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 8
+    - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q3 '26
+    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q4 '26
   awarded_total: 307500
   submission_urls:
     - communityfund.stellar.org/submissions/recEdENntL5PSd0GS
+    - communityfund.stellar.org/submissions/recUBptGbX1e1C5ek
     - communityfund.stellar.org/submissions/recbHs5XRMSwNkmmM
     - communityfund.stellar.org/submissions/recgPp44Kz3ph2yo4
-    - communityfund.stellar.org/submissions/reczE46jhLyeSl5K5
-    - communityfund.stellar.org/submissions/recUBptGbX1e1C5ek
     - communityfund.stellar.org/submissions/rec7t7lm4wHs5p0f1
+    - communityfund.stellar.org/submissions/reczE46jhLyeSl5K5
     - communityfund.stellar.org/submissions/rec0p6UyQyJ45KYU9
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 307500
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: soneso
+    target_part: null

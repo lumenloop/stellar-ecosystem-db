@@ -1,47 +1,53 @@
 title: OCTO
+type: project
 other_names:
   - OCTO ultimate SocioFi NFT hub
 parent: null
 description: OCTO is a super dApp that revolves around NFT and digital assets with a strong emphasis on creators and their communities.
 links:
   website: []
-  blog:
-    - medium.com/@octo_press
   x:
     - octoplace
-  linkedin: []
+  github: []
   discord:
     - discord.gg/73ru5xup2x
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@octo_press
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - NFT
-    - Community
-    - Marketplace
-    - No-Code
-    - Cross-Chain
-    - P2P
-    - Mobile
-    - API
+    - APIs
     - Analytics
-  operating_region:
-    - Global
+    - Automation
+    - Community
+    - NFTs
+    - Payments
+  operating_region: []
   based_in: Vietnam
 images:
   avatar: https://media.lumenloop.com/projects/octo/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/octo/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 40500
   submission_urls:
     - communityfund.stellar.org/submissions/rec59dhu7lEcLfHwR
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 40500
+parts: []
+relations: []

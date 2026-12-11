@@ -1,41 +1,47 @@
 title: TYPIQO
+type: project
 other_names: null
 parent: null
 description: TYPIQO connects high-quality local food producers with local high-end Chefs and Restaurants.
 links:
-  website:
-    - typiqo.it
-  blog: []
+  website: []
   x: []
-  linkedin:
-    - linkedin.com/company/typiqo
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/watch?v=jirjuxxo_m8
+  linkedin:
+    - linkedin.com/company/typiqo
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Marketplace
-    - Supply-Chain
+    - Supply Chain
   operating_region:
-    - Global
-    - Latin America & Caribbean
+    - Europe
   based_in: Italy
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
     - 22
-  awarded_total: 92880
+  awarded_total: 168800
   submission_urls:
     - communityfund.stellar.org/submissions/recTIvCjTMsBlJOkP
     - communityfund.stellar.org/submissions/rech7PySqXaETT3Rl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 92880
+parts: []
+relations: []

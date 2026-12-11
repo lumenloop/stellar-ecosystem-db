@@ -1,38 +1,46 @@
 title: Soroban SDK Tools
+type: project
 other_names: null
 parent: null
-description: Rust crate extending the Soroban SDK with additional developer utilities for testing, debugging, and building smart contracts.
+description: Rust crate for Soroban smart contract developers that adds compact, uniquely named storage keys, composable error types and helpers for testing authorization.
 links:
-  website:
-    - github.com/blaineheffron/soroban-sdk-tools
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blaineheffron/soroban-sdk-tools
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - blaineheffron.github.io/soroban-sdk-tools
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - Rust
-    - DevX
+    - Developer Tools
+    - SDKs
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
   awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recRoCl9CoHcec35C
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

@@ -1,36 +1,45 @@
 title: Whalestack
+type: project
 other_names:
   - COINQVEST
 parent: null
 description: A cryptocurrency payment gateway and API solution that enables businesses to accept and settle payments in digital currencies like Bitcoin, Ethereum, and Stellar Lumens, converting them into fiat currencies such as USD or EUR.
 links:
-  website:
-    - coinqvest.com
-  blog: []
+  website: []
   x:
     - whalestackhq
-  linkedin:
-    - linkedin.com/company/whalestack
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/whalestackhq
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/whalestack
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - API
-    - B2B
+    - APIs
+    - Merchant Payments
+    - Payments
   operating_region:
-    - Finland
-  based_in: Finland
+    - Global
+  based_in: Estonia
 images:
   avatar: https://media.lumenloop.com/projects/whalestack/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/whalestack/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 4
@@ -39,6 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTcTox813mQJThm
     - communityfund.stellar.org/submissions/recclYO5p5WMKnecg
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 400672.28
+parts: []
+relations: []

@@ -1,31 +1,41 @@
 title: Rehive
+type: project
 other_names: null
 parent: null
 description: A white-label fintech platform — the 'Shopify for fintech' — that enables founders to build, launch, and scale compliant financial apps without building from scratch. Built on Stellar, it provides modular ledger, user management, payments, currency conversion, and wallet infrastructure so early-stage fintechs, marketplaces, and anchors can go to market in weeks rather than months.
 links:
   website:
     - rehive.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/rehive
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - B2B
-    - Wallet Infra
+    - Payments
+    - Wallet Infrastructure
   operating_region:
     - Global
   based_in: South Africa
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-eb91-7250-817c-54c1b368a7f3/logo/7d58501ab91bcc67/2026-12-06T09-05-39-744Z-456ab31262919411.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

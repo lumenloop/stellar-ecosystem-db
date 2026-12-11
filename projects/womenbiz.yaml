@@ -1,4 +1,5 @@
 title: Womenbiz
+type: project
 other_names:
   - Stellar Women Bootcamp
 parent: null
@@ -6,45 +7,51 @@ description: WomenBiz is a community that empowers Latin American women through 
 links:
   website:
     - hiwomenbiz.com
-  blog:
-    - hiwomenbiz.com/blog
-    - womenbiz.substack.com/embed
-    - womenbiz.substack.com
   x:
     - hiwomenbiz
-  linkedin:
-    - linkedin.com/company/womenbiz
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@hiwomenbiz
-  instagram:
-    - hiwomenbiz
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/womenbiz
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@hiwomenbiz
+  linkedin:
+    - linkedin.com/company/womenbiz
+  farcaster: []
+  docs: []
+  blog:
+    - hiwomenbiz.com/blog
+    - womenbiz.substack.com
+  other: []
+  instagram:
+    - hiwomenbiz
+  tiktok: []
+  linktree: []
 attributes:
   category: Education & Community
   tags:
     - Community
-    - e-learning
+    - Education
   operating_region:
-    - Latin America & Caribbean
-    - Peru
+    - Latin America
   based_in: Peru
 images:
-  icon: https://media.lumenloop.com/projects/womenbiz/favicon.png
   avatar: https://media.lumenloop.com/projects/womenbiz/github_avatar.png
+  icon: https://media.lumenloop.com/projects/womenbiz/favicon.png
   logo: https://media.lumenloop.com/projects/womenbiz/logo.png
   og_image: https://media.lumenloop.com/projects/womenbiz/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
   awarded_total: 14400
   submission_urls:
     - communityfund.stellar.org/submissions/reccvCDAiuwbDwy4n
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 14400
+parts: []
+relations: []

@@ -1,49 +1,56 @@
 title: Stride
+type: project
 other_names: null
 parent: null
 description: Stride is a multi-platform fitness ecosystem that combines health tracking with tokenized incentives, allowing users to earn rewards as they achieve their fitness goals. Available on mobile and messaging apps, Stride bridges traditional and Web3 fitness experiences for a sustainable, engaging, and accessible approach to health.
 links:
   website:
     - stride.social
-  blog: []
   x:
     - stridesocials
-  linkedin: []
+  github: []
   discord:
     - discord.gg/stridesocials
   telegram:
     - t.me/stridelite
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Mobile
     - AI
-    - Gaming
-    - Social
-    - Airdrop
-    - NFT
-    - Ecosystem Discovery
+    - Creators
     - Cross-Border Payments
+    - Freelance
+    - Gaming
+    - NFTs
     - Payments
-    - Talent Platform
+    - Token Launches
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: South Africa
 images:
   icon: https://media.lumenloop.com/projects/stride/favicon.svg
   logo: https://media.lumenloop.com/projects/stride/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 33
   awarded_total: 120000
   submission_urls:
     - communityfund.stellar.org/submissions/recQTvLPkW5iXhuCO
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 120000
+parts: []
+relations: []

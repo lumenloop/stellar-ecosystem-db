@@ -1,38 +1,48 @@
 title: Providencia Onchain
+type: project
 other_names: null
 parent: null
-description: A public transparency and accountability platform bringing Providencia Island's (Colombia) sponsor-funded conservation investments on-chain via the Stellar Disbursement Platform. A joint venture between VIIO (payment infrastructure) and Climate Future (field operations), the platform features a live transparency dashboard, track attribution registry, and reconciliation proof pack — linking every disbursement to its on-chain Stellar transaction hash so sponsors, auditors, and community members can independently verify where each peso went.
+description: Providencia Onchain is a public transparency dashboard for sponsor-funded conservation work on Providencia Island, Colombia, built by VIIO and Climate Future. Payments go out through the Stellar Disbursement Platform, and each line item is linked to its transaction so sponsors, auditors and residents can check where the money went.
 links:
   website:
     - viio.me
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/itrmachines/viio_poc
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - SDP
-    - Auditing
-    - Eco-Friendly
+    - Climate
+    - Payouts
+    - Security
   operating_region:
-    - latam
+    - Latin America
   based_in: Colombia
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-072d-759d-9b28-1a82f9daae21/logo/17a81262e88ddfe7/2026-12-09T23-43-59-146Z-a2cc3ca4e69303a9.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
   awarded_total: 37500
   submission_urls:
     - communityfund.stellar.org/submissions/rec5Ik60UdtpHvLfE
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 37500
+parts: []
+relations: []

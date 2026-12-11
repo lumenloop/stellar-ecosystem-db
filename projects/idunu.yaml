@@ -1,4 +1,5 @@
 title: Idunu
+type: project
 other_names:
   - 'IDUNU: Help Kids Thrive'
 parent: null
@@ -6,29 +7,37 @@ description: A fundraising and fund distribution platform for high-impact, cost-
 links:
   website:
     - idunu.org
-  blog:
-    - idunu.org/blog
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - idunu.org/blog
+  other: []
   instagram:
     - idunu_foundation
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Aid
-    - Funding Allocation
+    - Funding
+    - Humanitarian Aid
   operating_region:
     - Global
   based_in: Nigeria
 images:
   logo: https://media.lumenloop.com/projects/idunu/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
@@ -37,6 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec8hQ6VSQ4036a93
     - communityfund.stellar.org/submissions/recLB7DIx8J5C198j
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 30000
+parts: []
+relations: []

@@ -1,42 +1,61 @@
 title: Stellar Passport
+type: project
 other_names: null
 parent: null
-description: Stellar Passport transforms event attendance and community activity into meaningful, long-term engagement with the Stellar ecosystem. With a single QR scan at a booth, workshop, meetup, or online event, users create a passkey-secured wallet and identity in seconds. From there, they can move through curated challenges, workshops, or learning tracks that verify their participation and track their progress.
+description: Event check-in and onboarding app that gives people a passkey wallet and records the events they attend and the challenges they complete as non-transferable stamps.
 links:
   website:
     - stellarpassport.xyz
-  blog:
-    - blog.telluscoop.com
   x:
     - stellarpassport
-  linkedin: []
-  discord:
-    - discord.gg/5NzubyUyNV
+  github: []
+  discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - stellarpassport.xyz/docs
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/tellus-cooperative
 attributes:
   category: Applications
   tags:
-    - Identity
     - Community
-    - NFT
+    - Identity
+    - NFTs
+    - Wallets
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-d851-7267-ac64-dd48039b9767/logo/fd34a928c5e3cb30/2026-12-06T08-28-49-457Z-936ef433ed1032d1.jpg
   og_image: https://media.lumenloop.com/projects/stellar-passport/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recNtjEdsDndBoRBD
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: tellus-cooperative
+    target_part: null
+  -
+    relation: integrates_with
+    source_part: null
+    target: stellar-light
+    target_part: null

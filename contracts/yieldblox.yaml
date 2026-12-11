@@ -1,17 +1,11 @@
+- id: CANSYFVMIP7JVYEZQ463Y2I2VLEVNLDJJ4QNZTDBGLOOGKURPTW4A6FQ
+  label: YieldBlox DAO
+  is_pool: false
+  tags:
+    - application
+    - defi
 - id: CBBM3WOKTRG7VRDZKDDZOSCQDPKFFTUIQWX5WD6UZ66XV7UFH2OSU2LM
   label: YieldBlox DAO
   is_pool: false
   tags:
     - defi
-- id: CANSYFVMIP7JVYEZQ463Y2I2VLEVNLDJJ4QNZTDBGLOOGKURPTW4A6FQ
-  label: YieldBlox DAO
-  is_pool: false
-  tags:
-    - defi
-    - application
-- id: CD74A3C54EKUVEGUC6WNTUPOTHB624WFKXN3IYTFJGX3EHXDXHCYMXXR
-  label: Yieldblox Oracle Aggregator
-  is_pool: false
-  tags:
-    - defi
-    - infra

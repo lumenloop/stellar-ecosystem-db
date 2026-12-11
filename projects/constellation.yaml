@@ -1,28 +1,27 @@
 title: Constellation
+type: project
 other_names:
   - Constellation Protocol
 parent: null
 description: A protocol for creating and managing tokenized indexes on Stellar.
 links:
-  website:
-    - github.com/constellation-protocol
-  blog: []
-  x:
-    - github
-  linkedin:
-    - linkedin.com/company/github
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/github
-  instagram:
-    - github
-  reddit: []
-  tiktok:
-    - github
-  linktree: []
+  website: []
+  x: []
   github:
     - github.com/constellation-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
@@ -33,6 +32,11 @@ attributes:
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/constellation/github_avatar.png
+  icon: https://media.lumenloop.com/projects/constellation/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
@@ -41,6 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recaIeMYytTyQmjRu
     - communityfund.stellar.org/submissions/recL80NY0OnJCAbHG
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 210000
+parts: []
+relations: []

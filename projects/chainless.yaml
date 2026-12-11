@@ -1,38 +1,50 @@
 title: Chainless
+type: project
 other_names: null
 parent: null
-description: Chainless is a chain-abstracted, self-custody investment app live in Brazil. Users sign in with Google or Apple — no seed phrase — and get an MPC-secured wallet (via Web3Auth) to buy/sell crypto with Pix, earn dollar savings yield, hold assets across chains, and spend with a card. Gas is fully sponsored and there is no network selector; assets appear in one unified portfolio regardless of the underlying chain.
+description: Chainless is a self-custody investment app in Brazil. Users sign in with Google or Apple, move money in and out with Pix, and invest in crypto, tokenized assets, US stocks and ETFs, and dollar savings, with account recovery built in.
 links:
   website:
     - chainless.finance
-  blog: []
-  x:
-    - chainlessapp
-  linkedin: []
+  x: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/chainlessapp
+  farcaster: []
+  docs: []
+  blog:
+    - chainless.finance/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Mobile
+    - Ramps
     - Savings
-    - On-Off Ramp
+    - Wallets
+    - Yield
   operating_region:
-    - Brazil
+    - Latin America
   based_in: Brazil
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0c0f-7cb5-904e-68d73e01196b/logo/fcce1f3658a6f16d/2026-12-06T09-07-48-837Z-a126889fb8826d55.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 75054
+  awarded_total: 125090
   submission_urls:
     - communityfund.stellar.org/submissions/recYAr3psNC1kUQnY
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75054
+parts: []
+relations: []

@@ -1,50 +1,59 @@
 title: xcapit
+type: project
 other_names:
   - XCAPIT Smart Pay
 parent: null
-description: A UNICEF-backed wallet enabling secure, SMS-based digital asset distribution and management for NGOs and users with no internet access. *Open Source u0026 Certified as a Digital Public Good.
+description: Xcapit is a UNICEF-backed open-source wallet enabling SMS-based digital asset distribution and management for NGOs and users without reliable internet access.
 links:
   website:
     - xcapit.com
-  blog: []
   x:
     - xcapit_
-  linkedin:
-    - linkedin.com/company/xcapit
-  discord:
-    - discord.gg/r6kvz5rfjy
-  telegram: []
-  youtube: []
-  instagram:
-    - xcapit_
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/xcapit
     - github.com/xcapit/shelter
+  discord:
+    - discord.gg/r6kvz5rfjy
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/xcapit
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - xcapit_
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Aid
-    - Unbanked
-    - Art
+    - Financial Inclusion
+    - Humanitarian Aid
+    - Merchant Payments
     - Payments
+    - Wallets
   operating_region:
-    - North America (without Mexico)
-    - Latin America & Caribbean
+    - Global
   based_in: Argentina
 images:
-  icon: https://media.lumenloop.com/projects/xcapit/favicon.svg
   avatar: https://media.lumenloop.com/projects/xcapit/github_avatar.png
+  icon: https://media.lumenloop.com/projects/xcapit/favicon.svg
   logo: https://media.lumenloop.com/projects/xcapit/logo.svg
   og_image: https://media.lumenloop.com/projects/xcapit/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 32
   awarded_total: 147000
   submission_urls:
     - communityfund.stellar.org/submissions/recPqwg9CKoHwlg3L
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 147000
+parts: []
+relations: []

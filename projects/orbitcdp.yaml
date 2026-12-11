@@ -1,39 +1,58 @@
 title: OrbitCDP
+type: project
 other_names: null
-parent: null
-description: Harness Stellar's potential; collateralize with ease at OrbitCDP.
+parent: Zenith Protocols
+description: OrbitCDP is a decentralized collateralized debt position (CDP) protocol that lets users lock collateral in smart contracts to mint stablecoins.
 links:
   website:
     - orbitcdp.finance
-  blog:
-    - blog.loom.money
   x:
     - zenithprotocols
-  linkedin:
-    - linkedin.com/company/orbitcdp
+  github:
+    - github.com/orbitcdp
+    - github.com/zenith-protocols
   discord:
     - discord.gg/QVUX6jTWNR
   telegram:
     - t.me/loomnetwork
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/orbitcdp
+  farcaster: []
+  docs: []
+  blog:
+    - blog.loom.money
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/zenith-protocols
-    - github.com/orbitcdp
 attributes:
   category: Financial Protocols
   tags:
-    - Lending & Borrowing
     - DeFi
+    - Lending
+    - Stablecoins
   operating_region:
     - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/orbitcdp/apple_touch.svg
   og_image: https://media.lumenloop.com/projects/orbitcdp/og.png
+mainnet:
+  tokens:
+    -
+      code: oUSD
+      issuer: GBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT
+      decimals: 7
+  audits:
+    -
+      name: 'Veridise Audit Report: OrbitCDP'
+      url: sorobansecurity.com/report/20
+      date: '2024-12-25'
+      auditor: Veridise
+is_scf: true
 scf:
   awarded_round:
     - 21
@@ -41,20 +60,18 @@ scf:
     - 25
     - 29
     - Liquidity Award - '25 Q2
-  awarded_total: 330000
+  awarded_total: 280000
   submission_urls:
     - communityfund.stellar.org/submissions/rec5F9VZMtI9VazK9
     - communityfund.stellar.org/submissions/recb8O4gXWaS4RsaM
     - communityfund.stellar.org/submissions/recAH1SPekMp9LIYX
     - communityfund.stellar.org/submissions/recgGLPg9l5ZoIcL5
     - communityfund.stellar.org/submissions/recdC0QovtR9jgTIS
-mainnet:
-  audits:
-    - name: 'Veridise Audit Report: OrbitCDP '
-      url: sorobansecurity.com/report/20
-      date: '2024-12-25T15:00:00Z'
-      auditor: Veridise
-  tokens:
-    - code: oUSD
-      issuer: GBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT
-      decimals: 7
+  total_paid_usd: 330000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: zenith-protocols
+    target_part: null

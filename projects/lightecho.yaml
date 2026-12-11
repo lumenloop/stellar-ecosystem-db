@@ -1,4 +1,5 @@
 title: Lightecho
+type: project
 other_names:
   - Lightecho Stellar Oracle
 parent: BP Ventures
@@ -6,39 +7,52 @@ description: Reliable and Trustworthy Emerging markets and XLM Volatility price 
 links:
   website:
     - lightecho.io
-  blog:
-    - blog.lightecho.io
   x:
     - lightechoi
-  linkedin:
-    - linkedin.com/company/bpventures
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@lightecho5266
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bp-ventures/lightecho-stellar-oracle
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@lightecho5266
+  linkedin:
+    - linkedin.com/company/bpventures
+  farcaster: []
+  docs: []
+  blog:
+    - blog.lightecho.io
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Oracle
+    - Oracles
   operating_region:
     - Global
   based_in: Brazil
 images:
-  icon: https://media.lumenloop.com/projects/lightecho/apple_touch.png
   avatar: https://media.lumenloop.com/projects/lightecho/github_avatar.png
+  icon: https://media.lumenloop.com/projects/lightecho/apple_touch.png
   logo: https://media.lumenloop.com/projects/lightecho/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
   awarded_total: 93110
   submission_urls:
     - communityfund.stellar.org/submissions/recLl0Y8hNXWZttmc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 93110
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: bp-ventures
+    target_part: null

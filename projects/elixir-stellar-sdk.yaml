@@ -1,41 +1,44 @@
 title: Elixir Stellar SDK
+type: project
 other_names: null
 parent: null
 description: An Elixir library for interacting with the Stellar blockchain, enabling transaction construction, signing, and integration with Horizon server endpoints.
 links:
-  website:
-    - github.com/kommitters/stellar_sdk
-  blog: []
-  x:
-    - github
-  linkedin:
-    - linkedin.com/company/github
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/github
-  instagram:
-    - github
-  reddit: []
-  tiktok:
-    - github
-  linktree: []
+  website: []
+  x: []
   github:
     - github.com/kommitters/stellar_sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - SDKs
   operating_region:
     - Global
   based_in: Colombia
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
   awarded_total: 12000
   submission_urls:
     - communityfund.stellar.org/submissions/recipARqM4ji5SJK4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 12000
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: Rivool Finance
+type: project
 other_names:
   - 'Rivool Finance: RWA in Emerging Markets'
   - Rivool
@@ -7,43 +8,50 @@ description: Platform connecting global investors to high-yield opportunities in
 links:
   website:
     - rivool.finance
-  blog:
-    - medium.com/@rivool.finance
   x:
     - rivool_finance
-  linkedin:
-    - linkedin.com/company/rivool-finance
+  github: []
   discord: []
   telegram:
     - t.me/rivoolfinance
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@RivoolFinance
+  linkedin:
+    - linkedin.com/company/rivool-finance
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@rivool.finance
+  other:
+    - gitlab.com/rivool-finance/stellar-contracts
   instagram:
     - rivool.finance
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/gitlab.com/rivool-finance/stellar-contracts
 attributes:
   category: Financial Protocols
   tags:
+    - Real-World Assets
     - Tokenization
-    - RWA
-    - DeFi
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Brazil
 images:
   icon: https://media.lumenloop.com/projects/rivool-finance/favicon.png
   logo: https://media.lumenloop.com/projects/rivool-finance/logo.svg
   og_image: https://media.lumenloop.com/projects/rivool-finance/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recqDT4SC63de4JdX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

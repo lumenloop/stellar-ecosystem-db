@@ -1,51 +1,62 @@
 title: Glo Dollar
+type: project
 other_names:
   - Glo Dollar (USDGLO) on Stellar
 parent: null
-description: 'Glo can be used like any other stablecoin, but it also enables a new crypto use case: donationless philanthropy. Like other stables, Glo Dollar makes money from the interest on the fiat reserves. The difference: the Glo Foundation does not make profits. Instead, they donate 100% of the interest received to GiveDirectly, the world’s fastest-growing charity. They provide basic incomes for people living in extreme poverty, in countries such as Kenya.'
+description: Glo Dollar is a fiat-backed USD stablecoin that funds public goods and charities with the yield earned on its reserves. Holders choose which causes receive the reserve interest without giving up their principal.
 links:
   website:
     - glodollar.org
-  blog:
-    - glodollar.org/blog
   x:
     - glodollar
-  linkedin:
-    - linkedin.com/company/glodollar
-  discord:
-    - discord.gg/PUrBVdzzN5
-  telegram: []
-  youtube:
-    - youtube.com/@glodollar
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/glo-foundation
     - github.com/glo-foundation/glo-wallet
+  discord:
+    - discord.gg/PUrBVdzzN5
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@glodollar
+  linkedin:
+    - linkedin.com/company/glodollar
+  farcaster: []
+  docs: []
+  blog:
+    - glodollar.org/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Anchor
+    - Financial Inclusion
+    - Humanitarian Aid
     - Stablecoins
   operating_region:
-    - Netherlands
+    - Global
   based_in: Netherlands
 images:
-  icon: https://media.lumenloop.com/projects/glo-dollar/apple_touch.png
   avatar: https://media.lumenloop.com/projects/glo-dollar/github_avatar.png
+  icon: https://media.lumenloop.com/projects/glo-dollar/apple_touch.png
   logo: https://media.lumenloop.com/projects/glo-dollar/logo.svg
   og_image: https://media.lumenloop.com/projects/glo-dollar/og.png
+mainnet:
+  tokens:
+    -
+      code: USDGLO
+      issuer: GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV
+      decimals: 7
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
   awarded_total: 13000
   submission_urls:
     - communityfund.stellar.org/submissions/recYngYa4zx3MwZa9
-mainnet:
-  audits: []
-  tokens:
-    - code: USDGLO
-      issuer: GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV
-      decimals: 7
+  total_paid_usd: 13000
+parts: []
+relations: []

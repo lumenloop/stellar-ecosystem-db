@@ -1,42 +1,52 @@
 title: K3 Labs
+type: project
 other_names: null
 parent: null
 description: K3 is brand new tool that transforms how businesses and developers interoperate with Web 3 technologies - allowing for the orchestration of both simple and complex workflows through the use of a simple drag, drop, and configure interface.
 links:
   website:
     - k3-labs.com
-  blog: []
   x:
     - k3_labs
-  linkedin:
-    - linkedin.com/company/k3-labs
+  github:
+    - github.com/k3-labs
   discord: []
   telegram:
     - t.me/k3labscoms
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/k3-labs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/k3-labs
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
+    - Automation
+    - Developer Tools
   operating_region:
-    - Switzerland
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/k3-labs/favicon.ico
   avatar: https://media.lumenloop.com/projects/k3-labs/github_avatar.png
+  icon: https://media.lumenloop.com/projects/k3-labs/favicon.ico
   logo: https://media.lumenloop.com/projects/k3-labs/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 31
   awarded_total: 75000
   submission_urls:
     - communityfund.stellar.org/submissions/recSO1s068FUtkTaJ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75000
+parts: []
+relations: []

@@ -1,40 +1,52 @@
 title: Hatom Protocol
-other_names:
-  - Stellar Capital Efficiency Layer
+type: project
+other_names: null
 parent: null
-description: Hatom is a DeFi liquidity hub that turns idle capital into productive, composable liquidity. The protocol enables users to supply assets, borrow safely, and deploy capital through an over-collateralized lending system with transparent, on-chain risk parameters. Its liquid staking module allows staked assets to remain usable in DeFi while continuing to earn staking rewards. Hatom also expands liquidity beyond a single ecosystem, connecting MultiversX with Stellar through its Capital Efficiency Layer — and with Bittensor, bringing TAO holders into DeFi through native integrations. The stack is completed by USH, Hatom's decentralized stablecoin, designed to improve capital efficiency and strengthen on-chain liquidity.
+description: Hatom is a lending and liquid staking protocol. Users supply and borrow assets in over-collateralized markets, and liquid staking keeps staked assets usable while they earn rewards.
 links:
   website:
     - hatom.com
-  blog: []
   x:
     - hatomprotocol
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/hatomprotocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/hatomlabs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Lending & Borrowing
-    - Liquidity
+    - Automation
+    - DeFi
+    - Lending
+    - Trading
     - Yield
   operating_region:
     - Global
   based_in: United Arab Emirates
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f269-72cd-aa24-978221a0c16a/logo/13b782600babc394/2026-12-06T09-12-35-961Z-27c61ea53d6bd8cb.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 81000
+  awarded_total: 135000
   submission_urls:
     - communityfund.stellar.org/submissions/rec4gKisx5fu7t8nO
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 81000
+parts: []
+relations: []

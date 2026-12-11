@@ -1,33 +1,47 @@
 title: Benji
+type: project
 other_names: null
-parent: null
+parent: Franklin Templeton
 description: Benji Investments is a platform developed by Franklin Templeton that allows investors to access tokenized securities and cryptocurrencies, including the Franklin OnChain U.S. Government Money Fund (FOBXX). This fund is natively issued on the Stellar blockchain, making it the first U.S.-registered mutual fund to process transactions and record share ownership on a public blockchain.
 links:
   website:
-    - benjiinvestments.com
-  blog: []
+    - digitalassets.franklintempleton.com
   x:
     - fti_da
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - Institutional
-    - RWA
   operating_region:
-    - North America (without Mexico)
+    - North America
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/benji/apple_touch.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: franklin-templeton
+    target_part: null

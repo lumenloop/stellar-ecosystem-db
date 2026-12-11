@@ -1,4 +1,5 @@
 title: Kwickbit
+type: project
 other_names:
   - 'Kwickbit: Corp DeFi Accounting'
 parent: null
@@ -6,34 +7,42 @@ description: Enhance DeFi accounting with full transaction history, reconciliati
 links:
   website:
     - kwickbit.com
-  blog:
-    - kwickbit.medium.com
   x:
     - kwickbit
-  linkedin:
-    - linkedin.com/company/kwickbit
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/kwickbit
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/kwickbit
+  farcaster: []
+  docs: []
+  blog:
+    - kwickbit.medium.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Accounting
-    - API
+    - APIs
+    - DeFi
   operating_region:
-    - Latin America & Caribbean
+    - Global
   based_in: Estonia
 images:
-  icon: https://media.lumenloop.com/projects/kwickbit/apple_touch.png
   avatar: https://media.lumenloop.com/projects/kwickbit/github_avatar.png
+  icon: https://media.lumenloop.com/projects/kwickbit/apple_touch.png
   logo: https://media.lumenloop.com/projects/kwickbit/logo.svg
   og_image: https://media.lumenloop.com/projects/kwickbit/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -42,6 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4NbrgB4FWGVIm4
     - communityfund.stellar.org/submissions/recrcyLc9CBiDZ8Ev
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 119000
+parts: []
+relations: []

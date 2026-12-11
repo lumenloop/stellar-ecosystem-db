@@ -1,0 +1,44 @@
+title: PwC
+type: service-provider
+other_names:
+  - PricewaterhouseCoopers
+  - PwC Germany
+parent: null
+description: Global professional services network providing audit, tax, advisory, and enterprise blockchain services. Across the Stellar ecosystem, PwC has built automated securitization settlement infrastructure, advised bank stablecoin pilots and regulatory sandboxes, and authored SDF-commissioned sustainability and financial inclusion frameworks.
+links:
+  website:
+    - pwc.com
+  x:
+    - pwc
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Institutions
+    - Payments
+    - Real-World Assets
+  operating_region:
+    - Global
+  based_in: United Kingdom
+images:
+  logo: https://media.lumenloop.com/projects/01a256ea-6c42-73f9-ae25-a2e7c29a2642/logo/f20e571b1346ca4c/2026-12-10T03-07-07-340Z-44959023992728df.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

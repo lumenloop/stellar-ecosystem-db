@@ -1,42 +1,51 @@
 title: Sentit
+type: project
 other_names: null
 parent: null
 description: Sentit is a non-custodial blockchain wallet emphasizing cross-border payments, offering a straightforward solution for transferring money via email through the Stellar blockchain.
 links:
   website:
     - sentit.io
-  blog:
-    - sentit.medium.com
   x:
     - sentit_official
-  linkedin:
-    - linkedin.com/company/sentit-official
+  github: []
   discord:
     - discord.gg/pjwygbm2
   telegram:
     - t.me/sentit_wallet
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/sentit-official
+  farcaster: []
+  docs: []
+  blog:
+    - sentit.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - P2P
-  operating_region:
-    - Sub-Saharan Africa
+    - Cross-Border Payments
+    - Payments
+    - Remittances
+    - Wallets
+  operating_region: []
   based_in: Nigeria
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
   awarded_total: 55000
   submission_urls:
     - communityfund.stellar.org/submissions/rec54XD3QmAUoMA1r
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 55000
+parts: []
+relations: []

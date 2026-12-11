@@ -1,48 +1,52 @@
 title: Fuul
+type: project
 other_names: null
 parent: null
-description: |-
-  Fuul is the incentives engine for the digital asset industry, powering rewards, affiliates, and loyalty programs across blockchains, DeFi, and fintech. Teams use Fuul to launch faster, iterate continuously, and scale their own incentive systems as their products and communities grow.
-
-  The platform tracks user conversion events, supports complex incentive structures, and automates rewards payouts in tokens, stablecoins, or points. Built-in analytics and compliance tooling allow teams to measure performance, prevent abuse, and operate incentive programs reliably at scale.
-
-    
-  Fuul was accelerated by a16z Crypto CSX and used by leading blockchain players, including Coinbase, Kraken, Morpho, dYdX, and others.
-
-    
-  Our objective is to deploy Fuul natively on Stellar, building Soroban smart contracts and pre-built connectors for the ecosystem's key protocols, giving the 239+ projects building on Stellar access to the same growth infrastructure that drives adoption on competing ecosystems, and accelerating user onboarding into everyday financial services on Stellar.
+description: Fuul is an incentives platform for crypto and fintech apps. Teams use it to run affiliate, referral, points, liquidity and trading-competition programs, with an SDK and APIs for tracking events and leaderboards.
 links:
   website:
     - fuul.xyz
-  blog: []
   x:
-    - fuul_xyz
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - withfuul
   github:
     - github.com/fuul-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/withfuul
+  farcaster: []
+  docs:
+    - docs.fuul.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - DeFi
-    - B2B
+    - APIs
     - Analytics
+    - DeFi
+    - SDKs
   operating_region:
-    - global
+    - Global
   based_in: Argentina
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0de9-7f5d-8446-c92a4102c565/logo/9ad962b52903cd54/2026-12-06T08-35-50-955Z-36b6d9b2af3fa8c9.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
   awarded_total: 105000
   submission_urls:
     - communityfund.stellar.org/submissions/recTKSLmfcHgAn3X2
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 105000
+parts: []
+relations: []

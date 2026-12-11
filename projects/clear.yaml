@@ -1,36 +1,55 @@
 title: Clear
+type: project
 other_names: null
-parent: null
-description: Asmart contract solution connecting payment companies to instant liquidity from individual guarantors for their daily operations.
+parent: Borderless Payments
+description: A smart contract solution connecting payment companies to instant liquidity from individual guarantors for their daily operations.
 links:
   website:
     - borderlesspayments.xyz/clear
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/borderless-payments/clear-liquidity-pool-contract
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Cross-Border Payments
     - DeFi
-    - Liquidity
+    - Institutions
+    - Lending
+    - Payments
+    - Smart Contracts
   operating_region:
     - Global
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 45000
   submission_urls:
     - communityfund.stellar.org/submissions/recZI6G0tdDrevSQz
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: borderless
+    target_part: null

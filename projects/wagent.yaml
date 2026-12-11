@@ -1,44 +1,52 @@
 title: Wagent
+type: project
 other_names: null
-parent: luanlabs
+parent: null
 description: Offers merchants effortless reception and management of crypto payments and easy checkout for the buyers.
 links:
   website:
     - wagent.app
-  blog: []
   x:
     - wagentofficial
-  linkedin: []
-  discord: []
-  telegram:
-    - t.me/wagentofficial
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/luanlabs
     - github.com/luanlabs/wagent-payment
+  discord: []
+  telegram:
+    - t.me/wagentofficial
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - Merchant
-    - Plugin
-    - Cross-Border Payments
+    - Automation
+    - Merchant Payments
+    - Payments
   operating_region:
-    - Sweden
-  based_in: Turkey
+    - Global
+  based_in: Türkiye
 images:
   icon: https://media.lumenloop.com/projects/wagent/favicon.ico
   logo: https://media.lumenloop.com/projects/wagent/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 43400
   submission_urls:
     - communityfund.stellar.org/submissions/recyhHu5bchmieL0C
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 43400
+parts: []
+relations: []

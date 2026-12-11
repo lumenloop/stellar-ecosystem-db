@@ -1,45 +1,50 @@
 title: TAP4Change
+type: project
 other_names: null
 parent: null
 description: The social micro-funding platform that makes the Donation Experience (DX) attractive to the younger generations.
 links:
   website:
     - tap4change.org
-  blog:
-    - tap4change.org/blog
   x:
     - t4c_app
-  linkedin:
-    - linkedin.com/company/tap4change
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tap4change
+  farcaster: []
+  docs: []
+  blog:
+    - tap4change.org/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Funding Allocation
-    - NFT
-    - Social
-    - Remittances
-    - Community
+    - Humanitarian Aid
     - Payments
   operating_region:
-    - Australia
+    - Asia Pacific
   based_in: Australia
 images:
   icon: https://media.lumenloop.com/projects/tap4change/favicon.png
   logo: https://media.lumenloop.com/projects/tap4change/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
-  awarded_total: 80608
+  awarded_total: 73280
   submission_urls:
     - communityfund.stellar.org/submissions/recX2xrCk7WLPVew0
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 80608
+parts: []
+relations: []

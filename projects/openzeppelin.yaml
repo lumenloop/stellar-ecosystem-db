@@ -1,48 +1,89 @@
 title: OpenZeppelin
+type: service-provider
 other_names: null
 parent: null
 description: OpenZeppelin is a recognized leader in blockchain security and smart contract development, known for creating widely-used frameworks and tooling. They are partnering with the Stellar Development Foundation to bring their expertise to Soroban—by developing the Stellar Library, conducting security audits, and providing open-source tools.
 links:
   website:
     - openzeppelin.com
-  blog:
-    - blog.openzeppelin.com
   x:
     - openzeppelin
-  linkedin:
-    - linkedin.com/company/openzeppelin
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/c/openzeppelin
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/openzeppelin
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/c/openzeppelin
+  linkedin:
+    - linkedin.com/company/openzeppelin
+  farcaster: []
+  docs: []
+  blog:
+    - blog.openzeppelin.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
+    - Developer Tools
+    - SDKs
     - Security
-    - DevX
-    - SDK
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/openzeppelin/favicon.png
   avatar: https://media.lumenloop.com/projects/openzeppelin/github_avatar.png
+  icon: https://media.lumenloop.com/projects/openzeppelin/favicon.png
   logo: https://media.lumenloop.com/projects/openzeppelin/logo.svg
   og_image: https://media.lumenloop.com/projects/openzeppelin/og.jpg
 mainnet:
-  audits:
-    - name: Stellar Contracts Library 0.1.0 Audit
-      url: sorobansecurity.com/report/2
-      date: '2025-02-20T15:00:00Z'
-      auditor: OpenZeppelin
-    - name: Stellar Contracts Library v0.3.0-rc.2 Audit
-      url: sorobansecurity.com/report/35
-      date: '2025-07-09T15:00:00Z'
-      auditor: OpenZeppelin
   tokens: []
+  audits:
+    -
+      name: Stellar Contracts Library 0.1.0 Audit
+      url: sorobansecurity.com/report/2
+      date: '2025-02-20'
+      auditor: OpenZeppelin
+    -
+      name: Stellar Contracts Library v0.2.0
+      url: sorobansecurity.com/report/85
+      date: '2025-07-03'
+      auditor: OpenZeppelin
+    -
+      name: Stellar Contracts Library v0.3.0-rc.2 Audit
+      url: sorobansecurity.com/report/35
+      date: '2025-07-09'
+      auditor: OpenZeppelin
+    -
+      name: Stellar Contracts Library v0.5.0 Re-Audit
+      url: sorobansecurity.com/report/87
+      date: '2025-10-23'
+      auditor: OpenZeppelin
+    -
+      name: Stellar Contracts Library v0.5.0 Audit
+      url: sorobansecurity.com/report/86
+      date: '2025-10-28'
+      auditor: OpenZeppelin
+    -
+      name: Stellar Contracts Library v0.6.0 Audit
+      url: sorobansecurity.com/report/88
+      date: '2026-01-07'
+      auditor: OpenZeppelin
+    -
+      name: OpenZeppelin Security Assessment & Formal Verification Report
+      url: sorobansecurity.com/report/105
+      date: '2026-09-19'
+      auditor: certora
+    -
+      name: Stellar Contracts Library v0.8.0 Audit
+      url: sorobansecurity.com/report/90
+      date: '2026-10-20'
+      auditor: OpenZeppelin
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: Decaf
+type: project
 other_names:
   - Decaf Pay
 parent: null
@@ -6,45 +7,55 @@ description: Decaf is a non-custodial wallet operating on the Solana and Stellar
 links:
   website:
     - decaf.so
-  blog:
-    - medium.com/@decafpay
   x:
     - decaf_so
-  linkedin:
-    - linkedin.com/company/decafpay
+  github:
+    - github.com/decafteam
   discord:
     - discord.gg/NfxBb3TqUF
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtu.be/aaClTluc3AU
+  linkedin:
+    - linkedin.com/company/decafpay
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@decafpay
+  other: []
   instagram:
     - decaf.so
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/decafteam
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - P2P
     - Cross-Border Payments
-    - Multi-Chain
+    - Payments
+    - Payouts
+    - Ramps
+    - Remittances
+    - Wallets
   operating_region:
-    - Latin America & Caribbean
+    - Global
   based_in: Mexico
 images:
   avatar: https://media.lumenloop.com/projects/decaf/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/decaf/github_avatar.jpg
   logo: https://media.lumenloop.com/projects/decaf/logo.png
   og_image: https://media.lumenloop.com/projects/decaf/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recp4q5jA9dXq7to6
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

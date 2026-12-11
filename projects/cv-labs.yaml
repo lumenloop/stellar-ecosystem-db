@@ -1,0 +1,43 @@
+title: CV Labs
+type: service-provider
+other_names: null
+parent: null
+description: CV Labs is a Zug-based blockchain ecosystem builder, accelerator, and co-working hub (part of CV VC). It operates startup acceleration programs, co-investment initiatives, and international events including Web3 Hub Davos.
+links:
+  website:
+    - cvlabs.com
+  x:
+    - cv_labs
+  github:
+    - github.com/cv-labs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+    - Education
+    - Partnerships
+  operating_region:
+    - Global
+  based_in: Switzerland
+images:
+  logo: https://media.lumenloop.com/projects/01a252c8-9f64-706f-b6ba-ae0b36cae9db/logo/aa26129cf9e5f104/2026-12-07T23-14-09-052Z-3485132fa66edf35.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

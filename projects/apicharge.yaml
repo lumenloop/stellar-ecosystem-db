@@ -1,41 +1,50 @@
 title: ApiCharge
+type: project
 other_names: null
 parent: null
-description: API monetization platform on Stellar enabling direct pay-per-call and streaming access for digital services, with Soroban-based payment settlement and a native desktop marketplace.
+description: Desktop app and server software that turn an API or machine-learning model into a paid endpoint, with customers paying per call in stablecoins straight to the owner's wallet.
 links:
   website:
     - apicharge.com
-  blog: []
   x:
     - apicharge
-  linkedin:
-    - linkedin.com/in/frank-szendzielarz-a0041089
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/streamcharge/apicharge
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - API
+    - AI
+    - APIs
     - Payments
-    - Automation
+    - RPC
   operating_region:
-    - Czech Republic
-  based_in: Czech Republic
+    - Global
+  based_in: Czechia
 images:
   logo: https://media.lumenloop.com/projects/apicharge/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
   awarded_total: 79000
   submission_urls:
     - communityfund.stellar.org/submissions/recaRJgrsYwJUGSxZ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 79000
+parts: []
+relations: []

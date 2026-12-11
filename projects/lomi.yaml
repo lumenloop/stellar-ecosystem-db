@@ -1,0 +1,53 @@
+title: lomi.
+type: project
+other_names: null
+parent: null
+description: lomi. is a payment processing platform for francophone West Africa (UEMOA). Merchants use its hosted checkout, payment links, subscriptions, payouts, and APIs to accept mobile money and card payments across XOF, USD, and EUR.
+links:
+  website:
+    - lomi.africa
+  x:
+    - lomiafrica
+  github:
+    - github.com/lomiafrica
+  discord:
+    - discord.gg/rvUFkHM2kv
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.lomi.africa
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Africa
+  based_in: Côte d’Ivoire
+images:
+  logo: https://media.lumenloop.com/projects/01a252b0-e7f8-7939-a95f-04eafac9b4a7/logo/e13404158c3d945c/2026-12-07T22-48-35-024Z-ecc55e809c730999.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 95000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recvcNxlgyqrKDusT
+  total_paid_usd: 57000
+parts: []
+relations: []

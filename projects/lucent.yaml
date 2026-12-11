@@ -1,42 +1,50 @@
 title: Lucent
+type: project
 other_names: null
 parent: null
-description: |-
-  A Liquity v2-style CDP protocol on Stellar lets users mint ☆USD (placeholder), a decentralized overcollateralized stablecoin, using XLM and other blue-chip assets as collateral.  
-
-  For borrowers, it offers fixed-rate, open-term USD credit. Rates are set by the user or via interest rate managers; they can be changed anytime. If a rate is too low, positions can be redeemed using collateral value, with no loss to the borrower. Historically, this model delivers cheaper fixed rates than dynamic-rate markets, Morpho-style fixed-rate orderbooks, and rate swaps, without repayment deadlines.
-
-    
-  For yield seekers, returns come from borrower interest and liquidation gains. The Stability Pool earns a share of interest and buys collateral at a discount during liquidations. DEX LPs earn interest share, trading fees, and incentives.
-
-    
-  For Stellar, this unlocks yield on XLM by enabling carry trades by borrowing ☆USD and deploying into Stability/DEX pools, making idle XLM productive. ☆USD acts as native liquidity for future lending, trading use cases, and scalable collateral expansion.
+description: Lucent is a borrowing protocol where users deposit XLM to mint starUSD, an overcollateralized USD stablecoin, at a fixed interest rate they choose and can change at any time. starUSD holders can earn yield by depositing into a Stability Pool that absorbs liquidations.
 links:
   website:
     - starusd.xyz
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - stellar_lucent
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.starusd.xyz
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
-  tags: []
-  operating_region: []
+  tags:
+    - DeFi
+    - Lending
+    - Stablecoins
+    - Yield
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0aea-7cdc-8087-8e46114bb0a7/logo/cf795efc92cfcfdf/2026-12-06T07-56-53-082Z-a6ef859337d2d35e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 81000
+  awarded_total: 135000
   submission_urls:
     - communityfund.stellar.org/submissions/recZeITw6WJDXb0u8
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 81000
+parts: []
+relations: []

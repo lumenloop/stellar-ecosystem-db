@@ -1,4 +1,5 @@
 title: USDC Swap
+type: project
 other_names:
   - 'USDC Swap: Stellar CCTP Bridge'
 parent: Ultra Stellar
@@ -6,33 +7,34 @@ description: USDC Swap is a platform that facilitates seamless conversions betwe
 links:
   website:
     - usdcswap.com
-  blog:
-    - medium.com/ultra-stellar
   x:
     - usdcswap
-  linkedin:
-    - linkedin.com/company/ultra-stellar
-  discord:
-    - usdc-swap-staging.ultrastellar.com/cctp/landing/#
+  github: []
+  discord: []
   telegram:
     - t.me/usdc_swap_official
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uczowdrjm-z1vekm_ssyaikg
+  linkedin:
+    - linkedin.com/company/ultra-stellar
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/ultra-stellar
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
-    - Cross-Chain
-    - Liquidity
+    - Bridges
     - DeFi
-    - Multi-Chain
     - Payments
-    - Bridge
+    - Stablecoins
+    - Trading
   operating_region:
     - Global
   based_in: Cayman Islands
@@ -40,12 +42,21 @@ images:
   icon: https://media.lumenloop.com/projects/usdc-swap/favicon.png
   logo: https://media.lumenloop.com/projects/usdc-swap/logo.svg
   og_image: https://media.lumenloop.com/projects/usdc-swap/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/recqE4Pq1SlYXqzuC
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: ultra-stellar
+    target_part: null

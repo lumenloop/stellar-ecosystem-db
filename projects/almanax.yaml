@@ -1,38 +1,47 @@
 title: Almanax
+type: project
 other_names: null
 parent: null
 description: Almanax is an automated security auditor that leverages AI to find and fix vulnerabilities in smart contracts.
 links:
   website:
     - almanax.ai
-  blog:
-    - almanax.ai/blog
   x:
     - almanaxai
-  linkedin:
-    - linkedin.com/company/almanax-ai
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/almanax-ai
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/almanax-ai
+  farcaster: []
+  docs: []
+  blog:
+    - almanax.ai/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Security
     - AI
-    - Multi-Chain
+    - Security
+    - Smart Contracts
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/almanax/favicon.jpg
   avatar: https://media.lumenloop.com/projects/almanax/github_avatar.png
+  icon: https://media.lumenloop.com/projects/almanax/favicon.jpg
   logo: https://media.lumenloop.com/projects/almanax/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -41,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recuBabEIY10zr9A5
     - communityfund.stellar.org/submissions/recP07tayhkLu9ezv
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 145000
+parts: []
+relations: []

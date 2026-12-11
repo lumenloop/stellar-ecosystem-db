@@ -1,30 +1,34 @@
 title: xBull
+type: project
 other_names: null
-parent: Creit Tech
-description: xBull Wallet is an open-source, non-custodial wallet designed for managing Stellar assets, offering a user-friendly interface and robust features. It supports multiple platforms, including web browsers, Android, and iOS devices, enabling users to send, receive, and swap assets seamlessly.
+parent: null
+description: xBull Wallet is an open-source, non-custodial wallet for Stellar assets, available as a web app and browser extension, with sending, receiving and swapping built in. Its Android and iOS apps are no longer listed in the app stores.
 links:
   website:
     - xbull.app
-  blog: []
   x:
     - xbullcorp
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/creit-tech/xbull-wallet
+    - github.com/xbullcorp
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Browser
-    - Software Wallet
-    - P2P
-    - Payments
+    - Trading
+    - Wallets
   operating_region:
     - Global
   based_in: Canada
@@ -32,12 +36,28 @@ images:
   icon: https://media.lumenloop.com/projects/xbull/apple_touch.png
   logo: https://media.lumenloop.com/projects/xbull/logo.png
   og_image: https://media.lumenloop.com/projects/xbull/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 9
-  awarded_total: 52341
+  awarded_total: 56200
   submission_urls:
     - communityfund.stellar.org/submissions/recFqkCcGL7ABiF7G
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 52340.82
+parts:
+  -
+    slug: xbull-swap
+    name: xBull Swap
+    kind: product
+    status: active
+    one_liner: Token swap router and SDK aggregating liquidity across smart-contract pools.
+    parent_part: null
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: creit-tech
+    target_part: null

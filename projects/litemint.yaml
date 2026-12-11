@@ -1,41 +1,51 @@
 title: Litemint
-other_names: null
+type: project
+other_names:
+  - LITEMINT LLC
 parent: null
 description: Litemint is an NFT marketplace on the Stellar network that integrates Soroban smart contracts for royalties and auctions.
 links:
   website:
     - litemint.com
-  blog:
-    - blog.litemint.com
   x:
     - liteminthq
-  linkedin:
-    - linkedin.com/company/litemint
+  github:
+    - github.com/litemint
   discord:
     - litemint.gg
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@litemint
+  linkedin:
+    - linkedin.com/company/litemint
+  farcaster: []
+  docs: []
+  blog:
+    - blog.litemint.com
+  other: []
   instagram:
     - litemint.store
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/litemint
 attributes:
   category: Applications
   tags:
-    - NFT
-    - Marketplace
+    - Gaming
+    - NFTs
   operating_region:
-    - South Korea
+    - Global
   based_in: South Korea
 images:
-  icon: https://media.lumenloop.com/projects/litemint/favicon.ico
   avatar: https://media.lumenloop.com/projects/litemint/github_avatar.png
+  icon: https://media.lumenloop.com/projects/litemint/favicon.ico
   logo: https://media.lumenloop.com/projects/litemint/logo.svg
   og_image: https://media.lumenloop.com/projects/litemint/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 3
@@ -46,6 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/recTdRTrjdI0eg1BW
     - communityfund.stellar.org/submissions/recNYpfzGg7h2uLau
     - communityfund.stellar.org/submissions/recpYqqIa55PTnKF3
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 402119.8
+parts: []
+relations: []

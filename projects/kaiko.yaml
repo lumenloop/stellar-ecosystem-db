@@ -1,0 +1,45 @@
+title: Kaiko
+type: project
+other_names: null
+parent: null
+description: Kaiko is an institutional cryptocurrency market data, analytics, indices, and regulated benchmark provider offering onchain Soroban oracle price feeds on Stellar.
+links:
+  website:
+    - kaiko.com
+  x:
+    - kaikodata
+  github:
+    - github.com/kaikodata
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.kaiko.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Analytics
+    - Institutions
+    - Oracles
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  icon: https://media.lumenloop.com/projects/01a25e69-27eb-7376-89bc-5dc87a059365/icon/e0121ed58e99f0c3/2026-12-10T05-25-17-536Z-dd4bf0511eb3e15e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

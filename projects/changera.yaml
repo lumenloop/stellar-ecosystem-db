@@ -1,36 +1,44 @@
 title: Changera
+type: project
 other_names: null
 parent: null
 description: Changera is an international money transfer app that enables users to send and receive money in multiple currencies, including Naira, Euros, Dollars, Pounds, Cedis, and Kenyan Shillings, facilitating global payments and offering features like virtual bank accounts and social money sharing.
 links:
   website:
     - changera.co
-  blog:
-    - blog.changera.co
   x:
     - changeraapp
-  linkedin:
-    - linkedin.com/company/changerainc
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/changerainc
+  farcaster: []
+  docs: []
+  blog:
+    - blog.changera.co
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
     - Remittances
-    - Mobile
-  operating_region:
-    - Sub-Saharan Africa
+  operating_region: []
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/changera/apple_touch.png
   logo: https://media.lumenloop.com/projects/changera/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

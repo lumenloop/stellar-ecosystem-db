@@ -1,0 +1,49 @@
+title: Paxos
+type: institution
+other_names:
+  - Paxos Trust Company
+parent: null
+description: Paxos is a regulated blockchain infrastructure company. Paxos Trust Company issues PayPal USD (PYUSD), a fully backed U.S. dollar stablecoin. PYUSD has been live on Stellar since September 18, 2025, issued natively by Paxos (issuer GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5) and compatible with Soroban through the Stellar Asset Contract.
+links:
+  website:
+    - paxos.com
+  x:
+    - paxos
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Institutions
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a232b9-db7b-7f0d-bdf5-8a765288fdee/logo/225a817514a30864/2026-12-06T08-11-47-231Z-5544aaee52ec5665.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: pyusd
+    name: PYUSD
+    kind: product
+    status: active
+    one_liner: PayPal USD, a fully backed U.S. dollar stablecoin issued by Paxos Trust Company, natively issued on Stellar since September 2025.
+    parent_part: null
+relations: []

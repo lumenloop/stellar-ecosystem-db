@@ -1,38 +1,44 @@
 title: SStream
+type: project
 other_names: null
 parent: null
 description: Composable streaming payments on Soroban.
 links:
-  website:
-    - github.com/rahimklaber/sstream
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/rahimklaber/sstream
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Payments
-    - Automation
-    - SDK
   operating_region:
     - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
   awarded_total: 36000
   submission_urls:
     - communityfund.stellar.org/submissions/recnfJhEt3t2QogUI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 36000
+parts: []
+relations: []

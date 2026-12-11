@@ -1,0 +1,40 @@
+title: OptiSwap
+type: project
+other_names: null
+parent: null
+description: OptiSwap is a non-custodial decentralized exchange aggregator that routes token swaps across multiple liquidity pools and order books for the best output. It can split a single swap across venues and settle atomically in one wallet signature.
+links:
+  website:
+    - optiswap.xyz
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Trading
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a2617e-b296-768a-8d7b-984f978d4bca/logo/d1fce880f3c01d6b/2026-12-10T19-47-19-085Z-34794d2290ed48e6.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

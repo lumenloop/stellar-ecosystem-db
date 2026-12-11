@@ -1,45 +1,55 @@
 title: Diameter
+type: project
 other_names:
   - Diameter Pay
 parent: null
-description: Regulated payments platform providing API-driven cross-border payment processing on Stellar, enabling businesses to send and receive funds across currencies with compliance built in.
+description: Payments provider that gives banks and financial institutions APIs for USD accounts, virtual accounts for their customers and compliance checks, with planned USDC on and off ramps.
 links:
   website:
     - diameterpay.com
-  blog: []
   x:
     - diameterpay
-  linkedin:
-    - linkedin.com/company/diameterpay
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/diameterpay
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Payments
-    - API
+    - APIs
+    - Compliance
     - Cross-Border Payments
-    - B2B
+    - Institutions
+    - Payments
+    - Ramps
+    - Stablecoins
   operating_region:
-    - Latin America & Caribbean
-    - East Asia & Pacific
-    - Europe & Central Asia
-    - North America (without Mexico)
-  based_in: Poland
+    - Global
+  based_in: United States
 images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c1db-7e57-8843-5739bae6e40b/logo/4ea68fe24ca31ee7/2026-12-06T08-50-08-162Z-9124535d1ccef924.png
   og_image: https://media.lumenloop.com/projects/diameter-pay/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 98000
+  awarded_total: 147000
   submission_urls:
     - communityfund.stellar.org/submissions/recy8e1hftkK8FIcE
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 98000
+parts: []
+relations: []

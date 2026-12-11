@@ -1,33 +1,42 @@
 title: Soroban Learn
+type: project
 other_names: null
 parent: null
 description: Bringing developers from zero to hero in their Soroban smart contract development journey.
 links:
-  website:
-    - sorobanlearn.com
-  blog: []
+  website: []
   x:
     - sorobanlearning
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/soroban-learn/soroban-learn
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Education & Community
   tags:
-    - e-learning
-    - DevX
+    - Education
+    - Smart Contracts
   operating_region:
     - Global
   based_in: null
 images:
   avatar: https://media.lumenloop.com/projects/soroban-learn/github_avatar.png
+  icon: https://media.lumenloop.com/projects/soroban-learn/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
@@ -38,6 +47,6 @@ scf:
     - communityfund.stellar.org/submissions/recQJLUR6hmcS5vqh
     - communityfund.stellar.org/submissions/recovwoOp8xxFpkfq
     - communityfund.stellar.org/submissions/recYWCrhSDvEopByV
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 152000
+parts: []
+relations: []

@@ -1,42 +1,49 @@
 title: Depay
+type: project
 other_names: null
 parent: null
 description: Enabling crypto payments in inflation-hit economies, connecting consumers and merchants via Stellar, hassle-free.
 links:
   website:
-    - depayapp.com
-  blog: []
+    - depay.us
   x:
     - depay
-  linkedin:
-    - linkedin.com/company/depay-us
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uce0pvqzkswymttbvwvylzwq
+  linkedin:
+    - linkedin.com/company/depay-us
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Financial Inclusion
+    - Merchant Payments
     - Payments
-    - Merchant
-    - API
-    - Infrastructure
-    - Cross-Border Payments
   operating_region:
-    - Switzerland
+    - Latin America
   based_in: Argentina
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
   awarded_total: 42500
   submission_urls:
     - communityfund.stellar.org/submissions/recQhWya5YInPvM1U
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 42500
+parts: []
+relations: []

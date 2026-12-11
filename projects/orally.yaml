@@ -1,4 +1,5 @@
 title: Orally
+type: project
 other_names:
   - Orally Network
 parent: null
@@ -6,43 +7,47 @@ description: On-chain oracles with cross-chain capabilities. Push and pull model
 links:
   website:
     - orally.network
-  blog: []
   x:
     - orally_network
-  linkedin:
-    - linkedin.com/company/orally-network
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@orally-zc1mg
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/orally-network
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@orally-zc1mg
+  linkedin:
+    - linkedin.com/company/orally-network
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Oracle
-    - Cross-Chain
-    - AI
-    - SDK
-    - Security
     - Automation
+    - Oracles
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: Portugal
 images:
-  icon: https://media.lumenloop.com/projects/orally/favicon.ico
   avatar: https://media.lumenloop.com/projects/orally/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/orally/favicon.ico
   logo: https://media.lumenloop.com/projects/orally/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
   awarded_total: 48000
   submission_urls:
     - communityfund.stellar.org/submissions/recCLcdUOLt2AvNHe
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 48000
+parts: []
+relations: []

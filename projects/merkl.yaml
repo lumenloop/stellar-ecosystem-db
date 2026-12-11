@@ -1,28 +1,31 @@
 title: Merkl
+type: project
 other_names: null
 parent: null
 description: Onchain distribution infrastructure used by 250+ companies including Circle, PayPal, and Coinbase to send yield, dividends, and rewards onchain.
 links:
   website:
     - merkl.xyz
-  blog: []
   x:
     - merkl_xyz
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - Liquidity
-    - B2B
+    - Trading
   operating_region:
     - Global
   based_in: France
@@ -31,5 +34,9 @@ images:
   logo: https://media.lumenloop.com/projects/merkl/merkl-logo-tgb2nt.svg
   og_image: https://media.lumenloop.com/projects/merkl/merkl-og-tgb2nt.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

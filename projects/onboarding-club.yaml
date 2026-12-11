@@ -1,34 +1,40 @@
 title: OnBoarding Club
+type: project
 other_names: null
 parent: null
 description: Onboarding builders across emerging ecosystems with a unified platform for resources, bounties, hackathons, jobs, grants and more.
 links:
-  website:
-    - onboarding.club
-  blog: []
+  website: []
   x:
     - onboardingclub
-  linkedin:
-    - linkedin.com/company/onboarding-club
-  discord:
-    - discord.gg/8jr6pbuyqw
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/onboardingclub
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/onboarding-club
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Education & Community
   tags:
     - Community
-    - Ecosystem Discovery
   operating_region:
-    - South Asia
+    - Asia Pacific
   based_in: India
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
@@ -37,6 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reclZen7CJQgQeWDH
     - communityfund.stellar.org/submissions/recxmriAgwEaO7GwF
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 121000
+parts: []
+relations: []

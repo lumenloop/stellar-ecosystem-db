@@ -1,0 +1,49 @@
+title: Sub Rosa
+type: project
+other_names: null
+parent: null
+description: Sub Rosa is an open-source Soroban protocol for cryptographically sealed bidding and enforceable asset settlement. It combines timelocked bid commitments with smart contract escrow so auction participants can run confidential rounds with verifiable clearing and refunds.
+links:
+  website:
+    - sub-rosa.online
+  x:
+    - subrosa_hq
+  github:
+    - github.com/karagozemin/sub-rosa
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Developer Tools
+    - Privacy
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a261fa-8423-7e43-8bcc-c15356bb9ac4/logo/601762cd8d76b0ed/2026-12-10T22-03-20-858Z-2e68bb18a8727f90.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 46
+  awarded_total: 39000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recIP9uD2H3Zp62iN
+  total_paid_usd: 0
+parts: []
+relations: []

@@ -1,48 +1,59 @@
 title: iOS Mac Stellar SDK
+type: project
 other_names: null
-parent: null
-description: A native Swift SDK for building Stellar-powered iOS and macOS applications. Enables developers to interact with the Stellar network, manage accounts, submit transactions, and build on Soroban smart contracts. Developed and maintained by Soneso (Christian Rogobete), it won first place in the 2018 Stellar Build Challenge and is supported by the SCF Public Goods program.
+parent: Soneso
+description: A native Swift SDK for building Stellar apps on iOS and macOS. It lets developers manage accounts, build and submit transactions, connect to Horizon and RPC servers, use SEP standards and call Soroban smart contracts.
 links:
-  website:
-    - github.com/soneso/stellar-ios-mac-sdk
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/soneso/stellar-ios-mac-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - Mobile
-    - Library
+    - SDKs
   operating_region:
-    - global
+    - Global
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q2 '26
+    - SCF Public Goods - Q3 '25
     - SCF Public Goods - Q3 '26
+    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q4 '26
   awarded_total: 85500
   submission_urls:
-    - communityfund.stellar.org/submissions/recngj2gQvIYskqqx
-    - communityfund.stellar.org/submissions/recVv0DCRIfJSoeaO
     - communityfund.stellar.org/submissions/recV6DdahZuef9Yor
     - communityfund.stellar.org/submissions/recTuRT4NdND9msw2
+    - communityfund.stellar.org/submissions/recngj2gQvIYskqqx
     - communityfund.stellar.org/submissions/recBnPffsFMPG9Ffr
+    - communityfund.stellar.org/submissions/recVv0DCRIfJSoeaO
     - communityfund.stellar.org/submissions/recvVJeIiqsSZJuL9
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 85500
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: soneso
+    target_part: null

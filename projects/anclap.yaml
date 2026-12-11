@@ -1,35 +1,54 @@
 title: Anclap
+type: project
 other_names: null
 parent: null
 description: Infrastructure that connects Web3 to financial systems, makes FIAT<>Crypto interoperable and converts any company into a fintech.
 links:
   website:
     - anclap.com
-  blog: []
   x:
     - anclapfintech
-  linkedin:
-    - linkedin.com/company/anclap
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/anclap
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/anclap
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Anchor
+    - Financial Inclusion
+    - Payments
+    - Ramps
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Argentina
 images:
-  icon: https://media.lumenloop.com/projects/anclap/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/anclap/github_avatar.png
+  icon: https://media.lumenloop.com/projects/anclap/apple_touch.svg
   logo: https://media.lumenloop.com/projects/anclap/logo.png
+mainnet:
+  tokens:
+    -
+      code: ARS
+      issuer: GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS
+      decimals: 2
+    -
+      code: PEN
+      issuer: GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN
+      decimals: 2
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 7
@@ -40,12 +59,6 @@ scf:
     - communityfund.stellar.org/submissions/reclgGPwy2rlCwsp9
     - communityfund.stellar.org/submissions/reccDyvfqZISOWHI7
     - communityfund.stellar.org/submissions/recL0SgcprAhb6uSy
-mainnet:
-  audits: []
-  tokens:
-    - code: ARS
-      issuer: GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS
-      decimals: 2
-    - code: PEN
-      issuer: GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN
-      decimals: 2
+  total_paid_usd: 572162
+parts: []
+relations: []

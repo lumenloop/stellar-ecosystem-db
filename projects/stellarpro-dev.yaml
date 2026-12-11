@@ -1,35 +1,39 @@
 title: stellarpro.dev
+type: project
 other_names: null
 parent: null
 description: Stellar-focused education platform for post-beginnerdevelopers wanting to grow their skills to intermediate and advanced levels.
 links:
   website:
     - stellarpro.dev
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/omeganetwork-tech
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - e-learning
-    - SDK
-    - Workshops
-    - Ecosystem Discovery
-    - Community
-  operating_region:
-    - Latin America & Caribbean
-    - North America (without Mexico)
+    - Developer Tools
+    - Education
+  operating_region: []
   based_in: Venezuela
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -38,6 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpomNZXKFtufheP
     - communityfund.stellar.org/submissions/recEafxknk0CPdmB7
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 65880
+parts: []
+relations: []

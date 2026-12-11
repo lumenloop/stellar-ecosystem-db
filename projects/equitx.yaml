@@ -1,36 +1,50 @@
 title: EquitX
+type: project
 other_names: null
 parent: null
 description: A decentralized finance platform that enables users to mint, trade, and stake "xAssets," which are synthetic assets mirroring the value of real-world stocks
 links:
   website:
     - equitx.com
-  blog:
-    - equitx.substack.com
   x:
     - equit_x
-  linkedin:
-    - linkedin.com/company/equitx
+  github:
+    - github.com/equitxcompany
   discord:
     - discord.gg/8DSpdbwk
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/equitx
+  farcaster: []
+  docs: []
+  blog:
+    - equitx.substack.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/equitxcompany
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-  operating_region:
-    - Europe & Central Asia
+    - Trading
+  operating_region: []
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/equitx/favicon.png
   logo: https://media.lumenloop.com/projects/equitx/logo.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: EquitX - Security Audit Report
+      url: sorobansecurity.com/report/55
+      date: '2025-11-16'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -39,10 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recgGcVWMy7qp8CAd
     - communityfund.stellar.org/submissions/recVpLJSgXgMroJVF
-mainnet:
-  audits:
-    - name: EquitX - Security Audit Report
-      url: sorobansecurity.com/report/55
-      date: '2025-11-16T23:00:00Z'
-      auditor: Runtime Verification
-  tokens: []
+  total_paid_usd: 150300
+parts: []
+relations: []

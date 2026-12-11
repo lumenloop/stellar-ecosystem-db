@@ -1,35 +1,42 @@
 title: The Blue Marble
+type: project
 other_names: null
-parent: null
+parent: Task.io
 description: Fostering Fandom - Simplified Web3 tools for building a vibrant brand community. Customer loyalty through exclusive content, discounts and unique fan experiences.
 links:
-  website:
-    - thebluemarble.io
-  blog:
-    - blog.thebluemarble.io
+  website: []
   x:
     - thebluemarbleio
-  linkedin:
-    - linkedin.com/company/taskdotio
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/taskdotio
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/taskdotio
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
     - Community
-    - NFT
-    - Social
+    - Creators
+    - NFTs
   operating_region:
-    - United States
+    - Global
   based_in: Thailand
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
@@ -38,6 +45,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recWL9vRV4LDN339Q
     - communityfund.stellar.org/submissions/recwogHqVCwITwGrG
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 328000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: task-io
+    target_part: null

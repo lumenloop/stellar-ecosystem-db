@@ -1,4 +1,5 @@
 title: Lobstr
+type: project
 other_names:
   - Ultra Stellar + Lobstr
 parent: Ultra Stellar
@@ -6,36 +7,42 @@ description: LOBSTR is a web and mobile wallet that enables users to interact wi
 links:
   website:
     - lobstr.co
-  blog:
-    - lobstr.co/medium
   x:
     - lobstr
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/watch?v=rHQgXYhgKsU
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lobstrco
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/watch?v=rHQgXYhgKsU
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - lobstrco.medium.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - P2P
-    - Mobile
-    - Software Wallet
-    - Payments
+    - Trading
+    - Wallets
   operating_region:
-    - Indonesia
+    - Global
   based_in: Estonia
 images:
-  icon: https://media.lumenloop.com/projects/lobstr/favicon.png
   avatar: https://media.lumenloop.com/projects/lobstr/github_avatar.png
+  icon: https://media.lumenloop.com/projects/lobstr/favicon.png
   logo: https://media.lumenloop.com/projects/lobstr/logo.svg
   og_image: https://media.lumenloop.com/projects/lobstr/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 2
@@ -46,6 +53,11 @@ scf:
     - communityfund.stellar.org/submissions/reckAPLIsrEDIE0Zb
     - communityfund.stellar.org/submissions/recWR4fbwZYJ72i34
     - communityfund.stellar.org/submissions/recLPGmYh7sNVjRz7
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 267462.64
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: ultra-stellar
+    target_part: null

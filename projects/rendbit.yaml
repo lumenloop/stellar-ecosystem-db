@@ -1,46 +1,56 @@
 title: RendBit
+type: project
 other_names: null
 parent: null
-description: Mobile-first financial platform on Stellar for African users, offering stablecoin savings, cross-border transfers, and bill payments.
+description: Mobile wallet app for sending, receiving and converting money across African currencies, with KYC-verified accounts and funding by bank transfer, card or mobile money.
 links:
   website:
     - rendbit.com
-  blog: []
   x:
     - rendbit_
-  linkedin:
-    - linkedin.com/company/rendbit
+  github:
+    - github.com/rendbit
   discord: []
   telegram:
     - t.me/rendbit
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/rendbit
+  farcaster: []
+  docs:
+    - docs.rendbit.com
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/rendbit
 attributes:
   category: Financial Protocols
   tags:
+    - Cross-Border Payments
     - Payments
     - Savings
-    - Mobile
     - Stablecoins
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/rendbit/apple_touch.png
   avatar: https://media.lumenloop.com/projects/rendbit/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/rendbit/apple_touch.png
   logo: https://media.lumenloop.com/projects/rendbit/logo.svg
   og_image: https://media.lumenloop.com/projects/rendbit/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
   awarded_total: 120000
   submission_urls:
     - communityfund.stellar.org/submissions/recucmZUeUFb5R9X0
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 120000
+parts: []
+relations: []

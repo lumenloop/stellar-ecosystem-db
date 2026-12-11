@@ -1,40 +1,57 @@
 title: Eara
-other_names:
-  - 'Eara: European regulated RWA ecosystem'
+type: project
+other_names: null
 parent: null
-description: Eara is a pioneering platform for regulated investment asset digitalization in Europe. We bring together blockchain innovation with deep expertise in traditional finance, backed by the founders of a licensed securities agency.
+description: Platform for issuing and managing regulated digital versions of investment assets in Europe, with investor identity checks and compliance rules built into the tokens.
 links:
   website:
     - earaglobal.com
-  blog: []
   x:
     - earaglobal
-  linkedin:
-    - linkedin.com/company/earaglobal
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/earaglobal
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Compliance
+    - Custody
+    - Identity
+    - Institutions
+    - Oracles
+    - Real-World Assets
+    - Regulation
+    - Security
+    - Smart Contracts
     - Tokenization
-    - Institutional
   operating_region:
-    - Europe & Central Asia
+    - Europe
   based_in: Spain
 images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c19f-7eb9-90c9-c29e296913f3/logo/23c007e2430c8fcd/2026-12-06T08-50-10-005Z-828952e73568e9ff.png
   og_image: https://media.lumenloop.com/projects/eara/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 60000
+  awarded_total: 90000
   submission_urls:
     - communityfund.stellar.org/submissions/recwAK74KKbrRmjzn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

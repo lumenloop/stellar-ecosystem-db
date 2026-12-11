@@ -1,37 +1,64 @@
 title: Reflector
+type: project
 other_names: null
-parent: Stellar Expert
+parent: null
 description: Decentralized price feed oracle for Stellar DeFi smart contracts to support derivatives, lending, and asset management.
 links:
   website:
     - reflector.network
-  blog:
-    - medium.com/@reflector-network
   x:
     - in_reflector
-  linkedin: []
+  github:
+    - github.com/reflector-network
   discord:
     - discord.gg/v2ggfDty2d
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@reflector-network
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/reflector-network
 attributes:
   category: Infrastructure & Services
   tags:
-    - Oracle
-    - Multi Signatures
+    - Oracles
   operating_region:
-    - Portugal
+    - Global
   based_in: Portugal
 images:
-  icon: https://media.lumenloop.com/projects/reflector/apple_touch.png
   avatar: https://media.lumenloop.com/projects/reflector/github_avatar.png
+  icon: https://media.lumenloop.com/projects/reflector/apple_touch.png
   logo: https://media.lumenloop.com/projects/reflector/logo.svg
+mainnet:
+  tokens:
+    -
+      code: XRF
+      issuer: GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF
+      decimals: 7
+  audits:
+    -
+      name: Reflector Audit
+      url: sorobansecurity.com/report/22
+      date: '2024-01-24'
+      auditor: OtterSec
+    -
+      name: Reflector Security Assessment v1
+      url: sorobansecurity.com/report/23
+      date: '2024-10-09'
+      auditor: certora
+    -
+      name: Reflector V3 Audit by Code 4rena (C4)
+      url: sorobansecurity.com/report/69
+      date: '2025-11-11'
+      auditor: Code4rena
+is_scf: true
 scf:
   awarded_round:
     - 15
@@ -44,21 +71,6 @@ scf:
     - communityfund.stellar.org/submissions/recfrasfvgSGAXEZD
     - communityfund.stellar.org/submissions/rec6KwJXq7HNQpjAb
     - communityfund.stellar.org/submissions/receZeLlUlVSruadg
-mainnet:
-  audits:
-    - name: Reflector Audit
-      url: sorobansecurity.com/report/22
-      date: '2024-01-24T15:00:00Z'
-      auditor: OtterSec
-    - name: Reflector Security Assessment v1
-      url: sorobansecurity.com/report/23
-      date: '2024-10-09T15:00:00Z'
-      auditor: certora
-    - name: Reflector V3 Audit by Code 4rena (C4)
-      url: sorobansecurity.com/report/69
-      date: '2025-11-11T01:40:27.386Z'
-      auditor: Code4rena
-  tokens:
-    - code: XRF
-      issuer: GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF
-      decimals: 7
+  total_paid_usd: 444840
+parts: []
+relations: []

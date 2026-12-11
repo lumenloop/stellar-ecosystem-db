@@ -1,0 +1,47 @@
+title: Lumx
+type: project
+other_names: null
+parent: null
+description: Lumx is a Brazilian stablecoin payments API for businesses moving money between Latin America and global markets. It provides regulated on- and off-ramps, compliance, and settlement across BRL, MXN, COP, USD, EUR, and GBP.
+links:
+  website:
+    - lumx.io
+  x:
+    - lumxhq
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.lumx.io
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Payments
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Europe
+    - Latin America
+    - North America
+  based_in: Brazil
+images:
+  logo: https://media.lumenloop.com/projects/01a252b8-35e4-70ad-855e-91a444bf9cb4/logo/15e7ac4212e1d18c/2026-12-07T22-57-22-761Z-86fed9269e7ac4e6.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

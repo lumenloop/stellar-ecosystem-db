@@ -1,36 +1,46 @@
 title: Arf
+type: project
 other_names: null
 parent: null
 description: Global Liquidity and Settlement Platform for Financial Institutions in Global Payments
 links:
   website:
     - arf.one
-  blog: []
   x:
     - arf_one
-  linkedin:
-    - linkedin.com/company/arf-one
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/arf-one
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
-    - B2B
-    - Liquidity
+    - Institutions
+    - Lending
+    - Remittances
   operating_region:
     - Global
-  based_in: Turkey
+  based_in: Türkiye
 images:
   icon: https://media.lumenloop.com/projects/arf/arf-apple_touch-thdfk9.webp
   logo: https://media.lumenloop.com/projects/arf/arf-logo-thdfk7.svg
   og_image: https://media.lumenloop.com/projects/arf/arf-og-thdfk8.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

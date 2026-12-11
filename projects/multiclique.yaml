@@ -1,40 +1,48 @@
 title: MultiClique
+type: project
 other_names: null
 parent: null
-description: A policy and workflow framwork for multisignature accounts.
+description: MultiClique is an open-source policy framework and multisignature wallet for Soroban smart accounts, supporting customizable signing thresholds and council governance workflows for DAOs and teams.
 links:
   website:
     - multiclique.org
-  blog: []
   x:
     - multiclique_org
-  linkedin: []
+  github:
+    - github.com/deep-ink-ventures/multiclique-protocol
   discord:
     - discord.com/channels/897514728459468821/1159218967890624584
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/deep-ink-ventures/multiclique-protocol
 attributes:
   category: Developer Tooling
   tags:
-    - Multi Signatures
+    - Custody
     - Security
-    - DevX
   operating_region:
     - Global
   based_in: Germany
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
   awarded_total: 97500
   submission_urls:
     - communityfund.stellar.org/submissions/recRZEosG6FWORKcP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 97500
+parts: []
+relations: []

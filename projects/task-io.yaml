@@ -1,44 +1,50 @@
 title: Task.io
+type: project
 other_names: null
 parent: null
 description: Connect teams with your social missions  Mobile-first technology powered by blockchain. Gather data, provide user incentives, and report on the impact created.
 links:
-  website:
-    - task.io
-  blog:
-    - blog.thebluemarble.io
+  website: []
   x:
     - taskdotio
-  linkedin:
-    - linkedin.com/company/taskdotio
+  github:
+    - github.com/taskdotio
   discord: []
   telegram:
     - t.me/joinchat/hv8nureptkoxtc-dccofiw
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/taskdotio
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/taskdotio
 attributes:
   category: Applications
   tags:
-    - Community
-    - Mobile
-    - Social
+    - Payments
   operating_region:
     - Global
   based_in: Thailand
 images:
   avatar: https://media.lumenloop.com/projects/task-io/github_avatar.png
+  icon: https://media.lumenloop.com/projects/task-io/github_avatar.png
   og_image: https://media.lumenloop.com/projects/task-io/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 7
   awarded_total: 283499
   submission_urls:
     - communityfund.stellar.org/submissions/rechmD8fdwrII1xaQ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 283499
+parts: []
+relations: []

@@ -1,0 +1,51 @@
+title: Fordefi
+type: service-provider
+other_names: null
+parent: Paxos
+description: Institutional MPC wallet and DeFi security platform owned by Paxos, supporting Stellar mainnet, XLM, classic assets, Soroban tokens, and policy-governed dApp transactions.
+links:
+  website:
+    - fordefi.com
+  x:
+    - fordefihq
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/fordefi
+  farcaster: []
+  docs:
+    - docs.fordefi.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Custody
+    - DeFi
+    - Institutions
+    - Security
+    - Wallets
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a25ceb-f4e8-712e-8a39-b5ff81ee4532/logo/750753b443c45ccb/2026-12-09T22-28-58-978Z-f8186889272bb6dd.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: paxos
+    target_part: null

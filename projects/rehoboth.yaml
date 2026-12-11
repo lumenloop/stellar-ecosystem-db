@@ -1,4 +1,5 @@
 title: Rehoboth
+type: project
 other_names:
   - Rehoboth Finance
 parent: null
@@ -6,40 +7,51 @@ description: Crypto savings and payments wallet for the African market, built on
 links:
   website:
     - rehobothfinance.com
-  blog:
-    - rehobothfinance.medium.com
   x:
     - rehobothapp
-  linkedin:
-    - linkedin.com/company/rehoboth-finance
+  github:
+    - github.com/rehoboth-finance
   discord: []
   telegram:
     - t.me/rehobothfinance
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/rehoboth-finance
+  farcaster: []
+  docs: []
+  blog:
+    - rehobothfinance.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/rehoboth-finance
 attributes:
   category: Applications
   tags:
+    - Financial Inclusion
+    - Payments
     - Savings
-    - P2P
+    - Wallets
+    - Yield
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/rehoboth/favicon.svg
   avatar: https://media.lumenloop.com/projects/rehoboth/github_avatar.png
+  icon: https://media.lumenloop.com/projects/rehoboth/favicon.svg
   logo: https://media.lumenloop.com/projects/rehoboth/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
   awarded_total: 23300
   submission_urls:
     - communityfund.stellar.org/submissions/recHJGfP4QX8paLWp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 23300
+parts: []
+relations: []

@@ -1,34 +1,44 @@
 title: Upshift
+type: project
 other_names: null
 parent: null
 description: Upshift is a multi-chain, institutional-grade vault infrastructure platform enabling wallets, exchanges, and neobanks to launch custom vaults spanning DeFi yield, RWAs, and PayFi. With TradFi-grade risk controls on 30+ chains, it reached $550M TVL at peak and is now expanding its vault standard to Stellar.
 links:
   website:
     - upshift.finance
-  blog: []
   x:
     - upshift_fi
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - DeFi
+    - Institutions
+    - Real-World Assets
     - Yield
-    - RWA
-    - Institutional
   operating_region:
     - Global
   based_in: United Kingdom
 images:
-  logo: https://media.lumenloop.com/projects/upshift/upshift-logo-tg1cio.svg
+  logo: https://media.lumenloop.com/projects/01a1da4c-fa52-73f6-b1ba-4ef45513d723/logo/1c0d113f39d3d9ac/2026-12-06T08-44-39-073Z-eff750f945a83265.png
   og_image: https://media.lumenloop.com/projects/upshift/upshift-og-tg1cip.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

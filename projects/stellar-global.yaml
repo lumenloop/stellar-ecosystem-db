@@ -1,40 +1,49 @@
 title: Stellar Global
+type: project
 other_names: null
 parent: null
 description: Stellar Global is a worldwide discord community dedicated to driving the growth of the Stellar ecosystem and fostering global connections among its members.
 links:
-  website:
-    - stellarglobal.community
-  blog: []
+  website: []
   x:
     - stellarglobal_
-  linkedin: []
+  github: []
   discord:
     - discord.gg/fKktv6GMxK
   telegram: []
-  youtube:
-    - youtube.com/@StellarGlobalCommunity
-  instagram: []
   reddit:
     - r/stellar
+  medium: []
+  youtube:
+    - youtube.com/@StellarGlobalCommunity
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
     - Community
+    - Education
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
   og_image: https://media.lumenloop.com/projects/stellar-global/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 9
   awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/reckCItu7Q79QoTBF
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

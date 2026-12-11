@@ -1,4 +1,5 @@
 title: Kura
+type: project
 other_names:
   - 'Kura: X-border solutions for Caribbean'
 parent: null
@@ -6,36 +7,45 @@ description: Creates transparency and impact by reducing cash use and enabling m
 links:
   website:
     - kuratek.com
-  blog: []
   x:
     - kurapayments
-  linkedin:
-    - linkedin.com/company/kura-fintech
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - kurapayments
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/kuraapp
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/kura-fintech
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - kurapayments
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - B2B
     - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Remittances
   operating_region:
-    - Haiti
-    - Latin America & Caribbean
-    - North America (without Mexico)
+    - Latin America
+    - North America
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/kura/apple_touch.png
   avatar: https://media.lumenloop.com/projects/kura/github_avatar.png
+  icon: https://media.lumenloop.com/projects/kura/apple_touch.png
   logo: https://media.lumenloop.com/projects/kura/logo.png
   og_image: https://media.lumenloop.com/projects/kura/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
@@ -44,6 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZgZOpwThqNmkmm
     - communityfund.stellar.org/submissions/recDvnkHMNhQh0F0t
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 147300
+parts: []
+relations: []

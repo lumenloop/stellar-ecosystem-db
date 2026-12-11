@@ -1,4 +1,5 @@
 title: Lantern
+type: project
 other_names:
   - Lantern Finance XLM Expansion
   - Lantern Finance
@@ -7,40 +8,48 @@ description: Lantern Finance is a platform offering crypto-backed loans and stak
 links:
   website:
     - lantern.finance
-  blog:
-    - lantern.finance/blog
   x:
     - lanternfi
-  linkedin:
-    - linkedin.com/company/lantern-fi
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - lantern.finance
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lanternfi
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/lantern-fi
+  farcaster: []
+  docs: []
+  blog:
+    - lantern.finance/blog
+  other: []
+  instagram:
+    - lantern.finance
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - DeFi
-    - Lending & Borrowing
+    - Lending
   operating_region:
-    - United States
+    - North America
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/lantern/github_avatar.png
+  icon: https://media.lumenloop.com/projects/lantern/github_avatar.png
   logo: https://media.lumenloop.com/projects/lantern/logo.svg
   og_image: https://media.lumenloop.com/projects/lantern/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
   awarded_total: 48483
   submission_urls:
     - communityfund.stellar.org/submissions/rec1emvKo0DFpWx0c
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 48483
+parts: []
+relations: []

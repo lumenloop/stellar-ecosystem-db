@@ -1,0 +1,46 @@
+title: Stellar Nigeria
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Nigeria.
+links:
+  website: []
+  x:
+    - stellar_nigeria
+  github: []
+  discord: []
+  telegram:
+    - t.me/stellarwestafrica
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - luma.com/calendar/cal-fcgbd2fjsg5lbpa
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Africa
+  based_in: Nigeria
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-dfd5-7eac-baf8-2d336d11b35e/logo/a1665aa53c95f4c0/2026-12-06T00-42-05-099Z-cb5f07c326a1dbc1.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null

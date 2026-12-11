@@ -1,44 +1,54 @@
 title: CryptoMate
-other_names:
-  - MoneyGram disposable International Cards
+type: project
+other_names: null
 parent: null
-description: |-
-  We believe every community leader and company will become a fintech, every transaction will be a financial product, and that real financial inclusion requires localized, customized, impactful solutions built bottoms-up and self-propelled in monetization. CryptoMate is the platform that makes this possible: a stack on which emerging fintechs, community leaders, entrepreneurs, and SMEs launch, run, and monetize their own financial services.
-
-  This grant funds a focused new service any of those clients can offer their users on day one: a person walks into any MoneyGram, deposits cash, and within minutes a virtual VISA card is push-provisioned into their Apple Pay or Google Wallet. Underneath, the cash settles as USDC on Stellar via MoneyGram Ramps. The user never sees a wallet address, never holds a stablecoin, never learns what a blockchain is. They just get a card.
-
-  The target: the 1.4 billion unbanked adults globally — and the cash-economy users in LATAM and African corridors where MoneyGram has dense coverage and CryptoMate's clients already operate.
+description: CryptoMate is a financial infrastructure platform whose APIs let fintechs, community leaders and businesses launch their own financial services, such as accounts, cards and payments. It is building a service that turns cash deposited at MoneyGram locations into a virtual card.
 links:
   website:
     - cryptomate.me
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - cryptomatelatam
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/crypto-mate
+  farcaster: []
+  docs:
+    - docs.cryptomate.me
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Moneygram
-    - Unbanked
-    - B2B
+    - APIs
+    - Financial Inclusion
+    - Payments
+    - Ramps
+    - Stablecoins
+    - Wallet Infrastructure
   operating_region:
-    - Latin America & Caribbean
-    - Sub-Saharan Africa
+    - Africa
+    - Latin America
   based_in: Argentina
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f9be-7092-b923-f992c91bfe66/logo/98ce241e47b87c90/2026-12-06T07-51-12-205Z-097b286dfecbaa97.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 84000
+  awarded_total: 140000
   submission_urls:
     - communityfund.stellar.org/submissions/recJgYmuvZ17ZL4kx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 84000
+parts: []
+relations: []

@@ -1,34 +1,49 @@
 title: LumAgg
+type: project
 other_names: null
 parent: null
-description: LumAgg is a liquidity aggregator for Stellar’s Soroban DEX ecosystem. It discovers prices across Soroswap, Aquarius (volatile, stable, and CLMM), Phoenix, Sushi V3, Comet, and Stellar Classic DEX, then returns the best route—including split execution across multiple venues in a single atomic swap.
+description: LumAgg is an open-source DEX aggregator. It compares prices across Soroban AMMs and the classic order book, splits orders across venues when that gives a better price, and returns a transaction for the user to sign in their own wallet. Developers can use its API or self-host the full stack.
 links:
   website:
     - lumagg.xyz
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - lum_agg
   github:
     - github.com/lum-agg/stellar-dex-agg
+  discord:
+    - discord.gg/wJDuj6tTCp
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - lumagg.gitbook.io/lumagg
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
-  tags: []
-  operating_region: []
+  tags:
+    - Trading
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0b11-7aa5-9363-2c153368d6b6/logo/ab27bacc4653c06a/2026-12-10T03-44-07-781Z-f8f68e576dffc81e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
   awarded_total: 90000
   submission_urls:
     - communityfund.stellar.org/submissions/recFRG56TbGtuXbMt
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 90000
+parts: []
+relations: []

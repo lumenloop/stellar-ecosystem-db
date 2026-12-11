@@ -1,50 +1,57 @@
 title: MugglePay
+type: project
 other_names:
   - 'MugglePay: Stripe for Stellar'
 parent: null
-description: "Help merchants accept crypto on Stellar\_through autoswap smarts contract built on Soroban. (e.g. pay-in XLM, pay-out USDC)."
+description: Help merchants accept crypto on Stellar through autoswap smarts contract built on Soroban. (e.g. pay-in XLM, pay-out USDC).
 links:
   website:
     - mugglepay.com
-  blog:
-    - blog.mugglepay.com
   x:
     - paymuggle
-  linkedin:
-    - linkedin.com/company/mugglepay
-  discord: []
-  telegram:
-    - t.me/yutonl
-  youtube:
-    - youtube.com/@mugglepay9366
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/mugglepay
     - github.com/mugglepay/stellar-pay
+  discord: []
+  telegram:
+    - t.me/yutonl
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@mugglepay9366
+  linkedin:
+    - linkedin.com/company/mugglepay
+  farcaster: []
+  docs: []
+  blog:
+    - blog.mugglepay.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Merchant
-    - Payment Gateway
-    - SDK
-    - Art
-    - AI
+    - Merchant Payments
+    - Payments
+    - SDKs
   operating_region:
-    - East Asia & Pacific
+    - Global
   based_in: Singapore
 images:
-  icon: https://media.lumenloop.com/projects/mugglepay/apple_touch.jpg
   avatar: https://media.lumenloop.com/projects/mugglepay/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/mugglepay/apple_touch.jpg
   logo: https://media.lumenloop.com/projects/mugglepay/logo.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 28000
   submission_urls:
     - communityfund.stellar.org/submissions/recdpGqD8HIslsaOT
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 28000
+parts: []
+relations: []

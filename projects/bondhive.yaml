@@ -1,4 +1,5 @@
 title: Bondhive
+type: project
 other_names:
   - BondHive:OnChain Fixed Deposit
 parent: null
@@ -6,32 +7,47 @@ description: Bond Hive simplifies on-chain savings, offering fixed returns by to
 links:
   website:
     - bondhive.xyz
-  blog: []
   x:
     - bondhive
-  linkedin: []
-  discord: []
-  telegram:
-    - t.me/bondhive
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bond-hive
     - github.com/bond-hive/soroban_contracts
+  discord: []
+  telegram:
+    - t.me/bondhive
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Yield
     - DeFi
+    - Savings
+    - Tokenization
+    - Yield
   operating_region:
-    - France
+    - Global
   based_in: United Kingdom
 images:
-  icon: https://media.lumenloop.com/projects/bondhive/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/bondhive/github_avatar.png
+  icon: https://media.lumenloop.com/projects/bondhive/apple_touch.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: BondHive Audit
+      url: sorobansecurity.com/report/12
+      date: '2024-09-29'
+      auditor: CoinFabrik
+is_scf: true
 scf:
   awarded_round:
     - 27
@@ -40,10 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec1ukEnQRTCfaoHw
     - communityfund.stellar.org/submissions/recFFYDdyYhSVQ9np
-mainnet:
-  audits:
-    - name: BondHive Audit
-      url: sorobansecurity.com/report/12
-      date: '2024-09-29T15:00:00Z'
-      auditor: CoinFabrik
-  tokens: []
+  total_paid_usd: 140000
+parts: []
+relations: []

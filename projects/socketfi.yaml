@@ -1,58 +1,52 @@
 title: SocketFi
+type: project
 other_names:
   - 'SocketFi: Soroban Smart Wallet Mobile App'
 parent: null
-description: |-
-  SocketFi is a smart wallet dApp built on Soroban and the Stellar ecosystem, designed to seamlessly connect millions of users to Web3. It provides a non-custodial alternative to traditional wallets, enabling smart wallet creation through passkey sign-in with social profile binding. This removes the complexity of private key management and simplifies blockchain adoption for everyday users.
-
-  By leveraging passkeys, SocketFi significantly reduces onboarding friction, allowing social media users unfamiliar with blockchain to securely access Soroban and Stellar. Key features include passkey authentication with social account binding and gas abstraction, enabling limited gas-less transactions and flexible fee payment in supported tokens rather than only XLM.
-
-  Recognizing that most internet users are mobile-first, SocketFi is also developing a mobile application tailored to millions of smartphone users. The mobile app will provide the same core features already available on the web platform, ensuring seamless and secure access to Soroban dApps directly from mobile devices.
+description: SocketFi is a smart-account infrastructure layer for fintech and consumer apps. It provides passkey onboarding, policy-bound authorization, fee sponsorship, account recovery, and transaction automation.
 links:
   website:
     - socket.fi
-  blog: []
   x:
     - socket_fi
-  linkedin: []
+  github:
+    - github.com/socket-fi
   discord: []
   telegram:
     - t.me/socketfi
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/socket-fi
 attributes:
   category: Applications
   tags:
-    - Mobile
-    - Web
-    - SDK
-    - Social
-    - Wallet Infra
-    - Ecosystem Discovery
-    - Payments
-    - Security
-    - ZK
-    - DeFi
+    - SDKs
+    - Wallet Infrastructure
+    - Wallets
   operating_region:
-    - North America (without Mexico)
-    - Middle East & North Africa
-    - Sub-Saharan Africa
-    - Europe & Central Asia
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/socketfi/favicon.svg
   logo: https://media.lumenloop.com/projects/socketfi/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 32
   awarded_total: 88200
   submission_urls:
     - communityfund.stellar.org/submissions/recs9qGnchF6Ealxu
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 88200
+parts: []
+relations: []

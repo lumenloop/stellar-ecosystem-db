@@ -1,44 +1,61 @@
 title: Moonlight
+type: project
 other_names:
   - Moonlight Protocol
-parent: null
+parent: The Aha Company
 description: Non-custodial privacy solution on Stellar using zero-knowledge proofs to enable confidential transactions while preserving compliance capabilities.
 links:
   website:
     - moonlight-10.gitbook.io/moonlight-docs
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/aha-labs-dev
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/moonlight-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/aha-labs-dev
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Security
-    - ZK
+    - Payments
+    - Privacy
+    - SDKs
   operating_region:
     - Global
   based_in: France
 images:
   avatar: https://media.lumenloop.com/projects/moonlight/github_avatar.png
+  icon: https://media.lumenloop.com/projects/moonlight/github_avatar.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Moonlight core
+      url: sorobansecurity.com/report/78
+      date: '2026-07-24'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 37
   awarded_total: 134990
   submission_urls:
     - communityfund.stellar.org/submissions/recNF9qwGZwrMlDfu
-mainnet:
-  audits:
-    - name: Moonlight core
-      url: sorobansecurity.com/report/78
-      date: '2026-07-24T21:06:47.502Z'
-      auditor: Runtime Verification
-  tokens: []
+  total_paid_usd: 134990
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: aha-labs
+    target_part: null

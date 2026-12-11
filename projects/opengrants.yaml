@@ -1,48 +1,56 @@
 title: OpenGrants
+type: project
 other_names: null
 parent: null
 description: OpenGrants is the open-source grants data stack — an intelligence layer for Web3 grant programs that unlocks real-time analytics, streamlines reporting, reduces risk, and improves decision-making and coordination across the broader funding ecosystem. Built by DAOstar.
 links:
   website:
     - opengrants.net
-    - opengrants.daostar.org
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/metagov/daostar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Funding Allocation
     - Analytics
-    - DAO Tool
-  operating_region: []
+    - Funding
+  operating_region:
+    - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q3 '25
     - SCF Public Goods - Q3 '26
+    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q4 '26
   awarded_total: 112500
   submission_urls:
     - communityfund.stellar.org/submissions/recOKJn0ihpMFwMZ5
     - communityfund.stellar.org/submissions/recJOPh5h6SRjNC3l
-    - communityfund.stellar.org/submissions/recvyEXjqr0vd16hp
     - communityfund.stellar.org/submissions/recdkvg9tgu8mKGhx
     - communityfund.stellar.org/submissions/recV3sUz8F2QDxZi5
+    - communityfund.stellar.org/submissions/recvyEXjqr0vd16hp
     - communityfund.stellar.org/submissions/recACBYdqjZiKcN1k
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 112500
+parts: []
+relations: []

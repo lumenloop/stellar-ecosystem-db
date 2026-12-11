@@ -1,0 +1,59 @@
+title: HITZ Protocol
+type: project
+other_names:
+  - Skyhitz
+parent: null
+description: HITZ Protocol is an oracle-free financial primitive on Stellar (Soroban). Its goal is to solve liquidity provisioning without depending on outside capital (mercenary LPs) or outside price feeds (oracles). Two contracts form a closed loop.
+links:
+  website:
+    - skyhitz.io
+  x:
+    - skyhitz
+  github:
+    - github.com/skyhitz/hitz-gravity
+  discord:
+    - discord.gg/2C3HzsPEuZ
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/skyhitz
+  farcaster: []
+  docs: []
+  blog:
+    - skyhitz.io/blog
+  other: []
+  instagram:
+    - skyhitz
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Smart Contracts
+    - Trading
+  operating_region:
+    - Global
+  based_in: null
+images:
+  avatar: https://media.lumenloop.com/projects/skyhitz/github_avatar.png
+  icon: https://media.lumenloop.com/projects/skyhitz/apple_touch.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 9
+    - 10
+    - 30
+  awarded_total: 255000
+  submission_urls:
+    - communityfund.stellar.org/submissions/reclNj9OycGGm4lKW
+    - communityfund.stellar.org/submissions/recgnjAu0uHmoQNGJ
+    - communityfund.stellar.org/submissions/rec0jaspuekXupv9N
+  total_paid_usd: 250879.97
+parts: []
+relations: []

@@ -1,0 +1,46 @@
+title: U.S. Bank
+type: institution
+other_names:
+  - US Bank
+  - U.S. Bancorp
+  - USBDC
+parent: null
+description: U.S. Bank is a U.S. commercial and retail bank operated by U.S. Bancorp. It piloted USBDC, a bank-issued U.S. dollar stablecoin, on the Stellar network for cross-border settlement.
+links:
+  website:
+    - usbank.com
+  x:
+    - usbank
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Cross-Border Payments
+    - Institutions
+    - Payments
+    - Stablecoins
+  operating_region:
+    - North America
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a256ea-6ba2-771d-b842-71f6840a0ad5/logo/a5800b54c5fe9136/2026-12-08T19-08-07-219Z-e6cf48695ba4ca07.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

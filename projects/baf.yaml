@@ -1,4 +1,5 @@
 title: BAF
+type: service-provider
 other_names:
   - 'BAF: Summer of Stellar'
 parent: null
@@ -6,38 +7,44 @@ description: The Blockchain Acceleration Foundation (BAF) is a nonprofit organiz
 links:
   website:
     - blockchainacceleration.org
-  blog: []
   x:
     - thebafnetwork
-  linkedin:
-    - linkedin.com/company/thebafnetwork
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@blockchainaccelerationfoun1011
+  linkedin:
+    - linkedin.com/company/thebafnetwork
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
     - Community
-    - e-learning
-    - Hackathons
+    - Education
   operating_region:
-    - Argentina
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/baf/apple_touch.png
-  logo: https://media.lumenloop.com/projects/baf/logo.svg
+  logo: https://media.lumenloop.com/projects/01a1da4c-20f2-7ebf-9077-d1c62b07a043/logo/04b4f98e4b63c913/2026-12-06T08-44-42-946Z-6f91fae47cfc0f7b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 37500
   submission_urls:
     - communityfund.stellar.org/submissions/recMMWmxb6Qfg3Lbx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 37500
+parts: []
+relations: []

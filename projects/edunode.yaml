@@ -1,35 +1,44 @@
 title: EduNode
+type: project
 other_names: null
 parent: null
 description: EduNode is an e-learning platform dedicated to bridging the knowledge gap in blockchain and Web3 technologies, empowering the Stellar and Soroban community with essential skills to excel in this rapidly evolving field.
 links:
   website:
     - edunode.org
-  blog:
-    - edunode.org/blog
   x:
     - edunodeorg
-  linkedin:
-    - linkedin.com/company/edunodeorg
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/edunodeorg
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/edunodeorg
+  farcaster: []
+  docs: []
+  blog:
+    - edunode.org/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Education & Community
   tags:
-    - e-learning
+    - Education
   operating_region:
-    - Austria
+    - Global
   based_in: Austria
 images:
-  icon: https://media.lumenloop.com/projects/edunode/favicon.ico
   avatar: https://media.lumenloop.com/projects/edunode/github_avatar.png
+  icon: https://media.lumenloop.com/projects/edunode/favicon.ico
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 6
@@ -38,6 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTuXIwr6ihJov7c
     - communityfund.stellar.org/submissions/recxNxDjV3irG2b3s
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 80323
+parts: []
+relations: []

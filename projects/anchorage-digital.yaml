@@ -1,0 +1,44 @@
+title: Anchorage Digital
+type: institution
+other_names:
+  - Anchorage
+parent: null
+description: Anchorage Digital is a federally chartered digital asset bank providing institutional custody, settlement, and staking infrastructure. It supports regulated institutional custody for tokenized real-world assets, stablecoins, and digital assets.
+links:
+  website:
+    - anchorage.com
+  x:
+    - anchorage
+  github:
+    - github.com/anchorageoss
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Custody
+    - Institutions
+    - Real-World Assets
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a259d3-fe12-72a0-a44d-e7b1cbab2503/logo/85a29e0eefcc4e83/2026-12-09T08-05-44-206Z-417a2da7060e204b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,37 +1,45 @@
 title: Quarkslab
+type: service-provider
 other_names: null
 parent: null
 description: Cybersecurity firm providing offensive and defensive security solutions, research, and software to protect applications and infrastructure.
 links:
   website:
     - quarkslab.com
-  blog: []
   x:
     - quarkslab
-  linkedin:
-    - linkedin.com/company/quarkslab
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/UC9pmXUZLuOr1d90rsf8zesw
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/quarkslab
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UC9pmXUZLuOr1d90rsf8zesw
+  linkedin:
+    - linkedin.com/company/quarkslab
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Security
-    - Auditing
   operating_region:
     - Global
   based_in: Argentina
 images:
-  icon: https://media.lumenloop.com/projects/quarkslab/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/quarkslab/github_avatar.png
+  icon: https://media.lumenloop.com/projects/quarkslab/apple_touch.svg
   logo: https://media.lumenloop.com/projects/quarkslab/logo.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

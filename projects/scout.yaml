@@ -1,63 +1,69 @@
 title: Scout
+type: project
 other_names: null
 parent: null
 description: CoinFabrik is a blockchain security and development company that has developed Scout, an open-source tool designed to assist Soroban smart contract developers and auditors in detecting common security issues and deviations from best practices.
 links:
   website:
     - coinfabrik.com
-  blog:
-    - medium.com/@coinfabrik
   x:
     - coinfabrik
-  linkedin:
-    - linkedin.com/company/coinfabrik
-  discord: []
-  telegram:
-    - t.me/+ifsn9hszqrlkm2e5
-  youtube:
-    - youtube.com/@coinfabrik
-  instagram:
-    - coinfabrik
-  reddit:
-    - r/coinfabrik
-  tiktok: []
-  linktree: []
   github:
     - github.com/coinfabrik
     - github.com/coinfabrik/scout-audit
+  discord: []
+  telegram:
+    - t.me/+ifsn9hszqrlkm2e5
+  reddit:
+    - r/coinfabrik
+  medium: []
+  youtube:
+    - youtube.com/@coinfabrik
+  linkedin:
+    - linkedin.com/company/coinfabrik
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@coinfabrik
+  other: []
+  instagram:
+    - coinfabrik
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
+    - Developer Tools
     - Security
-    - CLI
-    - DevX
-    - Community
-    - Funding Allocation
-    - Ecosystem Discovery
+    - Smart Contracts
   operating_region:
-    - Argentina
+    - Global
   based_in: Argentina
 images:
   icon: https://media.lumenloop.com/projects/scout/apple_touch.webp
   logo: https://media.lumenloop.com/projects/scout/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
     - 23
     - 27
+    - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '25
     - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q1 '26
   awarded_total: 389000
   submission_urls:
     - communityfund.stellar.org/submissions/rec9qEUMQyHnfk1ln
     - communityfund.stellar.org/submissions/recPOG1QJ1ggXcygp
     - communityfund.stellar.org/submissions/reckierHxbkwUbx3s
+    - communityfund.stellar.org/submissions/recxCmbSSQoXqVZIO
     - communityfund.stellar.org/submissions/recVfkO2bbEv48eng
     - communityfund.stellar.org/submissions/reckI3IOJ3WuGCDQR
     - communityfund.stellar.org/submissions/reccVlz8v2H1wi423
-    - communityfund.stellar.org/submissions/recxCmbSSQoXqVZIO
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 389000
+parts: []
+relations: []

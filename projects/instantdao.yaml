@@ -1,37 +1,44 @@
 title: InstantDAO
+type: project
 other_names: null
 parent: null
 description: Enables Stellar asset issuers to quickly turn their asset into a governance token with built-in DAO voting and proposal management.
 links:
   website:
     - instantdao.io
-  blog: []
   x:
     - instantdao
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - DAO Tool
     - Governance
-  operating_region:
-    - Global
+  operating_region: []
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 8
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/recxPZW5xXAdnBNSq
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

@@ -1,0 +1,47 @@
+title: Borderless.xyz
+type: project
+other_names:
+  - Borderless.xyz
+parent: null
+description: Borderless.xyz is a global stablecoin orchestration and liquidity network that provides a single API for payouts, collections, and fiat-to-stablecoin transfers across 113+ countries on Stellar and other blockchains.
+links:
+  website:
+    - borderless.xyz
+  x:
+    - borderlessxyz
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.borderless.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  icon: https://media.lumenloop.com/projects/01a25e22-df49-7089-908f-1b288bb58f60/icon/042cca4091edff0f/2026-12-10T04-08-32-032Z-9a8c83dbd03cf26b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

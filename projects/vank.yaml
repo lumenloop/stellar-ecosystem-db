@@ -1,43 +1,49 @@
 title: VANK
+type: project
 other_names:
-  - VANK Anchor
-  - 'VANK Anchor: Colombia'
-  - 'VANK Anchor: USDC-COP On/Off Ramp for the Stellar Ecosystem'
   - Vankcomex
 parent: null
-description: 'VANK is a multicurrency B2B payments platform for US-LatAm cross-border trade, processing over $115M in TPV across 40 enterprise clients. The company is building VANK Anchor: a Stellar-native USDC-COP on/off ramp for Colombia enabling COP deposits via PSE and USDC delivery to partner Stellar accounts (on-ramp), and USDC-to-COP disbursements via ACH/bank transfer with OFAC/PEP compliance screening (off-ramp), implemented via SEP-24, SEP-6, SEP-38, SEP-10, and SEP-1.'
+description: VANK is a B2B payments platform for cross-border trade between the US and Latin America, offering businesses multicurrency accounts and international payments.
 links:
   website:
-    - thisisvank.com
-  blog: []
+    - vank.co
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - Anchor
-    - On-Off Ramp
     - Cross-Border Payments
+    - Payments
+    - Ramps
   operating_region:
-    - Colombia
-    - United States
-    - Latin America & Caribbean
+    - Latin America
+    - North America
   based_in: Colombia
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-fcfd-772b-8cac-e226be378949/logo/d68bd5b95e9f68c9/2026-12-06T09-21-40-142Z-413a15fb16759760.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
   awarded_total: 96800
   submission_urls:
     - communityfund.stellar.org/submissions/recZv0mHzFOod8c4t
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 96800
+parts: []
+relations: []

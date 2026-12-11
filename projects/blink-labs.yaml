@@ -1,0 +1,54 @@
+title: Blink Labs
+type: project
+other_names:
+  - Blink
+parent: null
+description: Blink is a mobile app for paying nearby merchants with stablecoins over Bluetooth, without sharing wallet addresses. Merchants receive the payment in local currency in their bank account, and can also take payments through checkout links or an API.
+links:
+  website:
+    - useblinkapp.com
+  x:
+    - useblinkapp
+  github:
+    - github.com/digitalgoldenera
+  discord: []
+  telegram:
+    - t.me/useblinkapp
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/blink-wallet
+  farcaster: []
+  docs:
+    - useblinkapp.com/doc
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - APIs
+    - Merchant Payments
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Africa
+  based_in: Nigeria
+images:
+  logo: https://media.lumenloop.com/projects/01a22dc9-6834-7cdd-b05b-6eb3fd7cf921/logo/f246354afaaea158/2026-12-06T07-51-08-895Z-c3decb30991f2875.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 44
+  awarded_total: 75000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recrSz2Ayxwr5axdC
+  total_paid_usd: 75750
+parts: []
+relations: []

@@ -1,0 +1,49 @@
+title: Urbanflip
+type: project
+other_names: null
+parent: null
+description: Urbanflip is a Madrid-based real estate co-investment platform that structures residential property deals through Spanish SPVs and integrates compliant on-chain investor onboarding and USDC distributions.
+links:
+  website:
+    - urbanflip.io
+  x: []
+  github:
+    - github.com/cclylycc/urbanflip-stellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Compliance
+    - Real Estate
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Europe
+  based_in: Spain
+images:
+  logo: https://media.lumenloop.com/projects/01a25298-3b21-7f77-9639-abbb3fdcd32b/logo/0a82e00c97c2d82e/2026-12-07T22-22-19-067Z-bfbf363c9f40be8b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 120000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recoH6oUW1TIa9562
+  total_paid_usd: 12000
+parts: []
+relations: []

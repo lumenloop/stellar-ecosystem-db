@@ -1,27 +1,31 @@
 title: Stellar Expert
+type: project
 other_names: null
 parent: null
 description: StellarExpert is a comprehensive block explorer and analytics platform for the Stellar Network, providing detailed statistics, price history, and analytic reports for all assets on the network. Users can explore account histories, search transactions and payments, and analyze network performance metrics.
 links:
   website:
     - stellar.expert
-  blog: []
   x:
     - orbitlens
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellar-expert
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Block Explorer
     - Analytics
   operating_region:
     - Global
@@ -30,5 +34,14 @@ images:
   icon: https://media.lumenloop.com/projects/stellar-expert/favicon.png
   logo: https://media.lumenloop.com/projects/stellar-expert/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: reflector
+    target_part: null

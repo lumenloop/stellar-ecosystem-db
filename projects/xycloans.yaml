@@ -1,36 +1,52 @@
 title: XycLoans
+type: project
 other_names: null
-parent: Xycloo
-description: XycLoans is a decentralized flash loans protocol that runs on Soroban. It manages its own liquidity being structured in liquidity pools for each supported token. Borrowers can borrow from these pools any available amount through flash loans and lenders can provide liquidity to earn healthy and risk-free yields (as flash loans never lose liquidity by design). XycLoans is a flash loans-only protocol, making it extremely safe in terms of security and investment opportunities.
+parent: Xycloo Labs
+description: XycLoans is a decentralized flash loan protocol for Soroban smart contracts. Liquidity providers deposit tokens into pools, and borrowers access uncollateralized single-transaction loans for a fee.
 links:
   website:
     - xycloans.app
-  blog:
-    - blog.xycloo.com
   x:
     - xycloolabs
-  linkedin:
-    - linkedin.com/company/xycloolabs
+  github:
+    - github.com/xycloo/xycloans
   discord:
     - discord.gg/gGvB2Bj2S5
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/xycloolabs
+  farcaster: []
+  docs: []
+  blog:
+    - blog.xycloo.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/xycloo/xycloans
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
+    - Lending
+    - Yield
   operating_region:
-    - Argentina
+    - Global
   based_in: Argentina
 images:
   avatar: https://media.lumenloop.com/projects/xycloans/github_avatar.png
+  icon: https://media.lumenloop.com/projects/xycloans/github_avatar.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: xycLoans Audit
+      url: sorobansecurity.com/report/33
+      date: '2024-01-18'
+      auditor: OtterSec
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -39,10 +55,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recbjvBMO5YVW5op0
     - communityfund.stellar.org/submissions/recenixBSty0Z0kdb
-mainnet:
-  audits:
-    - name: xycLoans Audit
-      url: sorobansecurity.com/report/33
-      date: '2024-01-18T15:00:00Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 81800
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: xycloo-labs
+    target_part: null

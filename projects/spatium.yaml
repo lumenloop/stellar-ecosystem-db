@@ -1,37 +1,44 @@
 title: Spatium
+type: project
 other_names:
   - Spatium Wallet
 parent: null
 description: Spatium offers an open-source Web3 Wallet Builder for businesses which allows to break barriers for mass adoption.
 links:
-  website:
-    - spatium.net
-  blog:
-    - spatium.net/blog
+  website: []
   x:
     - spatium_news
-  linkedin:
-    - linkedin.com/company/spatium-capital
+  github: []
   discord:
     - discord.gg/24tucz5rfc
   telegram:
     - t.me/spatiumwallet_bot
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uciw3jqd5-v3ib12zajv-hea
+  linkedin:
+    - linkedin.com/company/spatium-capital
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Multi-Chain
+    - Wallet Infrastructure
+    - Wallets
   operating_region:
-    - United States
+    - Global
   based_in: Kazakhstan
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -40,6 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recKUYCRQLT6Vq3Pj
     - communityfund.stellar.org/submissions/recZ46kabInkWZT9Q
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 183200
+parts: []
+relations: []

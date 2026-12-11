@@ -1,0 +1,51 @@
+title: SoroBuild
+type: project
+other_names:
+  - SoroStarter
+parent: null
+description: No-code Soroban deployment, workflow automation, and browser IDE platform for building and managing smart contracts on Stellar.
+links:
+  website:
+    - soro.build
+  x:
+    - sorobuild
+  github:
+    - github.com/sorobuild
+    - github.com/sorostarter
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Developer Tooling
+  tags:
+    - Automation
+    - Developer Tools
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: Kuwait
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-9316-7907-8ce5-c209ff65f5cf/icon/f061ae0478f4fe95/2026-12-10T03-54-55-397Z-9aee64c6253f2f1b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 29
+  awarded_total: 47175
+  submission_urls:
+    - communityfund.stellar.org/submissions/recHIlOHhT0rMNGUN
+  total_paid_usd: 47175
+parts: []
+relations: []

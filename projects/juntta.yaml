@@ -1,45 +1,52 @@
 title: Juntta
-other_names:
-  - 'Juntta: Web3 Crowdfunding for LATAM'
+type: project
+other_names: null
 parent: null
-description: Transparent crowdfunding platform on Stellar with milestone-based fund release, enabling community-backed project financing with on-chain accountability.
+description: Crowdfunding platform in Peru where people raise money and donate to personal and community causes, with donations tracked for transparency.
 links:
   website:
     - juntta.org
-  blog: []
   x:
     - junttaperu
-  linkedin:
-    - linkedin.com/company/juntta
-  discord:
-    - discord.gg/HPhW9Unx
+  github: []
+  discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@JunttaPeru
-  instagram:
-    - junttaperu
-  reddit: []
+  linkedin:
+    - linkedin.com/company/juntta
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - Funding Allocation
-    - Community
+    - Creators
+    - Humanitarian Aid
+    - Payments
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Peru
 images:
   icon: https://media.lumenloop.com/projects/juntta/favicon.png
   logo: https://media.lumenloop.com/projects/juntta/logo.png
   og_image: https://media.lumenloop.com/projects/juntta/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 32000
+  awarded_total: 48000
   submission_urls:
     - communityfund.stellar.org/submissions/recR3mRaCM7n6o29o
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 48000
+parts: []
+relations: []

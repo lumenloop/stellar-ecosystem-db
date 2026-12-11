@@ -1,47 +1,52 @@
 title: Kript
+type: project
 other_names: null
 parent: null
 description: Kript is a financial technology platform that provides API infrastructure for businesses to integrate cryptocurrency and fiat payment solutions into their operations.
 links:
   website:
     - kriptup.io
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - Cross-Border Payments
-    - Merchant
-    - Mobile
+    - APIs
     - Analytics
+    - Compliance
+    - Cross-Border Payments
+    - Merchant Payments
     - Security
-    - KYC
-    - API
-    - Infrastructure
   operating_region:
-    - Latin America & Caribbean
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/kript/favicon.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
     - 32
-  awarded_total: 86333
+  awarded_total: 112000
   submission_urls:
     - communityfund.stellar.org/submissions/recBZAaKA8fjdstQa
     - communityfund.stellar.org/submissions/recaBi8lclJ5h3YgH
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 86333.34
+parts: []
+relations: []

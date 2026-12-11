@@ -1,0 +1,44 @@
+title: Ascend
+type: project
+other_names:
+  - Ascend Markets
+  - Ascend Protocol
+parent: null
+description: Ascend builds onchain credit market infrastructure for regulated securities, built on the ERC-3643 standard and using Chainlink CRE. It is built by the team at PSG Digital Labs. On October 23, 2026 Ascend said it completed the first institutional repo on Stellar mainnet, financing the USDM1 sovereign bond against USDC with hourly rolls over three days.
+links:
+  website:
+    - ascend.gl
+  x:
+    - ascendfi
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - ascend.gl/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Institutions
+    - Lending
+    - Real-World Assets
+  operating_region: []
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a23096-ed14-703e-86ea-9db8f81b0ad4/logo/c8441bfe183bca8b/2026-12-06T07-45-00-870Z-f1d446d9573b057b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

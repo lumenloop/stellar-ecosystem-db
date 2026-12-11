@@ -1,36 +1,45 @@
 title: Smart Deploy
+type: project
 other_names: null
-parent: Tenk DAO
+parent: null
 description: Smart Deploy is an advanced platform designed to streamline and simplify the uploading, invoking, deploying, and upgrading of smart contracts on Soroban.
 links:
   website:
     - smartdeploy.dev
-  blog: []
   x:
     - tenkdao
-  linkedin:
-    - linkedin.com/company/tenk-studio
+  github:
+    - github.com/tenk-dao/smart-deploy
   discord:
     - discord.gg/6fKqnSfr
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tenk-studio
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/tenk-dao/smart-deploy
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
+    - Developer Tools
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/smart-deploy/favicon.ico
   logo: https://media.lumenloop.com/projects/smart-deploy/logo.png
   og_image: https://media.lumenloop.com/projects/smart-deploy/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
@@ -41,6 +50,6 @@ scf:
     - communityfund.stellar.org/submissions/rec3DmdhPUyEJWyWB
     - communityfund.stellar.org/submissions/recs6MedZFNwjZzRh
     - communityfund.stellar.org/submissions/rec1vVPm4VMQCb6ZK
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 194800
+parts: []
+relations: []

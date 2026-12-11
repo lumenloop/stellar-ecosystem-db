@@ -1,49 +1,61 @@
 title: Centiiv
+type: project
 other_names: null
 parent: null
 description: Centiiv empowers African businesses with tools to enable them scale operations by cutting losses, closing sales faster, and boosting customer retention whilst accepting payments locally and globally. It is a payment gateway that combines web2 and web3 technologies with inbuilt escrow, credit clawback and loyalty reward systems.
 links:
   website:
-    - centiiv.com
-  blog:
-    - blog.centiiv.io
+    - centiiv.io
   x:
     - _centiiv
-  linkedin:
-    - linkedin.com/company/centiiv
+  github:
+    - github.com/centiiv/protocol-node
   discord:
     - discord.gg/kKNPz7cB
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/centiiv
+  farcaster: []
+  docs: []
+  blog:
+    - blog.centiiv.io
+  other: []
   instagram:
     - centiiv_
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/centiiv/protocol-node
 attributes:
   category: Applications
   tags:
+    - APIs
+    - Cross-Border Payments
+    - Merchant Payments
     - Payments
-    - Payment Gateway
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/centiiv/favicon.ico
   avatar: https://media.lumenloop.com/projects/centiiv/github_avatar.png
+  icon: https://media.lumenloop.com/projects/centiiv/favicon.ico
   og_image: https://media.lumenloop.com/projects/centiiv/og.jpg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Centiiv Audit Report
+      url: sorobansecurity.com/report/81
+      date: '2026-04-13'
+      auditor: Veridise
+is_scf: true
 scf:
   awarded_round:
     - 36
   awarded_total: 51300
   submission_urls:
     - communityfund.stellar.org/submissions/reckPm1IWpP2CJMgq
-mainnet:
-  audits:
-    - name: Centiiv Audit Report
-      url: sorobansecurity.com/report/81
-      date: '2026-04-13T03:11:07.175Z'
-      auditor: Veridise
-  tokens: []
+  total_paid_usd: 51300
+parts: []
+relations: []

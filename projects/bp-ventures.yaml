@@ -1,4 +1,5 @@
 title: BP Ventures
+type: service-provider
 other_names:
   - BPV StellarMesh Anchor
 parent: null
@@ -6,36 +7,46 @@ description: BP Ventures provides consulting and development services for blockc
 links:
   website:
     - bpventures.us
-  blog:
-    - bpventures.us/blog
   x:
     - bpv_us
-  linkedin:
-    - linkedin.com/company/bpventures
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@bpventures
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bp-ventures
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@bpventures
+  linkedin:
+    - linkedin.com/company/bpventures
+  farcaster: []
+  docs: []
+  blog:
+    - bpventures.us/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Wallet Infra
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Payments
+    - Ramps
+    - Remittances
+    - Wallet Infrastructure
   operating_region:
-    - Latin America & Caribbean
-    - Sub-Saharan Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
+    - Global
   based_in: France
 images:
-  icon: https://media.lumenloop.com/projects/bp-ventures/favicon.png
   avatar: https://media.lumenloop.com/projects/bp-ventures/github_avatar.png
+  icon: https://media.lumenloop.com/projects/bp-ventures/favicon.png
   logo: https://media.lumenloop.com/projects/bp-ventures/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
@@ -44,6 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec1UP0te2eVEQ6o0
     - communityfund.stellar.org/submissions/rec1oC3f0yk8fuDkl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

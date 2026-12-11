@@ -1,4 +1,5 @@
 title: SubQuery
+type: project
 other_names:
   - SubQuery Network
 parent: null
@@ -6,46 +7,53 @@ description: SubQuery is a leading blockchain data indexer that provides develop
 links:
   website:
     - subquery.network
-  blog:
-    - blog.subquery.network
   x:
-    - subquerynetwork
-  linkedin:
-    - linkedin.com/company/subquery
-  discord:
-    - discord.gg/subquery
-  telegram:
-    - t.me/subquerynetwork
-  youtube:
-    - youtube.com/c/SubQueryNetwork
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree:
     - subquerynetwork
   github:
     - github.com/subquery
     - github.com/subquery/subql-stellar
+  discord:
+    - discord.gg/subquery
+  telegram:
+    - t.me/subquerynetwork
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/c/SubQueryNetwork
+  linkedin:
+    - linkedin.com/company/subquery
+  farcaster: []
+  docs: []
+  blog:
+    - blog.subquery.network
+  other: []
+  instagram: []
+  tiktok: []
+  linktree:
+    - subquerynetwork
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - API
-    - Multi-Chain
+    - APIs
+    - Indexing
   operating_region:
-    - New Zealand
+    - Global
   based_in: New Zealand
 images:
-  icon: https://media.lumenloop.com/projects/subquery/favicon.png
   avatar: https://media.lumenloop.com/projects/subquery/github_avatar.png
+  icon: https://media.lumenloop.com/projects/subquery/favicon.png
   logo: https://media.lumenloop.com/projects/subquery/logo.svg
   og_image: https://media.lumenloop.com/projects/subquery/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 18
   awarded_total: 98640
   submission_urls:
     - communityfund.stellar.org/submissions/recv7q71W4I8LcYAw
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 98640
+parts: []
+relations: []

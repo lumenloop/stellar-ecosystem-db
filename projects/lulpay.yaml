@@ -1,36 +1,48 @@
 title: LulPay
+type: project
 other_names:
-  - Lul-Serving the unbanked
   - Lul
 parent: null
-description: Enabling financial inclusion for refugees and the unbanked in Africa with Remittance,ROSCA, Virtual cards, and other service.
+description: Remittance app for sending money from a bank account in the US, UK or euro area to family in Uganda, who receive it as mobile money or cash, with the fee shown before paying.
 links:
   website:
     - lulpay.com
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/in/zerayacob-a-tedla-1abb64b9
-  discord:
-    - discord.gg/rC4jqHmA
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/zerie5
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Financial Inclusion
     - Payments
+    - Ramps
     - Remittances
-    - Unbanked
+    - Savings
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - Europe
+    - North America
   based_in: Uganda
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-653d-7de8-822b-e8cd6eee8cc7/logo/de30343d18cd6aec/2026-12-06T08-54-34-064Z-da330e3d3c1dd281.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
@@ -39,6 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rectWILIUqnvfGvTK
     - communityfund.stellar.org/submissions/recipdnRhBLUufZ52
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 58000
+parts: []
+relations: []

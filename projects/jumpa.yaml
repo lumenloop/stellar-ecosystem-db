@@ -1,46 +1,56 @@
 title: Jumpa
+type: project
 other_names: null
 parent: null
-description: |-
-  Jumpa is an automated payment platform designed to make cross-border transactions simple, fast, and accessible for users in emerging markets. Today, payments across regions like Africa, Francophone countries, and Southeast Asia are often slow, expensive, and difficult to use. Many people are excluded from modern financial systems due to lack of smartphones, language barriers, or complex banking interfaces.
-
-  Jumpa solves this by enabling users to send and receive money seamlessly without needing a bank account or advanced devices. Through chat-based interfaces and USSD,
-
-  Beyond payment, Jumpa also (partnered with companies) provides stable yield by letting users invest small amounts in tokenized real-world assets like commercial paper, offering more predictable returns than traditional DeFi (Aave) models.
-
-  By combining accessible payments with real-world asset-backed investments, Jumpa helps users not only move money but also preserve and grow their wealth, especially in regions facing inflation and currency devaluation.
+description: Jumpa is a chat-based money app for everyday users in Nigeria and other emerging markets. People type or say what they want to do to send and receive money, buy and sell crypto, and save on their own or with friends.
 links:
   website:
-    - jumpa.xyz
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - usejumpa.com
+  x:
+    - jumpahq
   github:
     - github.com/official-jumpa
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@usejumpa
+  linkedin:
+    - linkedin.com/company/jumpahq
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Cross-Border Payments
+    - AI
+    - DeFi
+    - Payments
+    - Ramps
+    - Savings
     - Stablecoins
-    - Unbanked
+    - Wallets
+    - Yield
   operating_region:
     - Africa
-    - Southeast Asia
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0c58-750d-80f9-965ae2678e4c/logo/809c869b827300a0/2026-12-06T09-14-21-540Z-fc7f15b412be739f.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 53820
+  awarded_total: 89700
   submission_urls:
     - communityfund.stellar.org/submissions/recbAXB0DwzTWo81d
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 53820
+parts: []
+relations: []

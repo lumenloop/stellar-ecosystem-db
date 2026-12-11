@@ -1,42 +1,67 @@
 title: Untangled
+type: project
 other_names:
-  - Untangled Vault
-  - OctoPos - DeFi Position API
+  - Untangled Finance
 parent: null
-description: Untangled Vault is an automated, non-custodial, data-driven asset management protocol enabling anyone to set and execute strategies to fit investor risk/return appetite. Untangled Vault is powered by Untangled pool, an asset tokenization protocol focusing on RWA private credits and Credio, a risk oracle providing machine learning model inferences and onchain monitoring to RWA.
+description: Untangled Finance builds credit and yield infrastructure for institutions, including permissioned accounts for regulated assets, curated lending markets, strategy vaults, and OctoPos, an API for tracking DeFi positions and risk.
 links:
   website:
     - untangled.finance
-  blog:
-    - paragraph.com/@untangledcredio
-    - medium.com/untangledfin
-    - untangled.finance/blog
   x:
     - untangledfi
-  linkedin:
-    - linkedin.com/company/untangled-finance
-  discord:
-    - discord.gg/neucRJEWHe
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/untangledfinance
     - github.com/untangledfinance/soroban-vault-contract
+  discord:
+    - discord.gg/neucRJEWHe
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/untangled-finance
+  farcaster: []
+  docs:
+    - docs.untangled.finance
+  blog:
+    - medium.com/untangledfin
+    - paragraph.com/@untangledcredio
+    - untangled.finance/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Yield
+    - APIs
+    - Asset Management
     - DeFi
+    - Institutions
+    - Lending
+    - Real-World Assets
+    - Yield
   operating_region:
-    - United Kingdom
+    - Global
   based_in: United Kingdom
 images:
   avatar: https://media.lumenloop.com/projects/untangled/github_avatar.png
+  icon: https://media.lumenloop.com/projects/untangled/github_avatar.png
   logo: https://media.lumenloop.com/projects/untangled/logo.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Veridise Auditing Report for Untangled Finance
+      url: sorobansecurity.com/report/47
+      date: '2025-05-21'
+      auditor: Veridise
+    -
+      name: OctoLend - Untangled - Security Audit Report
+      url: sorobansecurity.com/report/75
+      date: '2026-03-20'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 31
@@ -49,10 +74,20 @@ scf:
     - communityfund.stellar.org/submissions/recOh9tgSDRC3elBf
     - communityfund.stellar.org/submissions/recUpUVSNstKqoxlm
     - communityfund.stellar.org/submissions/recd6Nbe9evnD4bAY
-mainnet:
-  audits:
-    - name: Veridise Auditing Report for Untangled Finance
-      url: sorobansecurity.com/report/47
-      date: '2025-05-21T15:00:00Z'
-      auditor: Veridise
-  tokens: []
+  total_paid_usd: 445000
+parts:
+  -
+    slug: octolend
+    name: OctoLend
+    kind: product
+    status: active
+    one_liner: Curated lending protocol with an earn vault, isolated single-asset lending markets and delegated collateral.
+    parent_part: null
+  -
+    slug: octopos
+    name: OctoPos
+    kind: product
+    status: active
+    one_liner: DeFi position tracking, risk monitoring, NAV oracle and transaction-building API.
+    parent_part: null
+relations: []

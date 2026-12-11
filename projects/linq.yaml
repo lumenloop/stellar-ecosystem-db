@@ -1,39 +1,50 @@
 title: Linq
+type: project
 other_names: null
 parent: null
-description: Linq is a stablecoin payments app that lets users spend USDC and other stablecoins like cash directly from their crypto wallet, with real-time settlement to Nigerian bank accounts. Its B2B merchant gateway enables businesses to accept crypto payments via QR code — settling instantly in NGN — across Stellar, Sui, Solana, Base, BSC, and Aptos, requiring no crypto knowledge from merchants.
+description: Linq is a stablecoin payments app that lets people cash out crypto to Nigerian bank accounts, fund their wallet with naira, pay bills and save, with a merchant gateway for businesses to accept stablecoin payments.
 links:
   website:
     - uselinq.xyz
-  blog: []
   x:
     - uselinq
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/rinku-labs/linqb2b
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - On-Off Ramp
+    - Merchant Payments
     - Payments
-    - Merchant
+    - Ramps
+    - Stablecoins
   operating_region:
-    - africa
+    - Africa
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0015-7b62-a72a-713ee59414dc/logo/0e1360102bf7e861/2026-12-06T09-13-24-027Z-db19447b38efa952.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 23400
+  awarded_total: 78000
   submission_urls:
     - communityfund.stellar.org/submissions/recDM7afXOAQwZ3Vl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 46800
+parts: []
+relations: []

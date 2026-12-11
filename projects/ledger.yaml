@@ -1,49 +1,58 @@
 title: Ledger
+type: project
 other_names: null
 parent: null
 description: Ledger is a hardware wallet designed to securely store and manage cryptocurrencies offline, protecting assets from online threats. It supports a wide range of cryptocurrencies, including Bitcoin (BTC), Ethereum (ETH), and Stellar (XLM).
 links:
   website:
     - ledger.com
-  blog:
-    - ledger.com/blog
   x:
     - ledger
-  linkedin:
-    - linkedin.com/company/ledgerhq
+  github:
+    - github.com/ledgerhq
   discord:
     - discord.gg/ledger
   telegram: []
-  youtube:
-    - youtube.com/Ledger
-  instagram:
-    - ledger
   reddit:
     - r/ledgerwallet
+  medium: []
+  youtube:
+    - youtube.com/Ledger
+  linkedin:
+    - linkedin.com/company/ledgerhq
+  farcaster: []
+  docs: []
+  blog:
+    - ledger.com/blog
+  other: []
+  instagram:
+    - ledger
   tiktok:
     - ledger
   linktree: []
-  github:
-    - github.com/ledgerhq
 attributes:
   category: Applications
   tags:
     - Security
-    - Infrastructure
+    - Wallets
   operating_region:
     - Global
   based_in: France
 images:
-  icon: https://media.lumenloop.com/projects/ledger/apple_touch.png
   avatar: https://media.lumenloop.com/projects/ledger/github_avatar.png
+  icon: https://media.lumenloop.com/projects/ledger/apple_touch.png
   logo: https://media.lumenloop.com/projects/ledger/logo.svg
   og_image: https://media.lumenloop.com/projects/ledger/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - SCF Public Goods - Q3 '26
   awarded_total: 15000
   submission_urls:
     - communityfund.stellar.org/submissions/recBeo1XTJKwXxQoe
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 15000
+parts: []
+relations: []

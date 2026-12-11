@@ -1,39 +1,51 @@
 title: Automated Finance
+type: project
 other_names:
   - AutoFi
-  - 'AutoFi: No-Code DeFi Automation'
 parent: null
-description: Automated Finance is a live Web3 automation platform enabling DAOs, startups, businesses and individuals to manage on‑chain treasury operations automatically. Already active with early users on Celo, Polygon, and Base, it executes real financial workflows such as swaps, yield allocations, and payouts — delivering efficiency and transparency to decentralized finance. The platform's vision is to become the Zapier of Web3, providing low‑code modules for automating transactions and treasury logic across chains. By integrating Stellar USDC and anchors, Automated Finance will enable ultra‑low‑cost recurring payments and cross‑border automations for LATAM builders and organizations.
+description: Automated Finance (AutoFi) is a no-code platform for automating on-chain workflows such as recurring payments, swaps, yield deposits and payouts. Users build a flow from triggers and actions or describe it in plain language, approve each step, and the platform runs it.
 links:
   website:
     - automated.finance
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - autofinrun
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/automated-finance
+  farcaster: []
+  docs:
+    - docs.automated.finance
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Automation
-    - No-Code
     - DeFi
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
+    - North America
   based_in: Brazil
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f0ae-7734-aea1-eae1fb7ab0bb/logo/8cdee91265abd26b/2026-12-06T09-07-29-926Z-706d514153691ab9.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 71100
+  awarded_total: 118500
   submission_urls:
     - communityfund.stellar.org/submissions/reck8KJ9pPNtUVKLa
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 71100
+parts: []
+relations: []

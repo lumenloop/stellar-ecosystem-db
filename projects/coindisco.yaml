@@ -1,48 +1,55 @@
 title: Coindisco
+type: project
 other_names:
   - Galaxy Ramp - fiat onramp to any token on Stellar
-parent: Ultra Stellar
+parent: null
 description: Coindisco is a cryptocurrency platform that enables users to purchase a variety of digital assets using multiple payment methods, including credit/debit cards and bank transfers. Their Galaxy Ramp tool utilizes Soroban smart contracts on the Stellar network to facilitate direct fiat-to-crypto transactions for any Stellar token.
 links:
   website:
     - coindisco.com
-  blog: []
   x:
     - coindisco
-  linkedin: []
-  discord: []
-  telegram:
-    - t.me/coindisco
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/coindisco
     - github.com/coindisco/galaxy-ramp
+  discord: []
+  telegram:
+    - t.me/coindisco
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - On-Off Ramp
-    - API
+    - APIs
     - Payments
-    - Infrastructure
-    - Multi-Chain
+    - Ramps
   operating_region:
-    - East Asia & Pacific
+    - Global
   based_in: Poland
 images:
-  icon: https://media.lumenloop.com/projects/coindisco/apple_touch.png
   avatar: https://media.lumenloop.com/projects/coindisco/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/coindisco/apple_touch.png
   logo: https://media.lumenloop.com/projects/coindisco/logo.svg
   og_image: https://media.lumenloop.com/projects/coindisco/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 96000
   submission_urls:
     - communityfund.stellar.org/submissions/rec7yuazvycNZIcvj
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 96000
+parts: []
+relations: []

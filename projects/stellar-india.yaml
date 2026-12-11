@@ -1,0 +1,49 @@
+title: Stellar India
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in India.
+links:
+  website: []
+  x:
+    - ind_stellar
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Asia Pacific
+  based_in: India
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-ece9-7c4e-9e89-15927b4ce8ba/logo/550bcd8747e7712c/2026-12-06T00-42-10-801Z-a2efdebbdd142bc8.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null
+  -
+    relation: operated_by
+    source_part: null
+    target: rise-in
+    target_part: null

@@ -1,28 +1,33 @@
 title: Circle
+type: institution
 other_names: null
 parent: null
 description: Circle is the full-stack platform for the internet financial system — issuing USDC and EURC stablecoins and powering global payments, trading, and financial access through the Circle Payments Network (CPN) and Arc.
 links:
   website:
     - circle.com
-  blog: []
   x:
     - circle
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Stablecoins
     - Cross-Border Payments
-    - Institutional
+    - Institutions
+    - Stablecoins
   operating_region:
     - Global
   based_in: United States
@@ -31,11 +36,31 @@ images:
   logo: https://media.lumenloop.com/projects/circle/circle-logo-tgb2n6.avif
   og_image: https://media.lumenloop.com/projects/circle/circle-og-tgb2n6.webp
 mainnet:
-  audits: []
   tokens:
-    - code: EURC
+    -
+      code: EURC
       issuer: GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2
       decimals: 7
-    - code: USDC
+    -
+      code: USDC
       issuer: GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN
       decimals: 7
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: eurc
+    name: EURC
+    kind: product
+    status: active
+    one_liner: MiCA-compliant euro stablecoin issued by Circle.
+    parent_part: null
+  -
+    slug: usdc
+    name: USDC
+    kind: product
+    status: active
+    one_liner: Fully reserved U.S. dollar stablecoin issued by Circle.
+    parent_part: null
+relations: []

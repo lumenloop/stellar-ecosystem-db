@@ -1,38 +1,49 @@
 title: Nouns
+type: project
 other_names: null
 parent: null
 description: A Soroban-native DAO launchpad bringing the Nounish model to Stellar. Communities deploy DAOs with NFT-style governance tokens via recurring auctions (SEP-50), manage on-chain treasuries, and vote on proposals through token-weighted governance — all built on modular Soroban smart contracts.
 links:
   website:
     - nouns.build
-  blog: []
   x:
-    - x.com
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - nounsbuilder
   github:
     - github.com/buildeross
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - DAO Tool
     - Governance
-    - NFT
-  operating_region: []
+    - NFTs
+    - Smart Contracts
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1753-798c-9417-563e15f9e142/logo/821732ffbadbc87d/2026-12-10T03-08-37-408Z-33edf8e03ee3c4d1.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 42150
+  awarded_total: 140500
   submission_urls:
     - communityfund.stellar.org/submissions/recinNIkq2DGjZ8Hq
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 42150
+parts: []
+relations: []

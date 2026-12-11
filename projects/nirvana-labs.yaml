@@ -1,47 +1,53 @@
 title: Nirvana Labs
+type: project
 other_names: null
 parent: null
 description: Nirvana will build a public RPC endpoint supporting Stellar's Soroban upgrade on a proprietary web3 cloud off AWS & GCP.
 links:
   website:
     - nirvanalabs.io
-  blog:
-    - nirvanalabs.io/blog
   x:
     - nirvanalabsai
-  linkedin:
-    - linkedin.com/company/nirvana-labs-ai
+  github:
+    - github.com/nirvana-labs
   discord:
     - discord.gg/ejqspbwqdd
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/nirvana-labs-ai
+  farcaster: []
+  docs: []
+  blog:
+    - nirvanalabs.io/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/nirvana-labs
 attributes:
   category: Infrastructure & Services
   tags:
     - RPC
-    - Infrastructure
-    - Nodes
-    - Multi-Chain
   operating_region:
-    - Hong Kong
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/nirvana-labs/apple_touch.png
   avatar: https://media.lumenloop.com/projects/nirvana-labs/github_avatar.png
+  icon: https://media.lumenloop.com/projects/nirvana-labs/apple_touch.png
   logo: https://media.lumenloop.com/projects/nirvana-labs/logo.svg
   og_image: https://media.lumenloop.com/projects/nirvana-labs/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 36000
   submission_urls:
     - communityfund.stellar.org/submissions/recqThJyLtDUGD1x2
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 36000
+parts: []
+relations: []

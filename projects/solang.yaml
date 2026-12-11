@@ -1,37 +1,42 @@
 title: Solang
+type: project
 other_names:
-  - Solidity Contracts on Soroban
-  - Solang Playground
   - Hyperledger Solang
-  - 'RFP: Soroban (WASM) Specialized Reverse Engineering Tool'
-  - Soroban Reverse Engineering Tool
 parent: null
-description: Allows writing Soroban contracts with Solidity, by integrating Soroban as a compilation target for Solang.
+description: Solang is an open-source Solidity compiler with Soroban as a compilation target, so developers can write Soroban smart contracts in Solidity. It also has a browser-based playground for compiling and deploying contracts.
 links:
   website:
-    - github.com/hyperledger/solang
-  blog: []
+    - solang.io
   x: []
-  linkedin: []
+  github:
+    - github.com/hyperledger-solang
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - solang.readthedocs.io
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/hyperledger/solang
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
-    - SDK
-    - Multi-Chain
+    - Developer Tools
   operating_region:
     - Global
-  based_in: Egypt
-images: null
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-8aa5-7411-b0ed-3bc190c0f9e7/logo/8e8498533c0e12a3/2026-12-06T08-54-29-949Z-b71e67ea980ecf2b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -41,7 +46,7 @@ scf:
     - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '26
     - SCF Public Goods - Q4 '26
-  awarded_total: 217667
+  awarded_total: 221000
   submission_urls:
     - communityfund.stellar.org/submissions/recWWbmWDvFunh3xR
     - communityfund.stellar.org/submissions/recKGeG7HDjxMYAaM
@@ -50,6 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recWFHiIn1FsHGJdB
     - communityfund.stellar.org/submissions/recigihdEnvmaJ0MJ
     - communityfund.stellar.org/submissions/recYfObxvssFrTL1b
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 217666.67
+parts: []
+relations: []

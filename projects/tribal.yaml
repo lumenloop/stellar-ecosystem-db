@@ -1,36 +1,43 @@
 title: Tribal
-other_names: null
+type: project
+other_names:
+  - Tribal Credit
 parent: null
 description: Tribal Credit is a fintech company offering integrated financial solutions, including corporate credit cards and financing, tailored for startups and SMEs in emerging markets. In collaboration with the Stellar Development Foundation and Bitso, Tribal facilitates faster and more affordable cross-border B2B payments between Mexico and the U.S. by leveraging blockchain technology and digital assets.
 links:
-  website:
-    - tribal.credit
-  blog:
-    - tribal.credit/blog
+  website: []
   x:
     - tribalcredit
-  linkedin:
-    - linkedin.com/company/tribalcredit
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@tribalcredit
+  linkedin:
+    - linkedin.com/company/tribalcredit
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
-    - B2B
-    - Stablecoins
   operating_region:
-    - Latin America & Caribbean
-    - North America (without Mexico)
+    - Latin America
+    - North America
   based_in: United States
 images: null
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

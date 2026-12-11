@@ -1,51 +1,53 @@
 title: Artizen
+type: project
 other_names: null
 parent: null
 description: Artizen is a match funding platform that helps brands 10x growth for their ecosystems by funding breakthroughs in art, science, and technology.
 links:
   website:
     - artizen.fund
-  blog: []
-  x:
-    - artizen
-  linkedin:
-    - linkedin.com/company/artizen-fund
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - artizen_fund
-  reddit: []
-  tiktok: []
-  linktree: []
+  x: []
   github:
     - github.com/artizen-fund
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/artizen-fund
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - artizen_fund
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - NFT
     - Cross-Border Payments
+    - NFTs
     - Payments
     - Tokenization
-    - Ecosystem Discovery
   operating_region:
-    - Latin America & Caribbean
-    - South Asia
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
-    - Sub-Saharan Africa
+    - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/artizen/github_avatar.png
+  icon: https://media.lumenloop.com/projects/artizen/github_avatar.png
   og_image: https://media.lumenloop.com/projects/artizen/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 33
-  awarded_total: 43333
+  awarded_total: 130000
   submission_urls:
     - communityfund.stellar.org/submissions/recbMhw9t64VaUFUP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 43333.33
+parts: []
+relations: []

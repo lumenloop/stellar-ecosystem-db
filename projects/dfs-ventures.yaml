@@ -1,0 +1,54 @@
+title: DFS Ventures
+type: project
+other_names:
+  - DFS
+  - DFS Lab
+  - DFS Labs
+  - Stellar Surge
+parent: null
+description: Venture capital firm and research lab backing African fintech, digital payments, and technology startups, and operator of the Stellar Surge builder community.
+links:
+  website:
+    - dfs.vc
+  x:
+    - dfsventures
+  github:
+    - github.com/dfsventures
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/dfsventures
+  farcaster: []
+  docs: []
+  blog:
+    - dfs.vc/lab.html
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+    - Education
+  operating_region:
+    - Africa
+  based_in: Nigeria
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-4104-7092-9dec-fd8a0181744d/logo/cae77f79e7c63f37/2026-12-06T08-47-57-797Z-d31d92ec7d860e50.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 24
+  awarded_total: 50000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recc3FaUY1QXUGaEx
+  total_paid_usd: 50000
+parts: []
+relations: []

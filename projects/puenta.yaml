@@ -1,4 +1,5 @@
 title: Puenta
+type: project
 other_names:
   - KometPay
 parent: null
@@ -6,29 +7,38 @@ description: Mobile payments app helping Latino migrants send money and vouchers
 links:
   website:
     - kometpay.com
-  blog: []
   x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
   linkedin:
     - linkedin.com/company/kometpay
-  discord:
-    - kometpay
-  telegram: []
-  youtube: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Payments
+    - Ramps
     - Remittances
-    - Mobile
   operating_region:
-    - Latin America & Caribbean
-    - North America (without Mexico)
+    - Latin America
+    - North America
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
@@ -37,6 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recuFZQfo6tloPz6e
     - communityfund.stellar.org/submissions/recI9BE8VwhuHqyBp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 171294
+parts: []
+relations: []

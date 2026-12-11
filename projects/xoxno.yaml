@@ -1,53 +1,61 @@
 title: XOXNO
-other_names:
-  - XOXNO - New Lending Foundation protocol
-  - Enterprise Grade Lending - DeFi 2.0
+type: project
+other_names: null
 parent: null
-description: XOXNO is an enterprise-grade decentralized lending protocol built on Stellar's Soroban smart contract platform. It opens up advanced on-chain capital strategies to more market participants through a clean and intuitive UI/UX, with plans to integrate RWA markets. Core features include eMode-style capital efficiency optimizations for correlated assets, looping strategies, leveraged long/short exposure via native aggregator integrations, flash loans, isolated liquidity pools with independent risk profiles, NFT-based position management, and multi-source oracle protection. The team previously built and scaled the XOXNO DeFi platform on MultiversX since 2021, serving 100,000+ users and processing $40M in on-chain marketplace volume.
+description: XOXNO is a DeFi platform with a lending and borrowing market that supports looping strategies, and a swap aggregator that routes trades across DEXes.
 links:
   website:
     - xoxno.com
-  blog:
-    - xoxno.com/blog
   x:
     - xoxnonetwork
-  linkedin:
-    - linkedin.com/company/xoxno
+  github:
+    - github.com/xoxno
   discord:
     - discord.gg/JV3qcK4HME
   telegram:
     - t.me/xoxno
     - t.me/xoxnonews
-  youtube:
-    - youtube.com/channel/UCeknNkwBJZhrHcPPEMHAYrg
-  instagram:
-    - xoxnonetwork
   reddit:
     - r/xoxno
-  tiktok:
-    - xoxnonft
-  linktree:
-    - xoxnonetwork
-  github:
-    - github.com/xoxno
+  medium: []
+  youtube:
+    - youtube.com/channel/UCeknNkwBJZhrHcPPEMHAYrg
+  linkedin:
+    - linkedin.com/company/xoxno
+  farcaster: []
+  docs: []
+  blog:
+    - xoxno.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
-    - Bridge
-    - Yield
+    - Lending
+    - Trading
   operating_region:
     - Global
   based_in: Liechtenstein
 images:
   logo: https://media.lumenloop.com/projects/xoxno/xoxno-logo-tluu78.webp
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: XOXNO Lending
+      url: sorobansecurity.com/report/106
+      date: '2026-11-27'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 43
   awarded_total: 135000
   submission_urls:
     - communityfund.stellar.org/submissions/recEurBxz99NjcksC
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 135000
+parts: []
+relations: []

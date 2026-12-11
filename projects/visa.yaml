@@ -1,0 +1,43 @@
+title: Visa
+type: institution
+other_names: null
+parent: null
+description: Visa is a global payments network supporting card and cross-border settlement across more than 200 countries and territories. Its stablecoin settlement platform enables issuers and acquirers to settle obligations in USDC, EURC, and other regulated stablecoins.
+links:
+  website:
+    - visa.com
+  x:
+    - visa
+  github:
+    - github.com/visa
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Cross-Border Payments
+    - Institutions
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: United States
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

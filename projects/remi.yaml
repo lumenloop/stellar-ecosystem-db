@@ -1,38 +1,52 @@
 title: Remi
+type: project
 other_names: null
 parent: null
 description: Borderless settlement infrastructure connecting network operators and participants for instant, transparent and compliant global money movement.
 links:
   website:
     - remi.ae
-  blog: []
   x:
     - remi_ae_
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - Infrastructure
+    - APIs
+    - Compliance
     - Cross-Border Payments
+    - Institutions
     - Payments
+    - Privacy
+    - Remittances
   operating_region:
-    - global
+    - Global
   based_in: Egypt
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0a09-7573-922a-8eb6964c5480/logo/ec63f9290ad5f244/2026-12-06T07-50-57-579Z-9d2c612f9da61077.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 80220
+  awarded_total: 133700
   submission_urls:
     - communityfund.stellar.org/submissions/recCJsvZpqeNpRztT
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 80220
+parts: []
+relations: []

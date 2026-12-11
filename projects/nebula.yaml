@@ -1,41 +1,51 @@
 title: Nebula
+type: project
 other_names: null
-parent: Eiger
-description: Decentralized price feed oracle grid for Stellar DeFi smart contracts, supporting derivatives, lending, and asset management.
+parent: null
+description: A Soroban smart contract library and no-code wizard UI built by Eiger, providing reusable modules and templates for auctions, payment splitters, and governance on Stellar.
 links:
   website:
     - eiger.co
-  blog:
-    - eiger.co/blog
   x:
     - eiger_co
-  linkedin:
-    - linkedin.com/company/eigerco
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/eigerco/nebula
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/eigerco
+  farcaster: []
+  docs: []
+  blog:
+    - eiger.co/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Oracle
-    - DeFi
-    - Infrastructure
+    - Developer Tools
+    - Governance
+    - Smart Contracts
   operating_region:
-    - Finland
+    - Global
   based_in: Finland
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-6c44-71f8-8afe-2c0edb5aeca0/logo/5df639c17096cb68/2026-12-10T04-15-08-152Z-014135814265f0dc.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 18
   awarded_total: 149458
   submission_urls:
     - communityfund.stellar.org/submissions/recYkjDsD5FKqcfy0
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 149458
+parts: []
+relations: []

@@ -1,39 +1,45 @@
 title: Lumenscan
+type: project
 other_names: null
 parent: null
 description: Lumenscan is a ledger explorer for the Stellar network that allows users to explore and search for ledgers, transactions, operations, accounts, and assets.
 links:
-  website:
-    - lumenscan.io
-  blog:
-    - medium.com/lumenscan
+  website: []
   x:
     - lumenscan
-  linkedin: []
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/ucbmdxdt34ei9o7rhhfeeb8a
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/lumenscan
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Block Explorer
     - Analytics
-  operating_region:
-    - Global
+  operating_region: []
   based_in: France
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 4
   awarded_total: 16973
   submission_urls:
     - communityfund.stellar.org/submissions/recP2TjM2jW0hPBrk
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 16972.9
+parts: []
+relations: []

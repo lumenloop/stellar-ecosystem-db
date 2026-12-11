@@ -1,42 +1,49 @@
 title: Paychant
+type: project
 other_names: null
 parent: null
 description: Paychant is a payment gateway that helps Africans on-ramp and off-ramp right inside any self-custodial wallets, DEX, or dApps using Africa's localized payment methods.
 links:
   website:
     - paychant.com
-  blog:
-    - paychant.com/blog
   x:
     - paychant
-  linkedin:
-    - linkedin.com/company/paychant
+  github:
+    - github.com/paychant
   discord:
     - discord.gg/YUXPAJfZaN
   telegram:
     - t.me/paychant
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/paychant
+  farcaster: []
+  docs: []
+  blog:
+    - paychant.com/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/paychant
 attributes:
   category: Applications
   tags:
-    - B2B
-    - Wallet Infra
     - Cross-Border Payments
-    - Multi-Chain
+    - Wallet Infrastructure
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/paychant/favicon.ico
   avatar: https://media.lumenloop.com/projects/paychant/github_avatar.png
+  icon: https://media.lumenloop.com/projects/paychant/favicon.ico
   logo: https://media.lumenloop.com/projects/paychant/logo.png
   og_image: https://media.lumenloop.com/projects/paychant/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
@@ -45,6 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recu3dRuCQUZY1U4Y
     - communityfund.stellar.org/submissions/rec0PwqUKV2KdEvpm
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

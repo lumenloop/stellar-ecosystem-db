@@ -1,42 +1,62 @@
 title: Scopuly
+type: project
 other_names: null
 parent: null
-description: Non-custodial Stellar wallet available across iOS, Android, macOS, Web, and Telegram. Supports asset management, payments, swaps, Stellar DEX trading, liquidity pools, multi-signature flows, and fiat on/off-ramps via MoneyGram and CCTP. Features over 19,800 wallets and 73,000+ tracked Stellar assets.
+description: Scopuly is a self-custody crypto wallet for everyday users, available on phone, desktop, web and as a browser extension. People use it to hold and send assets, trade and swap, add to liquidity pools, and buy or sell crypto with cards and bank transfers.
 links:
   website:
     - scopuly.com
-  blog: []
   x:
-    - twitter.com
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - scopuly
   github:
     - github.com/scopuly
+  discord:
+    - discord.gg/FVU6SJunJx
+  telegram:
+    - t.me/scopuly
+  reddit: []
+  medium:
+    - scopuly.medium.com
+  youtube:
+    - youtube.com/@Scopuly
+  linkedin:
+    - linkedin.com/company/scopuly
+  farcaster: []
+  docs:
+    - scopuly.gitbook.io/welcome
+  blog: []
+  other:
+    - apps.apple.com/app/scopuly-stellar-defi-wallet/id1383402218
+    - play.google.com/store/apps/details?id=com.sdex.app
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - DEX
-    - On-Off Ramp
+    - Payments
+    - Ramps
+    - Trading
+    - Wallets
   operating_region:
     - Global
-  based_in: Ukraine
-images: null
+  based_in: Lithuania
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0d1f-7908-bd32-9e864fc343c8/logo/9e406945e5a212ec/2026-12-06T09-17-32-250Z-a673c2f7df52ce5f.jpg
+mainnet:
+  tokens:
+    -
+      code: SCOP
+      issuer: GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ
+      decimals: 7
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 24000
+  awarded_total: 80000
   submission_urls:
     - communityfund.stellar.org/submissions/recoGxVg899tOZr5o
-mainnet:
-  audits: []
-  tokens:
-    - code: SCOP
-      issuer: GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ
-      decimals: 7
+  total_paid_usd: 48000
+parts: []
+relations: []

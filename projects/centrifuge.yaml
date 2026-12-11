@@ -1,28 +1,32 @@
 title: Centrifuge
+type: project
 other_names: null
 parent: null
 description: Centrifuge is the platform for tokenized real-world assets, providing the infrastructure and ecosystem to tokenize, manage, and invest into RWAs.
 links:
   website:
     - centrifuge.io
-  blog: []
   x:
     - centrifuge
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - RWA
+    - Real-World Assets
     - Tokenization
-    - Institutional
   operating_region:
     - Global
   based_in: Italy
@@ -31,5 +35,9 @@ images:
   logo: https://media.lumenloop.com/projects/centrifuge/centrifuge-logo-tgb2n3.svg
   og_image: https://media.lumenloop.com/projects/centrifuge/centrifuge-og-tgb2n4.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

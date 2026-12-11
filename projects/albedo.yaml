@@ -1,34 +1,47 @@
 title: Albedo
+type: project
 other_names: null
 parent: Stellar Expert
 description: Security-focused, developer-friendly web application and browser extension for managing Stellar accounts without exposing secret keys.
 links:
   website:
     - albedo.link
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellar-expert/albedo
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
     - Security
-    - Browser
+    - Wallets
   operating_region:
     - Global
-  based_in: null
+  based_in: Portugal
 images:
   icon: https://media.lumenloop.com/projects/albedo/apple_touch.png
   logo: https://media.lumenloop.com/projects/albedo/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: stellar-expert
+    target_part: null

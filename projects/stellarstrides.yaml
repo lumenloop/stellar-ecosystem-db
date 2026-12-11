@@ -1,35 +1,44 @@
 title: StellarStrides
+type: service-provider
 other_names: null
 parent: null
 description: Simplifying the complexities of branding and marketing in the blockchain realm to empower projects within the Stellar ecosystem.
 links:
   website:
     - stellarstrides.xyz
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
-    - Ecosystem Discovery
-  operating_region:
-    - Global
+    - Community
+    - Partnerships
+  operating_region: []
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
   awarded_total: 14500
   submission_urls:
     - communityfund.stellar.org/submissions/recSjtVmMF6aLUoTp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 14500
+parts: []
+relations: []

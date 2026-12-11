@@ -1,0 +1,42 @@
+title: Stellar South Africa
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in South Africa.
+links:
+  website: []
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Africa
+  based_in: South Africa
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null

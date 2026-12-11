@@ -1,31 +1,49 @@
 title: LI.FI
+type: project
 other_names: null
 parent: null
 description: LI.FI is a cross-chain bridge and DEX aggregation protocol providing a unified API for swaps and cross-chain transfers across 60+ blockchains, including Stellar. Integrated by Robinhood Wallet, MetaMask, Phantom, and 1,000+ partners, it lets apps and wallets enable seamless multichain liquidity through a single integration.
 links:
   website:
     - li.fi
-  blog: []
   x:
     - lifiprotocol
-  linkedin: []
+  github:
+    - github.com/lifinance
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.li.fi
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Bridge
-    - Cross-Chain
-    - DEX
-  operating_region: []
-  based_in: Europe
-images: null
+    - APIs
+    - Bridges
+    - Trading
+  operating_region:
+    - Global
+  based_in: Germany
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-18dd-7237-bb6a-082073cd04d6/logo/bc35c44b6a8bfa28/2026-12-06T08-11-24-943Z-42a944a01c44e4e7.png
 mainnet:
-  audits: []
   tokens: []
+  audits:
+    -
+      name: LI.FI Smart Contract Assessment
+      url: sorobansecurity.com/report/103
+      date: '2026-07-28'
+      auditor: Halborn
+is_scf: false
+scf: null
+parts: []
+relations: []

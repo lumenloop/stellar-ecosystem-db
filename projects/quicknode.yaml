@@ -1,0 +1,45 @@
+title: QuickNode
+type: service-provider
+other_names: null
+parent: null
+description: Blockchain infrastructure provider offering unified Stellar Soroban RPC, Horizon API, and real-time data streams and webhooks for developers and enterprises.
+links:
+  website:
+    - quicknode.com
+  x:
+    - quicknode
+  github:
+    - github.com/quiknode-labs
+  discord:
+    - discord.gg/quicknode
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - quicknode.com/docs/stellar
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Developer Tools
+    - RPC
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a25cff-2aac-7964-a9c0-900990be440c/logo/dcf4d11888741d4e/2026-12-09T22-50-03-873Z-5622ffcbe364d305.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,0 +1,44 @@
+title: Sly
+type: project
+other_names: null
+parent: null
+description: Sly is a governance, identity, and settlement platform for autonomous AI agents transacting across financial rails. It provides agent wallets, policy controls, receipts, and x402 stablecoin micropayment settlement via SDK and API.
+links:
+  website:
+    - getsly.ai
+  x:
+    - slyagentic
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.getsly.ai
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - AI
+    - Identity
+    - Payments
+    - Wallet Infrastructure
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a252c8-9ebd-71b7-9862-2be430ee8e3f/logo/43e3569e3c2a80d5/2026-12-07T23-14-03-439Z-8cf58b11cdd849e9.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

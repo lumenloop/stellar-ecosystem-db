@@ -1,4 +1,5 @@
 title: Soroban Governor
+type: project
 other_names:
   - Soroban Governor DAO
 parent: Script3
@@ -6,33 +7,51 @@ description: Open source, flexible, fully functional DAO smart contract framewor
 links:
   website:
     - governance.script3.io
-  blog:
-    - script3.medium.com
   x:
     - script3official
-  linkedin: []
+  github:
+    - github.com/script3/soroban-governor
   discord:
     - discord.gg/mjaDazYJGq
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - script3.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/script3/soroban-governor
 attributes:
   category: Developer Tooling
   tags:
     - Governance
-    - DAO Tool
+    - SDKs
+    - Smart Contracts
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/soroban-governor/apple_touch.png
   avatar: https://media.lumenloop.com/projects/soroban-governor/github_avatar.png
+  icon: https://media.lumenloop.com/projects/soroban-governor/apple_touch.png
   logo: https://media.lumenloop.com/projects/soroban-governor/logo.svg
+mainnet:
+  tokens:
+    -
+      code: YBX
+      issuer: GBUYYBXWCLT2MOSSHRFCKMEDFOVSCAXNIEW424GLN666OEXHAAWBDYMX
+      decimals: 7
+  audits:
+    -
+      name: Soroban Governor Security Assessment
+      url: sorobansecurity.com/report/25
+      date: '2024-07-03'
+      auditor: OtterSec
+is_scf: true
 scf:
   awarded_round:
     - 22
@@ -41,13 +60,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recB4ormy61AOrN5I
     - communityfund.stellar.org/submissions/recsEVEThwFT4tSNI
-mainnet:
-  audits:
-    - name: Soroban Governor Security Assessment
-      url: sorobansecurity.com/report/25
-      date: '2024-07-03T15:00:00Z'
-      auditor: OtterSec
-  tokens:
-    - code: YBX
-      issuer: GBUYYBXWCLT2MOSSHRFCKMEDFOVSCAXNIEW424GLN666OEXHAAWBDYMX
-      decimals: 7
+  total_paid_usd: 111300
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: script3
+    target_part: null

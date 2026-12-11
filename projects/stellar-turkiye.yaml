@@ -1,0 +1,49 @@
+title: Stellar Türkiye
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Türkiye.
+links:
+  website: []
+  x:
+    - stellar_turkey
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Middle East
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-fdb0-71c0-b718-d501559e844b/logo/418ceaeeb041bb75/2026-12-06T00-42-13-967Z-5c988bff08bb7898.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null
+  -
+    relation: operated_by
+    source_part: null
+    target: rise-in
+    target_part: null

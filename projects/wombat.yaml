@@ -1,4 +1,5 @@
 title: Wombat
+type: project
 other_names:
   - Wombat Exchange
 parent: null
@@ -6,46 +7,55 @@ description: Wombat Exchange is a decentralized exchange enabling low-slippage s
 links:
   website:
     - wombat.exchange
-  blog:
-    - medium.com/@wombatexchange
   x:
     - wombatexchange
-  linkedin:
-    - linkedin.com/company/wombat-exchange
+  github:
+    - github.com/wombat-exchange
   discord:
     - discord.gg/Wombat
   telegram:
     - t.me/wombatexchange
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@wombatexchange
+  linkedin:
+    - linkedin.com/company/wombat-exchange
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@wombatexchange
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/wombat-exchange
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - DeFi
+    - Trading
   operating_region:
-    - East Asia & Pacific
-  based_in: Hong Kong
+    - Global
+  based_in: Hong Kong SAR China
 images:
-  icon: https://media.lumenloop.com/projects/wombat/apple_touch.png
   avatar: https://media.lumenloop.com/projects/wombat/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/wombat/apple_touch.png
   logo: https://media.lumenloop.com/projects/wombat/logo.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Auditing Report for Wombat-Exchange
+      url: sorobansecurity.com/report/32
+      date: '2024-12-23'
+      auditor: Veridise
+is_scf: true
 scf:
   awarded_round:
     - 18
-  awarded_total: 150005
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/rec5a6qOoWCjaHweW
-mainnet:
-  audits:
-    - name: Auditing Report for Wombat-Exchange
-      url: sorobansecurity.com/report/32
-      date: '2024-12-23T15:00:00Z'
-      auditor: Veridise
-  tokens: []
+  total_paid_usd: 150004.63
+parts: []
+relations: []

@@ -1,34 +1,42 @@
 title: SorobanPulse
+type: project
 other_names: null
 parent: null
 description: SorobanPulse showcases Soroban's true potential through data and metrics from real world problem-solving dApps.
 links:
-  website:
-    - sorobanpulse.app
-  blog: []
+  website: []
   x:
     - sorobanpulse
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/crosschainlabs-stellar/sorobanpulse-webapp
+    - github.com/crosschainlabs-stellar/sorobanpulse-webapp-v2
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Analytics
-    - Ecosystem Discovery
   operating_region:
     - Global
   based_in: Romania
 images:
   icon: https://media.lumenloop.com/projects/sorobanpulse/apple_touch.png
   logo: https://media.lumenloop.com/projects/sorobanpulse/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
@@ -39,6 +47,6 @@ scf:
     - communityfund.stellar.org/submissions/recPl3UvHNe1nngVy
     - communityfund.stellar.org/submissions/reccKirUoWW2ux0Le
     - communityfund.stellar.org/submissions/rec78cnFmi3n9aMxx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 168500
+parts: []
+relations: []

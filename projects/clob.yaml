@@ -1,36 +1,46 @@
 title: CLOB
+type: project
 other_names: null
 parent: null
 description: 'Revolutionizing DEXs: Stellar''s CLOB combines decentralized assets with a centralized orderbook, redefining trading efficiency.'
 links:
   website:
     - ideasoft.io
-  blog:
-    - ideasoft.io/blog
   x:
     - io_ideasoft
-  linkedin:
-    - linkedin.com/company/ideasoft.io
+  github:
+    - github.com/dclob
   discord: []
   telegram:
     - t.me/ideasoftio
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/ideasoft.io
+  farcaster: []
+  docs: []
+  blog:
+    - ideasoft.io/blog
+  other: []
   instagram:
     - ideasoft_io
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/dclob
 attributes:
   category: Financial Protocols
   tags:
+    - Automation
     - DeFi
-    - DEX
+    - Trading
   operating_region:
     - Global
   based_in: Portugal
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -39,6 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recybx0H21Mma9nmz
     - communityfund.stellar.org/submissions/recyjcPV4GrExiwhR
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 86811.1
+parts: []
+relations: []

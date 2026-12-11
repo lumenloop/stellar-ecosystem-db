@@ -1,47 +1,53 @@
 title: Range
+type: project
 other_names:
   - 'Range: Cross-chain intelligence platform'
 parent: null
-description: This proposal seeks to build a Steller Bridge Explorer, and integrate Stellar with Range’s Cross-Chain Explorer and Range Trail, our cross-chain, cross-ecosystem, real-time forensic intelligence platform.
+description: Range is a risk, compliance, and forensic intelligence platform for digital asset firms and financial institutions. It offers real-time transaction monitoring, cross-chain exploration, and regulatory reporting.
 links:
   website:
     - range.org
-  blog: []
   x:
     - range_org
-  linkedin:
-    - linkedin.com/company/range-org
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/rangesecurity
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/range-org
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Cross-Chain
-    - Bridge
+    - APIs
     - Analytics
-    - API
+    - Bridges
     - Security
-    - Risk Management
-    - Infrastructure
-    - Ecosystem Discovery
   operating_region:
     - Global
   based_in: United Kingdom
 images:
   avatar: https://media.lumenloop.com/projects/range/github_avatar.png
+  icon: https://media.lumenloop.com/projects/range/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/rec4UKnF7XHEOHxGc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

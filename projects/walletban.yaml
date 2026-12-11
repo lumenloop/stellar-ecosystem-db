@@ -1,41 +1,49 @@
 title: Walletban
+type: project
 other_names: null
 parent: null
 description: Walletless onboarding SDK for Stellar developers, with SAC deployment and REST-based chain interaction.
 links:
   website:
     - walletban.xyz
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
-    - github.com/darthbenro008/walletban
     - github.com/walletban
     - github.com/walletban/walletban
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - DevX
-    - Wallet Infra
-  operating_region:
-    - Global
+    - APIs
+    - Smart Contracts
+    - Wallet Infrastructure
+  operating_region: []
   based_in: null
 images:
   avatar: https://media.lumenloop.com/projects/walletban/github_avatar.png
+  icon: https://media.lumenloop.com/projects/walletban/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
   awarded_total: 20000
   submission_urls:
     - communityfund.stellar.org/submissions/recdrPETj4S6sFkPc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 20000
+parts: []
+relations: []

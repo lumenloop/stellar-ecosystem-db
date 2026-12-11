@@ -1,34 +1,44 @@
 title: Keybase
+type: project
 other_names: null
 parent: null
-description: Keybase is a secure messaging and encrypted file-sharing platform featuring end-to-end encryption for individuals, families, teams, and communities. It offers encrypted group chat, secure cloud file storage, and community spaces, with native Stellar integration enabling peer-to-peer XLM payments sent directly through conversations.
+description: Encrypted messaging, file storage, and identity platform using public key cryptography for individuals, teams, and communities.
 links:
   website:
     - keybase.io
-  blog:
-    - keybase.io/blog
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/keybase/client
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - keybase.io/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Creators
     - Identity
     - Security
-    - Social
   operating_region:
     - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/keybase/keybase-github_avatar-tgb1is.webp
+  icon: https://media.lumenloop.com/projects/keybase/keybase-github_avatar-tgb1is.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

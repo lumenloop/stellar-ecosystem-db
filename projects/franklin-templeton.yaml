@@ -1,0 +1,44 @@
+title: Franklin Templeton
+type: institution
+other_names: null
+parent: null
+description: Franklin Templeton is a global asset manager offering tokenized investment products through its Digital Assets division and Benji Investments platform, including the Franklin OnChain U.S. Government Money Fund (FOBXX).
+links:
+  website:
+    - franklintempleton.com
+  x:
+    - fti_us
+  github:
+    - github.com/franklintempleton
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a252b8-33a4-7553-8e67-f1a0371783a0/logo/7aeb9a14d980c810/2026-12-09T17-48-44-149Z-9f610fe8467a74e5.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

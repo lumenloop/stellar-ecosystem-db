@@ -1,39 +1,52 @@
 title: Bitwave
+type: project
 other_names: null
 parent: null
 description: Bitwave is a digital asset finance platform designed to manage the intersection of digital asset accounting, tax, and compliance.
 links:
   website:
     - bitwave.io
-  blog:
-    - medium.com/@bitwave_platform
-    - bitwave.io/blog
   x:
     - bitwaveplatform
-  linkedin:
-    - linkedin.com/company/bitwaveplatform
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UC3eA1Ql5Ay8aio4BDCG4pSA
+  linkedin:
+    - linkedin.com/company/bitwaveplatform
+  farcaster: []
+  docs: []
+  blog:
+    - bitwave.io/blog
+    - medium.com/@bitwave_platform
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - B2B
-    - Payments
     - Automation
+    - Compliance
+    - Cross-Border Payments
+    - Institutions
+    - Merchant Payments
+    - Payments
+    - Privacy
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/bitwave/favicon.png
   logo: https://media.lumenloop.com/projects/bitwave/logo.webp
   og_image: https://media.lumenloop.com/projects/bitwave/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
@@ -42,6 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recuqcat2t0W9ya9o
     - communityfund.stellar.org/submissions/recTq3wV5OuPXU0mp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

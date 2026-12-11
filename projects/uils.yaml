@@ -1,41 +1,46 @@
 title: uils
+type: project
 other_names: null
 parent: null
-description: Wallet that offers you loans based on your driving record.
+description: Uils is a wallet and lending app designed to underwrite loans based on a user's driving record.
 links:
-  website:
-    - uils.la
-  blog: []
+  website: []
   x:
     - somosuils
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Mobile
-    - KYC
+    - Compliance
     - Payments
-    - P2P
-  operating_region:
-    - Latin America & Caribbean
+  operating_region: []
   based_in: Argentina
 images:
   icon: https://media.lumenloop.com/projects/uils/apple_touch.png
   logo: https://media.lumenloop.com/projects/uils/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
   awarded_total: 141028
   submission_urls:
     - communityfund.stellar.org/submissions/recb7lLAeoG5poknB
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 141027.5
+parts: []
+relations: []

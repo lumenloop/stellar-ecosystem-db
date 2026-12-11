@@ -1,39 +1,54 @@
 title: Stellar Router SDK
+type: project
 other_names:
   - Meta Contracts in Stellar
-parent: null
+parent: Creit Tech
 description: A set of "meta contracts" developers can use to avoid uploading contracts just to do complex calls from their dApps.
 links:
   website:
     - jsr.io/@creit-tech/stellar-router-sdk
-  blog: []
   x:
     - creittech_
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/creit-tech
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - SDK
-    - DevX
+    - Developer Tools
+    - SDKs
   operating_region:
-    - Chile
+    - Global
   based_in: Canada
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c654-742c-b26c-9fa141b9fec0/logo/159425891cfddf62/2026-12-10T03-43-24-931Z-2ebd0c175cb060e3.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
-  awarded_total: 8800
+  awarded_total: 26400
   submission_urls:
     - communityfund.stellar.org/submissions/recEaGOda62BDJtqy
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 8800
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: creit-tech
+    target_part: null

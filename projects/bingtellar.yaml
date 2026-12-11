@@ -1,44 +1,52 @@
 title: Bingtellar
+type: project
 other_names: null
 parent: null
 description: Bingtellar offers cross-border payments for individuals and business in Africa using Stellar-native stablecoins for low fees.
 links:
   website:
     - bingtellar.com
-  blog:
-    - bingtellar.medium.com
   x:
     - trybingtellar
-  linkedin:
-    - linkedin.com/company/bingtellar
+  github:
+    - github.com/bingtellar
   discord: []
   telegram:
     - t.me/bingtellarcommunity
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/bingtellar
+  farcaster: []
+  docs: []
+  blog:
+    - bingtellar.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/bingtellar/bingtellar-serverside
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
     - Payments
-    - P2P
   operating_region:
-    - Latin America & Caribbean
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   avatar: https://media.lumenloop.com/projects/bingtellar/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/bingtellar/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 30000
   submission_urls:
     - communityfund.stellar.org/submissions/recG1A804BXcOc2ej
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 30000
+parts: []
+relations: []

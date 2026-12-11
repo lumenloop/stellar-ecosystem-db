@@ -1,50 +1,54 @@
 title: Mobula Labs
+type: project
 other_names: null
 parent: null
-description: Mobula offers an extensive range of Data APIs tailored for decentralized applications (dApps), enabling seamless integration and real-time data access. For foundations, Mobula provides robust blockchain analytics tools to monitor and analyze user engagement and growth trends. Additionally, Mobula supports builders by offering comprehensive data warehousing solutions, ensuring efficient data storage and retrieval for enhanced application performance.
+description: Mobula provides real-time blockchain data APIs, analytics, and data warehousing tools for decentralized applications, wallets, and ecosystem foundations.
 links:
   website:
     - mobula.io
-  blog: []
   x:
     - mobulaio
-  linkedin:
-    - linkedin.com/company/mobulalabs
+  github:
+    - github.com/mobulafi
   discord:
     - discord.gg/JVT7xKm3AD
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/mobulalabs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/mobulafi
 attributes:
   category: Infrastructure & Services
   tags:
-    - API
+    - APIs
     - Analytics
-    - AI
-    - DeFi
-    - DEX
-    - Infrastructure
-    - Liquidity
-    - SDK
+    - Indexing
   operating_region:
-    - France
+    - Global
   based_in: France
 images:
-  icon: https://media.lumenloop.com/projects/mobula-labs/favicon.png
   avatar: https://media.lumenloop.com/projects/mobula-labs/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/mobula-labs/favicon.png
   logo: https://media.lumenloop.com/projects/mobula-labs/logo.png
   og_image: https://media.lumenloop.com/projects/mobula-labs/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
-  awarded_total: 203333
+  awarded_total: 122000
   submission_urls:
     - communityfund.stellar.org/submissions/recKIDLDn06q3NtDt
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 203333.33
+parts: []
+relations: []

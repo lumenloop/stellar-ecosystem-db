@@ -1,4 +1,5 @@
 title: Cobo
+type: project
 other_names:
   - Cobo Custody Integration for Institution
 parent: null
@@ -6,47 +7,54 @@ description: Institutional-grade digital asset custody and wallet infrastructure
 links:
   website:
     - cobo.com
-  blog: []
   x:
     - cobo_global
-  linkedin:
-    - linkedin.com/company/cobo-official
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@coboglobal
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/coboglobal
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@coboglobal
+  linkedin:
+    - linkedin.com/company/cobo-official
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Institutional
-    - Cross-Chain
-    - MPC
-    - Bridge
-    - Security
+    - APIs
+    - Bridges
+    - Custody
+    - Institutions
     - Payments
-    - API
-    - SDK
-    - Liquidity
+    - SDKs
+    - Security
+    - Trading
   operating_region:
-    - East Asia & Pacific
+    - Global
   based_in: Singapore
 images:
-  icon: https://media.lumenloop.com/projects/cobo/favicon.ico
   avatar: https://media.lumenloop.com/projects/cobo/github_avatar.png
+  icon: https://media.lumenloop.com/projects/cobo/favicon.ico
   logo: https://media.lumenloop.com/projects/cobo/logo.svg
   og_image: https://media.lumenloop.com/projects/cobo/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 35
-  awarded_total: 50000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recDbAjVQndiN5ReW
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

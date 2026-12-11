@@ -1,43 +1,47 @@
 title: SorobanHooks
+type: project
 other_names: null
 parent: null
 description: A real-time webhook-driven platform for developers to automate contract deployment, event monitoring, and cross-chain transactions on Stellar and Soroban.
 links:
   website:
     - sorobanhooks.xyz
-  blog: []
   x:
     - sorobanhooks
-  linkedin: []
+  github:
+    - github.com/sorobanhooks
   discord:
     - discord.gg/AbMxBhxQ
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/sorobanhooks
 attributes:
   category: Developer Tooling
   tags:
-    - Automation
-    - Cross-Chain
-    - API
+    - APIs
     - Analytics
-    - SDK
-    - Infrastructure
-    - Web
-    - Mobile
-    - Payments
+    - Automation
+    - Developer Tools
   operating_region:
-    - East Asia & Pacific
+    - Global
   based_in: India
 images:
-  icon: https://media.lumenloop.com/projects/sorobanhooks/favicon.ico
   avatar: https://media.lumenloop.com/projects/sorobanhooks/github_avatar.png
+  icon: https://media.lumenloop.com/projects/sorobanhooks/favicon.ico
   logo: https://media.lumenloop.com/projects/sorobanhooks/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 33
@@ -46,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwkBsoW10eSCw85
     - communityfund.stellar.org/submissions/rec70WSP8AzQdHhXZ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 55000
+parts: []
+relations: []

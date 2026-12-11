@@ -1,0 +1,53 @@
+title: Onboard
+type: project
+other_names: null
+parent: null
+description: Onboard is a licensed cross-border payments platform offering a consumer mobile app, virtual accounts, cards, and a business payouts API. Users and businesses hold multi-currency balances and send local-currency payouts across global corridors.
+links:
+  website:
+    - onboard.xyz
+  x:
+    - onboardglobal
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/onboardbynestcoin
+  farcaster: []
+  docs:
+    - docs.onboard.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
+    - Wallets
+  operating_region:
+    - Global
+  based_in: Nigeria
+images:
+  logo: https://media.lumenloop.com/projects/01a252b0-ea59-7d03-a13a-9a9f0d520fd8/logo/5f571ae0627df10d/2026-12-07T22-48-44-529Z-1837a8ea80cf38d2.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 89000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recYkVbw1IA77YLkt
+  total_paid_usd: 26700
+parts: []
+relations: []

@@ -1,39 +1,51 @@
 title: Paywit
-other_names:
-  - Paywit – Wallet-Agnostic Stablecoin Payments on Stellar
-  - Stellar Merchant Payments, Any Wallet
+type: project
+other_names: null
 parent: null
-description: Paywit is a wallet-agnostic payment layer enabling merchants to accept stablecoin payments on Stellar without integrating individual wallets or managing blockchain complexity. It provides hosted checkout and drop-in SDKs that abstract wallet complexity — merchants integrate once, users pay from any Stellar wallet via SEP-7, and funds settle directly to merchant wallets (fully non-custodial). Paywit verifies payments via Horizon and notifies merchants instantly.
+description: Paywit lets merchants accept stablecoin payments from any compatible wallet through one integration. It offers hosted checkout, payment links, webhooks, a merchant dashboard and JavaScript and Flutter SDKs, with funds settling directly to the merchant's own wallet.
 links:
   website:
     - paywit.xyz
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - paywit_xyz
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/paywit-xyz
+  farcaster: []
+  docs:
+    - docs.paywit.xyz
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
+    - APIs
+    - Merchant Payments
+    - Payments
     - Stablecoins
-    - Merchant
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f681-703c-9476-97a64903e370/logo/0ddfa115991dd031/2026-12-06T08-50-02-209Z-b4c95110d46e6f16.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 42000
+  awarded_total: 70000
   submission_urls:
     - communityfund.stellar.org/submissions/recwi8VbpSqDG1nvR
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 42000
+parts: []
+relations: []

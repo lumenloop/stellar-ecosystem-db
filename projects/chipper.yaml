@@ -1,4 +1,5 @@
 title: Chipper
+type: project
 other_names:
   - Chipper Cash
 parent: null
@@ -6,35 +7,43 @@ description: Chipper Cash is a financial technology company offering free and lo
 links:
   website:
     - chippercash.com
-  blog:
-    - chippercash.com/blog
   x:
     - chippercashapp
-  linkedin:
-    - linkedin.com/company/chippercash
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/ucv8jsfe389tsrtuuxmzs6ww
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/chippercash
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/ucv8jsfe389tsrtuuxmzs6ww
+  linkedin:
+    - linkedin.com/company/chippercash
+  farcaster: []
+  docs: []
+  blog:
+    - chippercash.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Payments
     - Cross-Border Payments
-    - Mobile
+    - Payments
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - North America
   based_in: Ghana
 images:
-  icon: https://media.lumenloop.com/projects/chipper/apple_touch.png
   avatar: https://media.lumenloop.com/projects/chipper/github_avatar.png
+  icon: https://media.lumenloop.com/projects/chipper/apple_touch.png
   logo: https://media.lumenloop.com/projects/chipper/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

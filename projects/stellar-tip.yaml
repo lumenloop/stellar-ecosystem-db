@@ -1,37 +1,46 @@
 title: Stellar Tip
+type: project
 other_names: null
 parent: null
 description: Tipping for content creators and developers.
 links:
   website:
     - chromewebstore.google.com/detail/stellar-tip/nofpjgocmncmlacjfnniilnckjbhmgdh
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/michaelxhjiang/stellar-tip
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Creators
     - Payments
-    - Social
   operating_region:
     - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 4
   awarded_total: 14257
   submission_urls:
     - communityfund.stellar.org/submissions/recLG9qWeD5OX4xTP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 14257.23
+parts: []
+relations: []

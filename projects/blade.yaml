@@ -1,4 +1,5 @@
 title: Blade
+type: project
 other_names:
   - 'Blade: TradFi to DeFi Bridge'
 parent: null
@@ -6,42 +7,49 @@ description: Blade Labs utilizes Stellar & Soroban to offer a suite for enterpri
 links:
   website:
     - bladelabs.io
-  blog:
-    - bladelabs.io/blog
   x:
     - bladelabs_
-  linkedin:
-    - linkedin.com/company/blade-group
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@BladeLabsOfficial
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blade-labs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@BladeLabsOfficial
+  linkedin:
+    - linkedin.com/company/blade-group
+  farcaster: []
+  docs: []
+  blog:
+    - bladelabs.io/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Tokenization
-    - RWA
     - DeFi
-  operating_region:
-    - United Arab Emirates
+    - Real-World Assets
+    - Tokenization
+  operating_region: []
   based_in: Argentina
 images:
-  icon: https://media.lumenloop.com/projects/blade/apple_touch.png
   avatar: https://media.lumenloop.com/projects/blade/github_avatar.png
+  icon: https://media.lumenloop.com/projects/blade/apple_touch.png
   logo: https://media.lumenloop.com/projects/blade/logo.png
   og_image: https://media.lumenloop.com/projects/blade/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 25
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/recggPol2z3X8Ndoi
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

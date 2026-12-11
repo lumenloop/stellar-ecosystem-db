@@ -1,0 +1,58 @@
+title: Webacy
+type: project
+other_names:
+  - DD
+  - DD.xyz
+  - DD by Webacy
+parent: null
+description: Risk intelligence service that rates wallets, tokens, stablecoins, real-world assets and DeFi vaults, with live monitors, alerts, a plain-English AI assistant and an API for apps that need to screen addresses.
+links:
+  website:
+    - webacy.com
+  x:
+    - mywebacy
+  github: []
+  discord:
+    - discord.gg/pwwpFpU9zP
+  telegram:
+    - t.me/webacysafetyhub
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@webacy
+  linkedin:
+    - linkedin.com/company/webacy
+  farcaster: []
+  docs:
+    - docs.webacy.com
+  blog:
+    - webacy.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Analytics
+    - Security
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/webacy-inc/logo.svg
+  og_image: https://media.lumenloop.com/projects/webacy-inc/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 38
+  awarded_total: 150000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recpuas3WNh58u0RB
+  total_paid_usd: 150000
+parts: []
+relations: []

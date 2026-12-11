@@ -1,43 +1,55 @@
 title: Zenex
+type: project
 other_names:
   - Hermes
-parent: null
-description: Hermes is a decentralized perpetual exchange on the Stellar blockchain, enabling traders to engage in leveraged trading. It uses a liquidity pool model and oracles to offer deep liquidity with minimal slippage, allowing users to open and close positions efficiently without additional accounts.
+parent: Zenith Protocols
+description: Zenex is an on-chain perpetual futures exchange on Stellar built by Zenith Protocols, offering leveraged trading with isolated liquidity vaults and Chainlink Data Streams price feeds.
 links:
   website:
     - zenex.trade
-  blog: []
   x:
     - zenithprotocols
-  linkedin: []
+  github:
+    - github.com/zenith-protocols
+    - github.com/zenith-protocols/hermes
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/zenith-protocols/hermes
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
+    - Trading
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/zenex/zenex-favicon-tfzo0b.ico
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 32
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recLWYP6Y352hsjEb
-mainnet:
-  audits:
-    - name: 'Veridise Audit Report: OrbitCDP '
-      url: sorobansecurity.com/report/20
-      date: '2024-12-25T15:00:00Z'
-      auditor: Veridise
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: zenith-protocols
+    target_part: null

@@ -1,36 +1,51 @@
 title: Phoenix
+type: project
 other_names: null
 parent: null
 description: Phoenix's AMM enables decentralized swaps of crypto assets and is the first of a full suite of synergistic DeFi protocols.
 links:
   website:
     - phoenix-hub.io
-  blog: []
   x:
     - phoenixdefihub
-  linkedin: []
+  github:
+    - github.com/phoenix-protocol-group
   discord:
     - discord.gg/yWqJwJ4yza
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/phoenix-protocol-group
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - DeFi
+    - Trading
   operating_region:
-    - United States
+    - Global
   based_in: Germany
 images:
   avatar: https://media.lumenloop.com/projects/phoenix/github_avatar.png
+  icon: https://media.lumenloop.com/projects/phoenix/github_avatar.png
   logo: https://media.lumenloop.com/projects/phoenix/logo.png
   og_image: https://media.lumenloop.com/projects/phoenix/og.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Auditing Report Hardening Blockchain Security with Formal Methods for Phoenix DeFi Hub
+      url: sorobansecurity.com/report/21
+      date: '2024-05-02'
+      auditor: Veridise
+is_scf: true
 scf:
   awarded_round:
     - 16
@@ -43,13 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/recyJLOWkdnsGtimI
     - communityfund.stellar.org/submissions/recI6IVWB26SsKBbx
     - communityfund.stellar.org/submissions/recW43Bu8M9c0Mb0p
-mainnet:
-  audits:
-    - name: Auditing Report Hardening Blockchain Security with Formal Methods for Phoenix DeFi Hub
-      url: sorobansecurity.com/report/21
-      date: '2024-05-02T15:00:00Z'
-      auditor: Veridise
-  tokens:
-    - code: PHO
-      issuer: GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO
-      decimals: 7
+  total_paid_usd: 394500
+parts: []
+relations: []

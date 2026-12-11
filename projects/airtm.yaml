@@ -1,40 +1,49 @@
 title: Airtm
+type: project
 other_names: null
 parent: null
 description: Digital wallet and peer-to-peer exchange platform for sending, receiving, and managing money globally. Its Enterprise Platform helps businesses run cross-border mass payouts and collections via 500+ payment methods across emerging markets.
 links:
   website:
     - airtm.com
-  blog:
-    - airtm.com/es/blog
   x:
     - airtminc
-  linkedin:
-    - linkedin.com/company/airtm
+  github: []
   discord:
     - discord.gg/airners
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/AirtmInc
+  linkedin:
+    - linkedin.com/company/airtm
+  farcaster: []
+  docs: []
+  blog:
+    - airtm.com/es/blog
+  other: []
   instagram:
     - airtminc
-  reddit: []
   tiktok:
     - airtminc
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payments
     - Cross-Border Payments
+    - Payments
     - Remittances
   operating_region:
-    - Latin America & Caribbean
+    - Global
   based_in: Argentina
 images:
   icon: https://media.lumenloop.com/projects/airtm/apple_touch.png
   logo: https://media.lumenloop.com/projects/airtm/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

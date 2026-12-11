@@ -1,4 +1,5 @@
 title: Loto Punto
+type: project
 other_names:
   - 'Loto Punto: Automated Remmitance Kiosks'
 parent: null
@@ -6,42 +7,51 @@ description: Self-service kiosk network enabling affordable cross-border transac
 links:
   website:
     - lotopunto.co
-  blog: []
   x:
     - victuol
-  linkedin:
-    - linkedin.com/company/loto-punto
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/victuol/stellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/loto-punto
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - On-Off Ramp
-    - Payment Gateway
-    - Remittances
-    - P2P
-    - Unbanked
-    - AI
-    - Security
+    - Automation
     - Cross-Border Payments
+    - Financial Inclusion
+    - Merchant Payments
     - Payments
+    - Payouts
+    - Ramps
+    - Remittances
+    - Stablecoins
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Colombia
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c7aa-7df1-a707-bdfc9e56b0e4/logo/cd397a770e2fdae3/2026-12-06T09-04-09-778Z-0c66450cd991f6fd.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
   awarded_total: 75975
   submission_urls:
     - communityfund.stellar.org/submissions/recDxUmYAHp872SMJ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75975
+parts: []
+relations: []

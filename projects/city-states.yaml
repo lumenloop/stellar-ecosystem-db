@@ -1,41 +1,49 @@
 title: City States
+type: project
 other_names:
   - 'City States: Medieval'
-parent: addirktive
+parent: null
 description: A cross-platform, empire-building MMO.
 links:
   website:
     - citystatesm.com
-  blog:
-    - medium.com/citystates
   x:
     - citystatesm
-  linkedin: []
+  github: []
   discord:
     - discord.gg/vmw52wf
   telegram:
     - t.me/citystatesdao
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uczr3-yqiwh0vff-ae2gp9lw
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/citystates
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Gaming
-  operating_region:
-    - Germany
+  operating_region: []
   based_in: Germany
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 2
   awarded_total: 22285
   submission_urls:
     - communityfund.stellar.org/submissions/rec91ZpPLUGNsfPSw
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 22284.91
+parts: []
+relations: []

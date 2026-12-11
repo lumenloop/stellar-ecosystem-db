@@ -1,36 +1,46 @@
 title: DTCC
+type: institution
 other_names: null
 parent: null
-description: DTCC is the premier post-trade market infrastructure for the global financial services industry, with over 50 years of experience automating, centralizing, and standardizing the processing of financial transactions across clearing, settlement, asset servicing, and data services. Through its DTC subsidiary, DTCC is enabling the tokenization of custodied assets on the Stellar network — targeting real-world assets such as Russell 1000 equities, ETFs, and U.S. Treasuries — with availability expected in H1 2027.
+description: The Depository Trust & Clearing Corporation (DTCC) provides post-trade financial market infrastructure for clearing, settlement, and asset servicing. Through its DTC subsidiary, it is enabling tokenization of custodied assets such as equities, ETFs, and US Treasuries.
 links:
   website:
     - dtcc.com
-  blog:
-    - dtcc.com/press-room
-    - dtcc.com/dtcc-connection
   x:
     - the_dtcc
-  linkedin:
-    - linkedin.com/company/dtcc
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/c/thedtcc1973
+  linkedin:
+    - linkedin.com/company/dtcc
+  farcaster: []
+  docs: []
+  blog:
+    - dtcc.com/dtcc-connection
+    - dtcc.com/press-room
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - Institutional
-    - RWA
   operating_region:
     - Global
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f928-7512-b380-5de81f8246f2/logo/09e2d5cb4155f2ae/2026-12-06T07-45-22-965Z-652ed19ea0ea609a.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

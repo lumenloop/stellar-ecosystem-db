@@ -1,39 +1,54 @@
 title: Fundable
+type: project
 other_names: null
 parent: null
 description: Onchain financial operations platform for global teams, enabling automated payouts, payment streaming, and seamless crypto-to-fiat offramping across emerging markets. Built for Web3 organizations and DAOs, Fundable replaces fragmented treasury workflows with a unified, transparent system for managing contributor payments at scale.
 links:
   website:
     - fundable.finance
-  blog: []
   x:
     - fundablehq
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/fundable-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Payroll
-    - On-Off Ramp
-    - DAO Tool
+    - Automation
+    - Payments
+    - Payouts
+    - Ramps
   operating_region:
     - Africa
+    - Asia Pacific
+    - Europe
+    - Latin America
+    - North America
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-019d-78b6-9c43-dd120401e967/logo/97b764ac05797e72/2026-12-06T08-35-55-686Z-b88ed24740180b4e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
   awarded_total: 96499
   submission_urls:
     - communityfund.stellar.org/submissions/recHZ7GEbLlpy6ZHb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 96499
+parts: []
+relations: []

@@ -1,38 +1,47 @@
 title: Cosmic.link
+type: project
 other_names: null
 parent: null
-description: Transactions over URL.
+description: Cosmic.link is a URI protocol and web interface for encoding, sharing, and signing Stellar transactions through standard web links.
 links:
   website:
     - cosmic.link
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cosmic-plus/https-cosmic-link
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - DevX
+    - Developer Tools
   operating_region:
     - Global
   based_in: null
 images:
   avatar: https://media.lumenloop.com/projects/cosmic-link/github_avatar.png
+  icon: https://media.lumenloop.com/projects/cosmic-link/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 3
   awarded_total: 18939
   submission_urls:
     - communityfund.stellar.org/submissions/recIehhTK99OHm3UH
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 18939.3
+parts: []
+relations: []

@@ -1,37 +1,52 @@
 title: Velo
+type: project
 other_names: null
 parent: null
 description: Velo is a Web3 financial protocol built on the Stellar network that bridges traditional finance and decentralized infrastructure. It operates the Federated Credit Exchange (FCX) for digital credit issuance, issues the USDV stablecoin backed by tokenized U.S. Treasury Bills, and enables cross-border payments, remittances, and merchant crypto acceptance through its Orbit platform.
 links:
   website:
     - velo.org
-  blog: []
   x:
     - veloprotocol
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - Stablecoins
     - Cross-Border Payments
-    - RWA
+    - Merchant Payments
+    - Payments
+    - Real-World Assets
+    - Remittances
+    - Stablecoins
   operating_region:
-    - East Asia & Pacific
+    - Asia Pacific
+    - Europe
+    - Latin America
   based_in: Thailand
 images:
   icon: https://media.lumenloop.com/projects/velo/velo-apple_touch-tgb2og.webp
   logo: https://media.lumenloop.com/projects/velo/velo-logo-tgb2og.svg
 mainnet:
-  audits: []
   tokens:
-    - code: VELO
+    -
+      code: VELO
       issuer: GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M
       decimals: 7
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

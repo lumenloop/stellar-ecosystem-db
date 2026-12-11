@@ -1,43 +1,51 @@
 title: Zebec
+type: project
 other_names: null
 parent: null
 description: Zebec is a decentralized infrastructure network that facilitates real-time, frictionless, and continuous streams of payments, enabling seamless financial transactions for individuals and businesses. Their products include real-time payroll systems, on-chain payment solutions, and crypto-enabled debit cards.
 links:
   website:
     - zebec.io
-  blog:
-    - medium.com/zebec-protocol
   x:
     - zebec_hq
-  linkedin:
-    - linkedin.com/company/zebec-network
+  github:
+    - github.com/zebec-protocol
   discord:
     - discord.gg/fJM9cHuvvB
   telegram:
     - t.me/zebecprotocol
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@Zebec_HQ
+  linkedin:
+    - linkedin.com/company/zebec-network
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/zebec-protocol
+  other: []
   instagram:
     - zebec_hq
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/zebec-protocol
 attributes:
   category: Applications
   tags:
-    - Payroll
     - Payments
-    - Automation
+    - Payouts
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/zebec/favicon.png
   avatar: https://media.lumenloop.com/projects/zebec/github_avatar.png
+  icon: https://media.lumenloop.com/projects/zebec/favicon.png
   logo: https://media.lumenloop.com/projects/zebec/logo.svg
   og_image: https://media.lumenloop.com/projects/zebec/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

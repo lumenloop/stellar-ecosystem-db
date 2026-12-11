@@ -1,44 +1,52 @@
 title: RemittEase
+type: project
 other_names: null
 parent: null
-description: RemittEase – Send money instantly and securely across African borders. Powered by Stellar, we offer faster, cheaper, and more transparent remittance solutions than traditional wallets.
+description: RemittEase is a cross-border remittance platform designed for fast, low-cost money transfers across Africa.
 links:
   website:
     - remittease.xyz
-  blog:
-    - medium.com/@remittease
   x:
     - remitt_ease
-  linkedin:
-    - linkedin.com/in/noblenyoni
+  github:
+    - github.com/web3wizardz/remi-p
   discord:
     - discord.gg/ewmuwbZFgS
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/in/noblenyoni
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@remittease
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/web3wizardz/remi-p
 attributes:
   category: Financial Protocols
   tags:
-    - Remittances
     - Cross-Border Payments
-  operating_region:
-    - Middle East & North Africa
-    - Sub-Saharan Africa
-    - Latin America & Caribbean
+    - Financial Inclusion
+    - Payments
+    - Remittances
+  operating_region: []
   based_in: South Africa
 images:
   logo: https://media.lumenloop.com/projects/remittease/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
-  awarded_total: 36033
+  awarded_total: 54050
   submission_urls:
     - communityfund.stellar.org/submissions/recQVYargXZqij693
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 36033.33
+parts: []
+relations: []

@@ -1,36 +1,44 @@
 title: Quasar
+type: project
 other_names: null
-parent: Eiger
+parent: null
 description: Decentralized price feed oracle grid for Stellar DeFi smart contracts to support derivatives, lending, and asset management.
 links:
   website:
     - eiger.co
-  blog:
-    - eiger.co/blog
   x:
     - eiger_co
-  linkedin:
-    - linkedin.com/company/eigerco
+  github:
+    - github.com/eigerco/nebula
+    - github.com/eigerco/quasar
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/eigerco
+  farcaster: []
+  docs: []
+  blog:
+    - eiger.co/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/eigerco/quasar
-    - github.com/eigerco/nebula
 attributes:
   category: Infrastructure & Services
   tags:
-    - Oracle
     - DeFi
-    - Infrastructure
+    - Oracles
   operating_region:
-    - Finland
+    - Global
   based_in: Finland
 images: null
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: Hana
+type: project
 other_names:
   - Hana Wallet
 parent: null
@@ -6,40 +7,46 @@ description: 'Hana Wallet: Simple multi-chain crypto on-the-go, Like MetaMask, P
 links:
   website:
     - hanawallet.io
-  blog:
-    - news.hana.money
-    - medium.com/@hanawallet
   x:
     - hanawallet
-  linkedin:
-    - linkedin.com/company/hana-tech-1
+  github:
+    - github.com/hana-technology
   discord:
     - discord.gg/b5qvcxjjjm
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@hanawallet
+  linkedin:
+    - linkedin.com/company/hana-tech-1
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@hanawallet
+    - news.hanawallet.io
+  other: []
   instagram:
     - hanawallet
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/hana-technology
 attributes:
   category: Applications
   tags:
-    - Browser
-    - Software Wallet
-    - Mobile
-    - Multi-Chain
+    - DeFi
+    - Wallets
   operating_region:
-    - East Asia & Pacific
+    - Global
   based_in: Australia
 images:
-  icon: https://media.lumenloop.com/projects/hana/favicon.ico
   avatar: https://media.lumenloop.com/projects/hana/github_avatar.png
+  icon: https://media.lumenloop.com/projects/hana/favicon.ico
   logo: https://media.lumenloop.com/projects/hana/logo.svg
   og_image: https://media.lumenloop.com/projects/hana/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
@@ -48,6 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQxCaMDVhJL85AO
     - communityfund.stellar.org/submissions/recryJTSYRWHf1GqJ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 132000
+parts: []
+relations: []

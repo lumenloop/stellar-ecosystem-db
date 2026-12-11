@@ -1,41 +1,49 @@
 title: ZettaBlock
+type: project
 other_names: null
 parent: null
 description: ZettaBlock offers APIs for querying and analyzing Stellar on-chain data, enabling developers to build data-driven applications on the Stellar network. It simplifies access to transaction insights, account activity, and network analytics without requiring extensive infrastructure setup.
 links:
   website:
     - zettablock.com
-  blog:
-    - blog.zettablock.com
   x:
     - zettablockhq
-  linkedin:
-    - linkedin.com/company/zettablockhq
+  github:
+    - github.com/zettablock
   discord:
     - discord.gg/zettablock
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCZ7OYTGcXA93faGcmnyjTzw
+  linkedin:
+    - linkedin.com/company/zettablockhq
+  farcaster: []
+  docs: []
+  blog:
+    - blog.zettablock.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/zettablock
 attributes:
   category: Infrastructure & Services
   tags:
-    - API
+    - APIs
     - Analytics
-    - Database
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/zettablock/favicon.svg
   avatar: https://media.lumenloop.com/projects/zettablock/github_avatar.png
+  icon: https://media.lumenloop.com/projects/zettablock/favicon.svg
   logo: https://media.lumenloop.com/projects/zettablock/logo.svg
   og_image: https://media.lumenloop.com/projects/zettablock/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

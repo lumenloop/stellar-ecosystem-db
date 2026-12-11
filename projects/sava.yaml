@@ -1,45 +1,52 @@
 title: Sava
-other_names:
-  - 'Sava: Stablecoin Savings for Turkey'
+type: project
+other_names: null
 parent: null
-description: |-
-  Turkey has one of the highest crypto adoption rates in the world, over 25% of the population owns crypto, roughly 25M people and $200B+ in annual transactions. The Lira lost over 80% of its value against the dollar in 5 years, with inflation above 40%. Bank deposit rates don't keep up, so savings lose value every month. Millions already convert lira to stablecoins through exchanges like BtcTurk and Binance TR, but the process is fragmented, buy USDC on an exchange, move to a wallet, find a protocol, manage seed phrases. Most stop at the exchange and miss out on any returns.
-
-    
-  Sava removes that complexity. A non-custodial savings app built on Stellar where Turkish users deposit Lira, earn returns on USDC through Blend Protocol lending pools, and see everything in ₺. Users sign in with email — Privy creates a self-custodial Stellar wallet automatically, no seed phrases needed. Mercuryo handles TRY-to-USDC conversion inside the app. The experience is a savings account, not a DeFi dashboard.
-
-    
-  Turkey has zero Stellar-based consumer products today. Sava is the first.
+description: Sava is a mobile savings app for Turkey that converts lira paid by card into USDC in a self-custody wallet, with an optional lending vault that earns a variable yield.
 links:
   website:
     - getsava.app
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/tolgayayci/sava
   discord: []
-  telegram: []
-  youtube: []
-  instagram: []
+  telegram:
+    - t.me/getsava
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - DeFi
+    - Lending
+    - Ramps
     - Savings
     - Stablecoins
-    - Mobile
+    - Yield
   operating_region:
-    - Turkey
-  based_in: Turkey
-images: null
+    - Middle East
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f9ff-76ba-b985-00eadf36e872/logo/5abfa72b20b20525/2026-12-06T08-47-02-441Z-9c3712e14a13f053.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 75000
+  awarded_total: 125000
   submission_urls:
     - communityfund.stellar.org/submissions/recRqHHGFPpC9Q3vE
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75000
+parts: []
+relations: []

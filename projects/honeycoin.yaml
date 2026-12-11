@@ -1,4 +1,5 @@
 title: Honeycoin
+type: project
 other_names:
   - 'Peer: Flights on Stellar'
   - Peer (by Honeycoin)
@@ -7,39 +8,47 @@ description: Peer by HoneyCoin is a global, non-custodial financial super app ma
 links:
   website:
     - honeycoin.app
-  blog:
-    - blog.honeycoin.app
   x:
     - honeycoinapp
-  linkedin:
-    - linkedin.com/company/67899570
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@honeycoinapp
+  linkedin:
+    - linkedin.com/company/67899570
+  farcaster: []
+  docs: []
+  blog:
+    - blog.honeycoin.app
+  other: []
   instagram:
     - honeycoinapp
-  reddit: []
   tiktok:
     - honeycoinapp
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - P2P
-    - Mobile
-    - Software Wallet
     - Cross-Border Payments
-    - On-Off Ramp
     - Payments
-    - Moneygram
+    - Ramps
+    - Wallets
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - Asia Pacific
+    - Europe
+    - North America
   based_in: Kenya
 images:
   icon: https://media.lumenloop.com/projects/honeycoin/apple_touch.png
   logo: https://media.lumenloop.com/projects/honeycoin/logo.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

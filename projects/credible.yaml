@@ -1,41 +1,55 @@
 title: Credible
-other_names:
-  - Credible Finance Stellar Integration
+type: project
+other_names: null
 parent: null
-description: Credible Finance is a payment orchestration platform that enables US businesses and fintechs to collect and remit fiat from emerging markets with T+0 settlement, powered by stablecoin-based payment financing. It supports real-time INR, PHP, NGN, and BRL collection and payout settlements.
+description: Credible is a payment orchestration platform for businesses and fintechs that collect and pay out funds in emerging markets. It handles local-currency collections and payouts and uses stablecoins for settlement and payment financing.
 links:
   website:
     - credible.finance
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - crediblefin
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/crediblefin
+  farcaster: []
+  docs:
+    - docs.credible.finance
+  blog:
+    - blog.credible.finance
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Remittances
     - Stablecoins
-    - B2B
   operating_region:
-    - United States
+    - Global
   based_in: null
 images:
   icon: https://media.lumenloop.com/projects/credible/credible-apple_touch-tgb2nf.svg
   logo: https://media.lumenloop.com/projects/credible/credible-logo-tgb2nc.svg
   og_image: https://media.lumenloop.com/projects/credible/credible-og-tgb2nd.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 15000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recz1A6LHrPvwAEdr
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 15000
+parts: []
+relations: []

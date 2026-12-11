@@ -1,53 +1,50 @@
 title: For Yield
+type: project
 other_names: null
 parent: null
-description: |-
-  For Yield is building one of the first French MiCA-regulated DeFi yield products on Stellar. PSCA dossier filed with AMF April 2026, agrement targeted October 2026. EP simplifie license (ACPR L.522-11-1 CMF) filed in parallel; dual-licence setup unique in France. 50 HNW clients, ~€7-8M AUM.
-
-  Why Stellar wins:
-
-  1 Regulated EU access layer Soroban DeFi lacks, routing EU capital into Blend v2, Aquarius, Soroswap via DeFindex (all on SCF Integration List).
-
-  2 EURC-first: deposits, fees, redemptions in EURC, driving Circle's Stellar adoption (aligned with SDF's 2026 EU push).
-
-  3 €25M Y1 to €100M Y3 of regulated EU capital (AMF-validated plan, profitable Y1 in every stress scenario).
-
-  4 Three open-source Soroban primitives (YieldVault, Performance Fee Module, EURC SAC wrapper) any EU operator can fork.
-
-  5 Built on 7 SCF Integration List components (DeFindex, Blend v2, Aquarius, Soroswap, Allbridge, DFNS, Stellar Wallets Kit), no new dependency.
-
-  Distribution Day 1: 35,000+ subscribers via Crypto & Macro (Saturnin Paulet's Swiss media) and signed LOIs with French wealth managers (May 2026).
+description: For Yield is a French firm preparing a crypto-asset portfolio management service with individualized yield strategies for experienced investors.
 links:
   website:
     - for-yield.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/foryield
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/foryield
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Yield
+    - Asset Management
     - DeFi
-    - Institutional
-  operating_region:
-    - Europe
+    - Institutions
+    - Smart Contracts
+    - Yield
+  operating_region: []
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1118-73a6-a118-5dcafaf6f4a9/logo/71e9d9b08647cf0b/2026-12-06T09-10-39-247Z-4748016f4707a244.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 86400
+  awarded_total: 144000
   submission_urls:
     - communityfund.stellar.org/submissions/recDqMIZnhmuWnq2f
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 86400
+parts: []
+relations: []

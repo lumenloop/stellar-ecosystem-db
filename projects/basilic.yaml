@@ -1,37 +1,53 @@
 title: Basilic
+type: project
 other_names: null
 parent: null
-description: Basilic is a B2B payment infrastructure layer for Latin American businesses, operating as a routing layer between traditional banking rails and stablecoin settlement.
+description: Basilic is a payments platform for businesses and people moving money between the US and Latin America. It handles collecting payments from abroad, paying suppliers and freelancers, and converting between local currency and stablecoins.
 links:
   website:
     - getbasilic.com
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - getbasilic
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/get-basilic
+  farcaster: []
+  docs:
+    - docs.getbasilic.com
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - B2B
     - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Payouts
     - Stablecoins
   operating_region:
-    - LATAM
-  based_in: null
-images: null
+    - Latin America
+    - North America
+  based_in: Argentina
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0ca0-7c37-8b67-42f44ae699c2/logo/43ebf3fb1a6339fc/2026-12-06T08-39-59-737Z-0d3485423f2c2fdf.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 60000
+  awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/recBuXZtPYjOQNSWn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

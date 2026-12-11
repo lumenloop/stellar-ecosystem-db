@@ -1,40 +1,48 @@
 title: Bitwage
+type: project
 other_names: null
 parent: null
 description: Allows employees and freelancers to receive payment in a variety of currencies, including Bitcoin, Ethereum, stablecoins (including Stellar USDC), and local currencies.
 links:
   website:
     - bitwage.com
-  blog:
-    - blog.bitwage.com
   x:
     - bitwage
-  linkedin:
-    - linkedin.com/company/bitwage
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/ucazosizbquq-6pgmxunf1pw
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bitwage
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/ucazosizbquq-6pgmxunf1pw
+  linkedin:
+    - linkedin.com/company/bitwage
+  farcaster: []
+  docs: []
+  blog:
+    - blog.bitwage.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Payroll
     - Payments
-    - Stablecoins
+    - Payouts
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/bitwage/apple_touch.png
   avatar: https://media.lumenloop.com/projects/bitwage/github_avatar.png
+  icon: https://media.lumenloop.com/projects/bitwage/apple_touch.png
   logo: https://media.lumenloop.com/projects/bitwage/logo.png
   og_image: https://media.lumenloop.com/projects/bitwage/og.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

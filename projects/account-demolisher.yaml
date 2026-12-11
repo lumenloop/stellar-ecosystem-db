@@ -1,37 +1,45 @@
 title: Account Demolisher
+type: project
 other_names: null
 parent: null
-description: |-
-  Stellar has over 10 million accounts, many stale or abandoned. Each locks 1 XLM plus 0.5 XLM per subentry; reclaiming it means removing every subentry, then running ACCOUNT_MERGE, which fails while any trustline or offer remains. No major exchange accepts an incoming merge, so the final reserve is stranded without an intermediary. Value has also moved into Soroban DeFi (Blend, Aquarius, Soroswap, FxDAO) and SEP-41 tokens, beyond the only public tool, stellar.expert/demolisher, which is classic-only.
-
-  Account Demolisher is a production-grade, non-custodial tool that closes a Stellar account from any state in one guided session, across classic and Soroban DeFi. It unwinds positions, converts balances to XLM, removes every subentry, reduces signers, claims selected balances, and merges to a wallet or, via a mediator account, an exchange. Every transaction is signed client-side; keys never reach a server. A standalone viewer also revokes Soroban token approvals. It ships open-source under Apache 2.0, audited before any mainnet use.
+description: Account Demolisher is an open-source, non-custodial tool for closing accounts and reclaiming locked XLM reserves. It unwinds classic subentries and Soroban DeFi positions, converts remaining balances to XLM, and merges the account to a chosen wallet or exchange.
 links:
   website:
-    - demolisher.saliht.xyz
-  blog: []
+    - demolisher.app
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bytemaster333/account-demolisher
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
-  tags: []
-  operating_region: []
+  tags:
+    - DeFi
+  operating_region:
+    - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 72000
+  awarded_total: 120000
   submission_urls:
     - communityfund.stellar.org/submissions/recqvIs2iRu34ESGo
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 72000
+parts: []
+relations: []

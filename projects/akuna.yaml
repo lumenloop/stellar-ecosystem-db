@@ -1,35 +1,44 @@
 title: Akuna
+type: project
 other_names: null
 parent: null
 description: Akuna Wallet is built for creators. Receive payments globally, withdraw locally, and grow your craft without borders.
 links:
   website:
     - akunawallet.com
-  blog: []
   x:
     - akunawallet
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
     - Cross-Border Payments
-    - On-Off Ramp
+    - Ramps
+    - Wallets
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Ghana
 images:
   icon: https://media.lumenloop.com/projects/akuna/akuna-favicon-tgb2mu.webp
   logo: https://media.lumenloop.com/projects/akuna/akuna-logo-tgb2mt.svg
   og_image: https://media.lumenloop.com/projects/akuna/akuna-og-tgb2mu.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,44 +1,52 @@
 title: Token Terminal
+type: project
 other_names: null
 parent: null
-description: Full-stack on-chain data platform providing financial and usage metrics for blockchain protocols including Stellar, with institutional-grade analytics.
+description: Data platform that turns raw blockchain data into standardized financial and usage metrics, such as fees, revenue and active users, for blockchains, applications and tokenized assets, offered through dashboards, SQL queries, an API and spreadsheet plug-ins.
 links:
   website:
     - tokenterminal.com
-  blog: []
   x:
     - tokenterminal
-  linkedin:
-    - linkedin.com/company/token-terminal
+  github: []
   discord:
     - discord.gg/tokenterminal
-  telegram:
-    - t.me/tokenterminalhq
+  telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/tokenterminal
+  linkedin:
+    - linkedin.com/company/token-terminal
+  farcaster: []
+  docs:
+    - tokenterminal.com/docs
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - APIs
     - Analytics
-    - Infrastructure
-    - API
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: Finland
 images:
   icon: https://media.lumenloop.com/projects/token-terminal/favicon.ico
   og_image: https://media.lumenloop.com/projects/token-terminal/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recE6ApmBpVd2e1H8
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

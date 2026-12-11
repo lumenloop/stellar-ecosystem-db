@@ -1,47 +1,57 @@
 title: Lumenswap
+type: project
 other_names: null
 parent: null
 description: Lumenswap is a decentralized exchange built on the Stellar network, enabling users to swap and trade assets through a user-friendly interface. It leverages Stellar's scalability and low fees to provide fast, cost-effective transactions, and supports popular wallets like Rabet, Freighter, and Albedo for seamless accessibility.
 links:
   website:
     - lumenswap.io
-  blog:
-    - medium.com/lumenswap
   x:
     - lumenswap
-  linkedin: []
+  github:
+    - github.com/lumenswap
   discord:
     - discord.gg/98pkKef9wa
   telegram:
     - t.me/lumemefans
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCxyo1M9bSvsjXVu8nOakwTg
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/lumenswap
+  other: []
   instagram:
     - lumenswapofficial
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/lumenswap
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
-    - Web
+    - Trading
   operating_region:
     - Global
   based_in: null
 images:
   avatar: https://media.lumenloop.com/projects/lumenswap/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/lumenswap/github_avatar.jpg
+mainnet:
+  tokens:
+    -
+      code: LSP
+      issuer: GAB7STHVD5BDH3EEYXPI3OM7PCS4V443PYB5FNT6CFGJVPDLMKDM24WK
+      decimals: 7
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 6
   awarded_total: 6787
   submission_urls:
     - communityfund.stellar.org/submissions/recu69dUtviRW6oC7
-mainnet:
-  audits: []
-  tokens:
-    - code: LSP
-      issuer: GAB7STHVD5BDH3EEYXPI3OM7PCS4V443PYB5FNT6CFGJVPDLMKDM24WK
-      decimals: 7
+  total_paid_usd: 6786.63
+parts: []
+relations: []

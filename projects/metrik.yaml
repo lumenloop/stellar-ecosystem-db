@@ -1,0 +1,48 @@
+title: Metrik
+type: project
+other_names: null
+parent: null
+description: Metrik is a marketplace for capped protection against local-currency depreciation relative to the US dollar. Businesses pay a USDC premium while keeping their underlying funds, and liquidity providers prefund the maximum payout reserve.
+links:
+  website:
+    - metrik-demo-b.vercel.app
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Smart Contracts
+    - Stablecoins
+    - Trading
+  operating_region:
+    - Global
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a261fa-8565-7472-9760-2fed927afa49/logo/457ab156969f6844/2026-12-10T22-03-29-463Z-3c89c74e4bc50ed9.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 46
+  awarded_total: 71000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recnleXrwntXmJUgC
+  total_paid_usd: 0
+parts: []
+relations: []

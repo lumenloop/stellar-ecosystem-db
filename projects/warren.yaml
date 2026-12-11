@@ -1,0 +1,53 @@
+title: Warren
+type: project
+other_names:
+  - Tezoro
+parent: null
+description: Non-custodial AI trading agent platform for crypto and stocks, letting users configure and run automated on-chain strategies via chat.
+links:
+  website:
+    - warren.co
+  x:
+    - tezoroio
+  github:
+    - github.com/tezoroproject/tezoro-yield-aggregator-stellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tezoroio
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - AI
+    - Automation
+    - DeFi
+    - Trading
+    - Yield
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f4ab-773d-ae83-48de8f8b01d4/logo/ebcd1f0859c7cc5d/2026-12-06T17-36-07-296Z-8f4c11966797125b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 42
+  awarded_total: 143800
+  submission_urls:
+    - communityfund.stellar.org/submissions/recGl3bJHP5TkDOj7
+  total_paid_usd: 143800
+parts: []
+relations: []

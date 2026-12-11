@@ -1,37 +1,44 @@
 title: CEDAR
+type: project
 other_names: null
 parent: null
 description: Cedar Money is a platform that simplifies cross-border transactions for businesses and individuals, enabling high-volume payments globally with competitive exchange rates and efficient processing.
 links:
   website:
     - cedar.money
-  blog:
-    - cedar.money/news
   x:
     - cedar_money
-  linkedin:
-    - linkedin.com/company/cedar-money
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/cedar-money
+  farcaster: []
+  docs: []
+  blog:
+    - cedar.money/news
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payments
     - Cross-Border Payments
-    - B2B
-  operating_region:
-    - Global
+    - Payments
+  operating_region: []
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/cedar/apple_touch.svg
   logo: https://media.lumenloop.com/projects/cedar/logo.svg
   og_image: https://media.lumenloop.com/projects/cedar/og.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

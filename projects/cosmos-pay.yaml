@@ -1,0 +1,49 @@
+title: Cosmos Pay
+type: project
+other_names: null
+parent: null
+description: Cosmos Pay is a stablecoin payments API, hosted checkout, and non-custodial wallet built for Latin America. Businesses accept USDC and other stablecoins through REST APIs, SDKs, payment links, and webhooks, while users hold and swap tokens across browser, web, and mobile wallets.
+links:
+  website:
+    - cosmospay.lat
+  x:
+    - cosmospay
+  github:
+    - github.com/cosmospay
+  discord:
+    - discord.gg/Yb5MNcqQsp
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - dev.cosmospay.lat/docs/
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - SDKs
+    - Stablecoins
+    - Wallets
+  operating_region:
+    - Latin America
+  based_in: Argentina
+images:
+  logo: https://media.lumenloop.com/projects/01a2624e-803e-7c4b-b170-520d4d30b2cd/logo/80cb4feda41d8f38/2026-12-10T23-34-19-127Z-1105a42248728a2f.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,35 +1,50 @@
 title: Seevcash
+type: project
 other_names: null
 parent: null
-description: Mobile financial platform on Stellar for underserved communities, providing stablecoin wallets, remittances, and merchant payments.
+description: Seevcash is a cross-border payments app for Africans abroad and freelancers. Users hold USD, GBP and EUR accounts, send money to Ghana, deposit USDC, save and spend with a virtual card, and businesses get checkout, payment links and team cards.
 links:
   website:
     - seevcash.com
-  blog: []
   x:
     - seevcash
-  linkedin:
-    - linkedin.com/company/seevcash
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram:
-    - seevcash
   reddit: []
-  tiktok:
-    - seevcashapp
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/seevcash
+  farcaster: []
+  docs:
+    - docs.seevcash.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Merchant Payments
     - Payments
-    - Mobile
+    - Ramps
+    - Remittances
     - Stablecoins
+    - Yield
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - Europe
+    - North America
   based_in: Ghana
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-d62b-727d-aee8-8a8be896ec6d/logo/315e7f937f867339/2026-12-06T08-36-59-607Z-1de744030e395b9f.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
@@ -38,6 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recdkrQ2CVdze8GWp
     - communityfund.stellar.org/submissions/rec2GNk4v48jmexrS
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 291659
+parts: []
+relations: []

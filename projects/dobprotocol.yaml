@@ -1,43 +1,53 @@
 title: Dobprotocol
+type: project
 other_names: null
 parent: null
 description: Decentralized protocol automating Real World Asset revenue distribution, enabling transparent and programmable yield sharing on Stellar.
 links:
   website:
     - linktr.ee/dobprotocol
-  blog: []
   x:
     - dobprotocol
-  linkedin:
-    - linkedin.com/company/dobprotocol
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/dobprotocol/stellar-distribution-contracts
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/dobprotocol
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Tokenization
-    - RWA
     - Automation
-  operating_region:
-    - Latin America & Caribbean
-    - North America (without Mexico)
-    - Europe & Central Asia
+    - DeFi
+    - Payouts
+    - Real-World Assets
+    - Tokenization
+    - Yield
+  operating_region: []
   based_in: Chile
 images:
   avatar: https://media.lumenloop.com/projects/dobprotocol/github_avatar.png
+  icon: https://media.lumenloop.com/projects/dobprotocol/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
   awarded_total: 143330
   submission_urls:
     - communityfund.stellar.org/submissions/receknOibpqmOGkOH
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 143330
+parts: []
+relations: []

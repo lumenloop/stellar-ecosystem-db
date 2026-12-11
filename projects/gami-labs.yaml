@@ -1,0 +1,65 @@
+title: Gami Labs
+type: service-provider
+other_names:
+  - Gami Capital
+  - Gami Investment Labs
+parent: null
+description: On-chain asset manager and DeFi risk curator that designs and actively manages institutional yield vaults across lending, liquidity, and real-world asset strategies.
+links:
+  website:
+    - gamilabs.io
+  x:
+    - gamilabs
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - DeFi
+    - Institutions
+    - Yield
+  operating_region:
+    - Global
+  based_in: Panama
+images:
+  logo: https://media.lumenloop.com/projects/01a25cab-e48e-7d09-b2f9-26dc082190a3/logo/af5e90ce19933aa4/2026-12-09T21-18-52-520Z-23c99b889dffa01d.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: partner_of
+    source_part: null
+    target: templar-protocol
+    target_part: null
+  -
+    relation: uses
+    source_part: null
+    target: fordefi
+    target_part: null
+  -
+    relation: uses
+    source_part: null
+    target: merkl
+    target_part: null
+  -
+    relation: uses
+    source_part: null
+    target: upshift
+    target_part: null

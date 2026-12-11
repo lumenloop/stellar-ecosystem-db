@@ -1,43 +1,50 @@
 title: Hito Wallet
+type: project
 other_names: null
 parent: null
-description: Enable the Hito hardware wallet to support Stellar. Hito, currently supports Bitcoin, Ethereum, Solana and NEAR and has sold more than 5,000 customized wallets.
+description: Wireless hardware wallet with a full-colour touchscreen that connects to a phone app over NFC, used to approve transactions for many digital assets.
 links:
   website:
     - hito.xyz
-  blog: []
   x:
     - hito_xyz
-  linkedin:
-    - linkedin.com/company/hitoxyz
+  github:
+    - github.com/mishabunte/hito-firmware-rust
   discord: []
   telegram:
     - t.me/hito_wallet_news
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/hitoxyz
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/mishabunte/hito-firmware-rust
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
     - Security
-  operating_region:
-    - Europe & Central Asia
-    - North America (without Mexico)
+    - Wallets
+  operating_region: []
   based_in: Germany
 images:
   logo: https://media.lumenloop.com/projects/hito-wallet/logo.png
   og_image: https://media.lumenloop.com/projects/hito-wallet/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
-  awarded_total: 33333
+  awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/rec2esWtRSdJCJBCO
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 33333.33
+parts: []
+relations: []

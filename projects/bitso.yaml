@@ -1,39 +1,50 @@
 title: Bitso
+type: project
 other_names: null
 parent: null
 description: Bitso is a leading Latin American cryptocurrency exchange that enables trading, remittances, and cross-border payments. Integrated with the Stellar network, Bitso supports USDC-based international transfers — powering corridors like US-to-Mexico remittances and B2B cross-border payments across LatAm.
 links:
   website:
     - bitso.com
-  blog:
-    - blog.bitso.com
   x:
     - bitso
-  linkedin:
-    - linkedin.com/company/bitso
+  github: []
   discord: []
   telegram:
     - t.me/bitso_latam
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/bitso
+  linkedin:
+    - linkedin.com/company/bitso
+  farcaster: []
+  docs: []
+  blog:
+    - blog.bitso.com
+  other: []
   instagram:
     - bitso
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Cross-Border Payments
+    - Payments
     - Remittances
-    - On-Off Ramp
+    - Trading
   operating_region:
-    - latam
+    - Latin America
+    - North America
   based_in: Mexico
 images:
   icon: https://media.lumenloop.com/projects/bitso/bitso-apple_touch-tgjt1t.webp
   logo: https://media.lumenloop.com/projects/bitso/bitso-logo-tgjt1t.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

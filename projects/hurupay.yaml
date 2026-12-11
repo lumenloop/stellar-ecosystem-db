@@ -1,45 +1,59 @@
-title: Hurupay
+title: Kolan
+type: project
 other_names:
-  - Hurupay Virtual Accounts Program
+  - Hurupay
 parent: null
-description: Virtual accounts platform for freelancers and remote workers in Africa, enabling USD receipt and local currency withdrawal via Stellar.
+description: App for receiving USD, EUR and GBP payments into a stablecoin balance, with a Visa card for spending, crypto and perpetuals trading, and prediction markets.
 links:
   website:
-    - hurupay.com
-  blog: []
+    - kolan.xyz
   x:
     - kolan_xyz
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
   linkedin:
     - linkedin.com/company/kolanapp
-  discord:
-    - discord.gg/HVMtuTWP
-  telegram: []
-  youtube: []
+  farcaster: []
+  docs: []
+  blog:
+    - kolan.xyz/blog
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - APIs
+    - Cross-Border Payments
+    - Freelance
     - Payments
-    - Freelancers
+    - Payouts
+    - Ramps
+    - Savings
+    - Stablecoins
+    - Yield
   operating_region:
-    - South Asia
-    - Sub-Saharan Africa
-    - Latin America & Caribbean
-  based_in: Kenya
+    - Global
+  based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/hurupay/favicon.svg
   logo: https://media.lumenloop.com/projects/hurupay/logo.svg
   og_image: https://media.lumenloop.com/projects/hurupay/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
   awarded_total: 82000
   submission_urls:
     - communityfund.stellar.org/submissions/recrbIrawXGYQv5GT
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 82000
+parts: []
+relations: []

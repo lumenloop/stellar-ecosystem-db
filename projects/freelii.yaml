@@ -1,46 +1,54 @@
 title: Freelii
+type: project
 other_names: null
 parent: null
 description: Non-custodial Stellar wallet with built-in fiat on/off ramps, peer-to-peer payments, and savings features for everyday users.
 links:
   website:
     - freelii.app
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/freelii
+  github:
+    - github.com/freelii
   discord: []
   telegram:
     - t.me/freelibot
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/freelii
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/freelii
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - P2P
-    - Anchor
-    - On-Off Ramp
-    - B2B
     - Payments
+    - Ramps
+    - Savings
     - Security
-    - AI
+    - Wallets
   operating_region:
-    - North America (without Mexico)
+    - Asia Pacific
+    - Latin America
   based_in: Philippines
 images:
   avatar: https://media.lumenloop.com/projects/freelii/github_avatar.png
+  icon: https://media.lumenloop.com/projects/freelii/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 32
   awarded_total: 72500
   submission_urls:
     - communityfund.stellar.org/submissions/rec350A9UiLypplJB
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 72500
+parts: []
+relations: []

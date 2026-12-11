@@ -1,46 +1,54 @@
 title: NOWNodes
+type: project
 other_names: null
 parent: null
 description: Soroban Project Soroban x NOWNodes project is an extensive set of tools developed for builders and crypto enterprises to work with smart contracts on Soroban.
 links:
   website:
     - nownodes.io
-  blog:
-    - medium.com/@nownodes
   x:
     - nownodes
-  linkedin:
-    - linkedin.com/company/nownodesio
+  github:
+    - github.com/nownodes
   discord:
     - discord.gg/cP54Dfxh9A
   telegram:
     - t.me/nownodes
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/nownodesio
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@nownodes
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/nownodes
 attributes:
   category: Infrastructure & Services
   tags:
-    - Nodes
-    - API
+    - APIs
     - RPC
   operating_region:
-    - United Kingdom
+    - Global
   based_in: Poland
 images:
-  icon: https://media.lumenloop.com/projects/nownodes/favicon.svg
   avatar: https://media.lumenloop.com/projects/nownodes/github_avatar.png
+  icon: https://media.lumenloop.com/projects/nownodes/favicon.svg
   logo: https://media.lumenloop.com/projects/nownodes/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
   awarded_total: 28090
   submission_urls:
     - communityfund.stellar.org/submissions/recd8vP3BvCKs2zqY
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 28090
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: HOT Protocol
+type: project
 other_names:
   - HOT Labs
   - HOT DAO
@@ -7,40 +8,48 @@ description: Chain signature protocol enabling secure multi-chain cryptocurrency
 links:
   website:
     - hot-labs.org
-  blog: []
   x:
     - hotdao_
-  linkedin: []
+  github:
+    - github.com/hot-dao/hot-connector
   discord: []
   telegram:
     - t.me/hotonnear
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@hot-labs
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - hot_labs
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/hot-dao/hot-connector
 attributes:
   category: Applications
   tags:
+    - Custody
     - Security
-    - Multi-Chain
-    - MPC
   operating_region:
     - Global
   based_in: Ukraine
 images:
-  icon: https://media.lumenloop.com/projects/hot-protocol/favicon.png
   avatar: https://media.lumenloop.com/projects/hot-protocol/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/hot-protocol/favicon.png
   logo: https://media.lumenloop.com/projects/hot-protocol/logo.svg
   og_image: https://media.lumenloop.com/projects/hot-protocol/og.jpg
 mainnet:
-  audits:
-    - name: Veridise Auditing Report for Hot Bridge
-      url: sorobansecurity.com/report/49
-      date: '2025-08-31T15:00:00Z'
-      auditor: Veridise
   tokens: []
+  audits:
+    -
+      name: Veridise Auditing Report for Hot Bridge
+      url: sorobansecurity.com/report/49
+      date: '2025-08-31'
+      auditor: Veridise
+is_scf: false
+scf: null
+parts: []
+relations: []

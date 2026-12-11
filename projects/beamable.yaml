@@ -1,56 +1,57 @@
 title: Beamable
-other_names:
-  - Onboard Game Devs with Beamable
+type: project
+other_names: null
 parent: null
-description: Game server and LiveOps platform with Stellar integration, providing SDKs for Unity, Unreal, and Web to build blockchain-powered games with wallet auth, token interactions, and marketplace features.
+description: Game backend and live-operations platform with SDKs for Unity, Unreal and web games, offering custom server logic through microservices, player accounts, content and economy tools, plus wallet sign-in and in-game assets handled by smart contracts.
 links:
   website:
     - beamable.com
-  blog: []
   x:
     - beamable
-  linkedin:
-    - linkedin.com/company/beamable
-  discord:
-    - discord.gg/beamable
-  telegram: []
-  youtube:
-    - youtube.com/channel/UCM21fAotUddHG3fwrUV3ORg
-  instagram:
-    - beamable
-  reddit: []
-  tiktok:
-    - buildonbeamable
-  linktree: []
   github:
     - github.com/beamable
     - github.com/beamable/stellar-project
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UCM21fAotUddHG3fwrUV3ORg
+  linkedin:
+    - linkedin.com/company/beamable
+  farcaster: []
+  docs:
+    - docs.beamable.com
+  blog:
+    - beamable.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
+    - Developer Tools
     - Gaming
-    - SDK
-    - Infrastructure
+    - SDKs
   operating_region:
-    - Latin America & Caribbean
-    - South Asia
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
-    - Sub-Saharan Africa
-  based_in: Brazil
+    - Global
+  based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/beamable/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/beamable/github_avatar.png
+  icon: https://media.lumenloop.com/projects/beamable/apple_touch.svg
   logo: https://media.lumenloop.com/projects/beamable/logo.svg
   og_image: https://media.lumenloop.com/projects/beamable/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recjQGgyZFT5SLl0f
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

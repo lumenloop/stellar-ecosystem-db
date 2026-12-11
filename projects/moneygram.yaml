@@ -1,48 +1,51 @@
-title: Moneygram
+title: MoneyGram
+type: institution
 other_names: null
 parent: null
-description: MoneyGram is a global leader in cross-border P2P payments and money transfers, operating in over 200 countries and territories. Through its partnership with the Stellar Development Foundation, MoneyGram has integrated blockchain technology to enable seamless cash-to-crypto and crypto-to-cash conversions, enhancing financial access and inclusion worldwide.
+description: MoneyGram is a global money-transfer company operating in over 200 countries and territories. On Stellar, it runs MoneyGram Access, which lets people convert between cash and USDC at participating MoneyGram locations.
 links:
   website:
     - moneygram.com
-  blog:
-    - blog.moneygram.com
   x:
     - moneygram
-  linkedin:
-    - linkedin.com/company/moneygram-international
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/user/moneygramint
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellar/moneygram-access-wallet-mvp
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/user/moneygramint
+  linkedin:
+    - linkedin.com/company/moneygram-international
+  farcaster: []
+  docs: []
+  blog:
+    - blog.moneygram.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
+    - Ramps
     - Remittances
-    - On-Off Ramp
-    - Moneygram
   operating_region:
     - Global
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-6774-7a3c-a3ce-78ed1015fd36/logo/0b9406a8a305972e/2026-12-06T08-06-37-182Z-182c05c91c5deea9.png
 mainnet:
-  audits:
-    - name: Auditing Report for Soroban Stellar Soroban Core V2
-      url: sorobansecurity.com/report/28
-      date: '2024-01-02T15:00:00Z'
-      auditor: Veridise
-    - name: Soroban Stellar Soroban Core V2.1 (Intended Behavior and Invalid Issues moved to the Appendix)
-      url: sorobansecurity.com/report/42
-      date: '2025-09-26T15:00:00Z'
-      auditor: Veridise
   tokens:
-    - code: MGUSD
+    -
+      code: MGUSD
       issuer: GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ
       decimals: 7
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

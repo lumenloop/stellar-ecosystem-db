@@ -1,28 +1,33 @@
 title: Spiko
+type: project
 other_names: null
 parent: null
 description: Tokenized money market fund platform enabling users to earn daily interest on cash through Treasury Bill investments.
 links:
   website:
     - spiko.io
-  blog: []
-  x: []
-  linkedin:
-    - linkedin.com/company/spiko-tech
+  x:
+    - spiko_finance
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/spiko-tech
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Real-World Assets
     - Tokenization
-    - RWA
-    - Institutional
   operating_region:
     - Global
   based_in: France
@@ -31,9 +36,14 @@ images:
   logo: https://media.lumenloop.com/projects/spiko/logo.png
   og_image: https://media.lumenloop.com/projects/spiko/og.png
 mainnet:
-  audits:
-    - name: Stellar Contracts - Spiko
-      url: sorobansecurity.com/report/66
-      date: '2025-10-03T04:19:30.382Z'
-      auditor: Halborn
   tokens: []
+  audits:
+    -
+      name: Stellar Contracts - Spiko
+      url: sorobansecurity.com/report/66
+      date: '2025-10-03'
+      auditor: Halborn
+is_scf: false
+scf: null
+parts: []
+relations: []

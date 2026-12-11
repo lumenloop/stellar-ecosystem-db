@@ -1,42 +1,51 @@
 title: Vottun
-other_names:
-  - Vottun developer platform
-  - 'Wirex - Vottun Stellar SDK: A Scalable Development Framework'
+type: project
+other_names: null
 parent: null
-description: Developer platform simplifying Web3 application development on Soroban, enabling Web2 developers to build, deploy, and manage blockchain solutions on Stellar.
+description: Vottun builds AI and blockchain software for businesses. Its developer platform offers APIs for building blockchain applications, and with Wirex it is developing a modular SDK for payment apps covering accounts, transactions and smart contract calls.
 links:
   website:
     - vottun.com
-  blog:
-    - medium.com/@vottun
   x:
     - vottun
-  linkedin:
-    - linkedin.com/company/vottun
+  github:
+    - github.com/vottundev
+    - github.com/vottunio
   discord:
     - discord.gg/C9VzXHNjrB
   telegram:
     - t.me/vottuncommunity
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@vottun
-  instagram:
-    - vottun_
-  reddit: []
+  linkedin:
+    - linkedin.com/company/vottun
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@vottun
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/vottundev
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
+    - APIs
+    - Developer Tools
+    - SDKs
   operating_region:
-    - Spain
+    - Global
   based_in: Spain
 images:
-  icon: https://media.lumenloop.com/projects/vottun/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/vottun/github_avatar.png
+  icon: https://media.lumenloop.com/projects/vottun/apple_touch.svg
   logo: https://media.lumenloop.com/projects/vottun/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
@@ -45,6 +54,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recWOr4dRl7ZqEThk
     - communityfund.stellar.org/submissions/recuIM14quqUWtM2W
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 179600
+parts: []
+relations:
+  -
+    relation: partner_of
+    source_part: null
+    target: wirex
+    target_part: null

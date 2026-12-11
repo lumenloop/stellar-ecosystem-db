@@ -1,32 +1,51 @@
 title: Matrixdock
+type: project
 other_names: null
 parent: null
-description: Matrixdock is Asia's leading real-world asset (RWA) tokenization platform, bringing institutional-grade assets on-chain through fully allocated, transparent, and verifiable structures. Products include XAUm (tokenized gold) and XAGm (tokenized silver), each backed 1:1 by LBMA-accredited bullion, and STBT, a tokenized short-term U.S. Treasury Bill designed for on-chain liquidity and collateral use. Matrixdock is building the reserve layer for on-chain capital markets.
+description: Matrixdock is a real-world asset tokenization platform offering institutional-grade tokenized bullion and treasury products, including XAUm (gold), XAGm (silver), and STBT (short-term US Treasury Bills).
 links:
   website:
     - matrixdock.com
-  blog: []
   x:
     - matrixdock
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - RWA
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - Institutional
-  operating_region:
-    - Asia
+  operating_region: []
   based_in: Singapore
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-00fe-70f9-9eea-d492ffc2a84a/logo/e026066bc4f31f5a/2026-12-06T08-11-18-103Z-c25951a855957c64.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits:
+    -
+      name: Matrixdock Gold XAUm by Ottersec
+      url: sorobansecurity.com/report/79
+      date: '2026-05-15'
+      auditor: OtterSec
+    -
+      name: Matrixdock RWA Audit (Gold XAUm)
+      url: sorobansecurity.com/report/80
+      date: '2026-07-02'
+      auditor: Runtime Verification
+is_scf: false
+scf: null
+parts: []
+relations: []

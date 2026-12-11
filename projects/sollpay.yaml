@@ -1,50 +1,59 @@
-title: Sollpay
-other_names:
-  - 'Sollpay: Keyless ZK Wallet + Stellar'
+title: SollPay
+type: project
+other_names: null
 parent: null
-description: Sollpay is a mobile-first, non-custodial wallet that uses phone numbers and emails for Web3 access — no seed phrases required. Backed by zero-knowledge proofs and account abstraction, Sollpay simplifies onboarding and enables secure cross-chain swaps between Stellar and Solana. Our mission is to make crypto truly accessible for the next billion users.
+description: Self-custody mobile wallet where people sign in and send crypto with a phone number or email instead of a seed phrase, using zero-knowledge login and smart-contract accounts, with swaps and staking.
 links:
   website:
     - sollpay.com
-  blog: []
   x:
     - sollpayhq
-  linkedin:
-    - linkedin.com/company/argos-labs
+  github:
+    - github.com/mercury-labs-dev
   discord: []
   telegram: []
-  youtube:
-    - youtube.com/@SollPay
-  instagram:
-    - sollpay
   reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@sollpay
+  linkedin:
+    - linkedin.com/company/argos-labs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/mercury-labs-dev/stellar-sollpay
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - ZK
+    - Payments
+    - Privacy
+    - Wallet Infrastructure
+    - Wallets
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/sollpay/sollpay-apple_touch-tdm8go.webp
   logo: https://media.lumenloop.com/projects/sollpay/sollpay-logo-tdm8gn.webp
   og_image: https://media.lumenloop.com/projects/sollpay/og.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Mercury Labs Sollpay
+      url: sorobansecurity.com/report/92
+      date: '2026-08-06'
+      auditor: OtterSec
+is_scf: true
 scf:
   awarded_round:
     - 38
-  awarded_total: 119180
+  awarded_total: 118000
   submission_urls:
     - communityfund.stellar.org/submissions/rec4UmgGhnkyFyr2q
-mainnet:
-  audits:
-    - name: Mercury Labs Sollpay
-      url: sorobansecurity.com/report/92
-      date: '2026-08-06T07:26:54.98Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 119180
+parts: []
+relations: []

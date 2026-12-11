@@ -1,32 +1,42 @@
 title: Refractor
+type: project
 other_names: null
-parent: null
-description: Pending transaction storage and multisig signature aggregator for Stellar Network. Stores unsigned or partially-signed transactions and coordinates multiple signers to meet signing thresholds, with auto-submit and callback support. Useful for escrow, derivatives, P2P lending, and other multisig-based workflows on Stellar.
+parent: Stellar Expert
+description: Refractor stores pending transactions and collects signatures for multisig accounts. It works out the required signers and thresholds, shares a link where anyone can sign with any wallet, merges the signatures, and can submit the transaction automatically or send it to a callback URL. Developers can also use it through an API.
 links:
   website:
     - refractor.space
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellar-expert/refractor
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - refractor.space/api-docs
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Multi Signatures
-    - Storage
-    - Infrastructure
+    - APIs
+    - Custody
   operating_region:
-    - global
+    - Global
   based_in: Portugal
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0527-73fc-9bba-ba52454f90cc/logo/0ade2eeb86dbaa24/2026-12-06T09-06-14-563Z-66063e1083ec30a2.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - SCF Public Goods - Q2 '26
@@ -37,6 +47,11 @@ scf:
     - communityfund.stellar.org/submissions/recUThu8QMsZjnR54
     - communityfund.stellar.org/submissions/reccH7QkvUnTR1ORM
     - communityfund.stellar.org/submissions/recAytL4b1qKp2Exl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 47750
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: stellar-expert
+    target_part: null

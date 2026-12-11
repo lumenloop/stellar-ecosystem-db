@@ -1,40 +1,50 @@
 title: Flutterwave
+type: project
 other_names: null
 parent: null
 description: Flutterwave is a fintech company that provides payment infrastructure for global merchants and service providers, enabling businesses to accept payments in over 150 currencies through various channels.
 links:
   website:
     - flutterwave.com
-  blog:
-    - flutterwave.com/us/blog
   x:
     - theflutterwave
-  linkedin:
-    - linkedin.com/company/flutterwave
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/UCBIAbIysVyppFIiQP9CV-zQ
-  instagram:
-    - theflutterwave
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/flutterwave
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UCBIAbIysVyppFIiQP9CV-zQ
+  linkedin:
+    - linkedin.com/company/flutterwave
+  farcaster: []
+  docs: []
+  blog:
+    - flutterwave.com/us/blog
+  other: []
+  instagram:
+    - theflutterwave
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - B2B
+    - Merchant Payments
+    - Payments
   operating_region:
-    - Global
-    - Sub-Saharan Africa
+    - Africa
+    - Europe
+    - North America
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/flutterwave/apple_touch.png
   avatar: https://media.lumenloop.com/projects/flutterwave/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/flutterwave/apple_touch.png
   og_image: https://media.lumenloop.com/projects/flutterwave/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

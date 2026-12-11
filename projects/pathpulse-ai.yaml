@@ -1,34 +1,55 @@
 title: PathPulse AI
+type: project
 other_names: null
 parent: null
-description: PathPulse AI is a road intelligence platform that turns everyday drivers into real-time, crowdsourced sensors using standard smartphone cameras and proprietary on-device AI.
+description: PathPulse AI is a road intelligence network that turns drivers' smartphones into road sensors. Its Scout app uses on-device AI to flag traffic violations and road defects while people drive, verified cases go to city officials for enforcement, and drivers earn a share of the resulting fines.
 links:
   website:
     - pathpulse.ai
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - pathpulse_ai
   github:
     - github.com/pathpulse-ai
+  discord: []
+  telegram:
+    - t.me/pathpulsechat
+    - t.me/pathpulsenews
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@PathPulse_ai
+  linkedin:
+    - linkedin.com/company/pathpulse-ai
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - apps.apple.com/in/app/scout-ai/id6753813278
+    - play.google.com/store/apps/details?id=com.nxved.pulsescout.nativeapp
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
-  tags: []
-  operating_region: []
+  tags:
+    - AI
+    - Analytics
+    - Payouts
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4d-0ed8-780f-9058-17afad860ef9/icon/1946f8d90d11fe33/2026-12-10T03-18-11-450Z-f6dff18cc655d466.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 96152
+  awarded_total: 95200
   submission_urls:
     - communityfund.stellar.org/submissions/recF5sl3yx3vT971T
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 96152
+parts: []
+relations: []

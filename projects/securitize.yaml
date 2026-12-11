@@ -1,28 +1,33 @@
 title: Securitize
+type: institution
 other_names: null
 parent: null
 description: Securitize is the world's largest tokenization platform, unlocking broader access to alternative investments by enabling private businesses to raise capital from investors while providing liquidity. With $4B+ in assets across products including BUIDL, USDtb, and VBILL, it is backed by BlackRock and Morgan Stanley.
 links:
   website:
     - securitize.io
-  blog: []
   x:
     - securitize
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - RWA
-    - Institutional
   operating_region:
     - Global
   based_in: United States
@@ -30,5 +35,9 @@ images:
   icon: https://media.lumenloop.com/projects/securitize/securitize-apple_touch-tgb2o5.webp
   logo: https://media.lumenloop.com/projects/securitize/securitize-logo-tgb2o4.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

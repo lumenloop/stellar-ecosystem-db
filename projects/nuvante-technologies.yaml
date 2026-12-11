@@ -1,0 +1,44 @@
+title: Nuvanté Technologies
+type: project
+other_names:
+  - Nuvanté
+  - Nuvante
+parent: null
+description: Nuvanté Technologies is a UK financial infrastructure company building a neutral clearing layer for digital money. It built a Stellar-based stablecoin clearing prototype tested in the Bank of England's RTGS Synchronisation Lab.
+links:
+  website:
+    - nuvante.io
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Institutions
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Europe
+  based_in: United Kingdom
+images:
+  icon: https://media.lumenloop.com/projects/01a256ea-6cd5-7baf-9f6d-e5dd778d1b99/icon/b00ba1128e39a8e6/2026-12-08T19-06-28-077Z-51b9e22fc29a61fc.png
+  logo: https://media.lumenloop.com/projects/01a256ea-6cd5-7baf-9f6d-e5dd778d1b99/logo/f6c0212b7cea3838/2026-12-08T19-06-28-312Z-2c52397f7d84179d.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

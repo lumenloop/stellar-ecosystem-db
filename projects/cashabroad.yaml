@@ -1,45 +1,46 @@
 title: CashAbroad
-other_names:
-  - CashAbroad Smart Treasury
+type: project
+other_names: null
 parent: null
-description: |-
-  CashAbroad is a programmable payments platform for manufacturers and logistics companies with global supply chains. Using stablecoin infrastructure, CashAbroad enables stablecoin payments in 4 hours versus 3–5 business days traditionally.
-
-  The platform focuses on regulatory compliance, transparency, and competitive FX execution, reducing payment delays and FX friction. CashAbroad operates in the $900B Mexico–U.S. payment corridor, a major underserved trade route for SMEs.
-
-  Customers process $50K to $200K per payment, typically based in the U.S. or Mexico with suppliers in China, Hong Kong, and Brazil. CashAbroad serves manufacturers and logistics operators needing faster, more reliable payment infrastructure than traditional banking.
-
-  Following diagnostics during The Stellar Growth campaign, we identified key operational and technical needs. We request a $104,000 grant to support expansion and add 3-5 engineers. The phases below outline our execution roadmap.
+description: CashAbroad is a payments platform for importers and exporters trading between Mexico, the US and China. It uses stablecoins to pay suppliers abroad, with transparent conversion and local bank payouts.
 links:
   website:
     - cashabroad.one
-  blog:
-    - cashabroad.one/noticias
   x:
     - cashabroadapp
-  linkedin:
-    - linkedin.com/company/cashabroad
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@cashabroad
-  instagram:
-    - cashabroad
-  reddit: []
+  linkedin:
+    - linkedin.com/company/cashabroad
+  farcaster: []
+  docs: []
+  blog:
+    - cashabroad.one/noticias
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payments
+    - Automation
     - Cross-Border Payments
+    - Payments
+    - Stablecoins
   operating_region:
-    - Latin America & Caribbean
-    - Mexico
+    - Latin America
   based_in: Mexico
 images:
   logo: https://media.lumenloop.com/projects/cashabroad/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
@@ -52,6 +53,6 @@ scf:
     - communityfund.stellar.org/submissions/recrIwocQMrQbXS41
     - communityfund.stellar.org/submissions/recr6JGgzX8IHBgA5
     - communityfund.stellar.org/submissions/recB335vaGPt0v4xY
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 255025
+parts: []
+relations: []

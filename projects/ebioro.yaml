@@ -1,41 +1,52 @@
 title: Ebioro
+type: project
 other_names: null
 parent: null
-description: Financial Freedom for all Cubans.
+description: Ebioro is a mobile payments and remittance app for Cuba and the Cuban diaspora. Users can send money home, hold digital dollars, buy mobile top-ups, and pay for goods and services from their phone.
 links:
   website:
     - ebioro.com
-  blog: []
   x:
     - ebioroapp
-  linkedin:
-    - linkedin.com/company/ebioro
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/ebioro
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - ebioroapp
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Remittances
-    - Stablecoins
+    - Financial Inclusion
     - Payments
+    - Remittances
   operating_region:
-    - Cuba
-    - Latin America & Caribbean
+    - Europe
+    - Latin America
+    - North America
   based_in: Netherlands
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-4324-72ba-9468-faab131fc54b/logo/25c7513debb7fe47/2026-12-06T09-05-31-671Z-762f7a0afdac9367.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 8
-  awarded_total: 239164
+  awarded_total: 236763
   submission_urls:
     - communityfund.stellar.org/submissions/recsWgGMe0r36Gza0
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 239164.32
+parts: []
+relations: []

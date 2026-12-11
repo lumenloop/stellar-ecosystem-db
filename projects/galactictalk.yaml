@@ -1,4 +1,5 @@
 title: GalacticTalk
+type: project
 other_names:
   - Stellar Community Forum
 parent: null
@@ -6,37 +7,41 @@ description: GalacticTalk is a community forum dedicated to discussions about th
 links:
   website:
     - galactictalk.org
-  blog:
-    - medium.com/@stellarterm
-  x:
-    - stellarterm
-  linkedin: []
+  x: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/stellarterm
 attributes:
   category: Education & Community
   tags:
     - Community
-    - Social
   operating_region:
     - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/galactictalk/favicon.png
   logo: https://media.lumenloop.com/projects/galactictalk/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 1
   awarded_total: 21510
   submission_urls:
     - communityfund.stellar.org/submissions/receQ7xIMdPbzPK31
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 21509.98
+parts: []
+relations: []

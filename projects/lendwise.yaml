@@ -1,45 +1,51 @@
 title: LendWise
+type: project
 other_names: null
 parent: null
-description: |-
-  Managing lending positions across multiple chains is fragmented and costly. Users miss better rates, carry excess risk, and execute rebalancing manually across disconnected interfaces.
-
-  LendWise is a three-layer platform: a unified analytics dashboard aggregating lending markets from all major chains and protocols in real time (including Aave, Compound, Morpho, Radiant and others across Ethereum, Arbitrum, Base and more); a personalized optimizer generating rebalancing strategies based on each user's yield objectives and risk constraints, computing the optimal allocation across all integrated markets; and a cross-chain execution layer routing transactions (bridge, swap, deposit, repay) in a single guided flow.
-
-  Already live across the most important EVM chains and protocols, LendWise is now expanding to Stellar by integrating Blend Protocol, Aquarius and StellarX as liquidity sources, Allbridge Core, Squid (powered by Axelar) and Circle CCTP as bridge routes, and Stellar-native wallets.
-
-  https://github.com/cedricmagne/lendwise.
+description: LendWise is a lending market aggregator that tracks and compares supply and borrow rates across lending protocols, with a portfolio view and an API for developers.
 links:
   website:
     - lendwise.fi
-  blog: []
   x:
     - lendwisefi
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lendwise-fi
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/lendwise-fi
+  farcaster: []
+  docs:
+    - lendwise.fi/docs
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Lending & Borrowing
+    - APIs
     - DeFi
-    - Cross-Chain
-  operating_region: []
+    - Lending
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-12ea-7563-80f3-6e0a2add73a6/logo/2d3d7c148abb07fa/2026-12-06T09-12-41-902Z-49a20f1b088ba632.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 67337
+  awarded_total: 66670
   submission_urls:
     - communityfund.stellar.org/submissions/recmK8tdxCKvSU3GS
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 67336.7
+parts: []
+relations: []

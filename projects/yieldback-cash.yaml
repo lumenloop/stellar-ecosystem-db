@@ -1,39 +1,51 @@
 title: YieldBack.Cash
+type: project
 other_names: null
 parent: null
-description: YieldBack.Cash is a system that creates coupon bonds backed by Blend pools. Users are guaranteed fixed income from a coupon deposited by a sponsor while the sponsor earns the pool interest rate. This is a capital efficient way to guarantee stickier TVL for the Blend protocol and guarantee users fixed income.
+description: Interest-rate trading protocol that splits a yield-bearing vault share into a principal token, which works like a zero-coupon bond with a fixed rate, and a yield token that collects the variable yield, with a market for trading both until maturity.
 links:
   website:
     - yieldback.cash
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - yieldbackcash
+  github:
+    - github.com/yieldback-cash
   discord:
     - discord.gg/pEdDZG3Hwu
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/yieldback-cash
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
+    - Smart Contracts
+    - Trading
     - Yield
-  operating_region:
-    - Global
+  operating_region: []
   based_in: Canada
 images:
   avatar: https://media.lumenloop.com/projects/yieldback-cash/yieldback-cash-github_avatar-thdfjy.webp
+  icon: https://media.lumenloop.com/projects/yieldback-cash/yieldback-cash-github_avatar-thdfjy.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
-  awarded_total: 83333
+  awarded_total: 125000
   submission_urls:
     - communityfund.stellar.org/submissions/recxpzY006zBijPD1
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 83333.33
+parts: []
+relations: []

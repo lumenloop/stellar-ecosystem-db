@@ -1,0 +1,49 @@
+title: Script3
+type: studio
+other_names: null
+parent: null
+description: DeFi development studio focused on open-source smart contract protocols, governance frameworks, and liquidity infrastructure.
+links:
+  website:
+    - script3.io
+  x:
+    - script3official
+  github:
+    - github.com/script3
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/script3
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Governance
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a25143-766e-7a2e-a414-f5de2bf497fb/logo/dbd5617042beb30e/2026-12-07T16-10-06-052Z-4f6155c0c7a2b0d8.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: reflector
+    target_part: null

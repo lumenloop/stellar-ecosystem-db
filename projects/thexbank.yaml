@@ -1,47 +1,57 @@
-title: TheXBank
-other_names: null
+title: TXBFI
+type: project
+other_names:
+  - TheXBank
 parent: null
-description: TheXBank is a fully licensed digital finance platform offering same-day crypto-to-fiat payouts, multi-currency IBAN services, and cross-border payments in 25+ currencies. We serve individuals and businesses globally with seamless off-ramping — and now, with our crypto cards already live, users can spend digital assets anywhere in the world, instantly and effortlessly.
+description: Platform for converting crypto to fiat, with multi-currency accounts, cross-border transfers and a Visa card for spending digital assets.
 links:
   website:
-    - thexbank.io
-  blog: []
+    - txbfi.com
   x:
     - txbfi
-  linkedin:
-    - linkedin.com/company/thexbanky-s-r-o
+  github: []
   discord:
-    - discord.gg/abp9adkftb
+    - discord.gg/EtAHeaw84Y
   telegram:
     - t.me/thexbankio
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/thexbanky-s-r-o
+  farcaster: []
+  docs: []
+  blog:
+    - txbfi.com/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Cross-Border Payments
+    - Merchant Payments
     - Payments
-    - On-Off Ramp
+    - Payouts
+    - Ramps
     - Stablecoins
-  operating_region:
-    - Latin America & Caribbean
-    - East Asia & Pacific
-    - Europe & Central Asia
-    - Middle East & North Africa
-  based_in: Turkey
+  operating_region: []
+  based_in: Czechia
 images:
   icon: https://media.lumenloop.com/projects/thexbank/favicon.ico
   logo: https://media.lumenloop.com/projects/thexbank/logo.svg
   og_image: https://media.lumenloop.com/projects/thexbank/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
   awarded_total: 89500
   submission_urls:
     - communityfund.stellar.org/submissions/recebybRass3Bc982
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 89500
+parts: []
+relations: []

@@ -1,32 +1,45 @@
 title: Archax
+type: institution
 other_names: null
 parent: null
 description: UK-regulated digital asset exchange, broker, and custodian targeting professional and institutional investors globally. Founded by traditional capital markets experts, Archax supports all types of digital assets — from cryptocurrencies to regulated tokenised real-world assets (RWAs). Covers the full digital lifecycle from token issuance and fundraising through to trading and custody.
 links:
   website:
     - archax.com
-  blog: []
   x:
     - archaxex
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - RWA
-    - Institutional
+    - Custody
+    - Institutions
+    - Real-World Assets
     - Tokenization
+    - Trading
   operating_region:
     - Europe
+    - North America
   based_in: United Kingdom
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-fdd7-7542-ab1f-4798d867c458/logo/d3b359e461f76af2/2026-12-06T08-11-16-548Z-79c8564a92e0a4d9.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

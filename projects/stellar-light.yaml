@@ -1,51 +1,60 @@
 title: Stellar Light
+type: project
 other_names: null
 parent: null
-description: "Explore and Navigate dApps, Tools, Stablecoins, DAOs, Wallets, NFTs \L& more built on Soroban."
+description: "Explore and Navigate dApps, Tools, Stablecoins, DAOs, Wallets, NFTs \u2028& more built on Soroban."
 links:
   website:
     - stellarlight.xyz
-  blog: []
-  x:
-    - stellarorg
-  linkedin: []
+  x: []
+  github:
+    - github.com/stellar-light
   discord:
     - discord.gg/8KtTHJPB8f
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/stellar-light
 attributes:
   category: Applications
   tags:
-    - Ecosystem Discovery
+    - Analytics
   operating_region:
     - Global
   based_in: Canada
 images:
   avatar: https://media.lumenloop.com/projects/stellar-light/github_avatar.png
+  icon: https://media.lumenloop.com/projects/stellar-light/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
+    - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q1 '26
     - SCF Public Goods - Q3 '26
+    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q4 '26
   awarded_total: 213000
   submission_urls:
     - communityfund.stellar.org/submissions/recvrlsJ7CvVR5aLv
+    - communityfund.stellar.org/submissions/recfG12GDWbAsWRUA
     - communityfund.stellar.org/submissions/recp9S7xkzWbRGoNL
     - communityfund.stellar.org/submissions/recYUJpLxBlezcEun
-    - communityfund.stellar.org/submissions/recVMcWETwt1S4y8s
-    - communityfund.stellar.org/submissions/recfG12GDWbAsWRUA
     - communityfund.stellar.org/submissions/recJd8jrH5KrNCFrT
+    - communityfund.stellar.org/submissions/recVMcWETwt1S4y8s
     - communityfund.stellar.org/submissions/reclofAv9jDSFcAvV
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 213000
+parts: []
+relations: []

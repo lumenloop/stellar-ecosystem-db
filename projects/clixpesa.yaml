@@ -1,47 +1,54 @@
 title: Clixpesa
+type: project
 other_names: null
 parent: null
 description: Clixpesa is a financial technology platform designed to simplify money management and cryptocurrency for users, particularly in Sub-Saharan Africa. It offers services such as low-fee money and crypto transfers, interest-bearing deposits, rewards and discounts, and peer-to-peer loans.
 links:
   website:
     - clixpesa.com
-  blog: []
   x:
     - clixpesa
-  linkedin:
-    - linkedin.com/company/clixpesa
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/UC98uMV115pyUPSs1ADl2uqg
-  instagram:
-    - clixpesa
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/clixpesa
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UC98uMV115pyUPSs1ADl2uqg
+  linkedin:
+    - linkedin.com/company/clixpesa
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - clixpesa
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Savings
-    - P2P
-    - Lending & Borrowing
-    - Unbanked
+    - Financial Inclusion
+    - Lending
     - Payments
-    - Art
+    - Savings
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Kenya
 images:
-  icon: https://media.lumenloop.com/projects/clixpesa/apple_touch.png
   avatar: https://media.lumenloop.com/projects/clixpesa/github_avatar.png
+  icon: https://media.lumenloop.com/projects/clixpesa/apple_touch.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 35050
   submission_urls:
     - communityfund.stellar.org/submissions/recVDX0W60gkrJKWP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 35050
+parts: []
+relations: []

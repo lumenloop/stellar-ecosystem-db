@@ -1,0 +1,43 @@
+title: Amundi
+type: project
+other_names:
+  - Amundi Asset Management
+parent: null
+description: Amundi is a European asset manager offering institutional and retail investment funds worldwide. It co-launched the Spiko Amundi Overnight Swap Fund (SAFO), a tokenized money market fund with on-chain shareholder registries.
+links:
+  website:
+    - about.amundi.com
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Global
+  based_in: France
+images:
+  logo: https://media.lumenloop.com/projects/01a259db-d16f-7598-83cf-89cea098bd76/logo/4dc4df4871e3ad8c/2026-12-09T08-12-38-180Z-15251207792e1938.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

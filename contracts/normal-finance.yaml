@@ -1,9 +1,3 @@
-- id: CASIVPOHIUDNW2Q6H4EFJXUB6FCB3CYNFIQCISRCS6DTQY3RENHJEILH
-  label: Normal
-  is_pool: false
-  tags:
-    - defi
-    - exchange
 - id: CAWM7NKSYG2ITJW2MYYJWJ5ULGCJLDB6MXZIWPL3VPRG5TDVLJ66IMWR
   label: Normal Finance | DeFindex USDC Vault
   is_pool: false

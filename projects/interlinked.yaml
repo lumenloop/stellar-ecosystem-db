@@ -1,40 +1,50 @@
 title: Interlinked
+type: project
 other_names: null
 parent: null
 description: Decentralized link-shortening service built on Soroban.
 links:
   website:
     - inl.one
-  blog: []
   x:
     - interlinked_url
-  linkedin:
-    - linkedin.com/company/intelinked27
+  github:
+    - github.com/antontat27/interlinked-backend
   discord:
     - discord.gg/ErGp7UdC
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/intelinked27
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/antontat27/interlinked-backend
 attributes:
   category: Developer Tooling
   tags:
-    - Infrastructure
-    - Web
+    - APIs
+    - Analytics
   operating_region:
-    - Cyprus
+    - Global
   based_in: Cyprus
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c9b4-7c65-b6ff-8cf2d3128ae0/logo/938437342f4911a7/2026-12-06T08-54-45-646Z-fee3c85289bba886.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
-  awarded_total: 20000
+  awarded_total: 30000
   submission_urls:
     - communityfund.stellar.org/submissions/recVdZUIgFeG6Sl8f
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 20000
+parts: []
+relations: []

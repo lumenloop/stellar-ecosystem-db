@@ -1,0 +1,61 @@
+title: Wirex
+type: project
+other_names: null
+parent: null
+description: Wirex is a digital payments platform offering crypto-to-fiat cards, multi-currency accounts, and stablecoin settlement. On Stellar, it builds on-chain payment infrastructure with Wirex Pay, Ultra Stellar, and Vottun.
+links:
+  website:
+    - wirexapp.com
+  x:
+    - wirexapp
+  github: []
+  discord:
+    - discord.gg/f8UGp4dH6g
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UCAI8wK4Z9vxYM08lp3C7d_A
+  linkedin:
+    - linkedin.com/company/wirex-limited
+  farcaster: []
+  docs: []
+  blog:
+    - wirexapp.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Asia Pacific
+    - Europe
+    - Latin America
+    - North America
+  based_in: United Kingdom
+images:
+  icon: https://media.lumenloop.com/projects/wirex-pay/wirex-pay-favicon-tdetnm.webp
+  logo: https://media.lumenloop.com/projects/wirex-pay/wirex-pay-logo-tdetnk.webp
+  og_image: https://media.lumenloop.com/projects/wirex-pay/wirex-pay-og-tdetnl.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 35
+    - 41
+  awarded_total: 279600
+  submission_urls:
+    - communityfund.stellar.org/submissions/recGd7ymV1OwMMtHr
+    - communityfund.stellar.org/submissions/recuIM14quqUWtM2W
+  total_paid_usd: 279600
+parts: []
+relations: []

@@ -1,0 +1,50 @@
+title: Stellar Philippines
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Philippines.
+links:
+  website: []
+  x:
+    - phi_stellar
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+    - Education
+  operating_region:
+    - Asia Pacific
+  based_in: Philippines
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-f12f-74f5-a1d5-f9fe5eda34b5/logo/35970863e2f9e41d/2026-12-06T00-42-10-892Z-4a42d7d618f39e5c.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null
+  -
+    relation: operated_by
+    source_part: null
+    target: rise-in
+    target_part: null

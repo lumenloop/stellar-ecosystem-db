@@ -1,40 +1,51 @@
 title: Talwex
+type: project
 other_names: null
 parent: null
-description: Bond infrastructure platform built on Stellar and Soroban. Talwex enables institutions to issue, operate, trade, and earn yield from real-world corporate bonds — with regulatory-grade KYC/AML compliance, automated coupon distribution in USDC, proof-of-reserve attestation, and a secondary market for tokenized bonds.
+description: Talwex is a bond infrastructure platform for issuers, fund managers and investors. It handles bond onboarding, coupon distributions, the investor registry, compliance and reporting, and lets bonds trade with transfer restrictions applied automatically.
 links:
   website:
     - talwex.com
-  blog: []
-  x:
-    - x.com
-  linkedin:
-    - linkedin.com/company/talwex
+  x: []
+  github:
+    - github.com/talwex-inc
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/talwex
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/talwex-inc/stellar-vault
 attributes:
   category: Financial Protocols
   tags:
-    - RWA
+    - Compliance
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - Institutional
+    - Yield
   operating_region:
-    - global
+    - Global
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-041b-7d48-91f9-e9543c4d40e5/logo/866461896ce68174/2026-12-10T03-07-00-454Z-bdc06a45a30ba036.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 45000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recK1Xh6hgHosxmbt
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45000
+parts: []
+relations: []

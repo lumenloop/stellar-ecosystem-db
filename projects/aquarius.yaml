@@ -1,40 +1,63 @@
 title: Aquarius
+type: project
 other_names: null
 parent: null
 description: Aquarius is a liquidity layer designed to incentivize market-making and liquidity provision on the Stellar network's native decentralized exchange (DEX) and automated market makers (AMMs). It utilizes AQUA tokens to reward liquidity providers, with the community voting on which markets to incentivize.
 links:
   website:
     - aqua.network
-  blog:
-    - medium.com/aquarius-aqua
   x:
     - aquariusdefi
-  linkedin: []
+  github:
+    - github.com/aquariusdefi
   discord:
     - discord.gg/sgzFscHp4C
   telegram:
     - t.me/aquarius_official_community
-  youtube:
-    - youtube.com/@aqua.network
-  instagram: []
   reddit:
     - r/aquariusaqua
+  medium: []
+  youtube:
+    - youtube.com/@aqua.network
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/aquarius-aqua
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/aquariusdefi
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - DeFi
+    - Trading
   operating_region:
     - Global
   based_in: Poland
 images:
-  icon: https://media.lumenloop.com/projects/aquarius/favicon.png
   avatar: https://media.lumenloop.com/projects/aquarius/github_avatar.png
+  icon: https://media.lumenloop.com/projects/aquarius/favicon.png
   og_image: https://media.lumenloop.com/projects/aquarius/og.png
+mainnet:
+  tokens:
+    -
+      code: AQUA
+      issuer: GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA
+      decimals: 7
+  audits:
+    -
+      name: Aquarius AMM Security Report by Certora
+      url: sorobansecurity.com/report/5
+      date: '2024-12-12'
+      auditor: certora
+    -
+      name: Cantina Aquarius Competition Security Report
+      url: sorobansecurity.com/report/41
+      date: '2025-08-31'
+      auditor: Cantina
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -45,9 +68,6 @@ scf:
     - communityfund.stellar.org/submissions/recRUJxeF1PdlM6aV
     - communityfund.stellar.org/submissions/recmDHN0X0EQoxVWw
     - communityfund.stellar.org/submissions/recn8gHxphN9KtVXj
-mainnet:
-  audits: []
-  tokens:
-    - code: AQUA
-      issuer: GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA
-      decimals: 7
+  total_paid_usd: 291000
+parts: []
+relations: []

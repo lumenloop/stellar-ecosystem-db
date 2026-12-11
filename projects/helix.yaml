@@ -1,27 +1,35 @@
 title: Helix
-other_names:
-  - 'Helix: Cross-Chain Liquidity Protocol'
+type: project
+other_names: null
 parent: null
-description: Native multi-chain staking infrastructure connecting institutional DeFi liquidity across sovereign L1 ecosystems. Helix Labs operates validators on Cardano, ICP, BNB, Aptos, Sui, Solana, and Ethereum, enabling liquid staking without bridge risk. Its Canton Network integration brings privacy-preserving institutional settlement to Stellar's RWA ecosystem. Products include Helix UniRollup, Helix Vault, and OmniVM AVS.
+description: Helix Labs builds staking and liquidity infrastructure for institutions. It lets holders of staked or locked token positions access liquidity against them without giving up those positions, through products such as Helix Vault.
 links:
   website:
     - helixlabs.org
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - helixassets
+  github:
+    - github.com/helixlabsdev
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/zkhelixlabs
+  farcaster: []
+  docs:
+    - docs.helixlabs.org
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - Cross-Chain
-    - Liquidity
+    - Lending
+    - Trading
     - Yield
   operating_region:
     - Global
@@ -29,12 +37,16 @@ attributes:
 images:
   icon: https://media.lumenloop.com/projects/helix/helix-favicon-tgb2no.ico
   logo: https://media.lumenloop.com/projects/helix/helix-logo-tgb2nm.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 60000
+  awarded_total: 149999
   submission_urls:
     - communityfund.stellar.org/submissions/reczM8DEDDWaze01q
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 59999.6
+parts: []
+relations: []

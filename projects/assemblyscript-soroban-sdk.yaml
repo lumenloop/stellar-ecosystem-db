@@ -1,30 +1,38 @@
 title: AssemblyScript Soroban SDK
+type: project
 other_names: null
-parent: null
+parent: Soneso
 description: The AssemblyScript Soroban SDK is an open source SDK that supports writing contracts for Soroban by using AssemblyScript.
 links:
-  website:
-    - github.com/soneso/as-soroban-sdk
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/soneso/as-soroban-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - SDKs
   operating_region:
     - Global
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
@@ -37,6 +45,11 @@ scf:
     - communityfund.stellar.org/submissions/rec2ypZv4xeGu177p
     - communityfund.stellar.org/submissions/rect2OQxgI4OYMgTd
     - communityfund.stellar.org/submissions/rec6BPjqE2tB48RQX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 158460
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: soneso
+    target_part: null

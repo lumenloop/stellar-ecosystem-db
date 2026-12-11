@@ -1,37 +1,64 @@
 title: FxDAO
+type: project
 other_names: null
-parent: Creit Tech
+parent: null
 description: Debt issuance protocol for the issuance of decentralized stablecoins backed by XLMs.
 links:
   website:
     - fxdao.io
-  blog:
-    - fxdao.io/blog
   x:
     - fxdao_io
-  linkedin: []
+  github:
+    - github.com/fxdao
   discord:
     - discord.gg/Ftrx9X6YRk
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - fxdao.io/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/fxdao
 attributes:
   category: Financial Protocols
   tags:
-    - Lending & Borrowing
     - DeFi
+    - Lending
+    - Stablecoins
   operating_region:
-    - Chile
+    - Global
   based_in: Marshall Islands
 images:
   icon: https://media.lumenloop.com/projects/fxdao/favicon.png
   logo: https://media.lumenloop.com/projects/fxdao/logo.svg
   og_image: https://media.lumenloop.com/projects/fxdao/og.png
+mainnet:
+  tokens:
+    -
+      code: EURx
+      issuer: GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN
+      decimals: 7
+    -
+      code: GBPx
+      issuer: GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN
+      decimals: 7
+    -
+      code: USDx
+      issuer: GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN
+      decimals: 7
+  audits:
+    -
+      name: Security Audit Report FxDAO
+      url: sorobansecurity.com/report/18
+      date: '2024-05-16'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -40,19 +67,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recAC4HtF0qVZ5yww
     - communityfund.stellar.org/submissions/rec95qhUPvuRiCCFQ
-mainnet:
-  audits:
-    - name: Security Audit Report FxDAO
-      url: sorobansecurity.com/report/18
-      date: '2024-05-16T15:00:00Z'
-      auditor: Runtime Verification
-  tokens:
-    - code: EURx
-      issuer: GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN
-      decimals: 7
-    - code: GBPx
-      issuer: GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN
-      decimals: 7
-    - code: USDx
-      issuer: GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN
-      decimals: 7
+  total_paid_usd: 124800
+parts: []
+relations:
+  -
+    relation: operated_by
+    source_part: null
+    target: creit-tech
+    target_part: null

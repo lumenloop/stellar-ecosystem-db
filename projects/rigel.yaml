@@ -1,36 +1,44 @@
 title: Rigel
+type: project
 other_names: null
 parent: null
 description: Rigel enables users to monetize links with a content locker for payments and donations.
 links:
   website:
     - rigel.link
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Creators
     - Payments
-    - Social
-  operating_region:
-    - Global
+  operating_region: []
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 5
   awarded_total: 14101
   submission_urls:
     - communityfund.stellar.org/submissions/recHn7buQXsekeDpI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 14101.43
+parts: []
+relations: []

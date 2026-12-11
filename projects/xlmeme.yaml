@@ -1,4 +1,5 @@
 title: Xlmeme
+type: project
 other_names:
   - XL
 parent: null
@@ -6,36 +7,44 @@ description: XL is a multichain memepad platform that enables users to launch me
 links:
   website:
     - xlmeme.com
-  blog: []
   x:
     - xldotfun
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Launchpad
-    - Multi-Chain
-  operating_region:
-    - Global
+    - Token Launches
+  operating_region: []
   based_in: null
 images:
   icon: https://media.lumenloop.com/projects/xlmeme/favicon.png
   logo: https://media.lumenloop.com/projects/xlmeme/logo.png
   og_image: https://media.lumenloop.com/projects/xlmeme/og.jpg
 mainnet:
-  audits: []
   tokens:
-    - code: STROOPY
+    -
+      code: STROOPY
       issuer: GBZ3SMMNNSOLVV6LGNDBDWRVD2N56VUZZ6LVB6VGOOJGSMWI7ISLOJEC
       decimals: 7
-    - code: ZOMB
+    -
+      code: ZOMB
       issuer: GBGMZVSIHG7QPMD2I7DYLNTYN3KSFEP47E32C7YCDGCWV4X5NLYVM3M7
       decimals: 7
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

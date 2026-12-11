@@ -1,38 +1,44 @@
 title: ChainCred
+type: project
 other_names: null
 parent: null
 description: Infra for founders and Investors to exchange, fetch credible company finances on Soroban ensuring data transparency, verification.
 links:
   website:
     - prince29chouhan.github.io/chaincred_landing
-  blog: []
   x:
     - chaincred
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/kommitters/chaincerts-smart-contracts
 attributes:
   category: Applications
   tags:
     - Analytics
-    - B2B
-  operating_region:
-    - Mexico
+  operating_region: []
   based_in: Mexico
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
   awarded_total: 32000
   submission_urls:
     - communityfund.stellar.org/submissions/recP4mLvsBD60bfIv
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 32000
+parts: []
+relations: []

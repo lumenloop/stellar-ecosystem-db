@@ -1,0 +1,49 @@
+title: 57Blocks
+type: service-provider
+other_names: null
+parent: null
+description: Software engineering firm building blockchain developer tooling, smart contract utilities, and production applications.
+links:
+  website:
+    - 57blocks.com
+  x:
+    - 57blocks
+  github:
+    - github.com/57blocks
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/57blocks
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Developer Tooling
+  tags:
+    - Developer Tools
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a25143-77bd-7218-880f-223102b463d5/logo/9e33a33ec9f38270/2026-12-07T16-10-09-647Z-6ec5d85d3f29e386.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 44
+  awarded_total: 73500
+  submission_urls:
+    - communityfund.stellar.org/submissions/recVNpHDa7KK7SGde
+  total_paid_usd: 44100
+parts: []
+relations: []

@@ -1,33 +1,41 @@
 title: Bitt
+type: project
 other_names: null
 parent: null
 description: Bitt enables central banks and financial institutions to adopt digital currencies through its Digital Currency Management System, supporting economic growth and financial inclusion via blockchain solutions.
 links:
   website:
     - bitt.com
-  blog:
-    - bitt.com/blog
   x: []
-  linkedin:
-    - linkedin.com/company/bittglobal
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/ucmqwfiexq8hn_ohsnmu2r6w
+  linkedin:
+    - linkedin.com/company/bittglobal
+  farcaster: []
+  docs: []
+  blog:
+    - bitt.com/blog
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - Institutional
-  operating_region:
-    - Latin America & Caribbean
-  based_in: null
+    - CBDC
+    - Institutions
+  operating_region: []
+  based_in: Barbados
 images: null
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

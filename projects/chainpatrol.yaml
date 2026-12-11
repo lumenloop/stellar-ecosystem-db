@@ -1,49 +1,54 @@
 title: ChainPatrol
+type: service-provider
 other_names: null
 parent: null
-description: Real-time Web3 security platform that detects, blocks, and takes down phishing sites and scam content targeting blockchain ecosystems including Stellar.
+description: ChainPatrol is a brand protection service that finds and takes down phishing sites, fake social accounts and impersonators targeting crypto projects. Confirmed threats are flagged in wallet and browser blocklists while takedowns run, and projects get reporting bots and a public page where users can report suspicious links.
 links:
   website:
     - chainpatrol.com
-  blog: []
   x:
     - chainpatrol
-  linkedin:
-    - linkedin.com/company/chainpatrol
-  discord: []
-  telegram: []
-  youtube:
-    - chainpatrol.com/youtube
-  instagram:
-    - chain_patrol
-  reddit: []
-  tiktok:
-    - chainpatrol
-  linktree: []
   github:
     - github.com/chainpatrol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - chainpatrol.com/youtube
+  linkedin:
+    - linkedin.com/company/chainpatrol
+  farcaster: []
+  docs:
+    - chainpatrol.com/docs
+  blog:
+    - chainpatrol.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Security
-    - Ecosystem Discovery
   operating_region:
-    - East Asia & Pacific
-    - Europe & Central Asia
-    - North America (without Mexico)
-    - Latin America & Caribbean
+    - Global
   based_in: Canada
 images:
-  icon: https://media.lumenloop.com/projects/chainpatrol/favicon.svg
   avatar: https://media.lumenloop.com/projects/chainpatrol/github_avatar.png
+  icon: https://media.lumenloop.com/projects/chainpatrol/favicon.svg
   logo: https://media.lumenloop.com/projects/chainpatrol/logo.png
   og_image: https://media.lumenloop.com/projects/chainpatrol/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 66667
+  awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/recGj2BC55ILI1FNz
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 66666.67
+parts: []
+relations: []

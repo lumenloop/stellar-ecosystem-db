@@ -1,38 +1,59 @@
 title: Neko
-other_names: null
+type: project
+other_names:
+  - Neko Finance
+  - Neko Protocol
 parent: null
-description: Discover, access, and put tokenized real-world assets to work, all in one place.
+description: Neko is a capital routing layer for real-world assets and stablecoins. Users discover tokenized treasuries, private credit and other RWAs, buy, sell and swap them, use them as collateral, and earn yield on them through vaults, all in one app.
 links:
   website:
-    - nekoprotocol.xyz
-  blog: []
+    - tryneko.io
   x:
-    - x.com
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - nekofinance_
   github:
     - github.com/neko-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/neko-protocol
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - RWA
-    - Tokenization
     - DeFi
-  operating_region: []
+    - Lending
+    - Ramps
+    - Real-World Assets
+    - Savings
+    - Stablecoins
+    - Tokenization
+    - Trading
+    - Yield
+  operating_region:
+    - Global
+    - Latin America
   based_in: Costa Rica
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-148e-7dd5-beff-6b3c77951672/logo/a8808022afae35fc/2026-12-06T09-15-32-495Z-754b1bef8a59a426.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 12671
+  awarded_total: 126710
   submission_urls:
     - communityfund.stellar.org/submissions/recZ4Ex6JdJAe8pof
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 38013
+parts: []
+relations: []

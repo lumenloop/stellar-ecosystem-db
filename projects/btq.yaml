@@ -1,46 +1,54 @@
 title: BTQ
+type: project
 other_names: null
 parent: null
 description: Offers a scaling solution to improve transaction verification speed and cost savings by leveraging zero-knowledge proofs.
 links:
   website:
     - btq.com
-  blog:
-    - btq.com/blog
   x:
     - btq_tech
-  linkedin:
-    - linkedin.com/company/btqag
+  github:
+    - github.com/btq-ag
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@TheQuantumState
+  linkedin:
+    - linkedin.com/company/btqag
+  farcaster: []
+  docs: []
+  blog:
+    - btq.com/blog
+  other: []
   instagram:
     - btqglobal
-  reddit: []
   tiktok:
     - btqtech
   linktree: []
-  github:
-    - github.com/btq-ag
 attributes:
   category: Education & Community
   tags:
-    - ZK
-    - Infrastructure
+    - Privacy
   operating_region:
-    - Thailand
+    - Global
   based_in: Thailand
 images:
-  icon: https://media.lumenloop.com/projects/btq/favicon.svg
   avatar: https://media.lumenloop.com/projects/btq/github_avatar.png
+  icon: https://media.lumenloop.com/projects/btq/favicon.svg
   og_image: https://media.lumenloop.com/projects/btq/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
   awarded_total: 10000
   submission_urls:
     - communityfund.stellar.org/submissions/rec8aXet5GgcZpRYc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 10000
+parts: []
+relations: []

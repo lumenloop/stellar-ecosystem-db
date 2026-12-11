@@ -1,44 +1,56 @@
 title: PayZoll
+type: project
 other_names: null
 parent: null
 description: Crypto-native payroll infrastructure on Stellar, enabling businesses to process salary payments in stablecoins with automated tax compliance.
 links:
   website:
     - payzoll.finance
-  blog: []
   x:
     - payzoll
-  linkedin:
-    - linkedin.com/company/payzoll
+  github:
+    - github.com/payzoll-orgs
   discord:
     - discord.gg/jureymrmjj
   telegram:
     - t.me/+hgwcgg7vpvc5mwi1
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/payzoll
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - _payzoll_
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/payzoll-orgs
 attributes:
   category: Applications
   tags:
-    - Payroll
+    - Automation
+    - Compliance
+    - Cross-Border Payments
+    - Payouts
     - Stablecoins
-    - B2B
   operating_region:
-    - South Asia
+    - Asia Pacific
   based_in: India
 images:
   avatar: https://media.lumenloop.com/projects/payzoll/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/payzoll/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
   awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/rec9NAmWoC4nMcQnC
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

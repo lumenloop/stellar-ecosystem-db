@@ -1,54 +1,57 @@
 title: SODAX
+type: project
 other_names:
-  - Connecting Balanced to Stellar
   - Balanced
-  - Sodax
 parent: null
 description: A cross-network execution and liquidity system spanning 20 networks, including native Bitcoin and tokenized equities (xStocks). Wallets, DEXs, and lending protocols integrate SODAX to ship cross-network features faster and extend their reach to every network SODAX touches. SODAX is infrastructure for modern money.
 links:
   website:
     - sodax.com
-  blog:
-    - sodax.com/news
   x:
     - gosodax
-  linkedin:
-    - linkedin.com/company/gosodax
+  github:
+    - github.com/gosodax/sodax-sdks
   discord:
     - sodax.com/discord
   telegram: []
-  youtube: []
-  instagram:
-    - gosodax
   reddit:
     - r/sodax
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/gosodax
+  farcaster: []
+  docs: []
+  blog:
+    - sodax.com/news
+  other: []
+  instagram:
+    - gosodax
   tiktok: []
   linktree: []
-  github:
-    - github.com/icon-project/sodax-sdks
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
+    - APIs
+    - Bridges
     - DeFi
-    - Infrastructure
-    - SDK
-    - API
-    - Multi-Chain
-    - RWA
-    - Lending & Borrowing
-    - Cross-Chain
-    - Yield
-    - Liquidity
+    - Real-World Assets
     - Trading
-    - Bridge
   operating_region:
-    - New Zealand
+    - Global
   based_in: New Zealand
 images:
-  avatar: https://media.lumenloop.com/projects/sodax/sodax-avatar-tkfxn5.svg
-  icon: https://media.lumenloop.com/projects/sodax/sodax-icon-tkfxmy.svg
+  icon: https://media.lumenloop.com/projects/sodax/sodax-avatar-tkfxn5.svg
   logo: https://media.lumenloop.com/projects/sodax/sodax-logo-tkfxmu.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: SODAX Icon Foundation (Soroban) Smart Contract Audit Report
+      url: sorobansecurity.com/report/82
+      date: '2026-08-01'
+      auditor: Hashlock
+is_scf: true
 scf:
   awarded_round:
     - 25
@@ -57,17 +60,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQKKkneN4Bw49s9
     - communityfund.stellar.org/submissions/recsdvsPQ2rnhYmtS
-mainnet:
-  audits:
-    - name: Smart Contract Audit xCall Soroban Implementation
-      url: sorobansecurity.com/report/11
-      date: '2024-09-30T15:00:00Z'
-      auditor: Сoinspect
-    - name: SODAX Icon Foundation (Soroban) Smart Contract Audit Report
-      url: sorobansecurity.com/report/82
-      date: '2026-08-01T03:11:07.175Z'
-      auditor: Hashlock
-  tokens:
-    - code: SODA
-      issuer: GDYUTHY75A7WUZJQDPOP66FB32BOYGZRXHWTWO4Q6LQTANT5X3V5HNFA
-      decimals: 7
+  total_paid_usd: 122000
+parts: []
+relations: []

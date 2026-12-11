@@ -1,32 +1,38 @@
 title: KMP Stellar SDK
+type: project
 other_names: null
-parent: null
-description: A Kotlin Multiplatform SDK for building applications on the Stellar Network. Write your Stellar integration once in Kotlin and deploy it across JVM (Android, Server), iOS, macOS, and Web (Browser/Node.js) platforms.
+parent: Soneso
+description: The KMP Stellar SDK is a Kotlin Multiplatform library for writing a Stellar integration once in Kotlin and running it on Android, JVM servers, iOS, macOS and the web. It covers transaction building, Horizon, Soroban RPC, contract calls, several SEPs and smart accounts.
 links:
-  website:
-    - github.com/soneso/kmp-stellar-sdk
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/soneso/kmp-stellar-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - Mobile
-    - DevX
+    - SDKs
   operating_region:
     - Global
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
@@ -37,6 +43,11 @@ scf:
     - communityfund.stellar.org/submissions/recj2Qhuxdci3iGk1
     - communityfund.stellar.org/submissions/rec0MbJIuuvMSMAQf
     - communityfund.stellar.org/submissions/recOG6b4532iQG8cO
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 36500
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: soneso
+    target_part: null

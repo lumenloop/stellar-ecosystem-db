@@ -1,44 +1,51 @@
 title: DevTrak
+type: project
 other_names:
   - DevTrak - Developer Onboarding
 parent: null
-description: We are launching Africas first gamified platform for developers to Learn, Build, and Earn real rewards on the Stellar network.
+description: DevTrak is a gamified developer platform in Africa where builders learn smart contract development, build projects, and earn rewards.
 links:
   website:
     - mowblox.com
-  blog:
-    - mowblox.com/blog
   x:
     - mowblox
-  linkedin:
-    - linkedin.com/company/mowblox
+  github:
+    - github.com/mowblox
   discord: []
   telegram:
     - t.me/mowblox
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/mowblox
+  farcaster: []
+  docs: []
+  blog:
+    - mowblox.com/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/mowblox
 attributes:
   category: Applications
   tags:
-    - DevX
-    - e-learning
-  operating_region:
-    - Sub-Saharan Africa
+    - Education
+  operating_region: []
   based_in: Ghana
 images:
   icon: https://media.lumenloop.com/projects/devtrak/favicon.ico
   og_image: https://media.lumenloop.com/projects/devtrak/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 25
   awarded_total: 14000
   submission_urls:
     - communityfund.stellar.org/submissions/reczkFN5xjflJPlb8
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 14000
+parts: []
+relations: []

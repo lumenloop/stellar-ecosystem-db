@@ -1,32 +1,47 @@
 title: Sentora
+type: project
 other_names: null
 parent: null
-description: Sentora is the leading institutional DeFi platform providing curated vault infrastructure, risk management, and capital deployment tools for professional allocators. Non-custodial vaults with real-time analytics and $3B+ deployed across DeFi and real-world assets.
+description: Institutional DeFi platform providing curated yield vaults, risk management, and real-time analytics for professional allocators.
 links:
   website:
     - sentora.com
-  blog: []
   x:
     - sentorahq
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Institutional
+    - Institutions
     - Yield
   operating_region:
-    - global
+    - Global
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0995-7900-a90f-8259ad9f30b5/logo/601c4e7dcc78ac06/2026-12-06T07-45-24-353Z-ac060c5a51886f2f.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: uses
+    source_part: null
+    target: upshift
+    target_part: null

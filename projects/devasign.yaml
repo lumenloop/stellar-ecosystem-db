@@ -1,47 +1,54 @@
 title: DevAsign
+type: project
 other_names: null
 parent: null
-description: DevAsign streamlines open-source project management by automating bounty payouts and intelligently handling pull requests with advanced AI review.
+description: AI code reviewer that checks pull requests against the ticket, issue thread and linked material rather than the diff alone, with optional bounties on open-source issues paid in USDC from an escrow contract once the fix is merged.
 links:
   website:
     - devasign.com
-  blog: []
   x:
     - devasign
-  linkedin:
-    - linkedin.com/company/devasign
+  github:
+    - github.com/devasignhq
   discord:
     - discord.gg/GtvqA4UPwT
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/devasign
+  farcaster: []
+  docs:
+    - devasign.com/docs
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/devasignhq
 attributes:
   category: Developer Tooling
   tags:
-    - Automation
-    - DevX
     - AI
+    - Automation
+    - Payouts
   operating_region:
-    - Sub-Saharan Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
-    - South Asia
+    - Global
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/devasign/favicon.svg
   avatar: https://media.lumenloop.com/projects/devasign/github_avatar.png
+  icon: https://media.lumenloop.com/projects/devasign/favicon.svg
   logo: https://media.lumenloop.com/projects/devasign/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
-  awarded_total: 160000
+  awarded_total: 80000
   submission_urls:
     - communityfund.stellar.org/submissions/recPtIJ6s4UFHTEWs
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 160000
+parts: []
+relations: []

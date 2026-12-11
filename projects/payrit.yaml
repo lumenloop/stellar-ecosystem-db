@@ -1,50 +1,57 @@
 title: PAYRIT
+type: project
 other_names: null
 parent: null
-description: Payrit is a fintech service that is aimed at bridging the gap between the banked and the unbanked, allowing payments from, within and to both user groups, redefining in-person payments in Nigeria and Africa at large.   We are using modern technologies like QR payments and TAP technology for local and international transactions creating a cashless society that's dependable and safer for individuals and business owners.
+description: Payrit is a fintech payments app for Nigeria and Africa that supports local and cross-border transactions using QR codes and tap-to-pay for individuals and merchants.
 links:
   website:
     - payrit.com
-  blog:
-    - blog.payrit.com
   x:
     - payrithq
-  linkedin:
-    - linkedin.com/company/payrit
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/docs.google.com/document/d/1rs5mjjzkl2kzmqpvuzrrnjnhdx0gajosaff6wibgtz0/edit?usp=sharing
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/payrit
+  farcaster: []
+  docs: []
+  blog:
+    - blog.payrit.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
+    - Financial Inclusion
+    - Merchant Payments
     - Payments
-    - Unbanked
-    - On-Off Ramp
-    - Stablecoins
-    - Mobile
-    - POS
-    - Merchant
+    - Ramps
     - Remittances
+    - Stablecoins
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/payrit/favicon.ico
   logo: https://media.lumenloop.com/projects/payrit/logo.svg
   og_image: https://media.lumenloop.com/projects/payrit/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
-  awarded_total: 31861
+  awarded_total: 47792
   submission_urls:
     - communityfund.stellar.org/submissions/recEJRd6JhFc2yJDj
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 31861.33
+parts: []
+relations: []

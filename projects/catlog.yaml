@@ -1,39 +1,52 @@
 title: Catlog
+type: project
 other_names: null
 parent: null
-description: Catlog gives African businesses the tools to set up an online store, manage orders & records easily, and collect payments locally & internationally without hassle.
+description: Catlog is a business app for small businesses in Africa. Sellers set up an online store, take orders, keep records and inventory, collect payments locally and internationally, and arrange deliveries.
 links:
   website:
     - catlog.shop
-  blog: []
   x:
-    - myshopcatlog
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - catlogshop
   github:
     - github.com/catlog-shop
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/myshopcatlog
+  farcaster: []
+  docs: []
+  blog:
+    - catlog.shop/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Merchant
+    - Merchant Payments
     - Payments
-    - B2B
+    - Payouts
+    - Stablecoins
   operating_region:
-    - africa
+    - Africa
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1390-7b8e-87e5-2dc9d1150e37/logo/6ca8493bcbfa4358/2026-12-06T09-07-43-368Z-d4e6ba7976e9810e.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 58200
+  awarded_total: 97000
   submission_urls:
     - communityfund.stellar.org/submissions/recsiz2GRs1xJ12HU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 58200
+parts: []
+relations: []

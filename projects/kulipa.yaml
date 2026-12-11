@@ -1,48 +1,50 @@
 title: Kulipa
+type: project
 other_names:
   - Kulipa Debit Card
 parent: null
 description: A card that enables payments in stablecoin where Visa and Mastercard are accepted, with settlement on Stellar.
 links:
-  website:
-    - kulipa.xyz
-  blog:
-    - kulipa.xyz/blog
+  website: []
   x:
     - kulipaxyz
-  linkedin:
-    - linkedin.com/company/kulipa-inc
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@kulipa-xyz
+  linkedin:
+    - linkedin.com/company/kulipa-inc
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
     - Payments
-    - Anchor
-    - KYC
-    - Wallet Infra
-  operating_region:
-    - Europe & Central Asia
-    - Latin America & Caribbean
-  based_in: United Kingdom
+    - Stablecoins
+  operating_region: []
+  based_in: France
 images:
   icon: https://media.lumenloop.com/projects/kulipa/apple_touch.jpg
   logo: https://media.lumenloop.com/projects/kulipa/logo.svg
   og_image: https://media.lumenloop.com/projects/kulipa/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 31
-  awarded_total: 100000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recon7Vnw25iu3Faw
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

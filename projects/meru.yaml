@@ -1,45 +1,55 @@
 title: Meru
+type: project
 other_names: null
 parent: null
 description: Financial services app for Freelancers and remote workers in Latin America.
 links:
   website:
     - getmeru.com
-  blog:
-    - getmeru.com/blog
   x:
     - somosmeru
-  linkedin:
-    - linkedin.com/company/meru-r3mit-solutions-inc
+  github: []
   discord:
     - discord.gg/dgAdX37rHN
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/ucaskxcwwm7oot5bwimgttrg
+  linkedin:
+    - linkedin.com/company/meru-r3mit-solutions-inc
+  farcaster: []
+  docs: []
+  blog:
+    - getmeru.com/blog
+  other: []
   instagram:
     - meru.app
-  reddit: []
   tiktok:
     - meru.app
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - P2P
     - Cross-Border Payments
     - DeFi
+    - Freelance
+    - Payments
+    - Ramps
     - Savings
-    - Freelancers
-    - Moneygram
+    - Wallets
   operating_region:
-    - Latin America & Caribbean
+    - Europe
+    - Latin America
+    - North America
   based_in: Colombia
 images:
   icon: https://media.lumenloop.com/projects/meru/apple_touch.png
   og_image: https://media.lumenloop.com/projects/meru/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
@@ -50,6 +60,6 @@ scf:
     - communityfund.stellar.org/submissions/reck9KKpu9MWkU3Bf
     - communityfund.stellar.org/submissions/recdQqHy4AR9ZBWyO
     - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 225360
+parts: []
+relations: []

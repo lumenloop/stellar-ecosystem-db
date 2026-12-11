@@ -1,0 +1,40 @@
+title: Solar Wallet
+type: project
+other_names: null
+parent: null
+description: Open-source multi-signature Stellar wallet developed by SatoshiPay for desktop and mobile, supporting XLM, custom assets, and SDEX trading.
+links:
+  website:
+    - solarwallet.io
+  x: []
+  github:
+    - github.com/satoshipay/solar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Wallets
+  operating_region:
+    - Global
+  based_in: Germany
+images:
+  logo: https://media.lumenloop.com/projects/01a25cf0-9696-735e-be32-7a6ce0c8becc/logo/b901fbe3912f48ef/2026-12-09T22-34-01-832Z-00da892fbf9e5149.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

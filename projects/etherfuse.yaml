@@ -1,44 +1,55 @@
 title: Etherfuse
+type: project
 other_names: null
 parent: null
 description: Etherfuse offers Stablebonds, tokenized government bonds that provide retail investors with secure and transparent yield bearing investment opportunities.
 links:
   website:
     - etherfuse.com
-  blog:
-    - etherfuse.substack.com
   x:
     - etherfuse
-  linkedin:
-    - linkedin.com/company/etherfuse
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/etherfuse
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/etherfuse
+  farcaster: []
+  docs: []
+  blog:
+    - etherfuse.substack.com
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Tokenization
-    - RWA
+    - Real-World Assets
     - Stablecoins
+    - Tokenization
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/etherfuse/apple_touch.png
   avatar: https://media.lumenloop.com/projects/etherfuse/github_avatar.png
+  icon: https://media.lumenloop.com/projects/etherfuse/apple_touch.png
   logo: https://media.lumenloop.com/projects/etherfuse/logo.svg
 mainnet:
-  audits: []
   tokens:
-    - code: CETES
+    -
+      code: CETES
       issuer: GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
       decimals: 7
-    - code: USTRY
+    -
+      code: USTRY
       issuer: GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
       decimals: 7
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

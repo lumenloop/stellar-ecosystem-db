@@ -1,34 +1,42 @@
 title: Wave
+type: project
 other_names: null
 parent: null
 description: Wave is a mobile money service operating in Africa, allowing users to deposit, withdraw, pay bills, and send money with minimal fees.
 links:
   website:
     - wave.com
-  blog:
-    - wave.com/en/blog
   x:
     - wave_ug
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - wave.com/en/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Payments
-    - Mobile
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Uganda
 images:
   icon: https://media.lumenloop.com/projects/wave/favicon.png
   logo: https://media.lumenloop.com/projects/wave/logo.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

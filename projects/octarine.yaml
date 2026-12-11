@@ -1,39 +1,56 @@
 title: Octarine
+type: project
 other_names: null
-parent: null
-description: |-
-  Tokenized RWAs, such as funds, T-Bills or private credit products, are difficult to trade on traditional DEXs because they are regulated, fragmented and often include redemption periods. This lack of instant liquidity limits their use in DeFi, especially for lending market liquidations, margin calls or fast exits from a RWA into a stablecoin.
-
-  Octarine solves this problem through RFQ-based auctions. When a user or protocol needs liquidity, selected liquidity providers compete to offer the best executable price. The winning LP takes the asset, waits for its redemption period and earns a premium, while the user receives immediate liquidity. Octarine can also accept bids from third-party protocols and structure dedicated liquidity facilities, increasing available depth and price quality without leaving capital idle.
-
-  On Stellar, Octarine aims to deploy this liquidity layer for tokenized assets and enable faster and deeper secondary RWA markets.
+parent: Mystic
+description: Octarine is an RFQ marketplace for instantly selling tokenized real-world assets such as tokenized funds and T-bills. Holders list an asset and trading firms bid a discount per day of the issuer's redemption time, the winning bid settles in a single atomic transaction for stablecoins, and lending markets can plug it in as a fallback liquidator for tokenized collateral.
 links:
   website:
     - octarine.finance
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - octarinefi
   github:
     - github.com/mystic-finance/stellar-rfq
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.octarine.finance/
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
-  tags: []
-  operating_region: []
-  based_in: null
-images: null
+  tags:
+    - Automation
+    - DeFi
+    - Real-World Assets
+    - Trading
+  operating_region:
+    - Global
+  based_in: Portugal
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0ea4-78e0-b773-34673a5538ed/logo/cd94b3acddd36869/2026-12-06T09-15-34-509Z-1a7845cf0706429b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 38910
+  awarded_total: 129700
   submission_urls:
     - communityfund.stellar.org/submissions/recbRpXosPJ3lhhgr
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 38910
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: mystic
+    target_part: null

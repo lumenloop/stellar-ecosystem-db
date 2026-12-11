@@ -1,34 +1,43 @@
 title: Blockaid
+type: project
 other_names: null
 parent: null
 description: Blockaid is an onchain security platform that provides real-time detection and response for Web3 builders and operators. The platform monitors, detects, and responds to fraud, scams, phishing, and exploits before they happen. Founded in 2022 by former Israeli cyber intelligence operatives, Blockaid is trusted by leading Web3 companies including Coinbase, MetaMask, Stellar, Polymarket, and World.org.
 links:
   website:
     - blockaid.io
-  blog: []
   x:
     - blockaid_
-  linkedin:
-    - linkedin.com/company/blockaid
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blockaid-official
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/blockaid
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Security
-    - Multi-Chain
   operating_region:
     - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/blockaid/blockaid-github_avatar-tgb1in.webp
+  icon: https://media.lumenloop.com/projects/blockaid/blockaid-github_avatar-tgb1in.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

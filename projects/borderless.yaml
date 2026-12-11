@@ -1,32 +1,45 @@
-title: Borderless
+title: Borderless Payments
+type: project
 other_names: null
 parent: null
 description: Borderless empowers migrant workers and financial institutions by using Stellar's blockchain and stablecoins to enable instant, low-cost, real-time remittances through an API that seamlessly connects local payment rails globally.
 links:
   website:
     - borderlesspayments.xyz
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/borderless-payments
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - APIs
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Institutions
     - Payments
     - Remittances
-    - API
   operating_region:
     - Global
   based_in: Spain
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-2c54-7eac-a1cf-1ecef3ad9960/logo/33514bec6b821bce/2026-12-06T08-50-02-668Z-501825d9048f01d4.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -35,6 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec32utFP3jR18fr7
     - communityfund.stellar.org/submissions/recWsJsebcTT9zF3Q
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 125500
+parts: []
+relations: []

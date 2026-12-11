@@ -1,30 +1,39 @@
 title: Solarkraft
+type: project
 other_names: null
 parent: null
 description: Runtime monitoring of Soroban smart contracts to aid developers and auditors in finding critical bugs before and in production.
 links:
-  website:
-    - github.com/freespek/solarkraft
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/freespek/solarkraft
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Security
+    - Smart Contracts
   operating_region:
     - Global
   based_in: Austria
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
@@ -33,6 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec05ielYqgWQu4OH
     - communityfund.stellar.org/submissions/recTmGxt9atX6ovnz
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 117000
+parts: []
+relations: []

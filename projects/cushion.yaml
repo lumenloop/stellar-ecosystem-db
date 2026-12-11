@@ -1,39 +1,47 @@
 title: Cushion
+type: project
 other_names: null
 parent: null
-description: Non-custodial capital protection strategies on Stellar, implemented as SEP-56 tokenized vaults built on Soroban smart contracts. Cushion dynamically rebalances between risky Stellar assets (including digital assets and RWAs) and stablecoins using a CPPI (Constant Proportion Portfolio Insurance) model, preserving a predefined downside protection floor while optimizing performance.
+description: Cushion offers capital protection strategies as non-custodial tokenized vaults. The vaults rebalance between riskier assets and stablecoins to keep a set downside protection floor.
 links:
   website:
     - cushion.trade
-  blog: []
   x:
     - cushiondottrade
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cushyon
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Risk Management
     - Yield
-  operating_region:
-    - Europe
+  operating_region: []
   based_in: France
-images: null
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-ff55-7a80-bd3c-6320febc2912/icon/6cb67339655795c1/2026-12-10T03-17-56-857Z-ef6379c10eb8aec2.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 71040
+  awarded_total: 118400
   submission_urls:
     - communityfund.stellar.org/submissions/recXDwjJMgr0FVTR6
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 71040
+parts: []
+relations: []

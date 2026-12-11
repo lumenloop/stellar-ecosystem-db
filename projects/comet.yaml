@@ -1,32 +1,46 @@
 title: Comet
+type: project
 other_names: null
 parent: null
 description: Comet is a weighted AMM protocol that offers soroban projects a flexible solution set when picking liquidity venues.
 links:
-  website:
-    - github.com/cometdex
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cometdex
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - DeFi
+    - Trading
   operating_region:
     - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/comet/github_avatar.png
+  icon: https://media.lumenloop.com/projects/comet/github_avatar.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Comet Audit
+      url: sorobansecurity.com/report/14
+      date: '2024-01-14'
+      auditor: OtterSec
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -35,10 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recG7Kj7ouwAFP2XY
     - communityfund.stellar.org/submissions/recIRbsKDA1ayFXCF
-mainnet:
-  audits:
-    - name: Comet Audit
-      url: sorobansecurity.com/report/14
-      date: '2024-01-14T15:00:00Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 291000
+parts: []
+relations: []

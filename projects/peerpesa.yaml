@@ -1,47 +1,55 @@
 title: PeerPesa
+type: project
 other_names: null
 parent: null
 description: PeerPesa is a P2P blockchain-based remittance platform that enables fast, affordable cross-border payments using Stellar's XLM, with direct integration to mobile money and bank accounts across East Africa.
 links:
   website:
     - peerpesa.co
-  blog: []
   x:
     - peer_pesa
-  linkedin:
-    - linkedin.com/company/peerpesa
+  github:
+    - github.com/peerpesa-dapp/peerpesa-web3
   discord:
     - discord.gg/hxzdqsEx
   telegram:
     - t.me/peerpesa
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@peerpesa
+  linkedin:
+    - linkedin.com/company/peerpesa
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
-    - peerpesa
-  reddit: []
+    - peer_pesa
   tiktok:
     - peerpesa
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - P2P
     - Cross-Border Payments
-    - Mobile
-    - DEX
-    - Remittances
     - Payments
+    - Remittances
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Uganda
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-7737-7991-97ec-1b7a0930c0bb/logo/313b1b08bef4dbef/2026-12-10T03-43-34-071Z-a1963f5b9573b6ca.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 33
   awarded_total: 45000
   submission_urls:
     - communityfund.stellar.org/submissions/recj3q75Rnnn3ahfb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45000
+parts: []
+relations: []

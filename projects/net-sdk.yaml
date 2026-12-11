@@ -1,44 +1,58 @@
 title: .NET SDK
+type: project
 other_names: null
-parent: null
-description: A .NET/C# SDK for building applications on the Stellar network. Enables C# and .NET developers to interact with the Stellar blockchain, manage accounts, submit transactions, work with Stellar assets, and integrate Stellar and Soroban smart contract functionality into .NET applications.
+parent: Beans
+description: A .NET and C# SDK for building Stellar apps. It lets .NET developers manage accounts, build and submit transactions, work with assets, and connect to Horizon and RPC servers, including calls to Soroban smart contracts.
 links:
   website: []
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/beans-bv/dotnet-stellar-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - beans-bv.github.io/dotnet-stellar-sdk
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - SDK
-    - Library
-    - DevX
-  operating_region: []
+    - SDKs
+  operating_region:
+    - Global
   based_in: Netherlands
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q1 '26
+    - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '26
+    - SCF Public Goods - Q4 '25
     - SCF Public Goods - Q4 '26
   awarded_total: 57989
   submission_urls:
-    - communityfund.stellar.org/submissions/recZI8ON0P9rA5DjN
-    - communityfund.stellar.org/submissions/recXyi1ASnO1brLZp
     - communityfund.stellar.org/submissions/recMcq4mq7LQuMPf3
+    - communityfund.stellar.org/submissions/recZI8ON0P9rA5DjN
     - communityfund.stellar.org/submissions/recBx6gBee154FVnG
+    - communityfund.stellar.org/submissions/recXyi1ASnO1brLZp
     - communityfund.stellar.org/submissions/rec9qqW7vNgAuRrZl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 57989
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: beans
+    target_part: null

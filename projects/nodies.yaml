@@ -1,45 +1,53 @@
 title: Nodies
+type: project
 other_names: null
 parent: null
 description: Nodies is a Web3 infrastructure platform offering high-performance RPC and Horizon services for the Stellar network on both mainnet and testnet.
 links:
   website:
     - nodies.app
-  blog:
-    - blog.nodies.app
   x:
     - nodies_infra
-  linkedin:
-    - linkedin.com/company/nodies
+  github:
+    - github.com/nodiesorg
   discord:
     - nodies.app/discord
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/nodies
+  farcaster: []
+  docs: []
+  blog:
+    - blog.nodies.app
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/nodiesorg
 attributes:
   category: Infrastructure & Services
   tags:
+    - APIs
     - RPC
-    - API
-    - Nodes
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/nodies/favicon.svg
   avatar: https://media.lumenloop.com/projects/nodies/github_avatar.png
+  icon: https://media.lumenloop.com/projects/nodies/favicon.svg
   logo: https://media.lumenloop.com/projects/nodies/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 62000
   submission_urls:
     - communityfund.stellar.org/submissions/recwxiAUvdOz3nlNh
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 62000
+parts: []
+relations: []

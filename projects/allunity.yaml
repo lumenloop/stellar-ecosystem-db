@@ -1,0 +1,51 @@
+title: AllUnity
+type: institution
+other_names: null
+parent: null
+description: AllUnity is a BaFin-regulated e-money institution and joint venture of DWS, Flow Traders, and Galaxy based in Frankfurt. It issues MiCAR-compliant fiat-backed stablecoins including EURAU for institutional payments, liquidity, and settlement.
+links:
+  website:
+    - allunity.com
+  x:
+    - allunitystable
+  github:
+    - github.com/allunity
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Compliance
+    - Institutions
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Europe
+  based_in: Germany
+images:
+  logo: https://media.lumenloop.com/projects/01a252b8-32fc-7d60-a25d-1170b1db47f8/logo/ae2e58bf639bf7b1/2026-12-07T22-56-26-394Z-54096b4489b48e62.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: eurau
+    name: EURAU
+    kind: product
+    status: active
+    one_liner: MiCAR-compliant euro-backed stablecoin issued by AllUnity, live on Stellar since April 2026.
+    parent_part: null
+relations: []

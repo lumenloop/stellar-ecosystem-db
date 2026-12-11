@@ -1,49 +1,58 @@
 title: Lobster
-other_names:
-  - Institutional Liquidity Infrastructure for Stellar
+type: project
+other_names: null
 parent: null
-description: Liquidity pool optimization platform on Stellar, providing automated strategies for maximizing AMM returns and managing impermanent loss.
+description: Lobster is an automated liquidity management platform that runs strategies on exchange liquidity pools, rebalancing positions to earn fees and manage impermanent loss.
 links:
   website:
     - lobster-protocol.com
-  blog:
-    - medium.com/@lobster-protocol
   x:
     - lobsterprotocol
-  linkedin:
-    - linkedin.com/company/lobster-protocol
-  discord:
-    - discord.gg/4zE6nyBCYA
-  telegram:
-    - t.me/alexis_lobster
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lobster-protocol
+  discord:
+    - discord.gg/4zE6nyBCYA
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/lobster-protocol
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@lobster-protocol
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - DeFi
-    - Liquidity
+    - Analytics
     - Automation
+    - DeFi
+    - Trading
+    - Yield
   operating_region:
-    - France
+    - Global
   based_in: France
 images:
-  icon: https://media.lumenloop.com/projects/lobster/apple_touch.png
   avatar: https://media.lumenloop.com/projects/lobster/github_avatar.png
+  icon: https://media.lumenloop.com/projects/lobster/apple_touch.png
   logo: https://media.lumenloop.com/projects/lobster/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
     - 42
-  awarded_total: 225150
+  awarded_total: 224000
   submission_urls:
     - communityfund.stellar.org/submissions/recJ8JRD0fUAuiZn6
     - communityfund.stellar.org/submissions/recO8Z0J0DohwPyBm
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 225150
+parts: []
+relations: []

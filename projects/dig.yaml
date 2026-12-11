@@ -1,38 +1,52 @@
 title: Dig
+type: project
 other_names: null
 parent: null
-description: Dig is an AI-powered on-chain analytics and trading terminal for Stellar DeFi. It provides a unified dashboard to explore protocol metrics (TVL, volume, APY) across Blend, Aquarius, Soroswap, and DeFindex, aggregate multi-wallet portfolios, receive smart on-chain alerts, and execute non-custodial swaps, deposits, and rebalances directly from the interface.
+description: Dig is an AI-assisted on-chain analytics and trading terminal. Its DeFi dashboard tracks protocol metrics, aggregates multi-wallet portfolios and alerts, and lets users swap and deposit directly from the interface.
 links:
   website:
     - getdig.ai
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - dig_agentic
   github:
     - github.com/mael-wnb/dig-stellar
+  discord:
+    - discord.gg/3qaPSTt3k7
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.getdig.ai/dig
+  blog: []
+  other:
+    - dig-stellar-web.vercel.app
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - DeFi
     - Analytics
-    - AI
+    - DeFi
+    - Trading
   operating_region:
-    - global
+    - Global
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0236-7ad6-827b-c5f7a1595bdb/logo/0484de7d31d02ddb/2026-12-06T09-10-20-379Z-7af7c6a7cce2fd6a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 75750
+  awarded_total: 75000
   submission_urls:
     - communityfund.stellar.org/submissions/recJYN4fvS3EaRjp7
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75750
+parts: []
+relations: []

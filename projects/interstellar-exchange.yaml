@@ -1,0 +1,54 @@
+title: Interstellar Exchange
+type: project
+other_names:
+  - Interstellar
+  - The Interstellar Platform
+parent: null
+description: Interstellar is a non-custodial wallet and decentralized exchange.
+links:
+  website:
+    - interstellar.exchange
+  x: []
+  github:
+    - github.com/interstellartech
+  discord: []
+  telegram:
+    - t.me/interstellardex
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/ucvqdng5ppp8wccqy2-hoc7w/videos
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@fintechcm
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Tokenization
+    - Trading
+    - Wallets
+  operating_region: []
+  based_in: Nigeria
+images:
+  avatar: https://media.lumenloop.com/projects/interstellar/github_avatar.png
+  icon: https://media.lumenloop.com/projects/interstellar/apple_touch.png
+  logo: https://media.lumenloop.com/projects/interstellar/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 5
+  awarded_total: 44868
+  submission_urls:
+    - communityfund.stellar.org/submissions/recxPA89AEpKyJpcP
+  total_paid_usd: 44868.2
+parts: []
+relations: []

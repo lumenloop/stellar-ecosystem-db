@@ -1,4 +1,5 @@
 title: Copperx
+type: project
 other_names:
   - Copperx - Gateway and Payout
 parent: null
@@ -6,45 +7,53 @@ description: Copperx offers a unified API and toolkit that enables businesses to
 links:
   website:
     - copperx.io
-  blog:
-    - copperx.io/blog
   x:
     - copperxhq
-  linkedin:
-    - linkedin.com/company/copperx
+  github:
+    - github.com/copperxhq
   discord: []
   telegram:
     - t.me/+bvxxaalfhf8wmdfl
-  youtube:
-    - youtube.com/@copperxhq
-  instagram:
-    - copperxhq
   reddit:
     - r/copperx
+  medium: []
+  youtube:
+    - youtube.com/@copperxhq
+  linkedin:
+    - linkedin.com/company/copperx
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - copperxhq
   tiktok: []
   linktree: []
-  github:
-    - github.com/copperxhq
 attributes:
   category: Applications
   tags:
+    - APIs
+    - Cross-Border Payments
+    - Merchant Payments
     - Payments
-    - Payment Gateway
-    - API
-    - B2B
+    - Payouts
   operating_region:
     - Global
   based_in: United Arab Emirates
 images:
-  icon: https://media.lumenloop.com/projects/copperx/apple_touch.png
   avatar: https://media.lumenloop.com/projects/copperx/github_avatar.png
+  icon: https://media.lumenloop.com/projects/copperx/apple_touch.png
   og_image: https://media.lumenloop.com/projects/copperx/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/rec02RUwR3wO7gsH3
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

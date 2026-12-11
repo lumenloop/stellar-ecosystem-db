@@ -1,48 +1,58 @@
 title: BlockEden.xyz
+type: project
 other_names: null
 parent: null
-description: Stellar Soroban Indexer and GraphQL.
+description: BlockEden.xyz is a Web3 infrastructure provider offering blockchain RPC endpoints, Soroban indexing and GraphQL APIs, and merchant crypto payment tools.
 links:
   website:
     - blockeden.xyz
-  blog:
-    - paragraph.com/@blockeden-xyz
-    - blockeden.xyz/blogs
   x:
     - blockedenhq
-  linkedin:
-    - linkedin.com/in/dora-noda-35952622a
+  github:
+    - github.com/blockedenhq
   discord:
     - discord.gg/eWZvE4RSBw
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@BlockEdenHQ
+  linkedin:
+    - linkedin.com/in/dora-noda-35952622a
+  farcaster: []
+  docs: []
+  blog:
+    - blockeden.xyz/blogs
+    - paragraph.com/@blockeden-xyz
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/blockedenhq
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - API
-    - Multi-Chain
+    - APIs
+    - Analytics
+    - Indexing
+    - RPC
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/blockeden-xyz/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/blockeden-xyz/github_avatar.png
+  icon: https://media.lumenloop.com/projects/blockeden-xyz/apple_touch.svg
   logo: https://media.lumenloop.com/projects/blockeden-xyz/logo.svg
   og_image: https://media.lumenloop.com/projects/blockeden-xyz/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 18
   awarded_total: 139999
   submission_urls:
     - communityfund.stellar.org/submissions/recR2IbUJQTFDHKpA
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 139999
+parts: []
+relations: []

@@ -1,40 +1,55 @@
 title: Normal Finance
+type: project
 other_names:
   - Normal
 parent: null
-description: Normal Finance is a multi-chain synthetic asset protocol that enables investors to gain exposure to various assets, asset indexes, and yield protocols across Stellar and Solana.
+description: A self-custody multi-asset crypto wallet with biometric sign-in, USDC yield savings, and cash deposits and withdrawals for everyday users.
 links:
   website:
     - normalfinance.io
-  blog:
-    - normalfi.substack.com
   x:
     - normalfi
-  linkedin:
-    - linkedin.com/company/normalfi
+  github:
+    - github.com/normalfinance
   discord:
     - discord.gg/xQMvceZjeS
   telegram:
     - t.me/normalfinance
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/normalfi
+  farcaster: []
+  docs: []
+  blog:
+    - normalfi.substack.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/normalfinance
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
+    - Trading
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/normal-finance/favicon.ico
   avatar: https://media.lumenloop.com/projects/normal-finance/github_avatar.png
+  icon: https://media.lumenloop.com/projects/normal-finance/favicon.ico
   logo: https://media.lumenloop.com/projects/normal-finance/logo.svg
   og_image: https://media.lumenloop.com/projects/normal-finance/og.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Stellar AMM - Normal Finance
+      url: sorobansecurity.com/report/48
+      date: '2025-08-14'
+      auditor: Halborn
+is_scf: true
 scf:
   awarded_round:
     - 31
@@ -45,10 +60,6 @@ scf:
     - communityfund.stellar.org/submissions/rec1aqc0VAiLYnxnM
     - communityfund.stellar.org/submissions/rec0UnKSTGMPPkCYJ
     - communityfund.stellar.org/submissions/recmkinSEoCU712Jo
-mainnet:
-  audits:
-    - name: Stellar AMM - Normal Finance
-      url: sorobansecurity.com/report/48
-      date: '2025-08-14T15:00:00Z'
-      auditor: Halborn
-  tokens: []
+  total_paid_usd: 200000
+parts: []
+relations: []

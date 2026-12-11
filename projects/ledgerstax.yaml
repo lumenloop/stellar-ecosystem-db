@@ -1,35 +1,46 @@
 title: LedgersTax
+type: project
 other_names: null
 parent: null
 description: LedgersTax exports your Stellar transactions history for tax reporting. Comprehensive taxable events data in a few clicks – saving time, alleviating headache. Even on the moon, you still have to file taxes.
 links:
   website:
     - ledgers.tax
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Accounting
+    - Analytics
+    - Compliance
   operating_region:
     - Global
   based_in: Portugal
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c734-7e49-8248-2d025a9ae301/logo/5e55f6a92d377d0b/2026-12-10T03-07-07-886Z-69010de33312e8b2.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 35
   awarded_total: 96000
   submission_urls:
     - communityfund.stellar.org/submissions/recaRnPsBR2ZZIVpU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 96000
+parts: []
+relations: []

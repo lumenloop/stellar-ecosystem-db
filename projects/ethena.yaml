@@ -1,0 +1,47 @@
+title: Ethena
+type: project
+other_names:
+  - Ethena Labs
+  - USDe
+  - sUSDe
+parent: null
+description: Synthetic dollar protocol issuing USDe and its yield-bearing staked version sUSDe, maintaining a dollar peg through hedged collateral and derivatives.
+links:
+  website:
+    - ethena.fi
+  x:
+    - ethena_labs
+  github:
+    - github.com/ethena-labs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.ethena.fi
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Stablecoins
+    - Yield
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a259cb-0b10-7ec0-a4d4-c538054c4b49/logo/e33880fe1d4c0574/2026-12-09T07-54-18-541Z-bef2b40076bf631f.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

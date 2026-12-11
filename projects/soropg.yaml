@@ -1,37 +1,46 @@
 title: soropg
+type: project
 other_names: null
 parent: null
 description: SoroPG (Soroban Playground) is a browser-based web IDE for writing, testing, and deploying Soroban smart contracts on Stellar — no local CLI required. Features include a Monaco code editor, WASM compilation, wallet generation, contract deployment, function invocation, multi-file workspaces, GitHub URL loading, and local testnet support.
 links:
   website:
     - soropg.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/jamesbachini/soroban-playground
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
-    - Rust
+    - Developer Tools
+    - Smart Contracts
   operating_region:
     - Global
   based_in: United Kingdom
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - SCF Public Goods - Q2 '26
   awarded_total: 17500
   submission_urls:
     - communityfund.stellar.org/submissions/recRG18ipsAV2NRNk
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 17500
+parts: []
+relations: []

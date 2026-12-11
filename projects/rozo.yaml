@@ -1,41 +1,57 @@
 title: Rozo
-other_names:
-  - ROZO - One Tap to Pay
+type: project
+other_names: null
 parent: null
-description: ROZO simplifies crypto-native payments to just 1 tap by providing an intent-based API. Crypto is a more efficient form of money, but using it in everyday life is still too complicated — you have to choose a wallet, a token, and a chain. We simplify this through intent abstraction and integration with hardware and agents, making payments possible with just one tap or click.
+description: ROZO is a crypto payments service that lets people pay for AI services, domains and hosting with the stablecoins and crypto they already hold. It also offers a cross-chain USDC bridge, a checkout SDK and phone POS for merchants, and payment tools for AI agents.
 links:
   website:
     - rozo.ai
-  blog: []
   x:
     - rozoai
-  linkedin:
-    - linkedin.com/company/rozoweb3
+  github:
+    - github.com/rozoai
   discord:
     - discord.gg/EfWejgTbuU
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@rozoai
+  linkedin:
+    - linkedin.com/company/rozoweb3
+  farcaster: []
+  docs:
+    - docs.rozo.ai
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/rozoai
 attributes:
   category: Financial Protocols
   tags:
-    - Payments
-    - API
+    - AI
+    - APIs
     - Automation
+    - Bridges
+    - Merchant Payments
+    - Payments
   operating_region:
-    - East Asia & Pacific
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/rozo/apple_touch.png
   avatar: https://media.lumenloop.com/projects/rozo/github_avatar.png
+  icon: https://media.lumenloop.com/projects/rozo/apple_touch.png
   logo: https://media.lumenloop.com/projects/rozo/logo.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Smart Contract Code Review and Security Analysis Report for Rozo
+      url: sorobansecurity.com/report/74
+      date: '2026-03-30'
+      auditor: Hacken
+is_scf: true
 scf:
   awarded_round:
     - 38
@@ -44,10 +60,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5Y2MKyAzTJ6flK
     - communityfund.stellar.org/submissions/recgILHYysr76AfCt
-mainnet:
-  audits:
-    - name: Smart Contract Code Review and Security Analysis Report for Rozo
-      url: sorobansecurity.com/report/74
-      date: '2026-03-30T07:29:08.329Z'
-      auditor: Hacken
-  tokens: []
+  total_paid_usd: 248000
+parts: []
+relations: []

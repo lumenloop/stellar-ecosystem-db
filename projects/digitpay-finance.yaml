@@ -1,40 +1,51 @@
 title: Digitpay Finance
+type: project
 other_names:
   - Stellar Rails for African Payments
 parent: null
-description: Digitpay simplifies how individuals and businesses send, spend, receive, and manage money across borders. Built on Stellar, it enables users to receive crypto instantly into dedicated wallet addresses and spend it in their preferred local currency (including Nigerian Naira), with automatic and transparent currency settlement on the backend. The platform also enables merchants to accept cryptocurrency payments while receiving funds in their chosen fiat currency. Digitpay offers web and mobile apps designed for everyday use, with a focus on security, speed, and transparency.
+description: Digitpay Finance is a cross-border crypto-to-fiat wallet and merchant payments platform for Africa. Users receive crypto and spend in local currencies such as NGN, and merchants accept crypto with local fiat settlement.
 links:
   website:
     - digitpay.finance
-  blog: []
   x:
     - digitpayfinance
-  linkedin:
-    - linkedin.com/company/digitpayfinance
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/digitpayfinance
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
-    - On-Off Ramp
-    - Merchant
+    - Merchant Payments
+    - Payments
+    - Payouts
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f799-7548-87f8-2c9101c8a7d1/logo/d6923a856f2f5c3b/2026-12-06T09-10-22-330Z-bbaca4ae774b506c.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-  awarded_total: 48000
+  awarded_total: 80000
   submission_urls:
     - communityfund.stellar.org/submissions/recJabIedyseyR3lT
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 80000
+parts: []
+relations: []

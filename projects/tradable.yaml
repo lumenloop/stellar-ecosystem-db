@@ -1,0 +1,41 @@
+title: Tradable
+type: project
+other_names: null
+parent: null
+description: Tradable is a private asset marketplace and tokenization platform focused on private credit. In July 2026 it announced an integration with Stellar to tokenize up to $1 billion of private credit assets. In October 2026, Victory Park Capital and Tradable launched VALTS on Stellar, a tokenized feeder fund that gives qualified U.S. investors access to Victory Park's AltsABF asset-backed credit interval fund.
+links:
+  website:
+    - tradable.xyz
+  x:
+    - tradable_xyz
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - North America
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a232b9-f9d4-7b1b-a7b1-ffb9dfcf4012/logo/38a61307c08e121f/2026-12-06T08-27-03-035Z-ccc8799d9cd1c68f.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

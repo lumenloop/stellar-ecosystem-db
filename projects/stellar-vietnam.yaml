@@ -1,0 +1,50 @@
+title: Stellar Vietnam
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Vietnam.
+links:
+  website: []
+  x:
+    - vn_stellar
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+    - Education
+  operating_region:
+    - Asia Pacific
+  based_in: Vietnam
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-f9c0-74d3-bd70-ac0829229002/logo/08635b90861b5666/2026-12-06T00-42-12-101Z-c376ae1d8236993a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null
+  -
+    relation: operated_by
+    source_part: null
+    target: rise-in
+    target_part: null

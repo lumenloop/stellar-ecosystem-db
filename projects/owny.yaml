@@ -1,26 +1,31 @@
 title: OWNY
+type: project
 other_names: null
 parent: null
 description: Owny is an AI-powered financial management platform that streamlines capital, investor, and banking operations for startups, private equity, and venture funds.
 links:
   website:
     - owny.com
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
     - AI
-    - Institutional
+    - Institutions
     - Tokenization
   operating_region:
     - Global
@@ -29,5 +34,9 @@ images:
   icon: https://media.lumenloop.com/projects/owny/owny-favicon-tgb1iw.svg
   logo: https://media.lumenloop.com/projects/owny/owny-logo-tgb1iv.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

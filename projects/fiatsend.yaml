@@ -1,41 +1,51 @@
 title: Fiatsend
+type: project
 other_names: null
 parent: null
-description: Fiatsend is a Stellar-powered payment infrastructure platform for Africa's digital economy. It provides a B2B console for merchants to create payment links, generate QR codes, and execute bulk payouts via the Stellar Disbursement Platform, alongside a consumer app enabling payments in local currency or stablecoins. Built for platforms disbursing at scale, Fiatsend settles USDC payments to local currencies through African anchors in under 10 seconds.
+description: Fiatsend is a B2B and consumer payment platform for Africa. Businesses collect local currency or USDC, create payment links and QR codes, and run bulk payouts to mobile money and local bank accounts.
 links:
   website:
     - fiatsend.com
-  blog: []
   x:
     - fiatsend
-  linkedin:
-    - linkedin.com/company/fiatsend
+  github:
+    - github.com/fiatsend
   discord:
     - discord.gg/tdz2cgfu
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/fiatsend
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/fiatsend
 attributes:
   category: Financial Protocols
   tags:
-    - B2B
-    - Merchant
-    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Payouts
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Ghana
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0477-7a2d-9838-4d66a5e5192d/logo/ee0b1f6fa1d49f45/2026-12-06T07-56-44-729Z-14aa01900086d33e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
   awarded_total: 92000
   submission_urls:
     - communityfund.stellar.org/submissions/recZ23IC37puouoSd
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 92000
+parts: []
+relations: []

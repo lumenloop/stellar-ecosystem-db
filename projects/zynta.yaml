@@ -1,0 +1,61 @@
+title: Zynta
+type: project
+other_names:
+  - Globachain
+  - Globachain Payment Ecosystem
+parent: null
+description: Stablecoin payment infrastructure for Africa and Europe, offering on and off ramps, virtual accounts, compliance tooling, and international business settlements via API.
+links:
+  website:
+    - zynta.com
+  x:
+    - zyntafinance
+  github:
+    - github.com/globachain
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/zyntafinance
+  farcaster: []
+  docs: []
+  blog:
+    - zynta.com/articles
+  other: []
+  instagram:
+    - zynta_finance
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - APIs
+    - Compliance
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Ramps
+    - Remittances
+    - Stablecoins
+  operating_region: []
+  based_in: United Kingdom
+images:
+  icon: https://media.lumenloop.com/projects/globachain/apple_touch.png
+  logo: https://media.lumenloop.com/projects/globachain/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 29
+    - 36
+  awarded_total: 138500
+  submission_urls:
+    - communityfund.stellar.org/submissions/recuYdA4IXkFUtuLI
+    - communityfund.stellar.org/submissions/recFXRB2XM6kLXBFU
+  total_paid_usd: 138500
+parts: []
+relations: []

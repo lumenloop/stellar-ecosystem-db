@@ -1,4 +1,5 @@
 title: Styx
+type: project
 other_names:
   - 'Styx: A Soroban-Cosmos Bridge'
 parent: null
@@ -6,38 +7,43 @@ description: A mint/burn bridge connecting Soroban to Cosmos and the larger Bloc
 links:
   website:
     - figma.com/file/mcnoybwa8wsax0qu4lib1w/styx-design?type=design&node-id=0%3a1&mode=design&t=eqkackpzsphtbllr-1
-  blog: []
   x:
     - figma
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/figmadesign
-  instagram:
-    - figma
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/jj7302/styx-bridge
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/figmadesign
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - figma
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Bridge
-    - Cross-Chain
-    - Multi-Chain
-    - Ecosystem Discovery
+    - Bridges
   operating_region:
     - Global
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 23
   awarded_total: 43000
   submission_urls:
     - communityfund.stellar.org/submissions/reci8OPZVGDgt0ojE
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 43000
+parts: []
+relations: []

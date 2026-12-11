@@ -1,27 +1,41 @@
 title: Kast
+type: project
 other_names: null
 parent: null
-description: ''
+description: KAST is a stablecoin money app for holding digital dollars, receiving transfers via US and EU bank account details, and spending globally with a payment card. Users can also earn yield on idle balances and send local currency or crypto across borders.
 links:
   website:
     - kast.xyz
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - kastxyz
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
-  category: null
-  tags: []
-  operating_region: []
-  based_in: null
-images: null
+  category: Applications
+  tags:
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: Singapore
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-193b-76d1-a052-9456f9fee5b3/logo/6bd5d27a069108bc/2026-12-06T09-12-38-020Z-e862ee0bea331320.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

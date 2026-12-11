@@ -1,46 +1,55 @@
 title: Renesis
+type: project
 other_names:
   - Autowhale
 parent: null
-description: Portfolio management and order execution system for institutional investors accessing Stellar DeFi and RWA ecosystem.
+description: Portfolio management and order execution system for institutional investors accessing Stellar's DeFi and RWA ecosystem.
 links:
   website:
     - renesis.fi
-  blog: []
   x:
     - renesisfi
-  linkedin:
-    - linkedin.com/company/renesis-fi
+  github:
+    - github.com/autowhale
   discord: []
   telegram:
     - t.me/renesisfi
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/renesis-fi
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/autowhale
 attributes:
   category: Financial Protocols
   tags:
-    - Institutional
-    - RWA
-  operating_region:
-    - South Asia
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - North America (without Mexico)
-    - Europe & Central Asia
+    - Analytics
+    - Asset Management
+    - DeFi
+    - Institutions
+    - Real-World Assets
+    - Trading
+  operating_region: []
   based_in: Austria
 images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-b8c0-79e2-a663-a3cf306cd3fc/logo/1cfdb55368799d75/2026-12-06T08-27-04-481Z-65333f8b639515c5.png
   og_image: https://media.lumenloop.com/projects/autowhale/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/reckUfLS3PLCeRDvU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

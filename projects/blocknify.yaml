@@ -1,31 +1,38 @@
 title: Blocknify
+type: project
 other_names: null
 parent: null
 description: Blocknify allows users to add a legally binding e-signature to any Stellar transaction with privacy and trust built-in.
 links:
-  website:
-    - blocknify.com
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blocknify
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Identity
-    - Security
+    - Privacy
   operating_region:
     - Global
-  based_in: Czech Republic
+  based_in: Czechia
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 6
@@ -34,6 +41,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recmPFaKMX2it9tRt
     - communityfund.stellar.org/submissions/reca8IhnJRD2KYwxp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 136517.12
+parts: []
+relations: []

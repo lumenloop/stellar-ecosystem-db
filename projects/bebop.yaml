@@ -1,39 +1,43 @@
 title: Bebop
+type: project
 other_names: null
 parent: null
 description: Bebop is an app focused on expanding Africa's access to the global economy by providing free, instant money transfers built on blockchain technology.
 links:
-  website:
-    - bebop.cash
-  blog: []
-  x:
-    - bebopcash
-  linkedin:
-    - linkedin.com/company/bebopcash
+  website: []
+  x: []
+  github:
+    - github.com/christopherkarani/escrowcotract
   discord:
     - discord.gg/v7qstck5
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/bebopcash
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - bebopcash
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/christopherkarani/escrowcotract
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - P2P
-  operating_region:
-    - North America (without Mexico)
-    - Sub-Saharan Africa
+    - Payments
+    - Wallets
+  operating_region: []
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/bebop/apple_touch.png
   logo: https://media.lumenloop.com/projects/bebop/logo.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
@@ -42,6 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recisU9Kvy1ORE0BX
     - communityfund.stellar.org/submissions/rec4Ae95oRI0kTbVL
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 148970
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: Satellite
+type: project
 other_names:
   - Satellite + We Work Out
 parent: null
@@ -6,33 +7,40 @@ description: A platform for deploying smart contracts linked to third party app 
 links:
   website:
     - getsatellite.io
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/spaceboatdvlp/hello-soroban
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - API
-    - SDK
-    - Art
-    - Oracle
-    - Payments
+    - APIs
     - Automation
-    - Web
-    - Mobile
+    - Creators
+    - Oracles
+    - Payments
+    - SDKs
   operating_region:
     - Global
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-82d6-76dd-8bf1-4e01b9592048/logo/e07ab6083fff3e16/2026-12-06T08-59-54-458Z-ec0329a361efa8c6.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -41,6 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec19jhYls3BBJx9H
     - communityfund.stellar.org/submissions/recmo7OFBROky1vev
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100210
+parts: []
+relations: []

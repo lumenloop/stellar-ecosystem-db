@@ -1,0 +1,55 @@
+title: AgentSmith
+type: project
+other_names: null
+parent: 57Blocks
+description: AgentSmith is an open-source x402 payment facilitator and Bazaar discovery layer for AI agents and APIs. It handles fee-sponsored SEP-41 micropayments and metered smart-contract settlement without requiring buyers to hold XLM.
+links:
+  website:
+    - agentsmith.xyz
+  x: []
+  github:
+    - github.com/57blocks/agentsmith-contracts
+    - github.com/57blocks/agentsmith-oss
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Developer Tooling
+  tags:
+    - AI
+    - APIs
+    - Developer Tools
+    - Payments
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a25298-3a52-7702-beda-d58817466f13/logo/75223cec83c7d18f/2026-12-07T22-22-12-974Z-079b45375115c65a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 122000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recH0iLX9YXkigxVU
+  total_paid_usd: 12200
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: 57-blocks
+    target_part: null

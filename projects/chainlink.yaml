@@ -1,0 +1,46 @@
+title: Chainlink
+type: project
+other_names:
+  - Chainlink Labs
+parent: null
+description: Decentralized oracle network providing price data feeds, real-time market data streams, and cross-chain messaging for smart contracts and institutional finance.
+links:
+  website:
+    - chain.link
+  x:
+    - chainlink
+  github:
+    - github.com/smartcontractkit
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.chain.link
+  blog:
+    - blog.chain.link
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Developer Tools
+    - Institutions
+    - Oracles
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a259cb-0a60-7b20-8ae8-131afcb0d912/logo/ed2761bb4eb23bc1/2026-12-09T07-54-17-788Z-813f125ac8dfedef.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

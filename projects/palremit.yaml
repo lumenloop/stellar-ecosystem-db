@@ -1,55 +1,59 @@
 title: Palremit
+type: project
 other_names: null
 parent: null
-description: Palremit is a digital wallet and exchange enabling safe and convenient financial transactions in multiple currencies. We offer a plethora of options in currencies from fiat to crypto while enabling international cross-border transactions across all its services.
+description: Palremit is a digital wallet and remittance app for Africa. Users can send money to countries such as Nigeria, Ghana, and Kenya, swap stablecoins and local currencies, hold dollars, and spend with a card.
 links:
   website:
     - palremit.com
-  blog: []
   x:
     - palremit
-  linkedin:
-    - linkedin.com/company/palremit
+  github:
+    - github.com/palremit
   discord: []
   telegram:
     - t.me/+dzxokhgr_0ywnjg8
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/palremit
+  farcaster: []
+  docs: []
+  blog:
+    - palremit.com/blog
+  other: []
   instagram:
     - palremit
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/palremit
 attributes:
   category: Applications
   tags:
-    - Multi-Chain
     - Cross-Border Payments
-    - Remittances
     - Payments
-    - On-Off Ramp
-    - Mobile
-    - Web
-    - P2P
-    - Security
-    - Infrastructure
-    - DeFi
-    - Wallet Infra
+    - Ramps
+    - Remittances
+    - Wallets
   operating_region:
-    - Europe & Central Asia
-    - Sub-Saharan Africa
-    - North America (without Mexico)
-    - East Asia & Pacific
+    - Africa
+    - Asia Pacific
+    - Europe
+    - North America
   based_in: Nigeria
 images:
   avatar: https://media.lumenloop.com/projects/palremit/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/palremit/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 32
   awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recBocurhXA9SC6Xu
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

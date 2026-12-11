@@ -1,42 +1,58 @@
 title: GrantFox
+type: project
 other_names: null
 parent: null
-description: Collaboration platform for open-source development on Stellar, connecting projects with contributors through bounties and milestone-based funding.
+description: Platform that connects open-source projects with contributors through campaigns and issue bounties, paying rewards from escrow contracts once work is approved.
 links:
   website:
     - grantfox.xyz
-  blog: []
   x:
     - itsgrantfox
-  linkedin:
-    - linkedin.com/company/grantfox
-  discord:
-    - discord.gg/grdRWV4777
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/grantchain
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/grantfox
+  farcaster: []
+  docs:
+    - docs.grantfox.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Funding Allocation
     - Community
-    - DevX
+    - Developer Tools
+    - Freelance
+    - Funding
   operating_region:
-    - Latin America & Caribbean
+    - Global
   based_in: Costa Rica
 images:
   avatar: https://media.lumenloop.com/projects/grantfox/github_avatar.png
+  icon: https://media.lumenloop.com/projects/grantfox/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
   awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/rechsG6zSfsxxGqxw
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations:
+  -
+    relation: uses
+    source_part: null
+    target: trustless-work
+    target_part: null

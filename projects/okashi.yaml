@@ -1,32 +1,41 @@
 title: Okashi
+type: project
 other_names: null
 parent: null
 description: Okashi is an online smart contract developer playground.
 links:
-  website:
-    - okashi.dev
-  blog: []
-  x:
-    - okashidev
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  website: []
+  x: []
   github:
     - github.com/okashi-dev
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
+    - Developer Tools
+    - Smart Contracts
   operating_region:
-    - Lithuania
+    - Global
   based_in: Lithuania
 images:
   avatar: https://media.lumenloop.com/projects/okashi/github_avatar.png
+  icon: https://media.lumenloop.com/projects/okashi/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -39,6 +48,6 @@ scf:
     - communityfund.stellar.org/submissions/recdmXC3u5HWsR7tq
     - communityfund.stellar.org/submissions/rec3E6adszfXUHoyR
     - communityfund.stellar.org/submissions/recqsmOiASUgtmDrI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 406800
+parts: []
+relations: []

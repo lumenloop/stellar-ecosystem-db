@@ -1,39 +1,51 @@
 title: BWB
-other_names: null
+type: project
+other_names:
+  - BWB Digital Assets
 parent: null
-description: BWB Digital Assets is a CVM-regulated investment platform on Stellar that tokenizes Brazilian real estate assets, enabling investors to access fractional real estate opportunities with audited yields, transparency, and liquidity.
+description: BWB Digital Assets is a real estate investment platform in Brazil that connects property issuers, qualified investors and distribution partners. Investors buy into audited real estate offerings, and the platform handles investor onboarding, allocation, income distributions and partner commissions.
 links:
   website:
     - bwbi.com.br
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/bwbi
+  github:
+    - github.com/bwb-labs/bwb-stellar
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/bwbi
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/techlibs/bwb-stellar
 attributes:
   category: Applications
   tags:
     - Real Estate
-    - RWA
+    - Real-World Assets
+    - Smart Contracts
     - Tokenization
   operating_region:
-    - latam
+    - Latin America
   based_in: Brazil
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-11f3-7500-bb5d-b4d6bf2efa92/logo/a5aa64bc4bf82aff/2026-12-06T09-08-33-849Z-88ccd6d01ff4c19f.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 45000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/rec8bhUAafIcSJUzA
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45000
+parts: []
+relations: []

@@ -1,45 +1,56 @@
 title: Fairblock
-other_names:
-  - Confidential Transfers and Balances
+type: project
+other_names: null
 parent: null
-description: Confidential transaction infrastructure for Stellar, enabling compliant private transfers and sealed-bid auctions using threshold encryption.
+description: Fairblock builds confidentiality tools for payments and applications. Developers can add encrypted transfer amounts and balances to stablecoins without users changing wallets, with selective disclosure, address screening and other compliance controls.
 links:
   website:
     - fairblock.network
-  blog: []
   x:
     - 0xfairblock
-  linkedin:
-    - linkedin.com/company/fairblock
-  discord:
-    - discord.gg/QyZ6AH67Se
-  telegram:
-    - t.me/+hvflo4nftvw3ntu0
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/fairblock
+  discord:
+    - discord.gg/QyZ6AH67Se
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/fairblock
+  farcaster: []
+  docs:
+    - docs.fairblock.network
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Security
-    - ZK
+    - Compliance
+    - Developer Tools
+    - Payments
+    - Privacy
+    - Stablecoins
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: Canada
 images:
-  icon: https://media.lumenloop.com/projects/fairblock/favicon.ico
   avatar: https://media.lumenloop.com/projects/fairblock/github_avatar.png
+  icon: https://media.lumenloop.com/projects/fairblock/favicon.ico
   logo: https://media.lumenloop.com/projects/fairblock/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 100000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recJbAw5nnUU1ZUmb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

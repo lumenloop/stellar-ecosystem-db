@@ -1,4 +1,5 @@
 title: Reclaim
+type: project
 other_names:
   - Reclaim Protocol
   - 'zkFetch: zkTLS-Powered Oracle Solution'
@@ -7,36 +8,45 @@ description: Reclaim protocol uses https session keys to generate zk proofs of u
 links:
   website:
     - reclaimprotocol.org
-  blog:
-    - reclaimprotocol.org/blog
   x:
     - reclaimprotocol
-  linkedin:
-    - linkedin.com/company/reclaimprotocol
-  discord: []
-  telegram:
-    - t.me/protocolreclaim
-  youtube:
-    - youtube.com/@reclaimprotocol
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/reclaimprotocol
     - github.com/reclaimprotocol/stellar-sdk-onchain-integration
+  discord: []
+  telegram:
+    - t.me/protocolreclaim
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@reclaimprotocol
+  linkedin:
+    - linkedin.com/company/reclaimprotocol
+  farcaster: []
+  docs: []
+  blog:
+    - reclaimprotocol.org/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Identity
-    - ZK
+    - Oracles
+    - Privacy
   operating_region:
-    - India
+    - Global
   based_in: India
 images:
-  icon: https://media.lumenloop.com/projects/reclaim/apple_touch.png
   avatar: https://media.lumenloop.com/projects/reclaim/github_avatar.png
+  icon: https://media.lumenloop.com/projects/reclaim/apple_touch.png
   og_image: https://media.lumenloop.com/projects/reclaim/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
@@ -45,6 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recIJqhn2HhQ0tIFu
     - communityfund.stellar.org/submissions/recI47989fX12SZ6m
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 166000
+parts: []
+relations: []

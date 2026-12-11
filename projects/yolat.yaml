@@ -1,37 +1,50 @@
 title: Yolat
+type: project
 other_names: null
 parent: null
-description: ''
+description: Yolat is a cross-border payments and money transfer app connecting Africa with Europe, the UK, and North America. Users and businesses can hold multi-currency and stablecoin accounts, send international transfers settled over stablecoin rails, and spend with Yolat cards.
 links:
   website:
     - yolat.com
-  blog: []
   x:
     - callyolat
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
+    - Ramps
     - Remittances
-    - On-Off Ramp
-  operating_region: []
-  based_in: null
-images: null
+  operating_region:
+    - Africa
+    - Europe
+    - North America
+  based_in: Canada
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1850-78cc-b3de-f24059937eb1/logo/f3307036b7888478/2026-12-06T08-28-17-282Z-3b9fe0fbb3f1c04b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 66000
+  awarded_total: 110000
   submission_urls:
     - communityfund.stellar.org/submissions/recvxy3IG3wXBOuyi
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 66000
+parts: []
+relations: []

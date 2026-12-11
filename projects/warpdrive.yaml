@@ -1,39 +1,47 @@
 title: WarpDrive
-other_names:
-  - Warp Drive
+type: project
+other_names: null
 parent: null
-description: WarpDrive is a high-security execution framework that brings verifiable off-chain automation to the Stellar ecosystem. It integrates the proven WAVS execution model — a WASM runtime backed by Eigenlayer AVS operator set — with Stellar and Soroban. WarpDrive allows external services, bots, and demanding workloads such as cross-chain orchestration, custom oracles, and GPU-level computation to run with the same trust guarantees as on-chain logic. Use cases include prediction markets powered by custom oracles, automated treasury and trading strategies, and EVM bridge connectivity.
+description: WarpDrive is a framework for running off-chain services such as bots, oracles and automation, with results verified by an operator set before Soroban contracts use them. It brings the WAVS execution model to Soroban.
 links:
   website:
     - warp-drive.xyz
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/warp-driver
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Automation
-    - Cross-Chain
-    - Oracle
+    - Oracles
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f59a-7877-9fba-c20f59d4cb8d/logo/8b389702d9bd87e9/2026-12-06T09-21-52-951Z-2c430f605e0cc020.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recrR44zQfuU2hign
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

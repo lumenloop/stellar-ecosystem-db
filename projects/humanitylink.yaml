@@ -1,37 +1,51 @@
 title: HumanityLink
+type: project
 other_names: null
 parent: null
-description: A Stellar-based platform enabling humanitarian aid payments using zero-knowledge (ZK) technology.
+description: 'HumanityLink is a social impact company that builds communication and payment tools for aid organizations. Its Enable product delivers aid as digital dollars: recipients get a wallet through WhatsApp, spend with a QR code at participating merchants who use a point-of-sale app, and can cash out at MoneyGram locations.'
 links:
   website:
-    - enable-zk.humanity.link
-  blog: []
+    - humanity.link
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/humanitylink
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/humanitylink
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Aid
+    - Humanitarian Aid
+    - Merchant Payments
     - Payments
-    - ZK
-  operating_region: []
+    - Payouts
+    - Ramps
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-14d3-760a-8fd0-07166d33ab3a/logo/5dc050249cd7096c/2026-12-06T09-13-31-043Z-90c754008ea74d63.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 7600
+  awarded_total: 76000
   submission_urls:
     - communityfund.stellar.org/submissions/recZeBSnr1JqjPt4C
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45600
+parts: []
+relations: []

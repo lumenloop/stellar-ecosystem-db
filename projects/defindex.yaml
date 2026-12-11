@@ -1,51 +1,75 @@
 title: DeFindex
-other_names:
-  - 'DeFindex: DeFi Made Easy'
-parent: Paltalabs
-description: ​DeFindex helps wallet providers to offer savings accounts to their users easily, through a diversified DeFi portfolio. Also, It allows advanced users to manage complex and diverse DeFi Strategies.
+type: project
+other_names: null
+parent: PaltaLabs
+description: DeFindex is yield infrastructure for wallets, neobanks and fintech apps. Through an API and SDK, apps can offer users stablecoin savings in non-custodial vaults that route deposits into curated DeFi strategies.
 links:
   website:
     - defindex.io
-  blog: []
   x:
     - defindex_
-  linkedin:
-    - linkedin.com/company/defindex
+  github:
+    - github.com/defindex-io
   discord:
     - discord.gg/CUC26qUTw7
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/defindex
+  farcaster: []
+  docs:
+    - docs.defindex.io
+  blog:
+    - defindex.io/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/paltalabs/defindex
 attributes:
   category: Financial Protocols
   tags:
-    - Yield
+    - APIs
     - DeFi
+    - SDKs
+    - Savings
+    - Yield
   operating_region:
-    - Brazil
+    - Global
   based_in: Chile
 images:
   icon: https://media.lumenloop.com/projects/defindex/favicon.ico
   logo: https://media.lumenloop.com/projects/defindex/logo.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Defindex
+      url: sorobansecurity.com/report/43
+      date: '2025-03-17'
+      auditor: OtterSec
+    -
+      name: DeFindex APY Stabilizer
+      url: sorobansecurity.com/report/100
+      date: '2026-07-03'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 28
     - 32
     - 42
-  awarded_total: 195000
+  awarded_total: 300000
   submission_urls:
     - communityfund.stellar.org/submissions/recCmEL04rTflMaSX
     - communityfund.stellar.org/submissions/reci3pJoBT0YYPpSF
     - communityfund.stellar.org/submissions/reckfq6k2nbFdORy0
-mainnet:
-  audits:
-    - name: DeFindex APY Stabilizer
-      url: sorobansecurity.com/report/100
-      date: '2026-07-03T08:52:19.815Z'
-      auditor: Runtime Verification
-  tokens: []
+  total_paid_usd: 195000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: paltalabs
+    target_part: null

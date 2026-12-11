@@ -1,0 +1,51 @@
+title: Nila
+type: project
+other_names: null
+parent: null
+description: Nila is a smallholder agricultural credit protocol operating with farmer credit-union cooperatives in Tamil Nadu, India. It combines member-funded joint-liability lending, satellite crop verification, and a public on-chain loan audit.
+links:
+  website:
+    - nila.land
+  x:
+    - niladao
+  github:
+    - github.com/niladao
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - DeFi
+    - Financial Inclusion
+    - Lending
+    - Real-World Assets
+    - Stablecoins
+  operating_region:
+    - Asia Pacific
+  based_in: India
+images:
+  logo: https://media.lumenloop.com/projects/01a252b0-e8b8-7e26-9330-c956275a6b1c/logo/c85bdd8841e4efa1/2026-12-07T22-48-37-157Z-be371d080b00a0c4.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 95000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recm3bptaNYYZ4fK5
+  total_paid_usd: 28500
+parts: []
+relations: []

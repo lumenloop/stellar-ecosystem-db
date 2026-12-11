@@ -1,45 +1,46 @@
 title: The Signal
+type: project
 other_names:
   - B2B Marketplace Payments on Stellar
 parent: null
-description: |-
-  The Signal is an open-source protocol that transforms Web3 business development into a permissionless, on-chain marketplace.
-
-  Today, service discovery and deal execution in Web3 are opaque and fragmented. Founders face trust and payment risks, service providers struggle to scale distribution, and business developers operate in informal networks with no enforceable compensation.
-
-  The Signal solves this coordination gap through verified discovery (ranking providers by execution performance), ServiceFi escrow (releasing funds only upon verified milestone completion), and permissionless distribution (enabling on-chain commission bounties with code-enforced revenue splits).
-
-  The result is transparent, trust-minimized hiring and scalable growth for Web3 services, without centralized intermediaries.
+description: The Signal is a marketplace and directory connecting AI and digital asset teams with verified service providers across security, infrastructure, engineering, and marketing, with curated deals and milestone-based ServiceFi escrow.
 links:
   website:
     - thesignal.directory
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Marketplace
-    - B2B
     - Payments
   operating_region:
     - Global
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f559-7894-9ee7-9c2d97c8f6e8/logo/05f0ab0224e71c94/2026-12-06T09-20-20-488Z-694f0ab4d458c99b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
   awarded_total: 121001
   submission_urls:
     - communityfund.stellar.org/submissions/rectX3fTREh9Zt2zX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 121001
+parts: []
+relations: []

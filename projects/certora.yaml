@@ -1,32 +1,34 @@
 title: Certora
+type: service-provider
 other_names: null
 parent: null
 description: Formal verification tools and smart contract audits that identify vulnerabilities with mathematical certainty.
 links:
   website:
     - certora.com
-  blog: []
   x:
     - certora
-  linkedin:
-    - linkedin.com/company/certora
+  github: []
   discord:
     - discord.gg/certora
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@certora/videos
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/certora
 attributes:
   category: Infrastructure & Services
   tags:
     - Security
-    - Auditing
-    - Formal Verification
+    - Smart Contracts
   operating_region:
     - Global
   based_in: United States
@@ -35,5 +37,9 @@ images:
   logo: https://media.lumenloop.com/projects/certora/logo.png
   og_image: https://media.lumenloop.com/projects/certora/og.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

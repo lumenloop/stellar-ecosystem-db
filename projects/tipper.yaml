@@ -1,44 +1,54 @@
 title: Tipper
+type: project
 other_names: null
 parent: null
-description: TIPPER is the best way for creators to get tipped in USDC on Stellar. Tipper allows for Latin American influencers, artists and communities that want monetize their audience, get support from fans anywhere around the world, and convert their tips and earnings into Digital Dollars in an automatic revenue stream that content creators can withdraw whenever they want, receiving Dollars even when they do not have a Dollar account.
+description: Tipper connects brands with Latin American content creators for user-generated video campaigns, and lets creators receive tips and earnings in digital dollars.
 links:
   website:
     - tipper.lat
-  blog: []
   x:
     - tipper_lat
-  linkedin:
-    - linkedin.com/company/tippercreator
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram:
-    - tipper.lat
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tippercreator
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Creators
+    - Freelance
     - Payments
-    - Social
+    - Payouts
     - Stablecoins
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Venezuela
 images:
   icon: https://media.lumenloop.com/projects/tipper/favicon.svg
   logo: https://media.lumenloop.com/projects/tipper/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
     - 41
-  awarded_total: 151500
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recKtzfBU1FqgeE2D
     - communityfund.stellar.org/submissions/rec2l5HwaThrVrbk4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 151500
+parts: []
+relations: []

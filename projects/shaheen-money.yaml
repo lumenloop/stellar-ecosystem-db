@@ -1,0 +1,59 @@
+title: Shaheen Money
+type: project
+other_names:
+  - Empowch
+parent: null
+description: Offering a mobile wallet to the unbanked the MENA region by connecting them with family members abroad.
+links:
+  website:
+    - shaheen.money/en
+  x:
+    - empowch
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@shaheenmoney
+    - youtube.com/channel/UCyY-MIBdA8Oh5qXxA6nYHHg
+  linkedin:
+    - linkedin.com/company/shaheenmoney
+  farcaster: []
+  docs: []
+  blog:
+    - shaheen.money/en/blog
+  other: []
+  instagram:
+    - empowch
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Financial Inclusion
+    - Payments
+    - Remittances
+    - Wallets
+  operating_region:
+    - Europe
+    - Middle East
+    - North America
+  based_in: Mexico
+images:
+  icon: https://media.lumenloop.com/projects/empowch/apple_touch.png
+  logo: https://media.lumenloop.com/projects/empowch/logo.png
+  og_image: https://media.lumenloop.com/projects/empowch/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 11
+  awarded_total: 25000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recLsBtTbsX1MST6w
+  total_paid_usd: 25000
+parts: []
+relations: []

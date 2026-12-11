@@ -1,4 +1,5 @@
 title: Wagelink
+type: project
 other_names:
   - Wagelink - Soroban Integration
 parent: Zebec
@@ -6,38 +7,52 @@ description: Introducing WageLink, the app that allows employees in the US to re
 links:
   website:
     - wagelink.io
-  blog:
-    - medium.com/zebec-protocol
   x:
     - zebec_hq
-  linkedin: []
+  github:
+    - github.com/zebec-protocol
   discord:
     - discord.gg/fjm9chuvvb
   telegram:
     - t.me/zebecprotocol
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@zebec_hq
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/zebec-protocol
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/zebec-protocol
 attributes:
   category: Applications
   tags:
-    - Payroll
+    - Financial Inclusion
     - Payments
+    - Payouts
   operating_region:
-    - Global
+    - North America
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/rechldOqfuvFHMRrL
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: zebec
+    target_part: null

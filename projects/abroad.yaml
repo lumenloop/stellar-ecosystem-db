@@ -1,39 +1,49 @@
 title: Abroad
+type: project
 other_names: null
 parent: null
 description: Payment Layer for Interoperability between Stellar Wallets and QR Fiat Payments.
 links:
   website:
     - abroad.finance
-  blog: []
   x:
     - payabroad
-  linkedin:
-    - linkedin.com/company/abroad-finance
+  github:
+    - github.com/abroad-finance/abroad
   discord:
     - discord.gg/NFHF37C2ka
   telegram:
     - t.me/abroad_latam
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/abroad-finance
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/abroad-finance/abroad
 attributes:
   category: Financial Protocols
   tags:
+    - APIs
     - Cross-Border Payments
-    - Wallet Infra
-    - Payment Gateway
+    - Merchant Payments
+    - Payments
+    - Wallet Infrastructure
   operating_region:
-    - Latin America & Caribbean
-    - South Asia
+    - Latin America
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/abroad/favicon.png
   og_image: https://media.lumenloop.com/projects/abroad/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 32
@@ -42,6 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recy3we2U8HQUaOR6
     - communityfund.stellar.org/submissions/recG7gC1dwtWoJelE
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 149820
+parts: []
+relations: []

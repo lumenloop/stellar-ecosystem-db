@@ -1,0 +1,42 @@
+title: Soneso
+type: studio
+other_names: null
+parent: null
+description: Open-source developer SDK suite providing native libraries for iOS, macOS, Flutter, PHP, and Kotlin Multiplatform applications, with full smart contract support.
+links:
+  website:
+    - soneso.com
+  x: []
+  github:
+    - github.com/soneso
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Developer Tooling
+  tags:
+    - Developer Tools
+    - SDKs
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: Spain
+images:
+  logo: https://media.lumenloop.com/projects/01a25147-c754-7fe7-b27a-f784f07e892b/logo/54ce1922ea329015/2026-12-07T16-13-38-764Z-5d4800334b1830ba.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

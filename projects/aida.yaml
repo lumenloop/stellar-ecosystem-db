@@ -1,44 +1,54 @@
 title: AIDA
+type: project
 other_names: null
 parent: null
-description: AI-powered multi-chain platform combining a trading terminal, KOL campaign engine, and no-code token launchpad, with Stellar DEX integration for token creation, promotion, and trading.
+description: AI-assisted trading terminal across many networks, with campaigns that reward KOLs and communities for promoting tokens and a no-code tool for launching new tokens.
 links:
   website:
     - aidapp.com
-  blog: []
   x:
     - aidappcom
-  linkedin: []
+  github: []
   discord: []
   telegram:
     - t.me/aidappcom
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - aida-7.gitbook.io/aidapp
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - AI
-    - DEX
-    - Launchpad
+    - Analytics
+    - DeFi
+    - Token Launches
+    - Trading
   operating_region:
-    - South Asia
-    - East Asia & Pacific
-    - Europe & Central Asia
+    - Global
   based_in: United Arab Emirates
 images:
   icon: https://media.lumenloop.com/projects/aida/apple_touch.png
   logo: https://media.lumenloop.com/projects/aida/logo.png
   og_image: https://media.lumenloop.com/projects/aida/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
   awarded_total: 47000
   submission_urls:
     - communityfund.stellar.org/submissions/recZ4RRwXoNRDIa8B
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 47000
+parts: []
+relations: []

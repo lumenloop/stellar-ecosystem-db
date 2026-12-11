@@ -1,46 +1,57 @@
 title: SFx
+type: project
 other_names:
-  - SFx Super Money app
+  - SFx Money App
 parent: null
-description: SFx money app is a super money app that uses USDC to enable money transfers from Africa and to make Onchain and Offchain payments easy for African’s in Turkey.
+description: Money app for receiving and sending money across Africa, the US, Europe and the UK, with USD, EUR and GBP accounts, a dollar savings wallet held in stablecoins, and virtual cards for online and in-store spending.
 links:
   website:
     - sfxchange.co
-  blog: []
   x:
     - usesfxmoneyapp
-  linkedin:
-    - linkedin.com/company/sfxchange
-  discord:
-    - discord.gg/vbueuy4Z
-  telegram:
-    - tg.com/sfxmoneyapp
-  youtube: []
-  instagram:
-    - sfxmoneyapp
-  reddit: []
-  tiktok:
-    - sfxmoneyapp
-  linktree: []
   github: []
+  discord: []
+  telegram:
+    - t.me/sfxmoneyapp
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/sfxmoneyapp
+  farcaster: []
+  docs: []
+  blog:
+    - sfxchange.co/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Merchant Payments
     - Payments
-    - Mobile
+    - Savings
     - Stablecoins
   operating_region:
-    - Middle East & North Africa
-    - Sub-Saharan Africa
-    - Europe & Central Asia
+    - Africa
+    - Europe
+    - Middle East
+    - North America
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-d251-760c-a6c7-738059559ab6/logo/9b0963160f175371/2026-12-06T08-54-41-743Z-54fc7fe4059d6d07.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 55000
   submission_urls:
     - communityfund.stellar.org/submissions/recPhi8tmIYXn2m76
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 55000
+parts: []
+relations: []

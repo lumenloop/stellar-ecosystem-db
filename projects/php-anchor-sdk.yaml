@@ -1,31 +1,39 @@
 title: PHP Anchor SDK
+type: project
 other_names: null
 parent: null
 description: The PHP Anchor SDK abstracts Stellar-specific functionality for running an Anchor, allowing PHP devs to focus on business logic.
 links:
-  website:
-    - github.com/argo-navis-dev/php-anchor-sdk
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/argo-navis-dev/php-anchor-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - Anchor
+    - Ramps
+    - SDKs
   operating_region:
     - Global
   based_in: Romania
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
@@ -36,6 +44,6 @@ scf:
     - communityfund.stellar.org/submissions/rect8pQfINu8Enmqh
     - communityfund.stellar.org/submissions/recHnYfdhDsCAmDHf
     - communityfund.stellar.org/submissions/recYidv6nP5tSv03Z
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 152600
+parts: []
+relations: []

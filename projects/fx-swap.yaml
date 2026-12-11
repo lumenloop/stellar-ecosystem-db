@@ -1,4 +1,5 @@
 title: FX Swap
+type: project
 other_names:
   - FX Swap by Hedgehog
 parent: null
@@ -6,35 +7,42 @@ description: An efficient and alternative way of foreign currency borrowing or i
 links:
   website:
     - hedgeeffective.com
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/hedgeeffective
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/hedgeeffective
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-  operating_region:
-    - Global
+  operating_region: []
   based_in: Australia
 images:
   icon: https://media.lumenloop.com/projects/fx-swap/favicon.webp
   logo: https://media.lumenloop.com/projects/fx-swap/logo.webp
   og_image: https://media.lumenloop.com/projects/fx-swap/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
   awarded_total: 42450
   submission_urls:
     - communityfund.stellar.org/submissions/rec5LpAd2YYGkMTnZ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 42450
+parts: []
+relations: []

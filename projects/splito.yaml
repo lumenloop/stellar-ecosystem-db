@@ -1,43 +1,53 @@
 title: Splito
+type: project
 other_names: null
 parent: null
-description: Making Crypto feel like Money.
+description: Splito lets people request money with a shareable link or QR code and receive USDC or XLM. The payer can pay from assets they already hold without creating an account, and a dashboard shows which requests are open, partly paid or settled, including requests split across a group.
 links:
   website:
     - splito.io
-  blog: []
   x:
     - splitodotio
-  linkedin:
-    - linkedin.com/company/splitoio
+  github:
+    - github.com/splitoio
   discord:
     - discord.gg/GGGB6kyQbE
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/splitoio
+  farcaster: []
+  docs: []
+  blog:
+    - splito.io/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/splitoio
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
-    - Mobile
   operating_region:
-    - India
+    - Global
   based_in: India
 images:
-  icon: https://media.lumenloop.com/projects/splito/favicon.ico
   avatar: https://media.lumenloop.com/projects/splito/github_avatar.png
+  icon: https://media.lumenloop.com/projects/splito/favicon.ico
   logo: https://media.lumenloop.com/projects/splito/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/recFc615rakzpRySu
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

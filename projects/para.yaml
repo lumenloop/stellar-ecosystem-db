@@ -1,31 +1,46 @@
 title: Para
-other_names: null
+type: project
+other_names:
+  - Capsule
 parent: null
-description: Para is an embedded wallet infrastructure platform that lets fintech developers integrate secure, MPC-powered wallets directly into their apps — enabling remittances, stablecoin payouts, and cross-border payment products on Stellar with no seed phrases or separate downloads required.
+description: Para is a non-custodial embedded wallet and authentication SDK built on MPC and passkeys. Fintechs use it to add wallets, smart contract accounts, money movement and policy controls to their apps without seed phrases, across 100+ chains.
 links:
   website:
     - getpara.com
-  blog:
-    - blog.getpara.com
-  x: []
-  linkedin: []
+  x:
+    - get_para
+  github:
+    - github.com/getpara
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@getpara
+  linkedin:
+    - linkedin.com/company/parahq
+  farcaster: []
+  docs: []
+  blog:
+    - blog.getpara.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Wallet Infra
-    - SDK
-    - MPC
-  operating_region: []
-  based_in: null
-images: null
+    - SDKs
+    - Wallet Infrastructure
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1164-7a26-b772-31692fe2b20d/logo/a638ce5328185238/2026-12-06T08-38-15-454Z-c3d43169a208344a.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,35 +1,44 @@
 title: StarLoom
+type: project
 other_names: null
 parent: null
 description: First decentralized Launchpad on Stellar with SocioFi features, community quests and engagement tools with Soroban integration.
 links:
   website:
     - starloom.io
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Developer Tooling
   tags:
-    - Launchpad
-  operating_region:
-    - Global
+    - Token Launches
+  operating_region: []
   based_in: Spain
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-9477-7f9d-b7c4-13cd86bc6912/logo/31ae67b640c1ddeb/2026-12-06T09-19-35-997Z-c97612277695718a.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 45900
   submission_urls:
     - communityfund.stellar.org/submissions/recFkcjDsQUBAKlma
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 45900
+parts: []
+relations: []

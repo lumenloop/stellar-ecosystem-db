@@ -1,43 +1,54 @@
 title: DomiPago
+type: project
 other_names: null
 parent: null
 description: Cross-border remittance platform on Stellar for the Dominican Republic diaspora, enabling low-cost money transfers with local cash-out options.
 links:
   website:
     - domipago.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - domipago
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/melomar10/domipago
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - domipago
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
+    - Payments
+    - Ramps
     - Remittances
-    - On-Off Ramp
   operating_region:
-    - Latin America & Caribbean
-    - North America (without Mexico)
+    - Latin America
+    - North America
   based_in: Argentina
 images:
-  icon: https://media.lumenloop.com/projects/domipago/apple_touch.png
   avatar: https://media.lumenloop.com/projects/domipago/github_avatar.png
+  icon: https://media.lumenloop.com/projects/domipago/apple_touch.png
   logo: https://media.lumenloop.com/projects/domipago/logo.png
   og_image: https://media.lumenloop.com/projects/domipago/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
   awarded_total: 110000
   submission_urls:
     - communityfund.stellar.org/submissions/recyUbEuRy1963T4e
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 110000
+parts: []
+relations: []

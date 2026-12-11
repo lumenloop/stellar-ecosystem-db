@@ -1,4 +1,5 @@
 title: Wadzzo
+type: project
 other_names:
   - Wadzzo - Explore
   - ' Collect'
@@ -8,37 +9,43 @@ description: An innovative geolocation rewards app driving action and adventure 
 links:
   website:
     - wadzzo.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/wadzzo2023
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Marketplace
-    - Mobile
-    - NFT
+    - NFTs
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/wadzzo/apple_touch.ico
   avatar: https://media.lumenloop.com/projects/wadzzo/github_avatar.png
+  icon: https://media.lumenloop.com/projects/wadzzo/apple_touch.ico
   logo: https://media.lumenloop.com/projects/wadzzo/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
   awarded_total: 5000
   submission_urls:
     - communityfund.stellar.org/submissions/rec9df0gMcvT7weQ2
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 5000
+parts: []
+relations: []

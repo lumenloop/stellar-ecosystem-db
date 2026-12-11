@@ -1,51 +1,57 @@
 title: Gateway.fm
+type: project
 other_names: null
 parent: null
 description: Gateway.fm offers a free public RPC endpoint for Stellar's Soroban smart contract platform.
 links:
   website:
     - gateway.fm
-  blog:
-    - gateway-fm.medium.com
-    - gateway.fm/blog
   x:
     - gateway_eth
-  linkedin:
-    - linkedin.com/company/gateway-fm
+  github:
+    - github.com/gateway-fm
   discord:
     - discord.gg/77vtmKNbkf
   telegram:
     - t.me/gatewayfm
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/gateway-fm
+  farcaster: []
+  docs: []
+  blog:
+    - gateway-fm.medium.com
+    - gateway.fm/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/gateway-fm
 attributes:
   category: Infrastructure & Services
   tags:
     - RPC
-    - Infrastructure
-    - Nodes
-    - Analytics
   operating_region:
-    - United States
+    - Global
   based_in: Netherlands
 images:
-  icon: https://media.lumenloop.com/projects/gateway-fm/favicon.ico
   avatar: https://media.lumenloop.com/projects/gateway-fm/github_avatar.png
+  icon: https://media.lumenloop.com/projects/gateway-fm/favicon.ico
   logo: https://media.lumenloop.com/projects/gateway-fm/logo.svg
   og_image: https://media.lumenloop.com/projects/gateway-fm/og.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
     - 44
-  awarded_total: 208800
+  awarded_total: 248000
   submission_urls:
     - communityfund.stellar.org/submissions/recw85qJRueeg4l6d
     - communityfund.stellar.org/submissions/recTFz7yIm9fWFHSx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 208800
+parts: []
+relations: []

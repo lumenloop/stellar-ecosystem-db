@@ -1,22 +1,28 @@
 title: Etesia
+type: project
 other_names: null
 parent: null
 description: Non-custodial systematic asset management platform on Stellar. Etesia builds risk parity vaults and trend-following (CTA) strategies integrated with Soroswap, Blend v2, Reflector, and DeFindex, plus a Portfolio Builder tool for constructing diversified, risk-balanced portfolios across Stellar assets.
 links:
   website:
     - etesiar.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - etesiaresearch
   github:
     - github.com/etesia-research
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
@@ -24,15 +30,20 @@ attributes:
     - Trading
     - Yield
   operating_region:
-    - global
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1808-7957-bdb4-f3fb2001fcfb/logo/1faed6ca9c217e43/2026-12-06T09-10-27-485Z-33d765301ecd833b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 67800
+  awarded_total: 113000
   submission_urls:
     - communityfund.stellar.org/submissions/recuUVlYWqrAk5t9Z
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 67800
+parts: []
+relations: []

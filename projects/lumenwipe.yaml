@@ -1,44 +1,51 @@
 title: LumenWipe
+type: project
 other_names: null
 parent: null
-description: |-
-  LumenWipe closes a Stellar account and recovers its locked XLM reserves. It handles every step automatically: signer normalization, data entry removal, DEX offer cancellation, LP withdrawal, DeFi position exits (Blend, Aquarius, Soroswap, Phoenix, FxDAO), asset conversion, trustline removal, and the final account merge.
-
-  The project responds to the Account Demolisher RFP. It extends the public-domain stellar.expert/demolisher/public by Orbit Lens with the piece that tool lacks: full Soroban and DeFi parity. Any account with a Blend loan, an Aquarius LP position, or a Soroswap pair share cannot be closed with any existing tool today.
-
-  All transactions are built and signed in the browser. The backend is read-only and stateless, never in the signing path. A transparent mediator account handles CEX destinations, since no major exchange supports ACCOUNT_MERGE. A read-only allowance inspector lets users revoke token approvals without closing their account.
-
-  The classic wind-down runs on testnet and mainnet today.
+description: LumenWipe closes an account and returns the XLM locked in its reserves to a wallet of the user's choice. It clears trustlines, offers, data entries and signers, exits DeFi positions, converts leftover tokens to XLM and merges the account, with every transaction signed in the browser. Wallets and platforms can use its API and SDK.
 links:
   website:
     - lumenwipe.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lumenwipe/lumenwipe
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.lumenwipe.com
+  blog:
+    - lumenwipe.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - APIs
     - DeFi
+    - SDKs
     - Security
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Costa Rica
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0b46-7dd7-af3b-f4b013664569/logo/f534e7da9e76aeef/2026-12-06T09-13-39-637Z-4e19eeb474af629c.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 72000
+  awarded_total: 120000
   submission_urls:
     - communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 72000
+parts: []
+relations: []

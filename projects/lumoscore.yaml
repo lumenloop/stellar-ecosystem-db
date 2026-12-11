@@ -1,0 +1,57 @@
+title: LumosCore
+type: project
+other_names:
+  - LumosDAO
+parent: null
+description: LumosCore is a non-custodial multichain DeFi app for token swaps, limit orders, liquidity pools, and token launches. It also routes cross-chain asset transfers through third-party protocols and lets users trade directly from self-custody wallets.
+links:
+  website:
+    - lumoscore.com
+  x:
+    - lumoscore
+  github:
+    - github.com/razarizv1/lumoscore
+  discord: []
+  telegram:
+    - t.me/lumoscore
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/lumoscore
+  farcaster: []
+  docs:
+    - lumoscore.com/docs
+  blog:
+    - lumoscore.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Bridges
+    - DeFi
+    - Token Launches
+    - Trading
+  operating_region:
+    - Global
+  based_in: Estonia
+images:
+  icon: https://media.lumenloop.com/projects/lumosdao/apple_touch.png
+  logo: https://media.lumenloop.com/projects/lumosdao/logo.png
+  og_image: https://media.lumenloop.com/projects/lumosdao/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 21
+  awarded_total: 54000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recoH3wbnTFB9AYpG
+  total_paid_usd: 60000
+parts: []
+relations: []

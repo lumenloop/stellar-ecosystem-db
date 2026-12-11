@@ -1,39 +1,47 @@
 title: SWPLUG
+type: project
 other_names: null
 parent: null
 description: A WooCommerce plugin designed to integrate the Stellar blockchain into WordPress websites, enabling seamless cryptocurrency payments and transactions.
 links:
   website:
     - swplug.com
-  blog: []
   x:
     - plug_sw
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/slideloft/swplug-plugin
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Plugin
-    - Payment Gateway
-    - Web
+    - Merchant Payments
+    - Payments
   operating_region:
     - Global
   based_in: Nigeria
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 1
   awarded_total: 35718
   submission_urls:
     - communityfund.stellar.org/submissions/rec8qIbuHeFZl2XVL
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 35717.93
+parts: []
+relations: []

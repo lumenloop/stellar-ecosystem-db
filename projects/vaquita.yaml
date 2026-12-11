@@ -1,43 +1,51 @@
 title: Vaquita
-other_names:
-  - 'Vaquita: Gamified Savings'
-  - 'Vaquita: First gamify Save2Earn DeFi platform'
-  - 'Vaquita: Gamified savings'
+type: project
+other_names: null
 parent: null
-description: Vaquita rewards committed savers with yield redistributed from early withdrawers — turning savings discipline into a competitive, gamified DeFi experience for LATAM users.
+description: Vaquita is a savings app that turns saving into a game. Users lock deposits for a set period to earn yield, and those who withdraw early give up part of their returns to the savers who stay.
 links:
   website:
     - vaquita.fi
-  blog: []
   x:
     - vaquitaprotocol
-  linkedin:
-    - linkedin.com/company/vaquitaprotocol
+  github:
+    - github.com/vaquita-labs
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/vaquitaprotocol
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/vaquita-fi
 attributes:
   category: Financial Protocols
   tags:
-    - Savings
     - DeFi
     - Gaming
+    - Savings
+    - Yield
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Bolivia
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f829-7827-ac62-9ff9f0b44d9e/logo/a352362333557512/2026-12-06T08-35-54-175Z-81ee9d1c2a2a7509.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
   awarded_total: 64900
   submission_urls:
     - communityfund.stellar.org/submissions/recf0kKLHyFBwSHmL
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 64900
+parts: []
+relations: []

@@ -1,39 +1,55 @@
 title: SAFU
-other_names: null
+type: project
+other_names:
+  - SAFU Staking
+  - SAFU Protocol
 parent: null
-description: SAFU is a community-owned wallet protection pool being built on Stellar's Soroban. Members deposit XLM into a shared pool and receive automatic payouts if their wallet is drained — verified by a deterministic on-chain oracle with no committee or governance vote. Idle pool capital earns yield via DeFindex and Blend. A live, audited version already runs on Ethereum mainnet.
+description: SAFU is a shared USDC pool that pays out when crypto is stolen. Members stake $1–$10 and register wallets on Ethereum, Solana or Stellar; if one is drained through phishing, a bad approval or a stolen key, or a loan in it is liquidated at a false price, an oracle-checked claim pays automatically, up to 15x the stake and never more than the loss.
 links:
   website:
     - safustaking.com
-  blog: []
   x:
-    - x.com
-  linkedin: []
+    - safu_staking
+  github:
+    - github.com/mrkanchwala/safu-soroban
+    - github.com/mrkanchwala/safu_multichain
   discord: []
   telegram:
     - t.me/+sza3oozmzzjlnzk0
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/130804154
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/mrkanchwala/safu-protocol
 attributes:
   category: Financial Protocols
   tags:
-    - Security
     - DeFi
-    - Risk Management
-  operating_region: []
-  based_in: Turkey
-images: null
+    - Security
+    - Stablecoins
+    - Yield
+  operating_region:
+    - Global
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1055-7037-b8db-fecb236aa1f9/logo/395601730b74f145/2026-12-06T08-11-42-183Z-2e0b26cb1d3731ff.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
   awarded_total: 30000
   submission_urls:
     - communityfund.stellar.org/submissions/recn7V3oVzIqoijf2
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 30000
+parts: []
+relations: []

@@ -1,0 +1,44 @@
+title: Movantis
+type: project
+other_names: null
+parent: null
+description: Movantis is a cross-border payments infrastructure platform connecting traditional banking, local payment systems, and digital settlement rails. It enables businesses to settle cross-border stablecoin flows with regulated local fiat conversion and payout networks across the Americas.
+links:
+  website:
+    - movantis.com
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Latin America
+    - North America
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a259db-d1f5-7f9b-a6ac-6aa2772c5265/logo/0082e7b021a326a9/2026-12-09T08-12-39-186Z-70127f12da4776a7.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

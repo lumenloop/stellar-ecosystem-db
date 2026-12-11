@@ -1,0 +1,52 @@
+title: Curve Finance
+type: project
+other_names:
+  - Curve
+parent: null
+description: Curve Finance is a DeFi protocol for stablecoin trading. On Stellar it runs StableSwap, an AMM for assets that trade at nearly the same price, rebuilt from scratch as Soroban contracts with support from the Stellar Development Foundation. It launched on Stellar mainnet on October 29, 2026, Curve's first deployment outside the EVM, with a beta interface at stellar.curve.finance.
+links:
+  website:
+    - curve.finance
+  x:
+    - curvefinance
+  github:
+    - github.com/curvefi
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - news.curve.finance
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Stablecoins
+    - Trading
+  operating_region:
+    - Global
+  based_in: Switzerland
+images:
+  logo: https://media.lumenloop.com/projects/01a232b9-c823-74d7-a1f0-3a5db6619528/logo/a933aaec8a8f4419/2026-12-06T07-44-49-243Z-1693f31be2ee5325.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: stableswap
+    name: StableSwap
+    kind: product
+    status: active
+    one_liner: Curve's AMM for assets that trade at nearly the same price, rebuilt as Soroban contracts and live on Stellar mainnet.
+    parent_part: null
+relations: []

@@ -1,39 +1,46 @@
 title: LocalCoin
+type: project
 other_names: null
 parent: null
 description: LocalCoin enables on-chain control of financially incentivized action to help social good orgs with effectiveness and trust.
 links:
-  website:
-    - localcoin.us
-  blog:
-    - medium.com/venture23
+  website: []
   x:
     - venture23xyz
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/venture-23/localcoin
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/venture23
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Aid
-    - Community
+    - Humanitarian Aid
   operating_region:
     - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 21
   awarded_total: 40875
   submission_urls:
     - communityfund.stellar.org/submissions/recBuWuli95RQarWV
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 40875
+parts: []
+relations: []

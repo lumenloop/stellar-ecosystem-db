@@ -1,42 +1,50 @@
 title: ACTA
+type: project
 other_names: null
 parent: null
 description: ACTA is a decentralized identity and verifiable credentials platform built on Stellar. It enables organizations and individuals to issue, share, and verify W3C-compliant credentials on-chain via Soroban smart contracts — no programming knowledge required. ACTA also implements the did:stellar DID method standard for portable, resolvable identity across the Stellar ecosystem.
 links:
   website:
     - acta.build
-    - dapp.acta.build
-  blog: []
   x:
     - actaxyz
-  linkedin:
-    - linkedin.com/company/acta-org
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - acta.xyz
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/acta-team
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/acta-org
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - acta.xyz
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
     - Identity
-    - No-Code
-    - B2B
   operating_region:
-    - latam
+    - Latin America
   based_in: Costa Rica
-images: null
+images:
+  avatar: https://media.lumenloop.com/projects/acta/acta-github_avatar-tof4y0.webp
+  icon: https://media.lumenloop.com/projects/acta/acta-github_avatar-tof4y0.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-  awarded_total: 75750
+  awarded_total: 75000
   submission_urls:
     - communityfund.stellar.org/submissions/recUBbVLf5Vj8oEW0
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75750
+parts: []
+relations: []

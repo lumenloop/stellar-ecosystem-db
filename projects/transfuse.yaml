@@ -1,4 +1,5 @@
 title: Transfuse
+type: project
 other_names:
   - 'Transfuse: Multichain Asset Bridge'
 parent: null
@@ -6,36 +7,45 @@ description: Transfuse offers a secure bridge for Stellar users to swap unwrappe
 links:
   website:
     - transfuse.network
-  blog: []
   x:
     - hunterionize
-  linkedin:
-    - linkedin.com/company/transfuselabs
+  github:
+    - github.com/transfuselabs
   discord:
     - discord.gg/Cfk4K7HU
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/transfuselabs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/transfuselabs
 attributes:
   category: Developer Tooling
   tags:
-    - Bridge
+    - Bridges
   operating_region:
     - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/transfuse/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/transfuse/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
   awarded_total: 30000
   submission_urls:
     - communityfund.stellar.org/submissions/rec1ZAs0f7cw3mGFX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 30000
+parts: []
+relations: []

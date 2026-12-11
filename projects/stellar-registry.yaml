@@ -1,31 +1,46 @@
 title: Stellar Registry
+type: project
 other_names: null
-parent: null
+parent: The Aha Company
 description: A naming and discovery system for deployed smart contracts on the Stellar network. Lets developers browse WebAssembly modules (WASMs) and live contract instances by name, and import contract clients directly in Soroban projects via a Rust crate (`cargo add stellar-registry`).
 links:
   website:
     - rgstry.xyz
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/stellar-registry
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/theahaco/scaffold-stellar
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
-    - SDK
-    - Infrastructure
-  operating_region: []
+    - Developer Tools
+    - SDKs
+  operating_region:
+    - Global
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-fe19-7454-8b0b-610f3a813e7f/logo/c38c2a983259a12a/2026-12-06T07-50-49-572Z-569fa2069d621d5a.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Scaffold Registry Audit Report
+      url: sorobansecurity.com/report/63
+      date: '2025-12-19'
+      auditor: Veridise
+is_scf: true
 scf:
   awarded_round:
     - SCF Public Goods - Q2 '26
@@ -36,6 +51,11 @@ scf:
     - communityfund.stellar.org/submissions/recK2lxTCZhUINmak
     - communityfund.stellar.org/submissions/rec1VCkKFipVzksgb
     - communityfund.stellar.org/submissions/rec1Ge0O0Citp1sZG
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 117500
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: aha-labs
+    target_part: null

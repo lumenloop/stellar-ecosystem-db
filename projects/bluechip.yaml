@@ -1,37 +1,52 @@
 title: Bluechip
+type: project
 other_names: null
 parent: null
-description: 'Bluechip is an independent, stablecoin rating agency. Our SMIDGE framework is the first publicly available, factor-based risk model for rating stablecoin safety. We score six factors (Stability, Management, Implementation, Decentralization, Governance, and Externals) and assign letter-grade ratings (from A+ to F). These factors cover what actually matters for stablecoins: reserve composition, redemption rights, smart contract risk, and more. All ratings are publicly available on our website, alongside our rating framework.'
+description: Bluechip is an independent stablecoin rating agency. It scores stablecoins on six risk factors and publishes letter-grade ratings and research for the public.
 links:
   website:
     - bluechip.org/en
-  blog: []
   x:
     - bluechip_org
-  linkedin: []
+  github: []
   discord: []
-  telegram: []
-  youtube: []
-  instagram: []
+  telegram:
+    - t.me/bluechip_org
   reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@bluechip_org
+  linkedin:
+    - linkedin.com/company/bluechip-org
+  farcaster: []
+  docs:
+    - backend.bluechip.org/docs/
+  blog:
+    - bluechip.org/en/news
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
-    - Risk Management
     - Analytics
-  operating_region: []
+    - Stablecoins
+  operating_region:
+    - Global
   based_in: Austria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0f72-76a3-8b26-c4e1155b57f7/logo/4046a07511e75530/2026-12-06T08-47-05-523Z-03ccf45d97b9b31e.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
   awarded_total: 136500
   submission_urls:
     - communityfund.stellar.org/submissions/recbX8pYYdcArFEPe
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 136500
+parts: []
+relations: []

@@ -1,38 +1,46 @@
 title: TERWA
+type: project
 other_names: null
 parent: null
-description: TERWA is a Soroban-native RWA vault developed by BTC-WINE, a Bordeaux-based wine merchant active in crypto-native wine trading since 2018. It tokenizes premium wine assets on Stellar, issuing vault participation tokens that represent rights to fine wine production across multiple vintages. Token holders choose between a USDC cash redemption at floor price or physical wine delivery. On-chain appraisals provide transparent, immutable valuation history. The reusable vault template is designed as a repeatable framework for onboarding additional real-world assets onto Stellar.
+description: TERWA is an en primeur platform for buying fine wine allocations reserved directly from estates, run by the Bordeaux wine merchant BTC-WINE. Buyers pay with stablecoins and receive a certificate of ownership in their wallet for a set of bottles across several vintages, which they can have delivered at each release, keep or resell.
 links:
   website:
-    - btc-wine.com
-  blog: []
+    - terwa.io
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/btc-wine/terwa-rwa-vault
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - RWA
+    - Real-World Assets
     - Tokenization
-    - Fractional Ownership
-  operating_region:
-    - global
+  operating_region: []
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-03c8-7594-b835-badfde83fe7b/logo/6a8d5ef8a5dd847f/2026-12-06T09-20-32-466Z-4f4176a3f1b8766f.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 58344
+  awarded_total: 97240
   submission_urls:
     - communityfund.stellar.org/submissions/recub0G7qf25j381y
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 97240
+parts: []
+relations: []

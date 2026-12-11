@@ -1,0 +1,57 @@
+title: BOSS Money
+type: project
+other_names:
+  - Boss Revolution
+  - Leaf Global Fintech
+  - Leaf Wallet
+parent: null
+description: International money transfer service and digital wallet by IDT Corporation, supporting remittances, stablecoin storage, and feature phone access via USSD.
+links:
+  website:
+    - bossmoney.com
+  x:
+    - bossmoneyoffic
+  github:
+    - github.com/idtdesign
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@BOSSMoneyofficial
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - bossmoney.official
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Stablecoins
+    - Wallets
+  operating_region:
+    - Africa
+    - Asia Pacific
+    - Europe
+    - Latin America
+    - North America
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-2d6d-71ce-9713-d0b1434a7b3d/logo/6716d9b29c3be44d/2026-12-06T08-57-40-285Z-5a489d81462c8be8.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 7
+  awarded_total: 249112
+  submission_urls:
+    - communityfund.stellar.org/submissions/recGnQ6l4nKzgQLpT
+  total_paid_usd: 249112
+parts: []
+relations: []

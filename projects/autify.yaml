@@ -1,4 +1,5 @@
 title: Autify
+type: project
 other_names:
   - Autify Network
 parent: null
@@ -6,38 +7,49 @@ description: Autify Network is a supply chain management platform that leverages
 links:
   website:
     - autifynetwork.com
-  blog:
-    - autifynetwork.com/the-blog
   x:
     - autifynetwork
-  linkedin:
-    - linkedin.com/company/autify-network
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/autify-network
+  farcaster: []
+  docs: []
+  blog:
+    - autifynetwork.com/the-blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Supply-Chain
     - AI
+    - Cross-Border Payments
+    - Payments
+    - Ramps
+    - Supply Chain
   operating_region:
-    - India
+    - Asia Pacific
   based_in: India
 images:
   icon: https://media.lumenloop.com/projects/autify/apple_touch.png
   logo: https://media.lumenloop.com/projects/autify/logo.png
   og_image: https://media.lumenloop.com/projects/autify/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
   awarded_total: 15000
   submission_urls:
     - communityfund.stellar.org/submissions/recTAiDefI9ZNxR9E
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 15000
+parts: []
+relations: []

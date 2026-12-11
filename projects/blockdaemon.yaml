@@ -1,39 +1,47 @@
 title: Blockdaemon
+type: project
 other_names: null
 parent: null
 description: Blockdaemon is a blockchain infrastructure platform that offers node deployment, staking, and API solutions across multiple networks.
 links:
   website:
     - blockdaemon.com
-  blog:
-    - blockdaemon.com/blog
   x:
     - blockdaemonhq
-  linkedin:
-    - linkedin.com/company/blockdaemon
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blockdaemon
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/blockdaemon
+  farcaster: []
+  docs: []
+  blog:
+    - blockdaemon.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - Nodes
-    - API
+    - APIs
+    - RPC
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/blockdaemon/apple_touch.png
   avatar: https://media.lumenloop.com/projects/blockdaemon/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/blockdaemon/apple_touch.png
   logo: https://media.lumenloop.com/projects/blockdaemon/logo.svg
   og_image: https://media.lumenloop.com/projects/blockdaemon/og.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

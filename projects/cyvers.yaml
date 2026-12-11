@@ -1,56 +1,61 @@
 title: CyVers
+type: project
 other_names: null
 parent: null
 description: Cyvers is a ML & AI based security solution that proactively mitigates and prevents asset-loss related exploits in real-time.
 links:
   website:
     - cyvers.ai
-  blog:
-    - cyvers.ai/blog
   x:
-    - cyversalerts
     - cyvers_
-  linkedin:
-    - linkedin.com/company/cyvers
+  github:
+    - github.com/cyvers-ai
   discord: []
   telegram:
     - t.me/cyversalertsofficial
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/cyvers
+  farcaster: []
+  docs: []
+  blog:
+    - cyvers.ai/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/cyvers-ai
 attributes:
   category: Infrastructure & Services
   tags:
-    - Security
     - AI
-    - Cross-Chain
-    - API
+    - APIs
+    - Analytics
     - DeFi
-    - Trading
-    - DEX
-    - On-Off Ramp
+    - Ramps
+    - Security
     - Stablecoins
     - Tokenization
-    - Risk Management
-    - Analytics
+    - Trading
   operating_region:
-    - Romania
+    - Global
   based_in: Israel
 images:
-  icon: https://media.lumenloop.com/projects/cyvers/apple_touch.png
   avatar: https://media.lumenloop.com/projects/cyvers/github_avatar.png
+  icon: https://media.lumenloop.com/projects/cyvers/apple_touch.png
   logo: https://media.lumenloop.com/projects/cyvers/logo.svg
   og_image: https://media.lumenloop.com/projects/cyvers/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 49996
   submission_urls:
     - communityfund.stellar.org/submissions/rec06I0eNKQ4gWeOq
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 49996
+parts: []
+relations: []

@@ -1,40 +1,48 @@
 title: Keystone
+type: project
 other_names: null
 parent: null
 description: Keystone is a hardware wallet that supports a wide range of cryptocurrencies.
 links:
   website:
     - keyst.one
-  blog:
-    - blog.keyst.one
   x:
     - keystonewallet
-  linkedin:
-    - linkedin.com/company/keystonewallet
+  github:
+    - github.com/keystonehq
   discord:
     - keyst.one/discord
   telegram:
     - t.me/keystonewallet
-  youtube:
-    - youtube.com/channel/ucareidawwyppcywgonunf7g
-  instagram: []
   reddit:
     - r/keystonewallet
+  medium: []
+  youtube:
+    - youtube.com/channel/ucareidawwyppcywgonunf7g
+  linkedin:
+    - linkedin.com/company/keystonewallet
+  farcaster: []
+  docs: []
+  blog:
+    - blog.keyst.one
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/keystonehq
 attributes:
   category: Applications
   tags:
-    - Security
-    - Infrastructure
+    - Wallets
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/keystone/favicon.ico
   avatar: https://media.lumenloop.com/projects/keystone/github_avatar.png
+  icon: https://media.lumenloop.com/projects/keystone/favicon.ico
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

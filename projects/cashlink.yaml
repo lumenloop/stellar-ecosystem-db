@@ -1,31 +1,43 @@
 title: Cashlink
+type: institution
 other_names: null
 parent: null
 description: Cashlink Technologies is a regulated European provider of token-based capital market infrastructure. It offers end-to-end issuance and settlement services for token-based securities, operating as a licensed crypto securities registrar and custodian. The company serves major financial institutions including Deutsche Bank, KfW, DZ Bank, and Helaba, with over €850 million in transaction volume and 300+ live issuances.
 links:
   website:
     - cashlink.de
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - cashlinkhq
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - Custody
+    - Institutions
+    - Real-World Assets
     - Tokenization
-    - RWA
-    - Institutional
   operating_region:
     - Europe
   based_in: Germany
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-013e-737e-912a-08f65084eca2/logo/7a11feaef1ae7bf2/2026-12-06T07-51-02-370Z-f17e6ed4830eccd0.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

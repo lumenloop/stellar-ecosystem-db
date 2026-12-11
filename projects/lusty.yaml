@@ -1,38 +1,51 @@
 title: Lusty
+type: project
 other_names: null
 parent: null
-description: Options yield venue on Stellar. Sell covered calls and cash-secured puts, receive premium upfront. Server-settled today; trustless Soroban rebuild on the roadmap.
+description: Lusty is an options yield app. Users sell covered calls or cash-secured puts on XLM, choosing a strike price and a weekly expiry, and receive the option premium in their wallet as soon as they deposit collateral.
 links:
   website:
     - lusty.finance
-  blog: []
   x:
-    - x.com
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - lustyfinance
   github:
     - github.com/utkurock/lusty
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/lusty-finance
+  farcaster: []
+  docs:
+    - lusty.finance/docs
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Yield
     - Trading
-  operating_region: []
-  based_in: Turkey
-images: null
+    - Yield
+  operating_region:
+    - Global
+  based_in: Türkiye
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0aa8-7019-963d-e2908fe8d496/logo/825d524eda18b352/2026-12-06T09-13-25-948Z-719cd30949ef317a.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 49500
+  awarded_total: 82500
   submission_urls:
     - communityfund.stellar.org/submissions/rec3f7RaBpmtsN85N
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 49500
+parts: []
+relations: []

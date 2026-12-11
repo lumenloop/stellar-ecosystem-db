@@ -1,38 +1,46 @@
 title: StellarAuth
+type: project
 other_names: null
 parent: null
 description: Stellar authentication and transaction management SDK for app developers.
 links:
-  website:
-    - stellarauth.com
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/kalepail/stellarauth-serverless
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
-    - Security
     - Identity
+    - SDKs
+    - Security
   operating_region:
     - Global
-  based_in: France
+  based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 2
   awarded_total: 27608
   submission_urls:
     - communityfund.stellar.org/submissions/recUupl1g4dKZ18Fq
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 27608.18
+parts: []
+relations: []

@@ -1,0 +1,72 @@
+title: PaltaLabs
+type: studio
+other_names:
+  - Palta Labs
+parent: null
+description: PaltaLabs is a Chilean blockchain consulting and product studio focused on Stellar, Soroban and DeFi. It builds and operates Soroswap.Finance, a DEX and swap aggregator, and DeFindex, yield infrastructure for wallets and fintechs. It also published Soroban developer tools such as @soroban-react and create-soroban-dapp, and has run Stellar workshops, study groups and coworking events in Chile.
+links:
+  website:
+    - paltalabs.io
+  x:
+    - paltalabs
+  github:
+    - github.com/paltalabs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - DeFi
+    - Developer Tools
+    - Trading
+    - Yield
+  operating_region:
+    - Global
+  based_in: Chile
+images:
+  logo: https://media.lumenloop.com/projects/01a23096-f6d2-792f-addb-eddf8dd23f25/logo/eb7adbad93e1e49b/2026-12-06T07-57-03-523Z-b76da81afdf79402.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 35
+  awarded_total: 25000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recJQim9ECmh1eajZ
+  total_paid_usd: 25000
+parts:
+  -
+    slug: create-soroban-dapp
+    name: create-soroban-dapp
+    kind: product
+    status: active
+    one_liner: Open-source boilerplate for building Soroban dApps in React, published by PaltaLabs.
+    parent_part: null
+  -
+    slug: defi-dune-dashboards
+    name: DeFi Dune Dashboards
+    kind: product
+    status: active
+    one_liner: Open-source Dune Analytics dashboards tracking DeFi TVL, trading volume, and protocol metrics.
+    parent_part: null
+  -
+    slug: stellar-study-group
+    name: Stellar Study Group
+    kind: program
+    status: sunset
+    one_liner: PaltaLabs' recorded study-group sessions on Soroban smart contract development, frontends and indexers.
+    parent_part: null
+relations: []

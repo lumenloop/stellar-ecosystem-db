@@ -1,38 +1,46 @@
 title: LiquidsFi
+type: project
 other_names:
-  - 'LiquidsFi: EVM - Soroban Bridge'
-  - 'LiquidsFi: Bridge and Cross-chain Oracle'
   - ZKLiquid
 parent: null
 description: LiquidsFi is a decentralized liquidity protocol and interoperability oracle network connecting liquidity and onchain data across siloed blockchains.
 links:
   website:
     - liquids.fi
-  blog: []
   x:
     - liquidsfi
-  linkedin: []
+  github:
+    - github.com/liquidsfi
   discord: []
   telegram:
     - t.me/liquidsfi
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/liquidsfi
 attributes:
   category: Financial Protocols
   tags:
-    - Bridge
+    - Bridges
     - DeFi
+    - Oracles
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/zkliquid/favicon.svg
   avatar: https://media.lumenloop.com/projects/zkliquid/github_avatar.png
+  icon: https://media.lumenloop.com/projects/zkliquid/favicon.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
@@ -41,6 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec97jRXGlg930CDY
     - communityfund.stellar.org/submissions/rech0Pycwpd2EeWg4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 149525
+parts: []
+relations: []

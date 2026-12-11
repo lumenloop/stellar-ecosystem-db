@@ -1,32 +1,41 @@
 title: Haciendo Stellar
+type: project
 other_names: null
 parent: null
-description: We are a communication and content platform designed to empower the Stellar community in the Latam and Spanish-speaking region.
+description: Haciendo Stellar is a Spanish-language media and community platform creating educational content and updates for the Latin American Stellar ecosystem.
 links:
   website:
     - haciendostellar.com
-  blog: []
   x:
     - haciendostellar
-  linkedin: []
+  github: []
   discord:
     - discord.gg/3StMXdjGt3
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@haciendostellar
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
     - Community
-  operating_region:
-    - Latin America & Caribbean
+    - Education
+  operating_region: []
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 13
@@ -35,6 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9lcpC8qKgb7Tyc
     - communityfund.stellar.org/submissions/recp9KDwOeRFfD6Fx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 56460
+parts: []
+relations: []

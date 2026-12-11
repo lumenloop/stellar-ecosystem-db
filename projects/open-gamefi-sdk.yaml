@@ -1,37 +1,45 @@
 title: Open GameFi SDK
+type: project
 other_names: null
 parent: null
 description: Open-source SDK integrating Stellar blockchain with Colyseus.js, enabling developers to build and deploy blockchain-based games on Stellar.
 links:
-  website:
-    - github.com/yanis7774/stellar-gamefi-integration/tree/main
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/yanis7774/stellar-gamefi-integration
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Gaming
-    - SDK
+    - SDKs
   operating_region:
     - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 39000
   submission_urls:
     - communityfund.stellar.org/submissions/recchyWjFSmOPmvZl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 39000
+parts: []
+relations: []

@@ -1,33 +1,42 @@
 title: Stellar Rust SDK
+type: project
 other_names: null
 parent: null
 description: The Stellar Rust SD is designed to let developers leverage Rust's performance and safety guarantees when building applications on Stellar.
 links:
   website:
     - baseflow.com
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/baseflowit
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - baseflowit
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/baseflow
     - github.com/baseflow/stellar-rust-sdk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/baseflowit
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - baseflowit
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - SDKs
   operating_region:
     - Global
   based_in: Netherlands
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 18
@@ -36,6 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recO97yX78hdHD9WX
     - communityfund.stellar.org/submissions/recnNmjVZlXtzzEwc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 80000
+parts: []
+relations: []

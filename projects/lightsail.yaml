@@ -1,43 +1,60 @@
 title: Lightsail
+type: studio
 other_names: null
 parent: null
-description: Parent entity of a variety of Stellar subservices like xlm.sh, Lumensigner, Quasar RPC, Cross Mesh and maintainer of Ledger and Trezor intergrations.
+description: Lightsail Network builds and maintains open-source infrastructure for Stellar developers and users, including SDKs, the Stellar apps for Ledger and Trezor hardware wallets, a public RPC endpoint and validators.
 links:
   website:
     - lightsail.network
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lightsail-network
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Wallet Infra
-    - SDK
-    - Infrastructure
-  operating_region: []
-  based_in: null
-images: null
+    - RPC
+    - SDKs
+  operating_region:
+    - Global
+  based_in: China
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-05f4-77ba-b600-fafd9c8bc821/logo/8d8266b542b71ec6/2026-12-06T08-27-01-763Z-1c6291bd207fb995.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
-    - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q1 '26
+    - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '25
     - SCF Public Goods - Q4 '25
-  awarded_total: 60000
+    - SCF Public Goods - Q4 '26
+  awarded_total: 67500
   submission_urls:
-    - communityfund.stellar.org/submissions/rec6tBwJZZIdfQGPx
     - communityfund.stellar.org/submissions/recmX2g2E8VOh4uV8
+    - communityfund.stellar.org/submissions/rec6tBwJZZIdfQGPx
     - communityfund.stellar.org/submissions/recWDML3Fn2qfXJvu
     - communityfund.stellar.org/submissions/rec26GYDnlt7ynMS8
-mainnet:
-  audits: []
-  tokens: []
+    - communityfund.stellar.org/submissions/recuXNaVQvVk9xA0Y
+  total_paid_usd: 67500
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: reflector
+    target_part: null

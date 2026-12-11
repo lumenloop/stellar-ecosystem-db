@@ -1,42 +1,50 @@
-title: stallion
+title: Stallion
+type: project
 other_names: null
 parent: null
-description: Platform connecting skilled individuals with micro-task opportunities, using Stellar for instant, low-cost payments to workers globally.
+description: Platform where projects post bounties, tasks and hackathons, and contributors build profiles, submit work and are paid in USDC or other tokens from escrow once it is approved.
 links:
   website:
-    - earnstallions.xyz
-  blog: []
+    - stallion.so
   x:
     - stallionsearn
-  linkedin: []
-  discord:
-    - discord.gg/edQcuDsm
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stallionsassemble/stallion-contract
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Automation
+    - Freelance
     - Payments
-    - Talent Platform
-    - Freelancers
-  operating_region:
-    - Sub-Saharan Africa
+    - Payouts
+  operating_region: []
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/stallion/favicon.png
   logo: https://media.lumenloop.com/projects/stallion/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/recTbELtUrnGpn7GH
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

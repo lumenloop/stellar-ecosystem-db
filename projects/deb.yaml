@@ -1,35 +1,43 @@
 title: DEB
+type: project
 other_names: null
 parent: null
 description: Ride-share app.
 links:
   website:
     - demo.drivedeb.com
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Mobile
-  operating_region:
-    - Global
+    - Payments
+  operating_region: []
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 6
   awarded_total: 653
   submission_urls:
     - communityfund.stellar.org/submissions/recZLr4loEBkuuARn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 653.09
+parts: []
+relations: []

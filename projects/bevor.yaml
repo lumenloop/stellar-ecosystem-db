@@ -1,43 +1,54 @@
 title: Bevor
+type: project
 other_names: null
 parent: null
-description: AI co-pilot for smart contract security, providing automated vulnerability detection, risk modeling, and audit delivery across development and DevOps lifecycles, with Rust/Soroban support.
+description: Bevor is an AI-assisted smart contract security platform. It maps a codebase's execution paths and keeps security findings linked to the code as it changes, for development teams, auditors and AI agents. It supports Rust and Soroban contracts.
 links:
   website:
     - bevor.io
-  blog: []
   x:
     - bevorai_agent
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bevor-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/bevor
+  farcaster: []
+  docs:
+    - bevor.io/docs
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Security
     - AI
-    - Auditing
+    - Security
+    - Smart Contracts
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/bevor/favicon.png
   avatar: https://media.lumenloop.com/projects/bevor/github_avatar.png
+  icon: https://media.lumenloop.com/projects/bevor/favicon.png
   logo: https://media.lumenloop.com/projects/bevor/logo.png
   og_image: https://media.lumenloop.com/projects/bevor/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 34000
+  awarded_total: 102000
   submission_urls:
     - communityfund.stellar.org/submissions/rec0TflVXwHWBEZiq
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 34000
+parts: []
+relations: []

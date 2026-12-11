@@ -1,37 +1,53 @@
 title: TroqPay
+type: project
 other_names: null
 parent: null
-description: |-
-  TroqPay helps Brazilian merchants sell locally, receive in USD and pay globally. Merchants can accept Pix online or in person through payment links, API, checkout, and POS, while managing payments, balances, digital-dollar access, and AI-assisted merchant analytics in one platform.
-
-  For this SCF build, we want to bring Stellar into TroqPay’s merchant flow as the digital-dollar balance layer. We plan to use Privy for embedded wallet onboarding and DeFindex as an optional non-custodial savings/yield module for merchants who choose to hold digital dollars.
+description: TroqPay is a business account for companies that sell locally and pay across borders, starting with Brazil. Businesses accept local payments such as Pix through checkout, payment links and an API, collect USD and EUR through virtual accounts, hold a USDC balance and pay suppliers in other markets, with an AI assistant that summarizes their operations.
 links:
   website:
     - troqpay.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - troqpay
   github:
     - github.com/troqpay
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/troqpay
+  farcaster: []
+  docs:
+    - docs.troqpay.com
+  blog:
+    - troqpay.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
-  tags: []
-  operating_region: []
-  based_in: null
-images: null
+  tags:
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Latin America
+  based_in: Brazil
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/logo/17f5e32e12c2c2ea/2026-12-06T09-20-27-835Z-6e071bd0d488d403.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 36000
+  awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recidiiEnQNycc3LA
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

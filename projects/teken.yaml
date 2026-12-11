@@ -1,44 +1,48 @@
 title: Teken
+type: project
 other_names:
   - Teken - Easy Multi-Signatures
 parent: null
 description: 'Teken’s mission: an easy-to-use multi-signature app for Stellar, enhancing security and collaboration via Soroban smart contracts.'
 links:
-  website:
-    - github.com/moonbite-gmbh/multisig-ui
-  blog: []
-  x:
-    - github
-  linkedin:
-    - linkedin.com/company/moonbite-gmbh
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/github
-  instagram:
-    - github
-  reddit: []
-  tiktok:
-    - github
-  linktree: []
+  website: []
+  x: []
   github:
     - github.com/moonbite-gmbh
+    - github.com/moonbite-gmbh/multisig-ui
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/moonbite-gmbh
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Multi Signatures
+    - Custody
     - Security
-    - DevX
   operating_region:
     - Global
   based_in: Germany
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 29500
   submission_urls:
     - communityfund.stellar.org/submissions/recL7dgmOKB1HHEOo
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 29500
+parts: []
+relations: []

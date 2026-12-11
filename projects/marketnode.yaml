@@ -1,0 +1,42 @@
+title: Marketnode
+type: institution
+other_names: null
+parent: null
+description: Marketnode is a Singapore-based digital market infrastructure operator for tokenisation and fund distribution. In collaboration with the Stellar Development Foundation it offers on-chain access to select BNY Investments funds on Stellar. As of October 2026, its offering of BNY Investments' US dollar liquidity fund on Stellar is live for institutional and accredited investors.
+links:
+  website:
+    - marketnode.com
+  x:
+    - marketnode
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Asia Pacific
+  based_in: Singapore
+images:
+  logo: https://media.lumenloop.com/projects/01a232b9-efa9-731d-83a2-3171582a83c8/logo/27a1d049e82b5b5b/2026-12-06T08-11-26-926Z-67dd6853d3ff58df.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

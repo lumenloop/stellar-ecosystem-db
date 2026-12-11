@@ -1,40 +1,49 @@
 title: Outbounder
+type: project
 other_names: null
 parent: null
 description: Outbounder is a platform for business and humanitarian organizations to access the Stellar anchor network. Outbounder also allows organizations to create automated payment schedules, including on-ramping, cross border payments, currency exchanging, and off-ramping.
 links:
   website:
     - outbounder.xyz
-  blog:
-    - medium.com/stellar-community/scf-33-round-recap-c2f9d2e57543
   x:
     - tryoutbounder
-  linkedin:
-    - linkedin.com/company/tryoutbounder
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/tryoutbounder/anchor-go
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tryoutbounder
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/stellar-community/scf-33-round-recap-c2f9d2e57543
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Anchor
     - Cross-Border Payments
-    - On-Off Ramp
+    - Humanitarian Aid
     - Payments
-    - Payroll
-    - Aid
+    - Payouts
+    - Ramps
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/outbounder/github_avatar.png
+  icon: https://media.lumenloop.com/projects/outbounder/github_avatar.png
   logo: https://media.lumenloop.com/projects/outbounder/logo.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,37 +1,51 @@
 title: Alfred
+type: project
 other_names: null
 parent: null
 description: Alfred Pay is a financial technology company offering a payments platform built on stablecoins, simplifying cross-border transactions for businesses.
 links:
   website:
     - alfredpay.io
-  blog:
-    - alfredramp.medium.com
   x:
     - alfredlatam
-  linkedin:
-    - linkedin.com/company/alfred-latam
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/alfred-latam
+  farcaster: []
+  docs: []
+  blog:
+    - alfredramp.medium.com
+  other: []
   instagram:
     - alfredpayapp
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - B2B
-    - Wallet Infra
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Payments
+    - Ramps
+    - Remittances
+    - Stablecoins
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
+    - North America
   based_in: Mexico
 images:
   icon: https://media.lumenloop.com/projects/alfred/apple_touch.png
   logo: https://media.lumenloop.com/projects/alfred/logo.svg
   og_image: https://media.lumenloop.com/projects/alfred/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 9
@@ -40,6 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGGvGWEBcaG43xj
     - communityfund.stellar.org/submissions/recJEHkfUrrbLVcg8
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 335000
+parts: []
+relations: []

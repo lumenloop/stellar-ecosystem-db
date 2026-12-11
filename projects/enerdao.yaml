@@ -1,49 +1,58 @@
 title: EnerDAO
+type: project
 other_names: null
 parent: null
 description: 'EnerDAO: Fuelling the Global Green Transition through Decentralized Finance and tokenization of renewable power projects debt.'
 links:
   website:
     - enerdao.org
-  blog: []
   x:
     - ener_dao
-  linkedin: []
-  discord:
-    - discord.gg/jbParnq4W5
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/enerdao
     - github.com/enerdao/mvp_smart_contract
+  discord:
+    - discord.gg/jbParnq4W5
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - Creators
     - DeFi
-    - Tokenization
-    - Stablecoins
     - Governance
-    - Risk Management
-    - Liquidity
-    - Lending & Borrowing
-    - Art
+    - Lending
+    - Stablecoins
+    - Tokenization
+    - Trading
   operating_region:
-    - Europe & Central Asia
+    - Europe
   based_in: Ukraine
 images:
   avatar: https://media.lumenloop.com/projects/enerdao/github_avatar.png
+  icon: https://media.lumenloop.com/projects/enerdao/github_avatar.png
   logo: https://media.lumenloop.com/projects/enerdao/logo.webp
   og_image: https://media.lumenloop.com/projects/enerdao/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
   awarded_total: 47700
   submission_urls:
     - communityfund.stellar.org/submissions/recxI1WH8tFYnAwag
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 47700
+parts: []
+relations: []

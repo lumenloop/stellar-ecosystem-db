@@ -1,0 +1,44 @@
+title: 21X
+type: project
+other_names:
+  - 21x
+parent: null
+description: 21X is an EU-regulated distributed ledger trading and settlement system for tokenized securities. It provides institutional primary issuance, order-book trading, and atomic on-chain settlement across multiple networks.
+links:
+  website:
+    - 21x.eu
+  x:
+    - tradeon21x
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+    - Trading
+  operating_region:
+    - Europe
+  based_in: Germany
+images:
+  logo: https://media.lumenloop.com/projects/01a259db-d0e3-750d-bb84-70f72dd02734/logo/9f1fac2de2905142/2026-12-09T08-12-49-783Z-326bec2381279627.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

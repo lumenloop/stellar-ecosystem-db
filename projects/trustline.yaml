@@ -1,34 +1,49 @@
 title: Trustline
+type: project
 other_names: null
 parent: null
-description: Trustline unlocks institutional onchain finance. Hacks like Bybit on Ethereum and Drift on Solana are an urgent reminder that blockchain works, but isn't yet safe to use even for native users. Trustline is offering the missing security and insurance layer for institutional adoption. Since 2025, stablecoin adoption has enabled institutions to manage wallets and hold digital assets. They now seek institutional-grade yield. At the same time, proven onchain lending and trading protocols want institutional users, but their permissionless design and the $4B lost to fraud and hacks in 2025 remain major barriers. Trustline bridges this gap. It adds institutional access controls, stronger security standards, and smart contract insurance to any protocol. This helps onchain services offer a best-in-class approach to security and client fund protection, with insurance coverage if unforeseen events occur. Trustline supports asset managers and hedge funds, RWA issuers, and intermediaries or brokers matching institutional trading and lending flows. We've build a first live protected vault for algorithmic trading hedge fund on Hyperliquid, and this grant will support Trustline’s implementation on Stellar and Soroban, opening Stellar-based onchain services with institutional investors as NAV products.
+description: Trustline is a transaction security platform for crypto teams and institutions. It protects smart contracts and vaults by requiring sensitive transactions to pass checks like multi-factor approval, multisig and wallet screening before they go through.
 links:
   website:
     - trustline.id
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/trustline-id
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - dev.trustline.id
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
-  tags: []
-  operating_region: []
-  based_in: null
-images: null
+  tags:
+    - Institutions
+    - SDKs
+    - Security
+  operating_region:
+    - Global
+  based_in: United Kingdom
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0e70-7087-a502-5b9f875d92cd/logo/11dbab6ce56cd16b/2026-12-06T09-25-09-320Z-b64f3f5d0daf6e07.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 80160
+  awarded_total: 133600
   submission_urls:
     - communityfund.stellar.org/submissions/recv4jiNRbePUJRQI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 80160
+parts: []
+relations: []

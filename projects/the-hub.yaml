@@ -1,4 +1,5 @@
 title: THE HUB
+type: project
 other_names:
   - THE HUB Citizens Portal
 parent: null
@@ -6,37 +7,47 @@ description: The Hub DAO is a Web3 platform that empowers creators to produce in
 links:
   website:
     - thehubdao.xyz
-  blog:
-    - medium.com/@thehub_dao
   x:
     - thehub_dao
-  linkedin:
-    - linkedin.com/company/the-hub-dao
+  github:
+    - github.com/thehubdao
   discord: []
   telegram:
     - t.me/thehub_dao
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/the-hub-dao
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@thehub_dao
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/thehubdao
 attributes:
   category: Applications
   tags:
-    - Art
-    - Community
+    - Creators
+    - NFTs
+    - Tokenization
   operating_region:
-    - Germany
+    - Global
   based_in: Germany
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-ab9b-78e7-8736-805bacc52944/logo/0121378374d10fa4/2026-12-06T08-51-08-253Z-db169c1b8ff8e83e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
   awarded_total: 46500
   submission_urls:
     - communityfund.stellar.org/submissions/recQFye9LGFqAXQWh
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 46500
+parts: []
+relations: []

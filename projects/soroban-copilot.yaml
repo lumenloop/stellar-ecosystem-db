@@ -1,32 +1,38 @@
 title: Soroban Copilot
+type: project
 other_names: null
-parent: Script3
+parent: null
 description: Collection of no_std Rust packages focused on making Soroban development easier.
 links:
-  website:
-    - github.com/mootz12/soroban-copilot
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/mootz12/soroban-copilot
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
-    - Rust
-    - Library
+    - Developer Tools
   operating_region:
     - Global
   based_in: United States
 images: null
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

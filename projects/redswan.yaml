@@ -1,38 +1,47 @@
 title: RedSwan
+type: project
 other_names: null
 parent: null
 description: RedSwan is a FINRA-regulated digital securities marketplace that tokenizes commercial real estate on the Stellar network, enabling fractional ownership of institutional-grade assets—including multifamily and hospitality properties—with lower investment minimums, 24/7 secondary market liquidity, and global distribution in 170+ countries via MoneyGram.
 links:
   website:
     - redswan.io
-  blog: []
   x:
     - redswandigital
-  linkedin:
-    - linkedin.com/company/redswandigitalre
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@redswandigitalRE
+  linkedin:
+    - linkedin.com/company/redswandigitalre
+  farcaster: []
+  docs: []
+  blog:
+    - redswan.io/about/news
+  other: []
   instagram:
     - redswandigitalre
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - RWA
     - Real Estate
+    - Real-World Assets
     - Tokenization
   operating_region:
-    - North America (without Mexico)
-    - United States
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/redswan/redswan-apple_touch-tgg3re.webp
   logo: https://media.lumenloop.com/projects/redswan/redswan-logo-tgg3rd.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

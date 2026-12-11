@@ -1,37 +1,47 @@
 title: Elroy
+type: project
 other_names: null
-parent: Boss Revolution
+parent: null
 description: Banking services without credit checks, offering free debit cards, no hidden fees, and compatibility with Apple Pay and Google Pay.
 links:
-  website:
-    - elroy.app
-  blog:
-    - elroy.app/blog
+  website: []
   x:
     - myelroyapp
-  linkedin: []
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - myelroyapp
-  reddit: []
   tiktok:
     - myelroy
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Payments
-    - Mobile
-  operating_region:
-    - Global
+  operating_region: []
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/elroy/apple_touch.png
   logo: https://media.lumenloop.com/projects/elroy/logo.png
   og_image: https://media.lumenloop.com/projects/elroy/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: boss-money
+    target_part: null

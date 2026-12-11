@@ -1,51 +1,61 @@
 title: Trustless Work
+type: project
 other_names: null
 parent: null
-description: Trustless Work is a blockchain-powered Escrow-as-a-Service platform leveraging Stellar's Soroban smart contracts to provide secure, transparent, and efficient escrow solutions with minimal fees.
+description: Trustless Work provides non-custodial, milestone-based escrow for stablecoin payments. Platforms integrate it through a REST API, a React SDK and UI blocks without writing their own smart contracts.
 links:
   website:
     - trustlesswork.com
-  blog: []
   x:
     - trustlesswork
-  linkedin:
-    - linkedin.com/company/trustlesswork
-  discord: []
-  telegram:
-    - t.me/+kmr8tgegxlu0nta5
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/trustless-work
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/trustlesswork
+  farcaster: []
+  docs:
+    - docs.trustlesswork.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - B2B
-    - API
+    - APIs
     - Payments
+    - SDKs
+    - Smart Contracts
   operating_region:
-    - North America (without Mexico)
-    - Latin America & Caribbean
+    - Global
   based_in: Costa Rica
 images:
-  icon: https://media.lumenloop.com/projects/trustless-work/favicon.ico
   avatar: https://media.lumenloop.com/projects/trustless-work/github_avatar.png
+  icon: https://media.lumenloop.com/projects/trustless-work/favicon.ico
   logo: https://media.lumenloop.com/projects/trustless-work/logo.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Trustless Work Smart Escrow Platform
+      url: sorobansecurity.com/report/64
+      date: '2025-09-12'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 31
     - 41
-  awarded_total: 118000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recNs5mLS2K2GFKVu
     - communityfund.stellar.org/submissions/rectq5U666PxPloNn
-mainnet:
-  audits:
-    - name: Trustless Work Smart Escrow Platform
-      url: sorobansecurity.com/report/64
-      date: '2025-09-12T09:30:35.476Z'
-      auditor: Runtime Verification
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

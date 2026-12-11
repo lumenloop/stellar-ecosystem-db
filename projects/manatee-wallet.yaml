@@ -1,0 +1,47 @@
+title: Manatee Wallet
+type: project
+other_names: null
+parent: Lightsail
+description: Manatee Wallet is a passkey-only smart-account wallet for Stellar, opened with Face ID, a fingerprint or a device PIN, with no browser extension or app to install. Users can add post-quantum ML-DSA protection to their passkeys, and a 24-word recovery code can restore the wallet through an open-source recovery tool.
+links:
+  website:
+    - manateewallet.com
+  x: []
+  github:
+    - github.com/lightsail-network/manatee-wallet
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Security
+    - Wallets
+  operating_region:
+    - Global
+  based_in: China
+images:
+  icon: https://media.lumenloop.com/projects/01a252ab-626f-7e9a-808e-00379cfad4dd/icon/73b42aaa00ffee4f/2026-12-07T22-43-38-318Z-718c804d61322477.png
+  og_image: https://media.lumenloop.com/projects/01a252ab-626f-7e9a-808e-00379cfad4dd/og/e4665fb9e5beba6b/2026-12-07T22-43-38-580Z-77a6cc3f05163834.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: lightsail
+    target_part: null

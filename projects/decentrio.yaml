@@ -1,41 +1,48 @@
 title: Decentrio
+type: project
 other_names: null
 parent: null
 description: Decentrio provides infrastructure services including RPC and high-performance transaction/event indexing for Soroban decentralized applications.
 links:
   website:
     - decentrio.ventures
-  blog: []
   x:
     - decentriolabs
-  linkedin: []
+  github:
+    - github.com/decentrio
+    - github.com/decentrio/sorobook
   discord:
     - decentrio.ventures
   telegram:
     - decentrio.ventures
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/decentrio
-    - github.com/decentrio/sorobook
 attributes:
   category: Developer Tooling
   tags:
+    - APIs
+    - Indexing
     - RPC
-    - API
-    - Database
-    - Hosting
-    - Infrastructure
   operating_region:
-    - Vietnam
+    - Global
   based_in: Vietnam
 images:
-  icon: https://media.lumenloop.com/projects/decentrio/favicon.svg
   avatar: https://media.lumenloop.com/projects/decentrio/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/decentrio/favicon.svg
   logo: https://media.lumenloop.com/projects/decentrio/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
@@ -44,6 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec38EACiEgZHpXzk
     - communityfund.stellar.org/submissions/rec9Hr5X3cViYi8Te
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

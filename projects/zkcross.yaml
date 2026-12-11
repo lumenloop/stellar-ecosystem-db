@@ -1,4 +1,5 @@
 title: zkCross
+type: project
 other_names:
   - Stellar zkCrossDEX
   - zkCrossDEX
@@ -7,51 +8,60 @@ description: zkCrossDEX enables seamless cross-chain liquidity transfers from le
 links:
   website:
     - zkcross.network
-  blog:
-    - zkcrossnetwork.medium.com
   x:
     - zkcrossnetwork
-  linkedin:
-    - linkedin.com/company/zkcrossnetwork
+  github:
+    - github.com/zkcross-network
   discord:
     - discord.zkcross.network
   telegram:
     - t.me/zkcrossnetwork
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@zkcrossnetwork
+  linkedin:
+    - linkedin.com/company/zkcrossnetwork
+  farcaster: []
+  docs: []
+  blog:
+    - zkcrossnetwork.medium.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/zkcross-network
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
+    - Bridges
     - DeFi
-    - Multi-Chain
+    - Trading
   operating_region:
-    - United Arab Emirates
+    - Global
   based_in: United Arab Emirates
 images:
-  icon: https://media.lumenloop.com/projects/zkcross/apple_touch.png
   avatar: https://media.lumenloop.com/projects/zkcross/github_avatar.png
+  icon: https://media.lumenloop.com/projects/zkcross/apple_touch.png
   logo: https://media.lumenloop.com/projects/zkcross/logo.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Soroban zkCrossDex - ZKCross
+      url: sorobansecurity.com/report/65
+      date: '2025-09-15'
+      auditor: Halborn
+is_scf: true
 scf:
   awarded_round:
     - 25
     - 30
     - Liquidity Award - '25 Q4
-  awarded_total: 150000
+  awarded_total: 200000
   submission_urls:
     - communityfund.stellar.org/submissions/recUhJNK7YD4XZNwm
     - communityfund.stellar.org/submissions/recYuJFv6edLrh6Bk
     - communityfund.stellar.org/submissions/recxuRkvnvXjiF5Zw
-mainnet:
-  audits:
-    - name: Soroban zkCrossDex - ZKCross
-      url: sorobansecurity.com/report/65
-      date: '2025-09-15T04:11:35.789Z'
-      auditor: Halborn
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

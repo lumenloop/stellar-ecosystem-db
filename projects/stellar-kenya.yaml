@@ -1,0 +1,43 @@
+title: Stellar Kenya
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Kenya.
+links:
+  website: []
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - luma.com/user/stellareastafri
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Africa
+  based_in: Kenya
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null

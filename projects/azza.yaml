@@ -1,38 +1,48 @@
 title: Azza
+type: project
 other_names: null
 parent: null
 description: Azza is a stablecoin-powered payments platform built on WhatsApp. It enables users and businesses to move between stablecoins and local fiat, make cross-border and local payouts, and access practical financial tools through simple interfaces like WhatsApp. By combining blockchain infrastructure with localized payment rails, Azza makes stablecoins usable for real-world money movement, savings, and settlement across African markets.
 links:
   website:
     - useazza.com
-  blog: []
   x:
     - useazza
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
     - Cross-Border Payments
-    - On-Off Ramp
+    - Ramps
+    - Stablecoins
   operating_region:
     - Africa
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0a57-7387-9bec-c17d6604043b/logo/4396450b008834db/2026-12-06T09-07-30-621Z-90ef132074a0d6a7.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 53400
+  awarded_total: 89000
   submission_urls:
     - communityfund.stellar.org/submissions/rec2zu1jNgJIoO9K0
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 89000
+parts: []
+relations: []

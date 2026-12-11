@@ -1,35 +1,43 @@
 title: Dollarize
+type: project
 other_names: null
 parent: null
 description: Dollarize is a global financial services platform that allows you to open a dollar account from anywhere in the world.
 links:
   website:
     - dollarize.me
-  blog: []
   x:
     - dollarize_me
-  linkedin:
-    - linkedin.com/company/dollarizeme
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/dollarizeme
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - dollarize_me
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Payments
     - Stablecoins
-  operating_region:
-    - Global
+  operating_region: []
   based_in: Mexico
 images:
   icon: https://media.lumenloop.com/projects/dollarize/favicon.png
   logo: https://media.lumenloop.com/projects/dollarize/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

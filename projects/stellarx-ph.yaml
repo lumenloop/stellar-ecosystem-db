@@ -1,4 +1,5 @@
 title: StellarX PH
+type: project
 other_names:
   - StellarX Philippines
   - StellarX PH
@@ -7,27 +8,36 @@ parent: null
 description: StellarX PH is a developer education and community program in the Philippines, running Soroban workshops, university roadshows, and demo nights across Luzon, the Visayas, and Mindanao (organized under BlockHub Academy / BuildMindz Events). Distinct from the StellarX DEX.
 links:
   website: []
-  blog: []
   x:
     - stellar_x101
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
     - Community
-    - DevX
+    - Education
   operating_region:
-    - Philippines
+    - Asia Pacific
   based_in: Philippines
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-017f-7689-b340-926095720ec6/logo/423e6ea9b2318bd3/2026-12-06T08-36-14-643Z-7acd9c92a2336090.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

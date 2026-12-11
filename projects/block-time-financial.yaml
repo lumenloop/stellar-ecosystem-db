@@ -1,4 +1,5 @@
 title: Block Time Financial
+type: project
 other_names:
   - Soroban Smart Option Contract
 parent: null
@@ -6,41 +7,41 @@ description: The BTF Soroban Smart Option contract is a limited-risk option cont
 links:
   website:
     - blocktimefinancial.com
-  blog: []
   x:
     - blocktimefin
-  linkedin: []
+  github:
+    - github.com/blocktimefinancial/option
   discord:
     - discord.com/channels/1039603107396603965/1039603108034129922
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/blocktimefinancial/option
 attributes:
   category: Developer Tooling
   tags:
+    - Smart Contracts
     - Trading
-    - Lending & Borrowing
-    - Art
-    - Infrastructure
-    - KYC
-    - Identity
-    - Liquidity
-    - Payments
-    - Ecosystem Discovery
-    - Governance
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/block-time-financial/favicon.png
   avatar: https://media.lumenloop.com/projects/block-time-financial/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/block-time-financial/favicon.png
   logo: https://media.lumenloop.com/projects/block-time-financial/logo.png
   og_image: https://media.lumenloop.com/projects/block-time-financial/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
@@ -49,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZCNsXQQM03va9Q
     - communityfund.stellar.org/submissions/recm80YHqumL7qKsJ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 61500
+parts: []
+relations: []

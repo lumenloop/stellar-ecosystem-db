@@ -1,38 +1,47 @@
 title: Rise In
+type: service-provider
 other_names: null
 parent: null
 description: Rise In specialize in curating and delivering high impact developer education courses, blending online learning with IRL workshops.
 links:
   website:
     - risein.com
-  blog:
-    - risein.com/blog
   x:
     - riseinweb3
-  linkedin:
-    - linkedin.com/company/risein
+  github: []
   discord:
     - discord.gg/RQcmHrTJGc
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@riseinweb3
+  linkedin:
+    - linkedin.com/company/risein
+  farcaster: []
+  docs: []
+  blog:
+    - risein.com/blog
+  other: []
   instagram:
     - riseinweb3
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
     - Community
-    - Workshops
-    - Hackathons
+    - Education
   operating_region:
-    - India
+    - Global
   based_in: India
 images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-7fa9-7a6c-8719-eb914253669c/logo/6efe38f097de16d4/2026-12-06T07-44-57-712Z-7ff8ca2dedc3344e.jpg
   og_image: https://media.lumenloop.com/projects/rise-in/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 23
@@ -43,6 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/rec5xQJ2j8188Qcj9
     - communityfund.stellar.org/submissions/recUFeDBhzepKJ0JI
     - communityfund.stellar.org/submissions/rec9KR280sa7GUduW
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 200000
+parts: []
+relations: []

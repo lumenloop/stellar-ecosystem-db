@@ -1,0 +1,53 @@
+title: Squid Router
+type: project
+other_names:
+  - Squid
+  - 0xSquid
+parent: null
+description: Cross-chain liquidity router and intent-based swap protocol enabling single-transaction asset bridging and execution across 100+ blockchains, including Stellar.
+links:
+  website:
+    - squidrouter.com
+  x:
+    - squidrouter
+  github:
+    - github.com/0xsquid
+  discord:
+    - discord.gg/squidrouter
+  telegram:
+    - t.me/squidrouter
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.squidrouter.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Bridges
+    - DeFi
+    - Trading
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a25cc7-382d-70d9-9855-fa463f381b89/logo/b1f2bdc1fe6c3709/2026-12-09T21-48-32-098Z-7ab4637f20b1ebb4.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: integrates_with
+    source_part: null
+    target: axelar
+    target_part: null

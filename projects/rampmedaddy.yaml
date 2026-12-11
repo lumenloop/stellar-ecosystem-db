@@ -1,43 +1,49 @@
 title: RampMeDaddy
+type: project
 other_names: null
 parent: null
 description: RampMeDaddy integrates Stellar Passkey Smart wallets into Telegram, enabling users to create and manage self-custodial wallets with Face ID for secure, low-cost global payments using USDC.xlm.
 links:
-  website:
-    - rampmedaddy.com
-  blog:
-    - rampmedaddy.com/blog
+  website: []
   x:
     - rmd_wallet
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/trustek-io/rampmedaddy-frontend
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Mobile
     - Cross-Border Payments
-    - P2P
+    - Payments
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/rampmedaddy/apple_touch.png
   logo: https://media.lumenloop.com/projects/rampmedaddy/logo.png
   og_image: https://media.lumenloop.com/projects/rampmedaddy/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recu5pymuQTqCQDZ2
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

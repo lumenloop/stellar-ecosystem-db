@@ -1,40 +1,53 @@
 title: Freedom Pay Wallet
+type: project
 other_names: null
 parent: null
 description: The Freedom Pay Wallet is a non custodial wallet that makes payments accessible for all, we provide both low cost remittance and payment services. Our mission is about building something that makes a difference for real people. Our digital wallet empowers people in rural Africa by providing the unbanked with essential access to goods and services.
 links:
   website:
     - freedompaywallet.com
-  blog: []
   x:
     - freedompaywalet
-  linkedin: []
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram:
     - freedompaywallet
-  reddit: []
   tiktok:
     - freedompaywallet
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
+    - Financial Inclusion
+    - Humanitarian Aid
     - Payments
-    - Unbanked
+    - Payouts
+    - Remittances
+    - Wallets
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: United Kingdom
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-beb3-7d62-ae28-524bd382f8ef/logo/83242ee56705b963/2026-12-06T07-45-32-630Z-99d110d5208ca792.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recWJK5XGTVr1XbP4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

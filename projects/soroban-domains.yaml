@@ -1,37 +1,50 @@
 title: Soroban Domains
+type: project
 other_names: null
-parent: null
+parent: Creit Tech
 description: Soroban Domains is a protocol on the Soroban network that allows users to register human-readable usernames, simplifying interactions by replacing long public keys with memorable names like "satoshi.xlm.".
 links:
   website:
     - sorobandomains.org
-  blog:
-    - sorobandomains.org/blog
   x:
     - sorobandomains
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/creit-tech/sorobandomains-sc
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - sorobandomains.org/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Identity
-    - Infrastructure
   operating_region:
     - Global
   based_in: Chile
 images:
-  icon: https://media.lumenloop.com/projects/soroban-domains/favicon.png
   avatar: https://media.lumenloop.com/projects/soroban-domains/github_avatar.png
+  icon: https://media.lumenloop.com/projects/soroban-domains/favicon.png
   logo: https://media.lumenloop.com/projects/soroban-domains/logo.png
   og_image: https://media.lumenloop.com/projects/soroban-domains/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: creit-tech
+    target_part: null

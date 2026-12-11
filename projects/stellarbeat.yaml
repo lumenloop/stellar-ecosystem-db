@@ -1,35 +1,41 @@
 title: Stellarbeat
+type: project
 other_names: null
 parent: null
 description: Stellarbeat is a network explorer for the Stellar network, providing a comprehensive list of all nodes and organizations. It tracks various metrics, offers a history of changes, and allows users to simulate different network conditions and topologies.
 links:
-  website:
-    - stellarbeat.io
-  blog:
-    - medium.com/stellarbeatio
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellarbeat
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/stellarbeatio
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Nodes
     - Analytics
-    - Block Explorer
   operating_region:
     - Global
   based_in: null
 images:
-  icon: https://media.lumenloop.com/projects/stellarbeat/favicon.png
   avatar: https://media.lumenloop.com/projects/stellarbeat/github_avatar.png
+  icon: https://media.lumenloop.com/projects/stellarbeat/favicon.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

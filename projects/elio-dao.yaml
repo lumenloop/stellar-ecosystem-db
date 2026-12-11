@@ -1,38 +1,45 @@
 title: Elio DAO
+type: project
 other_names: null
 parent: null
-description: Our Platform makes it simple to launch and manage a DAO, with customizable governance rules and transparent decision-making processes.
+description: Elio DAO was a platform for launching and managing decentralized autonomous organizations with customizable governance rules and on-chain voting.
 links:
-  website:
-    - elio-dao.org
-  blog: []
+  website: []
   x:
     - eliodao_org
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/deep-ink-ventures
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - DAO Tool
     - Governance
   operating_region:
     - Global
   based_in: Germany
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 15
   awarded_total: 148200
   submission_urls:
     - communityfund.stellar.org/submissions/recAn7u7cJ9KA3AEd
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 148200
+parts: []
+relations: []

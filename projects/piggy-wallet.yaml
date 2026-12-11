@@ -1,38 +1,49 @@
 title: Piggy Wallet
-other_names:
-  - 'The Stellar PiggyBank: USDC Earn Module'
+type: project
+other_names: null
 parent: null
-description: Piggy is a global family finance app that helps kids learn to save, earn, and grow money through gamified chores, savings goals, and parent-approved rewards. Parents keep full control (permissions, limits, approvals), while kids get a simple, motivating experience that builds real money habits. Piggy is designed to be a borderless wealth-building account for Gen Alpha, using stablecoins as the foundation for low-friction deposits, transparent balances, and (optional) yield-powered savings, while keeping the product UX-first and family-safe.
+description: Piggy Wallet is a family finance app where parents manage allowances, chores and savings goals for their kids, with parental controls and approvals. It is self-custodial and uses USDC for balances and optional yield-based savings.
 links:
   website:
     - piggywallet.app
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - DeFi
     - Savings
-    - Mobile
     - Stablecoins
+    - Wallets
+    - Yield
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Argentina
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f616-7897-b599-97a0a269261c/logo/d600c6067f61c42c/2026-12-06T08-46-58-668Z-ed013ac617adb77a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 112500
+  awarded_total: 125000
   submission_urls:
     - communityfund.stellar.org/submissions/recQHRnfle6xLMr1J
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 112500
+parts: []
+relations: []

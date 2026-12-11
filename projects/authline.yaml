@@ -1,38 +1,55 @@
 title: Authline
+type: project
 other_names: null
-parent: null
-description: Trustline onboarding protocol and SDK for Stellar. Bundles trustline creation and authorization into a single on-chain transaction (CAP-73 + Soroban), enabling wallets and exchanges to onboard users to any Stellar asset — including regulated AUTH_REQUIRED tokens — with one wallet signature. Ships a TypeScript SDK (@theaha/authline), Soroban router + authorizer contracts, a self-hostable relayer, and a multi-asset activation dApp at authline.io.
+parent: The Aha Company
+description: Authline is an asset onboarding tool for people, wallets, exchanges and token issuers. It lets anyone add a token to their account and get approved to hold it in one step, and lets issuers of regulated assets set who can hold them without approving each holder by hand.
 links:
   website:
     - authline.io
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/theahaco/authline
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - Developer Tools
+    - Real-World Assets
+    - SDKs
     - Stablecoins
-    - RWA
+    - Wallet Infrastructure
   operating_region:
     - Global
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0cd6-7a3c-8881-b309f9592fc6/logo/86fee4a5055af919/2026-12-06T09-09-02-645Z-0cd405768a2df15d.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 75750
+  awarded_total: 75000
   submission_urls:
     - communityfund.stellar.org/submissions/recVyBmi9h4ycsMy6
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 75750
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: aha-labs
+    target_part: null

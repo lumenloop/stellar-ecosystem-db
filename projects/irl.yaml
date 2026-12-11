@@ -1,33 +1,39 @@
 title: IRL
-other_names: null
+type: project
+other_names:
+  - Refraction
 parent: null
-description: Global loyalty layer for culture, enabling brands and venues to issue blockchain-backed rewards and collectibles on Stellar.
+description: Membership and rewards program for music, art and nightlife, where members check in at partner venues and events to earn points and redeem perks such as guest-list spots, drinks and hotel discounts, alongside city guides and an events calendar.
 links:
   website:
     - irl.energy
-  blog:
-    - substack.com/@refractiondao
   x:
-    - refraction_irl
-  linkedin:
-    - linkedin.com/company/irl-energy
+    - irl_energy
+  github:
+    - github.com/hurley87/refraction
   discord: []
   telegram:
     - t.me/irlnetwork
-  youtube: []
-  instagram:
-    - irl_energy
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/irl-energy
+  farcaster: []
+  docs: []
+  blog:
+    - substack.com/@refractiondao
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/hurley87/refraction
 attributes:
   category: Applications
   tags:
-    - NFT
-    - Marketplace
     - Community
+    - Creators
+    - Merchant Payments
+    - NFTs
   operating_region:
     - Global
   based_in: Canada
@@ -35,12 +41,16 @@ images:
   icon: https://media.lumenloop.com/projects/irl/favicon.ico
   logo: https://media.lumenloop.com/projects/irl/logo.png
   og_image: https://media.lumenloop.com/projects/irl/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 137000
   submission_urls:
     - communityfund.stellar.org/submissions/recL4aQ2cvJ6cIOW5
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 137000
+parts: []
+relations: []

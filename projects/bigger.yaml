@@ -1,4 +1,5 @@
 title: Bigger
+type: service-provider
 other_names:
   - BiGGER - Startup Camp 2.0
 parent: null
@@ -6,33 +7,41 @@ description: Bigger is a software development company and official Stellar partn
 links:
   website:
     - biggertech.co
-  blog:
-    - biggertech.co/blog
   x:
     - biggertechco
-  linkedin:
-    - linkedin.com/company/biggertech
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - biggertech.co
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/bigger-tech
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/biggertech
+  farcaster: []
+  docs: []
+  blog:
+    - biggertech.co/blog
+  other: []
+  instagram:
+    - biggertech.co
+  tiktok: []
+  linktree: []
 attributes:
   category: Education & Community
   tags:
     - Community
-    - Workshops
-  operating_region:
-    - Australia
+    - Education
+  operating_region: []
   based_in: Australia
 images:
   avatar: https://media.lumenloop.com/projects/bigger/github_avatar.png
+  icon: https://media.lumenloop.com/projects/bigger/github_avatar.png
   og_image: https://media.lumenloop.com/projects/bigger/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 23
@@ -41,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recLcRUIYogQT6DHs
     - communityfund.stellar.org/submissions/recGWdH8UVAhNcaxx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

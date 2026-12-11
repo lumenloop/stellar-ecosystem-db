@@ -1,34 +1,47 @@
 title: Afriex
+type: project
 other_names: null
 parent: null
 description: Afriex is a money transfer app enabling fast, low-cost transactions between the USA, UK, Canada, Europe, and African countries like Nigeria and Ghana. It offers competitive exchange rates and seamless international remittances.
 links:
   website:
-    - afriexapp.com
-  blog:
-    - afriexapp.com/blog
+    - afriex.com
   x:
     - afriexapp
-  linkedin:
-    - linkedin.com/company/afriex
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uccbkqqwl2t08qk6jk0uik1q
+  linkedin:
+    - linkedin.com/company/afriex
+  farcaster: []
+  docs: []
+  blog:
+    - afriex.com/blog
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
     - Remittances
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - Asia Pacific
+    - Europe
+    - North America
   based_in: Spain
 images: null
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

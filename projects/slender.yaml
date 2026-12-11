@@ -1,35 +1,48 @@
 title: Slender
+type: project
 other_names: null
-parent: EQ Lab
-description: Slender is a decentralized lending protocol built on the Stellar blockchain, enabling users to lend and borrow assets without collateral. It offers dynamic and fair interest rates based on a smooth hyperbolic function, ensuring competitive passive yields for lenders.
+parent: null
+description: Slender was a lending protocol built on Stellar (Soroban), where users could lend and borrow assets against collateral, with interest rates set by a smooth hyperbolic curve. It is no longer operating.
 links:
-  website:
-    - slender.fi
-  blog: []
+  website: []
   x:
     - slender_fi
-  linkedin:
-    - linkedin.com/company/eq-lab
+  github:
+    - github.com/eq-lab/slender
   discord:
     - discord.com/channels/897514728459468821/1131496908418973716
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/eq-lab
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/eq-lab/slender
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
+    - Lending
   operating_region:
     - Global
   based_in: Portugal
 images:
   icon: https://media.lumenloop.com/projects/slender/apple_touch.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Slender Security Assessment Report
+      url: sorobansecurity.com/report/24
+      date: '2024-05-21'
+      auditor: certora
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -40,10 +53,6 @@ scf:
     - communityfund.stellar.org/submissions/recPZV9KigYc4et2I
     - communityfund.stellar.org/submissions/recg1FCAdn5g38z6k
     - communityfund.stellar.org/submissions/recRurHO7V9QZxJjW
-mainnet:
-  audits:
-    - name: Slender Security Assessment Report
-      url: sorobansecurity.com/report/24
-      date: '2024-05-21T15:00:00Z'
-      auditor: certora
-  tokens: []
+  total_paid_usd: 296750
+parts: []
+relations: []

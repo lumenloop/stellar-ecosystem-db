@@ -1,37 +1,50 @@
 title: Yellow Card
+type: project
 other_names: null
 parent: null
 description: Yellow Card is a pan-African fintech company operating across 20 countries, providing secure and cost-effective methods for individuals and businesses to buy and sell cryptocurrencies like BTC, ETH, USDT, USDC, and PYUSD using local currencies. In 2024, Yellow Card integrated USD Coin (USDC) on the Stellar network, enabling users to conduct near-instant, low-cost cross-border transactions across Africa.
 links:
   website:
     - yellowcard.io
-  blog:
-    - yellowcard.io/blog
   x:
     - yellowcard_app
-  linkedin:
-    - linkedin.com/company/yellowcardapp
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/yellowcardfinancial
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/yellowcardapp
+  farcaster: []
+  docs: []
+  blog:
+    - yellowcard.io/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - On-Off Ramp
+    - Cross-Border Payments
+    - Payments
+    - Ramps
     - Stablecoins
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
+    - Asia Pacific
+    - Latin America
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/yellow-card/favicon.png
   avatar: https://media.lumenloop.com/projects/yellow-card/github_avatar.png
+  icon: https://media.lumenloop.com/projects/yellow-card/favicon.png
   og_image: https://media.lumenloop.com/projects/yellow-card/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

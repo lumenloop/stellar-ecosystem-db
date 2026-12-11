@@ -1,4 +1,5 @@
 title: Redstone Finance
+type: project
 other_names:
   - Redstone
   - RedStone
@@ -7,42 +8,49 @@ description: Modular oracle infrastructure providing secure, real-time data feed
 links:
   website:
     - redstone.finance
-  blog:
-    - blog.redstone.finance
   x:
     - redstone_defi
-  linkedin:
-    - linkedin.com/company/redstone-finance
+  github:
+    - github.com/redstone-finance
   discord:
     - discord.gg/redstonedefi
   telegram:
     - t.me/redstonefinance
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@redstone_defi
+  linkedin:
+    - linkedin.com/company/redstone-finance
+  farcaster: []
+  docs: []
+  blog:
+    - blog.redstone.finance
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/redstone-finance
 attributes:
   category: Infrastructure & Services
   tags:
-    - Oracle
-    - Infrastructure
-    - DeFi
+    - Oracles
   operating_region:
     - Global
   based_in: United Kingdom
 images:
-  icon: https://media.lumenloop.com/projects/redstone-finance/apple_touch.png
   avatar: https://media.lumenloop.com/projects/redstone-finance/github_avatar.png
+  icon: https://media.lumenloop.com/projects/redstone-finance/apple_touch.png
   logo: https://media.lumenloop.com/projects/redstone-finance/logo.svg
   og_image: https://media.lumenloop.com/projects/redstone-finance/og.png
 mainnet:
-  audits:
-    - name: 'RedStone: Stellar Connector'
-      url: sorobansecurity.com/report/68
-      date: '2025-10-26T04:34:25.104Z'
-      auditor: Veridise
   tokens: []
+  audits:
+    -
+      name: 'RedStone: Stellar Connector'
+      url: sorobansecurity.com/report/68
+      date: '2025-10-26'
+      auditor: Veridise
+is_scf: false
+scf: null
+parts: []
+relations: []

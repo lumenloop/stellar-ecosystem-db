@@ -1,29 +1,34 @@
 title: Backyard
-other_names:
-  - Yield Manager on Stellar
+type: project
+other_names: null
 parent: null
-description: 'Backyard lets users create their own liquid yield strategy for stablecoins. Users build diversified stablecoin yield strategies by allocating across multiple yield vaults (e.g., Blend or Spiko vaults). These strategy LP tokens can optionally be used to mint Backyard Dollar (BYD), allowing users to earn yield while retaining liquidity. By separating yield generation from liquidity, Backyard solves one of DeFi''s core inefficiencies: capital locked in yield strategies that cannot be reused without exit friction. The protocol is governed by a ve(3,3)-style capital coordination system, aligning emissions, governance, and liquidity incentives to route capital toward the safest and most productive strategies over time.'
+description: Backyard is a yield platform where users build stablecoin strategies by allocating across yield vaults, and can mint a liquid dollar token against their strategy positions.
 links:
   website:
     - backyard.finance
-  blog: []
   x:
     - backyard_fi
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Yield
     - Stablecoins
+    - Trading
+    - Yield
   operating_region:
     - Global
   based_in: Poland
@@ -31,12 +36,16 @@ images:
   icon: https://media.lumenloop.com/projects/backyard/backyard-favicon-tgb2mz.svg
   logo: https://media.lumenloop.com/projects/backyard/backyard-logo-tgb2mv.svg
   og_image: https://media.lumenloop.com/projects/backyard/backyard-og-tgb2mw.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
   awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/rec82KrT17FqBpntt
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

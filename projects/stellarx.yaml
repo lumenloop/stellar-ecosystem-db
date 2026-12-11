@@ -1,34 +1,47 @@
 title: StellarX
+type: project
 other_names: null
 parent: Ultra Stellar
 description: StellarX is a decentralized trading platform built on the Stellar network, enabling users to trade a wide range of assets directly from their wallets. It offers access to Automated Market Makers (AMMs) for liquidity provision and supports seamless on and off-ramp services for various cryptocurrencies.
 links:
   website:
     - stellarx.com
-  blog:
-    - medium.com/stellarxhq
   x:
     - stellarxhq
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/stellarxhq
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - Trading
   operating_region:
     - Global
-  based_in: Indonesia
+  based_in: Estonia
 images:
   icon: https://media.lumenloop.com/projects/stellarx/apple_touch.png
   og_image: https://media.lumenloop.com/projects/stellarx/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: ultra-stellar
+    target_part: null

@@ -1,43 +1,53 @@
 title: Qolaq
+type: project
 other_names:
   - Qolaq Mutual Aid Platform
 parent: null
 description: QolaQ is a community-driven mutual aid platform that leverages blockchain technology to provide transparent and decentralized support for members during times of need.
 links:
   website:
-    - qolaq.org
-  blog:
-    - medium.com/@readqolaq
+    - qolaq.foundation
   x:
     - qolaq_org
-  linkedin:
-    - linkedin.com/company/qolaq-foundation
+  github:
+    - github.com/qolaq
   discord: []
   telegram:
     - t.me/qolaqid
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/qolaq-foundation
+  farcaster: []
+  docs:
+    - whitepaper.qolaq.org
+  blog:
+    - medium.com/@readqolaq
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/qolaq
 attributes:
   category: Applications
   tags:
-    - Aid
     - Community
-  operating_region:
-    - East Asia & Pacific
+    - Humanitarian Aid
+  operating_region: []
   based_in: Indonesia
 images:
   avatar: https://media.lumenloop.com/projects/qolaq/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/qolaq/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 13
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/rec5E23kDxA8mUFZP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

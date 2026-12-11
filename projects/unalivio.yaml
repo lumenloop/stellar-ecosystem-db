@@ -1,35 +1,46 @@
 title: Unalivio
+type: project
 other_names: null
 parent: null
 description: Unalivio is a payments method that allows migrants to pay families’ bills from abroad with stablecoins, increasing sales for SMEs.
 links:
   website:
     - unalivio.com
-  blog: []
   x:
     - somosunalivio
-  linkedin:
-    - linkedin.com/company/unalivio
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/unalivio
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
     - Remittances
-    - P2P
+    - Stablecoins
   operating_region:
-    - Mexico
+    - Latin America
   based_in: Venezuela
 images:
   icon: https://media.lumenloop.com/projects/unalivio/favicon.ico
   logo: https://media.lumenloop.com/projects/unalivio/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
@@ -40,6 +51,6 @@ scf:
     - communityfund.stellar.org/submissions/recf9SxVKM35hZWQj
     - communityfund.stellar.org/submissions/rec4s8vcXcD1RHTSl
     - communityfund.stellar.org/submissions/recr8lMAr4tFTrfDt
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150165
+parts: []
+relations: []

@@ -1,39 +1,53 @@
 title: SimplyTokenized
+type: project
 other_names: null
 parent: null
-description: Offers a Soroban-based framework enabling companies to issue, sell, and redeem tokens through secure, compliant automation.
+description: SimplyTokenized is a tokenization platform for asset managers, family offices, real estate sponsors and financial institutions. It covers security token issuance, investor onboarding with KYC, payments and distributions, and secondary trading.
 links:
   website:
     - simplytokenized.com
-  blog: []
-  x:
-    - x.com
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x: []
   github:
     - github.com/simplytokenized
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/simplytokenized
+  farcaster: []
+  docs:
+    - simplytokenized.com/docs
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Institutions
+    - Payouts
+    - Real Estate
+    - Real-World Assets
+    - Smart Contracts
     - Tokenization
-    - RWA
-    - Institutional
   operating_region:
-    - global
+    - Global
   based_in: Austria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0805-7a05-9363-5922bb0491e3/logo/e354a2799c4e4799/2026-12-06T09-17-34-193Z-892e8b8167f53573.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-  awarded_total: 27000
+  awarded_total: 45000
   submission_urls:
     - communityfund.stellar.org/submissions/rec6HHSW9dPVlldBf
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 27000
+parts: []
+relations: []

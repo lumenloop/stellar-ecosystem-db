@@ -1,0 +1,44 @@
+title: DeFa
+type: project
+other_names:
+  - DeFa by InvoiceMate
+parent: null
+description: DeFa by InvoiceMate is a real-world asset and PayFi protocol connecting on-chain liquidity providers with invoice-backed trade finance and settlement liquidity for licensed cross-border payment operators across Africa and the Gulf.
+links:
+  website:
+    - imdefa.com
+  x:
+    - defaprimitive
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Lending
+    - Payments
+    - Real-World Assets
+  operating_region:
+    - Global
+  based_in: United Arab Emirates
+images:
+  logo: https://media.lumenloop.com/projects/01a252c8-9e1b-7198-8077-a3d3e00fd7b2/logo/0c7be8d5788b65e8/2026-12-07T23-13-58-185Z-642989996a5df3d7.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

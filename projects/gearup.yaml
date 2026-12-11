@@ -1,4 +1,5 @@
 title: Gearup
+type: project
 other_names:
   - Gearup - Marketplace
 parent: null
@@ -6,41 +7,46 @@ description: GearUp is a Stellar-based P2P marketplace for African creators to r
 links:
   website:
     - gearup.market
-  blog:
-    - gearup.market/blog
   x:
     - gearupmarket
-  linkedin:
-    - linkedin.com/company/gearup-market
+  github:
+    - github.com/gearup-market
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube: []
+  linkedin:
+    - linkedin.com/company/gearup-market
+  farcaster: []
+  docs: []
+  blog:
+    - gearup.market/blog
+  other: []
   instagram:
     - gearup.market
-  reddit: []
   tiktok:
     - gearup.market
   linktree: []
-  github:
-    - github.com/gearup-market
 attributes:
   category: Applications
   tags:
-    - Marketplace
-    - P2P
-    - Tokenization
-    - Art
+    - Creators
+    - Freelance
     - Payments
-    - Freelancers
+    - Tokenization
   operating_region:
-    - Middle East & North Africa
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/gearup/favicon.png
   avatar: https://media.lumenloop.com/projects/gearup/github_avatar.png
+  icon: https://media.lumenloop.com/projects/gearup/favicon.png
   logo: https://media.lumenloop.com/projects/gearup/logo.png
   og_image: https://media.lumenloop.com/projects/gearup/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
@@ -49,6 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6upUevElzRhgCs
     - communityfund.stellar.org/submissions/recDsUIvFwd7tIAXc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 124500
+parts: []
+relations: []

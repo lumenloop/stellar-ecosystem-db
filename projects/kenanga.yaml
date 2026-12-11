@@ -1,0 +1,50 @@
+title: Kenanga
+type: institution
+other_names:
+  - Kenanga Investment Bank
+  - Kenanga Group
+  - Kenanga Investors
+parent: null
+description: Kenanga Investment Bank Berhad is a Malaysian investment bank. With the Stellar Development Foundation it launched Myrra in February 2026, a token platform on Stellar. Myrra's first deployment tokenised the Kenanga Money Market Fund and the Kenanga Islamic Money Market Fund, managed by Kenanga Investors, the first tokenised unit trust funds live in Malaysia. Each token represents one fund unit and is bought or sold through Myrra's web portal.
+links:
+  website:
+    - kenanga.com.my
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Asia Pacific
+  based_in: Malaysia
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: myrra
+    name: Myrra
+    kind: product
+    status: active
+    one_liner: Kenanga's token platform on Stellar, launched with SDF in February 2026, where investors buy and sell tokenised units of Kenanga's money market funds.
+    parent_part: null
+relations: []

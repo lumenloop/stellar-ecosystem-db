@@ -1,4 +1,5 @@
 title: Stellar Development Foundation
+type: foundation
 other_names:
   - SDF
 parent: null
@@ -6,43 +7,137 @@ description: The Stellar Development Foundation (SDF) is a non-profit organizati
 links:
   website:
     - stellar.org
-  blog: []
   x:
-    - stellarorg
     - buildonstellar
-  linkedin:
-    - linkedin.com/company/stellar-development-foundation
+  github:
+    - github.com/stellar
   discord:
     - discord.gg/zVYdY3ktTn
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@StellarDevelopmentFoundation
+  linkedin:
+    - linkedin.com/company/stellar-development-foundation
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/stellar
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - Community
+    - Funding
+    - Payments
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/stellar-development-foundation/favicon.png
   avatar: https://media.lumenloop.com/projects/stellar-development-foundation/github_avatar.png
+  icon: https://media.lumenloop.com/projects/stellar-development-foundation/favicon.png
   og_image: https://media.lumenloop.com/projects/stellar-development-foundation/og.png
 mainnet:
-  audits:
-    - name: Auditing Report for Soroban Stellar Soroban Core V2
-      url: sorobansecurity.com/report/28
-      date: '2024-01-02T15:00:00Z'
-      auditor: Veridise
-    - name: Soroban Stellar Soroban Core V2.1 (Intended Behavior and Invalid Issues moved to the Appendix)
-      url: sorobansecurity.com/report/42
-      date: '2025-09-26T15:00:00Z'
-      auditor: Veridise
   tokens: []
+  audits:
+    -
+      name: Auditing Report for Soroban Stellar Soroban Core V2
+      url: sorobansecurity.com/report/28
+      date: '2024-01-02'
+      auditor: Veridise
+    -
+      name: Soroban Stellar Soroban Core V2.1 (Intended Behavior and Invalid Issues moved to the Appendix)
+      url: sorobansecurity.com/report/42
+      date: '2025-09-26'
+      auditor: Veridise
+    -
+      name: Stellar Core Protocol 23 Changes
+      url: sorobansecurity.com/report/102
+      date: '2025-10-17'
+      auditor: Oak Security
+    -
+      name: Stellar Core Protocol 24 Changes
+      url: sorobansecurity.com/report/101
+      date: '2025-11-13'
+      auditor: Oak Security
+is_scf: false
+scf: null
+parts:
+  -
+    slug: anchor-platform
+    name: Anchor Platform
+    kind: product
+    status: active
+    one_liner: Ready-to-deploy middleware helping financial institutions and fintechs build compliant fiat on- and off-ramps.
+    parent_part: null
+  -
+    slug: archive-rpc
+    name: Archive RPC
+    kind: service
+    status: active
+    one_liner: Stellar RPC archive service for querying full historical Stellar ledger data through the standard JSON-RPC API.
+    parent_part: null
+  -
+    slug: horizon
+    name: Horizon
+    kind: service
+    status: active
+    one_liner: Client-facing RESTful HTTP API server for querying Stellar accounts, transactions, and ledger history, and submitting transactions.
+    parent_part: null
+  -
+    slug: laboratory
+    name: Laboratory
+    kind: product
+    status: active
+    one_liner: Web-based developer toolkit for building, signing, and submitting transactions, querying APIs, and decoding XDR.
+    parent_part: null
+  -
+    slug: passkey-kit
+    name: Passkey Kit
+    kind: product
+    status: active
+    one_liner: TypeScript SDK for creating and managing WebAuthn passkey smart-wallet contracts on Stellar.
+    parent_part: null
+  -
+    slug: scf
+    name: Stellar Community Fund
+    kind: program
+    status: active
+    one_liner: Open-application grants and awards program funding developers, startups, and public goods building on Stellar.
+    parent_part: null
+  -
+    slug: smart-account-kit
+    name: Smart Account Kit
+    kind: product
+    status: active
+    one_liner: TypeScript SDK for deploying and managing OpenZeppelin smart account contracts on Stellar with WebAuthn passkeys.
+    parent_part: null
+  -
+    slug: stellar-aid-assist
+    name: Stellar Aid Assist
+    kind: product
+    status: active
+    one_liner: Humanitarian cash-assistance disbursement system built for aid organizations to deliver digital dollars directly to recipients.
+    parent_part: null
+  -
+    slug: stellar-disbursement-platform
+    name: Stellar Disbursement Platform
+    kind: product
+    status: active
+    one_liner: Open-source bulk payment platform for organizations to disburse digital assets directly to recipients.
+    parent_part: null
+  -
+    slug: stellar-quest
+    name: Stellar Quest
+    kind: program
+    status: active
+    one_liner: Gamified developer education program offering hands-on challenges and badges to learn Stellar and Soroban development.
+    parent_part: null
+relations:
+  -
+    relation: integrates_with
+    source_part: smart-account-kit
+    target: openzeppelin
+    target_part: null

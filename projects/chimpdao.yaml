@@ -1,41 +1,56 @@
 title: ChimpDAO
+type: project
 other_names:
-  - Stellar Merch Shop
   - Chimp
 parent: null
-description: Community-driven merchandise platform for the Stellar ecosystem, enabling global distribution of branded apparel and products with on-chain governance.
+description: ChimpDAO makes Chimp, a non-custodial iOS wallet where an NFC card is the wallet. The card's chip holds the private key and signs each transaction with a tap, and users can add a passkey as another signer. Each card is also an NFT.
 links:
   website:
     - chimpdao.xyz
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
+  x:
+    - chi_m_p
+  github:
+    - github.com/consulting-manao/chimpdao-contracts
+  discord:
+    - discord.gg/Uvvk2kMtJw
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/chimpdao
+  farcaster: []
+  docs:
+    - chimpdao.xyz/docs/
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - Community
-    - Marketplace
     - Governance
+    - NFTs
+    - Security
   operating_region:
     - Global
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-d757-79f8-a12a-53eccd20090b/logo/3b3955959fb46fea/2026-12-06T07-51-11-196Z-7f7ffe3a14c7376e.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
     - 44
-  awarded_total: 172050
+  awarded_total: 215000
   submission_urls:
     - communityfund.stellar.org/submissions/rece7XluClIM1t7EL
     - communityfund.stellar.org/submissions/recXeMtBHrhDbdtm7
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 172050
+parts: []
+relations: []

@@ -1,45 +1,58 @@
 title: Boundless (Bounties)
+type: project
 other_names: null
 parent: null
-description: 'Boundless is a Web3 platform built on the Stellar blockchain that manages and oversees funding activities such as crowdfunding, grants, and hackathons.  Our mission is simple: make funding, building, and collaboration in Web3 more open, accountable, and rewarding.  What makes Boundless unique is its milestone-based fund disbursement powered by the TrustlessWork API.'
+description: Platform where organisations run hackathons, bounties, grants and crowdfunding campaigns, with rewards held in escrow until milestones are met.
 links:
   website:
     - boundlessfi.xyz
-  blog: []
   x:
     - boundless_fi
-  linkedin:
-    - linkedin.com/company/boundlesshq
-  discord:
-    - discord.gg/boundlessfi
-  telegram:
-    - t.me/boundlessfi
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/boundlessfi
+  discord: []
+  telegram:
+    - t.me/boundlessfi
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/boundlesshq
+  farcaster: []
+  docs:
+    - docs.boundlessfi.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Funding Allocation
-    - Hackathons
+    - Funding
   operating_region:
-    - Nigeria
+    - Global
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/boundless/favicon.ico
   avatar: https://media.lumenloop.com/projects/boundless/github_avatar.png
+  icon: https://media.lumenloop.com/projects/boundless/favicon.ico
   logo: https://media.lumenloop.com/projects/boundless/logo.png
   og_image: https://media.lumenloop.com/projects/boundless/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
   awarded_total: 110000
   submission_urls:
     - communityfund.stellar.org/submissions/recfC78Xt0enJyMa3
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 110000
+parts: []
+relations:
+  -
+    relation: uses
+    source_part: null
+    target: trustless-work
+    target_part: null

@@ -1,51 +1,60 @@
 title: Rango
+type: project
 other_names: null
 parent: null
 description: Multi-chain interoperability platform integrating Stellar's DEXs and bridges, enabling seamless token swaps across chains with smart routing for optimal rates and fees.
 links:
   website:
     - rango.exchange
-    - app.rango.exchange
-  blog:
-    - medium.com/@rangoexchange
   x:
     - rangoexchange
-  linkedin: []
+  github:
+    - github.com/rango-exchange
   discord:
     - discord.gg/q3EngGyTrZ
   telegram:
     - t.me/rangoexchange
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@rangoexchange
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@rangoexchange
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/rango-exchange
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
-    - DeFi
+    - Bridges
+    - Trading
   operating_region:
-    - Europe & Central Asia
-  based_in: Turkey
+    - Global
+  based_in: Türkiye
 images:
-  icon: https://media.lumenloop.com/projects/rango/favicon.png
   avatar: https://media.lumenloop.com/projects/rango/github_avatar.png
+  icon: https://media.lumenloop.com/projects/rango/favicon.png
   logo: https://media.lumenloop.com/projects/rango/logo.svg
   og_image: https://media.lumenloop.com/projects/rango/og.jpg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Rango Exchange
+      url: sorobansecurity.com/report/93
+      date: '2026-07-29'
+      auditor: OtterSec
+is_scf: true
 scf:
   awarded_round:
     - 31
-  awarded_total: 20000
+  awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recg8QhGImWoK3n1g
-mainnet:
-  audits:
-    - name: Rango Exchange
-      url: sorobansecurity.com/report/93
-      date: '2026-07-29T07:36:34.46Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 20000
+parts: []
+relations: []

@@ -1,0 +1,60 @@
+title: Wallet Guru
+type: project
+other_names:
+  - MyWalletGuru
+parent: null
+description: Streaming payment platform enabling pay-as-you-go digital payments for mobile data, media, and online services without subscriptions.
+links:
+  website:
+    - walletguru.com
+  x:
+    - walletgurullc
+  github:
+    - github.com/walletgurullc/paystreme
+    - github.com/walletgurullc/wg-docs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/walletguru
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Financial Inclusion
+    - Payments
+    - Ramps
+  operating_region:
+    - Latin America
+    - North America
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-7451-7a9b-8f87-6c5b3894e623/logo/3524a1bef1883d1e/2026-12-07T00-39-52-597Z-7a1c1fc711f3e73e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 11
+  awarded_total: 50000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recHSkknw3I5dlCDK
+  total_paid_usd: 50000
+parts:
+  -
+    slug: paystreme
+    name: Paystreme
+    kind: product
+    status: active
+    one_liner: Payment streaming product by Wallet Guru for real-time pay-as-you-go digital payments.
+    parent_part: null
+relations: []

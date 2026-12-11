@@ -1,74 +1,79 @@
 # Stellar Ecosystem Data Report
 
-> Auto-generated on 2026-12-10
-
 ## Summary
 
 | Metric | Count |
 |--------|------:|
-| Total projects | **841** |
-| SCF-funded projects | 701 |
-| Community projects | 140 |
-| Audited projects | 61 |
+| Exported projects | **949** |
+| SCF-funded projects | 724 |
+| Community projects | 225 |
+
+dropped_wire_keys: 0
 
 ## Data Coverage
 
 | Field | Count | Coverage |
 |-------|------:|---------:|
-| description | 837/841 | 99.5% |
-| website | 829/841 | 98.6% |
-| blog | 254/841 | 30.2% |
-| x | 581/841 | 69.1% |
-| linkedin | 409/841 | 48.6% |
-| discord | 215/841 | 25.6% |
-| telegram | 151/841 | 18% |
-| youtube | 173/841 | 20.6% |
-| instagram | 134/841 | 15.9% |
-| reddit | 16/841 | 1.9% |
-| tiktok | 39/841 | 4.6% |
-| linktree | 7/841 | 0.8% |
-| github | 578/841 | 68.7% |
-| category | 840/841 | 99.9% |
-| tags | 823/841 | 97.9% |
-| operating_region | 796/841 | 94.6% |
-| based_in | 745/841 | 88.6% |
+| description | 949/949 | 100.0% |
+| website | 825/949 | 86.9% |
+| x | 689/949 | 72.6% |
+| github | 643/949 | 67.8% |
+| discord | 211/949 | 22.2% |
+| telegram | 162/949 | 17.1% |
+| reddit | 15/949 | 1.6% |
+| medium | 2/949 | 0.2% |
+| youtube | 176/949 | 18.5% |
+| linkedin | 453/949 | 47.7% |
+| farcaster | 0/949 | 0.0% |
+| docs | 115/949 | 12.1% |
+| blog | 281/949 | 29.6% |
+| other | 18/949 | 1.9% |
+| instagram | 109/949 | 11.5% |
+| tiktok | 23/949 | 2.4% |
+| linktree | 5/949 | 0.5% |
+| category | 949/949 | 100.0% |
+| tags | 949/949 | 100.0% |
+| operating_region | 819/949 | 86.3% |
+| based_in | 844/949 | 88.9% |
 
 ## Enrichment vs SCF Airtable
 
-Per-project comparison of our **841** projects (incl. **134** community projects not in SCF) against **741** in SCF Airtable:
+Per-project comparison of our **949** projects (incl. **221** community projects not in SCF) against **741** in SCF Airtable:
 
 | Field | We Added | We Modified |
 |-------|------:|------:|
-| description | +209 | 628 |
-| website | +217 | 612 |
-| github | +204 | 374 |
-| x | +288 | 293 |
-| linkedin | +202 | 207 |
-| discord | +105 | 110 |
-| based_in | +264 | 481 |
-| blog | +254 | 0 |
-| telegram | +151 | 0 |
-| youtube | +173 | 0 |
-| instagram | +134 | 0 |
-| reddit | +16 | 0 |
-| tiktok | +39 | 0 |
-| linktree | +7 | 0 |
+| description | +276 | 673 |
+| website | +243 | 582 |
+| github | +284 | 359 |
+| x | +399 | 290 |
+| linkedin | +247 | 206 |
+| discord | +113 | 98 |
+| based_in | +366 | 478 |
+| telegram | +162 | 0 |
+| reddit | +15 | 0 |
+| medium | +2 | 0 |
+| youtube | +176 | 0 |
+| farcaster | +0 | 0 |
+| docs | +115 | 0 |
+| blog | +281 | 0 |
+| other | +18 | 0 |
+| instagram | +109 | 0 |
+| tiktok | +23 | 0 |
+| linktree | +5 | 0 |
 
 *"Added" = we filled a field SCF didn't have. "Modified" = SCF had a value, we store a different one.*
 
 ## SCF Project Coverage
 
-Of **701** SCF-funded projects:
+Of **724** SCF-funded projects:
 
 | Field | Count | Coverage |
 |-------|------:|---------:|
-| awarded_total | 701/701 | 100% |
-| awarded_round | 701/701 | 100% |
-| submission_urls | 701/701 | 100% |
-| website | 690/701 | 98.4% |
-| github | 515/701 | 73.5% |
-
-*Gaps are mostly early-round projects (SCF #1-4) that predate the submissions tracking system, so per-submission budget and round data is unavailable.*
+| awarded_total | 724/724 | 100.0% |
+| total_paid_usd | 720/724 | 99.4% |
+| awarded_round | 724/724 | 100.0% |
+| website | 626/724 | 86.5% |
+| github | 538/724 | 74.3% |
 
 ## Ecosystem Activity
 
@@ -76,75 +81,33 @@ Of **701** SCF-funded projects:
 
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
-| Tracked projects | 525 | 524 |
-| Active last week | 129 | 0 |
-| Active last month | 211 | 242 |
-| Active last 3 months | 271 | 314 |
-| Active last year | 358 | 410 |
+| Tracked projects | 560 | 513 |
+| Active last week | 169 | 159 |
+| Active last month | 262 | 230 |
+| Active last 3 months | 344 | 315 |
+| Active last year | 439 | 405 |
 
 ## Audit Data
 
-**61** projects audited with **87** reports.
+**57** projects audited with **86** reports.
 
 *Audit data provided by [Soroban Security](https://sorobansecurity.com).*
 
 | Auditor | Reports |
-|---------|---------:|
-| Veridise | 25 |
+|---------|--------:|
+| Veridise | 14 |
+| Runtime Verification | 13 |
 | OtterSec | 12 |
-| Runtime Verification | 10 |
-| Halborn | 9 |
-| certora | 9 |
+| Halborn | 11 |
+| certora | 11 |
 | OpenZeppelin | 7 |
+| Code4rena | 3 |
+| Oak Security | 3 |
 | Quarkslab | 3 |
-| Сoinspect | 2 |
-| Code4rena | 2 |
+| Zellic | 3 |
 | CoinFabrik | 2 |
-| Zellic | 2 |
-| Oak Security | 2 |
+| Cantina | 1 |
 | Hacken | 1 |
 | Hashlock | 1 |
-
-## Data Sources
-
-- **SCF**: Stellar Community Fund — Airtable directory + communityfund.stellar.org submission records
-- **Lumen Loop**: Lumen Loop ecosystem aggregation — project discovery, enrichment, and editorial curation
-- **Soroban Security**: Soroban Security (sorobansecurity.com) — smart contract audit reports
-- **DeFiLlama**: DeFiLlama — TVL and DeFi protocol metadata
-- **Stellar Expert**: Stellar Expert (stellar.expert) — Soroban contract directory
-
-## Source Breakdown
-
-How many data points each contributor provides across the directory:
-
-| Source | Contributions |
-|--------|------:|
-| Lumen Loop | 4438 |
-| SCF | 3411 |
-| Stellar Expert | 428 |
-| Soroban Security | 87 |
-| DeFiLlama | 28 |
-
-## Needs Review
-
-15 items need attention.
-
-**SCF project missing website** (11):
-- soroban-optimistic-oracle
-- timed-transactions-api
-- octo
-- frost-implementation
-- paysapp
-- relax
-- net-sdk
-- wally
-- the-starship-soroban
-- crypto-link
-- sendit
-
-**description empty** (4):
-- stellar-atlas
-- kast
-- stellar-vrf
-- yolat
+| Сoinspect | 1 |
 

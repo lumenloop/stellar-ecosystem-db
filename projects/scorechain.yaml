@@ -1,4 +1,5 @@
 title: Scorechain
+type: project
 other_names:
   - (SSC) - Scorechain Stellar Compliance
 parent: null
@@ -6,46 +7,53 @@ description: Scorechain for Stellar Compliance will integrate the Stellar blockc
 links:
   website:
     - scorechain.com
-  blog:
-    - /blog/beware-of-fraudulent-communications-protect-yourself-from-scammers-posing-as-scorechain
   x:
     - scorechain
-  linkedin:
-    - linkedin.com/company/scorechain
+  github:
+    - github.com/scorechain
   discord:
     - discord.gg/scorechain
   telegram:
     - t.me/scorechain
-  youtube:
-    - youtube.com/@scorechain
-  instagram:
-    - scorechain
   reddit:
     - r/scorechain
+  medium: []
+  youtube:
+    - youtube.com/@scorechain
+  linkedin:
+    - linkedin.com/company/scorechain
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - scorechain
   tiktok:
     - scorechain
   linktree:
     - scorechain
-  github:
-    - github.com/scorechain
 attributes:
   category: Applications
   tags:
-    - Security
-    - KYC
     - Analytics
+    - Compliance
+    - Security
   operating_region:
-    - Luxembourg
+    - Global
   based_in: Luxembourg
 images:
   icon: https://media.lumenloop.com/projects/scorechain/apple_touch.png
   og_image: https://media.lumenloop.com/projects/scorechain/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
   awarded_total: 85000
   submission_urls:
     - communityfund.stellar.org/submissions/recULM7wtYgODlNEI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 85000
+parts: []
+relations: []

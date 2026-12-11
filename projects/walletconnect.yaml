@@ -1,0 +1,44 @@
+title: WalletConnect
+type: project
+other_names:
+  - WalletConnect Network
+parent: null
+description: WalletConnect is a connectivity network that links wallets and apps across blockchains. Its Wallet SDK supports Stellar through JSON-RPC methods for stellar:pubnet and stellar:testnet, including transaction, auth-entry and message signing.
+links:
+  website:
+    - walletconnect.com
+  x:
+    - walletconnect
+  github:
+    - github.com/walletconnect
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.walletconnect.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - SDKs
+    - Wallet Infrastructure
+  operating_region:
+    - Global
+  based_in: Switzerland
+images:
+  logo: https://media.lumenloop.com/projects/01a23096-e2f5-7d96-815c-6fee78f18446/logo/cf06d1ff8f62b16e/2026-12-06T08-11-19-608Z-392670a0fae1935c.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

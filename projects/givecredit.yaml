@@ -1,37 +1,43 @@
 title: GiveCredit
+type: project
 other_names: null
 parent: null
 description: Offset carbon emissions with tax-deductible XLM donations- automated by Soroban.
 links:
   website:
     - givecredits.cfce.io
-  blog: []
   x:
     - c4collabecon
-  linkedin: []
+  github:
+    - github.com/aolieman/cfce-monorepo
+    - github.com/collaborativeeconomics/give-credit
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/collaborativeeconomics/give-credit
-    - github.com/aolieman/cfce-monorepo
 attributes:
   category: Applications
   tags:
-    - Eco-Friendly
-    - NFT
     - AI
-  operating_region:
-    - Latin America & Caribbean
-    - Sub-Saharan Africa
-    - North America (without Mexico)
+    - Climate
+    - NFTs
+  operating_region: []
   based_in: United States
 images:
   logo: https://media.lumenloop.com/projects/givecredit/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
@@ -40,6 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recal7H9VYGzL17M0
     - communityfund.stellar.org/submissions/recjpO5HRcHKL3QhH
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 97000
+parts: []
+relations: []

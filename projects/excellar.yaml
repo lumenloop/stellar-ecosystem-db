@@ -1,39 +1,51 @@
 title: Excellar
+type: project
 other_names: null
 parent: null
 description: Excellar is bringing regulated yield-bearing crypto denominated liquid yield tokens to Stellar.
 links:
   website:
     - excellar.finance
-  blog: []
   x:
     - excellarfinance
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/excellar-labs/excellar-contracts
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Lending & Borrowing
     - DeFi
-  operating_region:
-    - Latin America & Caribbean
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Europe & Central Asia
-    - South Asia
+    - Lending
+    - Real-World Assets
+    - Tokenization
+    - Yield
+  operating_region: []
   based_in: India
 images:
-  icon: https://media.lumenloop.com/projects/excellar/favicon.ico
   avatar: https://media.lumenloop.com/projects/excellar/github_avatar.png
+  icon: https://media.lumenloop.com/projects/excellar/favicon.ico
   logo: https://media.lumenloop.com/projects/excellar/logo.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Excellar Audit
+      url: sorobansecurity.com/report/17
+      date: '2024-04-29'
+      auditor: CoinFabrik
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -44,10 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/recDCdserATw05JGr
     - communityfund.stellar.org/submissions/recNUN3okJAGoV8i9
     - communityfund.stellar.org/submissions/reciIMJ1Qou160HSg
-mainnet:
-  audits:
-    - name: Excellar Audit
-      url: sorobansecurity.com/report/17
-      date: '2024-04-29T15:00:00Z'
-      auditor: CoinFabrik
-  tokens: []
+  total_paid_usd: 238750
+parts: []
+relations: []

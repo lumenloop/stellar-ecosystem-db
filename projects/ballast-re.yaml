@@ -1,41 +1,50 @@
 title: Ballast Re
+type: project
 other_names: null
 parent: null
-description: |-
-  Ballast Re is an RWA yield-bearing stablecoin vault backed by real-world reinsurance contracts. Reinsurance (insurance for insurers) is a $750B+ industry starved for capital. Ballast Re opens this closed market onchain with sustainable, uncorrelated, safe 6%+ yields. Team: 30+ years across insurance and DeFi, incl. fmr CEO of a major reinsurer plus AXA Ventures and Goldman Sachs alumni. $30M LP and 10+ vault partners committed.
-
-  How it works:
-
-  We issue baUSD, a yield-bearing stablecoin backed by regulated US casualty specialty reinsurance treaties, targeting 6%+ APY with zero crypto, equity, or rate correlation. $300B+ in stablecoins sits idle while casualty reinsurance faces its tight capacity with prices rising 5-10%/quarter. Ballast Re connects the two: depositors get baUSD, capital flows to our Bermuda Class 3A SAC reinsurer, and underwriting profit flows back to holders. Unlike T-bill or lending yield (2-4%), baUSD yield comes from insurance premium: no cat exposure, modeled attritional losses, principal protected by a collateral waterfall incl. Reg 114 Trust reserves.
+description: Ballast Re is a reinsurance-backed yield vault for investors. Depositors put in USDC and receive baUSD, a token whose value grows with premiums earned on US reinsurance contracts.
 links:
   website:
     - ballastre.xyz
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/chrisc999/ballast-re
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/ballastre
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - app.ballastre.xyz
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - RWA
-    - Stablecoins
+    - DeFi
+    - Institutions
+    - Real-World Assets
     - Yield
   operating_region: []
-  based_in: null
-images: null
+  based_in: Bermuda
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0e3f-7f9c-b56a-a0cefcd40161/logo/5185b19dd57e7e54/2026-12-10T03-44-09-621Z-cbb2fd96f1e2cad4.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 51000
+  awarded_total: 85000
   submission_urls:
     - communityfund.stellar.org/submissions/reccpljqDQH7Miz7r
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 51000
+parts: []
+relations: []

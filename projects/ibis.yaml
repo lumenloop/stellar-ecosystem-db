@@ -1,39 +1,56 @@
 title: Ibis
-other_names:
-  - 'Ibis: Stablecoin Neobank & Ramp API Infrastructure'
-  - API for payments in Bolivares using USDC
+type: project
+other_names: null
 parent: null
-description: Stablecoin neobank and ramp infrastructure for Venezuela, combining a self-custody wallet app with an API that lets developers and businesses fund with USDC on Stellar and settle payouts in bolivares.
+description: Ibis is a self-custody stablecoin wallet for freelancers in Latin America to get paid by international clients, exchange and send money, with an API that lets businesses fund payouts in stablecoins and settle them in bolivares.
 links:
   website:
     - usaibis.com
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - usaibis
+  github:
+    - github.com/ibis-vzla
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/usaibis
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
-    - On-Off Ramp
+    - APIs
+    - Cross-Border Payments
+    - Freelance
+    - Payments
+    - Payouts
+    - Ramps
     - Remittances
+    - Stablecoins
+    - Wallets
   operating_region:
-    - Venezuela
+    - Latin America
   based_in: Venezuela
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f1a2-74bc-b56e-1cc1bee367e9/logo/17d4a873db951802/2026-12-06T09-14-24-419Z-2a071e80b8dd6089.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-  awarded_total: 60600
+  awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recUoLSNwuzcfj8oL
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60600
+parts: []
+relations: []

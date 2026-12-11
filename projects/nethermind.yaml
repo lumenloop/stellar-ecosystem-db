@@ -1,35 +1,44 @@
 title: Nethermind
+type: service-provider
 other_names: null
 parent: null
 description: Nethermind is a leading blockchain research and software engineering company building core infrastructure for decentralized systems. On Stellar, Nethermind delivers ZK infrastructure including Stellar Private Payments (SPP) — a privacy-preserving payment protocol — a Stellar ↔ Wormhole cross-chain bridge, and a RISC Zero ZK verifier.
 links:
   website:
     - nethermind.io
-  blog: []
   x:
     - nethermind
-  linkedin:
-    - linkedin.com/company/nethermind
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/nethermindeth
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/nethermind
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - ZK
-    - Cross-Chain
+    - Bridges
+    - Privacy
   operating_region:
     - Global
   based_in: United Kingdom
 images:
   avatar: https://media.lumenloop.com/projects/nethermind/nethermind-github_avatar-tgb1iu.webp
+  icon: https://media.lumenloop.com/projects/nethermind/nethermind-github_avatar-tgb1iu.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

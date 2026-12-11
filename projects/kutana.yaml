@@ -1,38 +1,55 @@
 title: Kutana
-other_names: null
+type: project
+other_names:
+  - Kutana Pay
 parent: null
-description: Kutana is a B2B cross-border trade platform for African SMEs. Its Trade Secure product provides milestone-based escrow with embedded insurance for import and export deals — funds are held in USDC on Stellar, released per milestone on attested trade events, and underwritten by insurance partners. KYB attestations and deal records are anchored on-chain via Soroban contracts.
+description: Kutana is a B2B cross-border trade and payments platform for African SMEs and exporters. Its Trade Secure product combines milestone-based smart escrow with embedded goods-in-transit insurance, alongside trade-based working capital, dispute resolution and stablecoin-backed multi-currency wallets.
 links:
   website:
     - kutanapay.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - kutanapay
   github:
     - github.com/kutana-technologies
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@KutanaTechnologies
+  linkedin:
+    - linkedin.com/company/kutana-tech
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - play.google.com/store/apps/details?id=com.kutana.kutana
+  instagram:
+    - kutanatech
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - B2B
     - Cross-Border Payments
-    - Supply-Chain
+    - Payments
+    - Stablecoins
+    - Supply Chain
   operating_region:
     - Africa
   based_in: United Kingdom
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1560-7946-8db6-565f7c973313/logo/7b62826be31e665b/2026-12-09T23-44-02-357Z-c51d8357cfe6a425.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 58200
+  awarded_total: 97000
   submission_urls:
     - communityfund.stellar.org/submissions/recaa25kn96XQ8q8f
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 58200
+parts: []
+relations: []

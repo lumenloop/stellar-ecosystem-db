@@ -1,42 +1,53 @@
 title: CTX
+type: project
 other_names:
-  - Prices API RFP - CTX
   - CTX.com
 parent: null
-description: CTX is a platform that enables businesses to accept cryptocurrency payments both online and in-store, offering seamless integration and dedicated support. It provides daily settlements in local currencies, eliminating volatility risks, and offers hardware devices and POS integrations for in-store transactions.
+description: CTX provides gift card and payment solutions for businesses, with an API covering the gift card and rewards flow. It also runs CTX Rates, a public API that aggregates crypto and fiat exchange rates from many sources.
 links:
   website:
     - ctx.com
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - rates.ctx.com
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Developer Tooling
   tags:
+    - APIs
+    - Merchant Payments
+    - Oracles
     - Payments
-    - Merchant
   operating_region:
     - Global
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/ctx/favicon.ico
   logo: https://media.lumenloop.com/projects/ctx/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
     - 41
-  awarded_total: 129600
+  awarded_total: 226200
   submission_urls:
     - communityfund.stellar.org/submissions/recs3a3kKPgwjWT1Y
     - communityfund.stellar.org/submissions/recaJkqF1MOWhu3Z5
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 171000
+parts: []
+relations: []

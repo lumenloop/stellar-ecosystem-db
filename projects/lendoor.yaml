@@ -1,39 +1,51 @@
 title: Lendoor
+type: project
 other_names: null
 parent: null
-description: Embedded uncollateralized credit protocol built on Stellar/Soroban, targeting the 186M+ credit-invisible adults in Latin America. Users access USDC microloans without collateral; on-time repayment builds a portable on-chain credit score and grows their credit limit. Designed to plug into wallets and exchanges (e.g., Bitso) as an embedded credit layer.
+description: Lendoor is uncollateralized credit infrastructure for Latin American wallets and fintechs. Their users get USDC microloans without collateral, and on-time repayment builds a portable on-chain credit score and a higher limit. Lendoor supplies the risk model, vault capital and collections.
 links:
   website:
     - lendoor.xyz
-  blog: []
   x:
-    - x.com
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+    - lendoorprotocol
   github:
     - github.com/lucholeonel/lendoor-stellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - stellar.lendoor.xyz
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Lending & Borrowing
     - DeFi
-    - Unbanked
+    - Financial Inclusion
+    - Lending
+    - Stablecoins
   operating_region:
-    - latam
+    - Latin America
   based_in: Argentina
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-119c-770a-ad83-a3a2a4e7262f/logo/640ee3784e5a2fb3/2026-12-06T09-13-36-019Z-3f693274110a8f36.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 25500
+  awarded_total: 85000
   submission_urls:
     - communityfund.stellar.org/submissions/rec3TJmAPmo6HOPve
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 51000
+parts: []
+relations: []

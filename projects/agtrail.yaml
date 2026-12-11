@@ -1,40 +1,50 @@
 title: AgTrail
-other_names:
-  - 'AgTrail: Stellar Food Traceability'
+type: project
+other_names: null
 parent: null
-description: Food traceability platform on Stellar for Nigerian farmers, providing end-to-end supply chain tracking via IoT and QR codes with blockchain-secured payments for cross-border market access.
+description: Food traceability platform for African agriculture where farmers, processors and exporters record crop and product histories for certification and export, and anyone can check a product record or document against fingerprints anchored on a blockchain, including deforestation-risk checks.
 links:
   website:
-    - agtrail.agrolinking.com
-  blog: []
+    - agrolinking.com
   x:
     - agrolinking
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
   linkedin:
     - linkedin.com/company/agrolinking
-  discord:
-    - discord.gg/gcD5rn6sJV
-  telegram: []
-  youtube: []
+  farcaster: []
+  docs: []
+  blog:
+    - agrolinking.com/blog
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Supply-Chain
-    - Mobile
+    - Payments
+    - Payouts
+    - Supply Chain
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-bc53-7791-ac4c-a7bcda96c957/logo/f569467818eaa36a/2026-12-06T08-36-12-082Z-1b438d44ac341510.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
   awarded_total: 60000
   submission_urls:
     - communityfund.stellar.org/submissions/recvFr3Uq68lHb8Br
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 60000
+parts: []
+relations: []

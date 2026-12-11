@@ -1,38 +1,46 @@
 title: Perun
+type: project
 other_names:
   - Perun State Channels
 parent: null
-description: We extend Perun State Channels in the Stellar ecosystem so they can utilize off-chain and cross-chain transactions.
+description: Perun provides state-channel infrastructure for off-chain and cross-chain transactions on Stellar.
 links:
   website:
     - polycry.pt
-  blog:
-    - medium.com/perunnetwork
   x:
     - polycrypt_
-  linkedin:
-    - linkedin.com/company/perun-network
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/watch?v=huheivobecw
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/perun-network
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/watch?v=huheivobecw
+  linkedin:
+    - linkedin.com/company/perun-network
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/perunnetwork
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Cross-Chain
-    - Infrastructure
-    - DeFi
-    - Liquidity
+    - Bridges
+    - Trading
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: Germany
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-7584-743c-96b6-bafb13d77a0f/logo/2d157d3476d8b2d4/2026-12-06T08-50-14-564Z-ceb177d5feeed918.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -41,6 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recka4IUGyCSpMaKW
     - communityfund.stellar.org/submissions/recWpw21bCgqWztUk
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 174800
+parts: []
+relations: []

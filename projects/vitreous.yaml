@@ -1,40 +1,47 @@
 title: Vitreous
+type: project
 other_names: null
 parent: null
-description: Transparent fundraising platform.
+description: Vitreous is a transparent fundraising and public-account platform designed for charities, schools, community groups, and causes to accept donations with publicly auditable balances and spending.
 links:
   website:
     - vitreous.co
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Funding Allocation
-    - Social
     - Community
-    - Aid
-    - Unbanked
-    - Ecosystem Discovery
-  operating_region:
-    - Global
+    - Creators
+    - Financial Inclusion
+    - Funding
+    - Humanitarian Aid
+  operating_region: []
   based_in: France
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/rec4Nwk1DCefv8BKu
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

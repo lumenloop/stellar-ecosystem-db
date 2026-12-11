@@ -1,44 +1,50 @@
 title: BravePay
+type: project
 other_names:
-  - 'BravePay:'
+  - BraveCorp
+  - Brave Security Corporation
 parent: null
 description: Makes cashless payments accessible to on and offline retailers, transforming any smartphone & website in a zero-fees POS.
 links:
-  website:
-    - bravepay.net
-  blog:
-    - bravepay.medium.com
+  website: []
   x:
     - bravecorporati1
-  linkedin:
-    - linkedin.com/company/brave-corporation
+  github: []
   discord: []
   telegram:
     - t.me/bravecorporation
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@bravepayofficial
+  linkedin:
+    - linkedin.com/company/brave-corporation
+  farcaster: []
+  docs: []
+  blog:
+    - bravepay.medium.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - POS
-    - Mobile
-    - Web
-  operating_region:
-    - Europe & Central Asia
+    - Merchant Payments
+    - Payments
+  operating_region: []
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
   awarded_total: 200000
   submission_urls:
     - communityfund.stellar.org/submissions/recTgnhXkShvxMuZb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 200000
+parts: []
+relations: []

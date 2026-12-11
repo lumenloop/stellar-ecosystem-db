@@ -1,44 +1,53 @@
 title: Web3 Antivirus
+type: project
 other_names:
   - Web3 Antivirus (W3A)
 parent: null
 description: Web3 Antivirus is an open-source security browser extension that detects crypto scams and warns users before they sign anything.
 links:
-  website: []
-  blog:
-    - medium.com/@w3a
+  website:
+    - web3antivirus.io
   x:
     - web3_antivirus
-  linkedin:
-    - linkedin.com/company/web3-antivirus
+  github:
+    - github.com/web3-antivirus
   discord:
     - discord.gg/4hjajuqcr2
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/web3-antivirus
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@w3a
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/web3-antivirus
 attributes:
   category: Developer Tooling
   tags:
     - Security
-    - Browser
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/web3-antivirus/favicon.png
   logo: https://media.lumenloop.com/projects/web3-antivirus/logo.svg
   og_image: https://media.lumenloop.com/projects/web3-antivirus/web3-antivirus-og-tdm8gw.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/rec0b6xVABHxF2jRy
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50000
+parts: []
+relations: []

@@ -1,4 +1,5 @@
 title: Soroswap
+type: project
 other_names:
   - Soroswap.Finance
 parent: PaltaLabs
@@ -6,34 +7,53 @@ description: Open-source AMM protocol and AMM Aggregator with Ecosystem Interope
 links:
   website:
     - soroswap.finance
-  blog:
-    - medium.com/soroswap
   x:
     - soroswapfinance
-  linkedin:
-    - linkedin.com/company/soroswap
+  github:
+    - github.com/soroswap
   discord:
     - discord.gg/8qHbAYmZ8g
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@soroswap.finance
+  linkedin:
+    - linkedin.com/company/soroswap
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/soroswap
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/soroswap
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - DeFi
+    - Trading
   operating_region:
     - Global
   based_in: Chile
 images:
   avatar: https://media.lumenloop.com/projects/soroswap/github_avatar.png
+  icon: https://media.lumenloop.com/projects/soroswap/github_avatar.png
   logo: https://media.lumenloop.com/projects/soroswap/logo.svg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Soroswap Audit
+      url: sorobansecurity.com/report/27
+      date: '2023-12-26'
+      auditor: OtterSec
+    -
+      name: Security Audit Report Soroswap Aggregator
+      url: sorobansecurity.com/report/29
+      date: '2024-08-30'
+      auditor: Runtime Verification
+is_scf: true
 scf:
   awarded_round:
     - 15
@@ -46,18 +66,11 @@ scf:
     - communityfund.stellar.org/submissions/recDy2knwdmwAPWBd
     - communityfund.stellar.org/submissions/recfVynUAvAjZO4Nj
     - communityfund.stellar.org/submissions/recWFIADW1gqmyvl7
-mainnet:
-  audits:
-    - name: Soroswap Audit
-      url: sorobansecurity.com/report/27
-      date: '2023-12-26T15:00:00Z'
-      auditor: OtterSec
-    - name: Security Audit Report Soroswap Aggregator
-      url: sorobansecurity.com/report/29
-      date: '2024-08-30T15:00:00Z'
-      auditor: Runtime Verification
-    - name: Defindex
-      url: sorobansecurity.com/report/43
-      date: '2025-03-17T15:00:00Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 346750
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: paltalabs
+    target_part: null

@@ -1,34 +1,53 @@
 title: Sikadesk
+type: project
 other_names: null
 parent: null
-description: Sikadesk is a stablecoin liquidity and modern OTC infrastructure platform built to enable high volume access to stablecoins across Africa.
+description: 'Sikadesk is cross-border trading and settlement infrastructure for African businesses: OTC USDT/USDC trading with fiat-to-stablecoin settlement, plus a settlement layer for commodity payments.'
 links:
   website:
     - sikadesk.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - sikadesk
   github:
     - github.com/sikadesk
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/sikadesk
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
-  tags: []
-  operating_region: []
+  tags:
+    - Automation
+    - Cross-Border Payments
+    - Payments
+    - Ramps
+    - Stablecoins
+    - Trading
+  operating_region:
+    - Africa
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-10e1-770e-b628-1e2fbb189097/logo/4212bdd45d9afd90/2026-12-06T09-17-33-564Z-1979e7fd8f59ec5b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 67200
+  awarded_total: 112000
   submission_urls:
     - communityfund.stellar.org/submissions/recqGOOjzFp6WU5iX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 67200
+parts: []
+relations: []

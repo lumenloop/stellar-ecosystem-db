@@ -1,41 +1,51 @@
 title: Ben Wallet
+type: project
 other_names: null
 parent: null
 description: The first android native wallet for the KALE ecosystem, offering an intuitive, better and easier to use UX.
 links:
   website:
-    - ben-wallet.gitbook.io/ben-wallet
-  blog: []
+    - myben.gitbook.io/ben-platform
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/ben-platform
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
+    - RPC
+    - SDKs
+    - Wallets
   operating_region:
     - Global
   based_in: Venezuela
 images:
-  icon: https://media.lumenloop.com/projects/ben-wallet/apple_touch.png
   avatar: https://media.lumenloop.com/projects/ben-wallet/github_avatar.png
+  icon: https://media.lumenloop.com/projects/ben-wallet/apple_touch.png
   logo: https://media.lumenloop.com/projects/ben-wallet/logo.png
   og_image: https://media.lumenloop.com/projects/ben-wallet/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
-  awarded_total: 51940
+  awarded_total: 77910
   submission_urls:
     - communityfund.stellar.org/submissions/recx2M8AL5dqIGmdn
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 77910
+parts: []
+relations: []

@@ -1,47 +1,55 @@
 title: Sytemap
+type: project
 other_names: null
 parent: null
 description: Sytemap uses map and NFT technology to make land buying in Africa simple, fast and scam-free. With Sytemap, land buyers can virtually inspect lands from any where, resever a plot and get their land documents in 20 minutes or less.
 links:
   website:
     - sytemap.com
-  blog: []
   x:
     - sytemaphq
-  linkedin:
-    - linkedin.com/company/sytemaphq
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/sytemap
-  instagram:
-    - sytemaphq
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/houseafrica/steller-blockchain-integration
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/sytemap
+  linkedin:
+    - linkedin.com/company/sytemaphq
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - sytemaphq
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - NFT
+    - NFTs
     - Real Estate
-    - Marketplace
-    - DeFi
-    - Cross-Border Payments
+    - Real-World Assets
+    - Tokenization
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/sytemap/apple_touch.png
   avatar: https://media.lumenloop.com/projects/sytemap/github_avatar.png
+  icon: https://media.lumenloop.com/projects/sytemap/apple_touch.png
   logo: https://media.lumenloop.com/projects/sytemap/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
   awarded_total: 35000
   submission_urls:
     - communityfund.stellar.org/submissions/recW5iwiFOUUejYvP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 35000
+parts: []
+relations: []

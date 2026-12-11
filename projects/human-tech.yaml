@@ -1,47 +1,57 @@
 title: human.tech
+type: project
 other_names: null
 parent: null
 description: Human.tech provides keys, wallets, and identity infrastructure for personhood, self-custody, and privacy on Stellar.
 links:
   website:
     - human.tech
-  blog:
-    - embeds.beehiiv.com/cdd6c907-d5d8-4392-872a-68b5805c6a45
   x:
     - humntech
-  linkedin:
-    - linkedin.com/company/holonym
+  github:
+    - github.com/holonym-foundation
+    - github.com/holosoe/human-wallet-on-stellar
   discord:
     - discord.gg/humantech
   telegram:
     - t.me/humantechofficial
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCHxAfIjbgcWzYUepyvBdUZQ
+  linkedin:
+    - linkedin.com/company/holonym
+  farcaster: []
+  docs: []
+  blog:
+    - embeds.beehiiv.com/cdd6c907-d5d8-4392-872a-68b5805c6a45
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/holonym-foundation
-    - github.com/holosoe/human-wallet-on-stellar
 attributes:
   category: Infrastructure & Services
   tags:
     - Identity
+    - Privacy
+    - Wallet Infrastructure
+    - Wallets
   operating_region:
-    - Middle East & North Africa
-    - North America (without Mexico)
-    - South Asia
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/human-tech/apple_touch.png
   og_image: https://media.lumenloop.com/projects/human-tech/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
-  awarded_total: 100000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recwlRoLYHglvvfbU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 100000
+parts: []
+relations: []

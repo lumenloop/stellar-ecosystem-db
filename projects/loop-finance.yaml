@@ -1,40 +1,55 @@
 title: Loop Finance
+type: project
 other_names:
-  - Loop - Cashback Everywhere with Stellar
   - Loop
 parent: null
-description: Spending platform combining merchant discounts with DeFi yield on Stellar, turning everyday purchases into savings opportunities.
+description: Loop is an app for buying digital gift cards from everyday shops and earning cashback on each card. Cashback lands in the user's balance, where it can be spent on another card or moved into savings that earn a variable return. Users sign in with a passkey.
 links:
   website:
     - loopfinance.io
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
     - DeFi
-    - Merchant
+    - Merchant Payments
+    - Savings
+    - Stablecoins
     - Yield
   operating_region:
-    - Europe & Central Asia
-    - North America (without Mexico)
+    - Europe
+    - North America
   based_in: United Kingdom
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 46533
+  awarded_total: 139600
   submission_urls:
     - communityfund.stellar.org/submissions/rec4yuZebxnpWKXcl
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 46533.33
+parts: []
+relations:
+  -
+    relation: uses
+    source_part: null
+    target: ctx
+    target_part: null

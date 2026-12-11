@@ -1,31 +1,40 @@
 title: Trustful
+type: project
 other_names: null
 parent: null
 description: A reputation system using Stellar badges and on-chain data that prioritizes fair cross-community collaboration over wealth.
 links:
   website:
     - trustful-stellar.vercel.app
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blockful/trustful-stellar-v1
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Governance
   operating_region:
-    - Latin America & Caribbean
+    - Global
   based_in: Brazil
 images:
   logo: https://media.lumenloop.com/projects/trustful/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
@@ -34,6 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTRjymkbSHuOlXH
     - communityfund.stellar.org/submissions/recnj68U9UZAHjBOi
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 142000.01
+parts: []
+relations: []

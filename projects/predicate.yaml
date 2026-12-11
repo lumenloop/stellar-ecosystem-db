@@ -1,0 +1,45 @@
+title: Predicate
+type: project
+other_names: null
+parent: null
+description: Predicate is a programmable on-chain compliance and control platform for digital assets. Issuers and protocols configure transaction policies, address controls, and cryptographic attestations across primary and secondary markets.
+links:
+  website:
+    - predicate.io
+  x:
+    - 0xpredicate
+  github:
+    - github.com/predicatelabs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.predicate.io
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Compliance
+    - Real-World Assets
+    - Security
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a252c0-5019-7a8c-b1ad-4d5ba415a96c/logo/1afe475bab6e7c1a/2026-12-07T23-05-15-084Z-c3bf839391229759.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

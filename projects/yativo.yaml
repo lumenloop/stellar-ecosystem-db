@@ -1,40 +1,52 @@
 title: Yativo
+type: project
 other_names: null
 parent: null
 description: Yativo is a financial infrastructure platform that enables companies to build, launch, and scale financial products in emerging markets like Latin America and Asia. Their services include virtual accounts, payouts, wallets, identity verification, and foreign exchange liquidity, all accessible through a single API.
 links:
   website:
     - yativo.com
-  blog:
-    - yativo.com/blog
   x:
     - yativohq
-  linkedin:
-    - linkedin.com/company/yativo
+  github:
+    - github.com/yativo
   discord: []
   telegram:
     - t.me/yativocommunity
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@Yativo
+  linkedin:
+    - linkedin.com/company/yativo
+  farcaster: []
+  docs: []
+  blog:
+    - yativo.com/blog
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/yativo
 attributes:
   category: Infrastructure & Services
   tags:
-    - API
+    - APIs
     - Payments
+    - Payouts
   operating_region:
-    - East Asia & Pacific
-    - Latin America & Caribbean
+    - Africa
+    - Europe
+    - Latin America
+    - North America
   based_in: Chile
 images:
-  icon: https://media.lumenloop.com/projects/yativo/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/yativo/yativo-github_avatar-tdrsc7.webp
+  icon: https://media.lumenloop.com/projects/yativo/apple_touch.svg
   logo: https://media.lumenloop.com/projects/yativo/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

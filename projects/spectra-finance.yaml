@@ -1,0 +1,54 @@
+title: Spectra Finance
+type: project
+other_names:
+  - Spectra
+  - Perspective SAS
+  - APWine
+parent: null
+description: Spectra Finance is a permissionless yield-tokenization and fixed-rate protocol built by Perspective SAS that splits yield-bearing assets into Principal Tokens (PT) and Yield Tokens (YT). On Stellar, Spectra operates Soroban Core v2 markets with an on-chain limit order book, deterministic PT price oracles, and a LayerZero-based EVM-Stellar PT bridge.
+links:
+  website:
+    - spectra.finance
+  x:
+    - spectra_finance
+  github:
+    - github.com/perspectivefi
+  discord:
+    - discord.gg/spectrafinance
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.spectra.finance
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Bridges
+    - DeFi
+    - Trading
+    - Yield
+  operating_region:
+    - Global
+  based_in: France
+images:
+  logo: https://media.lumenloop.com/projects/01a25c2a-9671-7a2a-a8f0-5f0c429a8b96/logo/8c2f4a7617f72c14/2026-12-09T18-57-33-864Z-647d62fe9081fa01.jpg
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Spectra Bridge - Certora Report
+      url: sorobansecurity.com/report/77
+      date: '2026-05-01'
+      auditor: certora
+is_scf: false
+scf: null
+parts: []
+relations: []

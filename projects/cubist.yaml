@@ -1,39 +1,47 @@
 title: Cubist
+type: project
 other_names: null
 parent: null
 description: Cubist is a developer toolkit for building cross-chain and multi-chain Web3 applications, automating bridge code generation for seamless blockchain interactions. It supports popular blockchains like Ethereum and offers secure transaction signing with CubeSigner.
 links:
   website:
     - cubist.dev
-  blog:
-    - cubist.dev/blog
   x:
     - cubistdev
-  linkedin:
-    - linkedin.com/company/cubist-inc
+  github:
+    - github.com/cubist-labs
   discord:
     - discord.gg/fpjbkkzhkb
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/cubist-inc
+  farcaster: []
+  docs: []
+  blog:
+    - cubist.dev/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/cubist-labs
 attributes:
   category: Infrastructure & Services
   tags:
-    - DevX
-    - Multi-Chain
-    - SDK
+    - Bridges
+    - Developer Tools
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/cubist/apple_touch.png
   avatar: https://media.lumenloop.com/projects/cubist/github_avatar.png
+  icon: https://media.lumenloop.com/projects/cubist/apple_touch.png
   og_image: https://media.lumenloop.com/projects/cubist/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

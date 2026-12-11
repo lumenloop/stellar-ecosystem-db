@@ -1,4 +1,5 @@
 title: Myaza
+type: project
 other_names:
   - Myaza | Transact Across Africa
   - 'Myaza Business: Instant Global Payments for African Merchants on Stellar'
@@ -7,36 +8,43 @@ description: Myaza enables Africans to seamlessly send, receive, save, spend, an
 links:
   website:
     - myaza.co
-  blog:
-    - myaza.co/blog
   x:
     - myazahq
-  linkedin:
-    - linkedin.com/company/myazahq
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - myazahq
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/myazahq
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/myazahq
+  farcaster: []
+  docs: []
+  blog:
+    - myaza.co/blog
+  other: []
+  instagram:
+    - myazahq
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
     - Cross-Border Payments
     - Payments
-    - AI
+    - Remittances
   operating_region:
-    - Middle East & North Africa
-    - Sub-Saharan Africa
+    - Africa
   based_in: Nigeria
 images:
-  icon: https://media.lumenloop.com/projects/myaza/favicon.ico
   avatar: https://media.lumenloop.com/projects/myaza/github_avatar.png
+  icon: https://media.lumenloop.com/projects/myaza/favicon.ico
   og_image: https://media.lumenloop.com/projects/myaza/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -45,6 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7so7Dp8MsWFhTS
     - communityfund.stellar.org/submissions/rec3sQBgctMIdAhJ7
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 146371
+parts: []
+relations: []

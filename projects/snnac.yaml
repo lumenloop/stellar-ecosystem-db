@@ -1,38 +1,45 @@
 title: SNNAC
+type: project
 other_names: null
 parent: null
 description: SNNAC users engage in seamless transactions using Stellar Lumens, Non-Fungible Tokens (NFTs) & Near Field Communications (NFC).
 links:
   website:
     - snnac.me
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blockshangerous/snnac
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - NFT
-    - Payments
-    - Mobile
+    - NFTs
   operating_region:
     - Global
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
   awarded_total: 7500
   submission_urls:
     - communityfund.stellar.org/submissions/rec7rqjVZKmExp44A
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 7500
+parts: []
+relations: []

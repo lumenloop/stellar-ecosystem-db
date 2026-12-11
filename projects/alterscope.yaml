@@ -1,48 +1,55 @@
 title: Alterscope
+type: project
 other_names: null
 parent: null
 description: Alterscope develops the community-driven platform unifying real-time risk processing and monitoring capabilities with zk-proofs to unlock verifiable liquidity management for protocol foundations, professional investors, and retail users.
 links:
   website:
     - alterscope.org
-  blog:
-    - alterscope.substack.com
   x:
     - alterscope
-  linkedin:
-    - linkedin.com/company/alterscope
+  github:
+    - github.com/solity-network
   discord:
     - discord.gg/QpVxf742qx
   telegram:
     - t.me/solitynetwork
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/alterscope
+  farcaster: []
+  docs: []
+  blog:
+    - alterscope.substack.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/solity-network
 attributes:
   category: Infrastructure & Services
   tags:
-    - Risk Management
-    - Liquidity
-    - Security
-    - Governance
-    - DeFi
-    - Community
+    - APIs
     - Analytics
-    - API
-    - Nodes
-    - Infrastructure
+    - Community
+    - DeFi
+    - Governance
+    - RPC
+    - Security
+    - Trading
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: Germany
 images:
-  icon: https://media.lumenloop.com/projects/alterscope/apple_touch.png
   avatar: https://media.lumenloop.com/projects/alterscope/github_avatar.png
+  icon: https://media.lumenloop.com/projects/alterscope/apple_touch.png
   logo: https://media.lumenloop.com/projects/alterscope/logo.webp
   og_image: https://media.lumenloop.com/projects/alterscope/og.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
@@ -51,6 +58,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recam5gal7vWgPt9A
     - communityfund.stellar.org/submissions/rec9bGg7CKnZUW3tG
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 137600
+parts: []
+relations: []

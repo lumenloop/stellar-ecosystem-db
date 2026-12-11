@@ -1,43 +1,54 @@
 title: Every Finance
+type: project
 other_names:
   - Every.finance
+  - Elyx Finance
 parent: null
 description: Offers decentralized ETFs to help crypto investors on Stellar to optimize yields and manage risk with automated portfolio rebalancing and yield strategies.
 links:
   website:
     - every.finance
-  blog:
-    - medium.com/@everyfinance
   x:
     - every_finance
-  linkedin:
-    - linkedin.com/company/everyfinance
+  github:
+    - github.com/everyfinance
   discord:
     - discord.gg/wwse3bknvz
   telegram:
     - t.me/everyfinance
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/everyfinance
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@everyfinance
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/everyfinance
-    - github.com/frihat-dev/every_finance
 attributes:
   category: Financial Protocols
   tags:
+    - Asset Management
     - DeFi
-  operating_region:
-    - Europe & Central Asia
+    - Yield
+  operating_region: []
   based_in: France
-images: null
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-477f-759b-8e6a-5d1fcd00ea2c/icon/ab18558ce8c5d9be/2026-12-10T03-17-59-460Z-0d827d3aaf5f96e1.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 140000
   submission_urls:
     - communityfund.stellar.org/submissions/reck82uQhTmQhx8Yr
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 140000
+parts: []
+relations: []

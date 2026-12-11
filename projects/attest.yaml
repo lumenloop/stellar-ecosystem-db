@@ -1,44 +1,52 @@
 title: Attest
+type: project
 other_names:
   - Stellar Attestation Service
-  - attest
-parent: accred
+parent: null
 description: Soroban framework for attesting to digital interactions on the Stellar network.
 links:
   website:
     - attestprotocol.org
-  blog: []
   x:
     - attestprotocol
-  linkedin:
-    - linkedin.com/company/attestprotocol
+  github:
+    - github.com/daccred/attestprotocol
   discord:
     - discord.gg/7kvur5ja5m
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/attestprotocol
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/daccred/attest.so
 attributes:
   category: Infrastructure & Services
   tags:
-    - Identity
-    - SDK
-    - API
-    - Storage
-    - Tokenization
-    - No-Code
+    - APIs
     - Analytics
-    - CLI
+    - Automation
+    - Developer Tools
     - Governance
+    - Identity
+    - SDKs
+    - Tokenization
   operating_region:
-    - Ghana
+    - Global
   based_in: United Kingdom
 images:
   avatar: https://media.lumenloop.com/projects/attest/github_avatar.png
+  icon: https://media.lumenloop.com/projects/attest/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
@@ -47,6 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recF8AbyncoxdFYvk
     - communityfund.stellar.org/submissions/recIHN98Ja7MMb4DX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 120550
+parts: []
+relations: []

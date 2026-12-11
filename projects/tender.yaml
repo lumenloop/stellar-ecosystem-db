@@ -1,38 +1,55 @@
 title: Tender
-other_names:
-  - Stellar Payouts for Real-World Merchants
+type: project
+other_names: null
 parent: null
-description: Tender empowers modern businesses to accept crypto payments effortlessly without needing to become crypto experts. Whether a physical store, digital platform, or global marketplace, Tender abstracts blockchain complexity and delivers a seamless payment experience. The platform enables businesses to accept crypto without managing wallets or technical infrastructure, provides seamless settlement and compliant off-ramps into local currency, supports global payouts and mass disbursement, and unifies multi-chain payments into one simple dashboard and API.
+description: Tender is a crypto payment gateway for businesses, with checkout, point-of-sale and API tools to accept payments, convert them, and pay out to bank accounts, MoneyGram or wallets.
 links:
   website:
     - tender.cash
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - tender_merchant
+  github:
+    - github.com/tender-cash
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tender-merchant
+  farcaster: []
+  docs:
+    - docs.tender.cash
+  blog:
+    - blog.tender.cash
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - Merchant
+    - APIs
     - Cross-Border Payments
+    - Merchant Payments
+    - Payouts
+    - Ramps
+    - Yield
   operating_region:
     - Global
   based_in: Nigeria
-images: null
+images:
+  icon: https://media.lumenloop.com/projects/01a1da4c-f5d1-7084-a069-b38b08569446/icon/8c092bf4c63c9753/2026-12-10T03-19-05-359Z-919cac97b2a18a36.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
   awarded_total: 120000
   submission_urls:
     - communityfund.stellar.org/submissions/recfM1KACX9MAIkfb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 120000
+parts: []
+relations: []

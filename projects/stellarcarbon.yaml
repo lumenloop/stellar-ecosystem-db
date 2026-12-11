@@ -1,36 +1,46 @@
 title: Stellarcarbon
+type: project
 other_names: null
 parent: null
 description: Stellarcarbon offers transparent, nature-based carbon offsetting by registering offsets on both the Stellar blockchain and the Verra Registry, enabling users to voluntarily offset their carbon footprint through on-chain and off-chain records.
 links:
   website:
     - stellarcarbon.io
-  blog: []
   x:
     - stellarcarbon
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellarcarbon
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Eco-Friendly
-    - Infrastructure
-    - Art
-    - CLI
+    - Climate
   operating_region:
-    - Netherlands
+    - Global
   based_in: Netherlands
 images:
-  icon: https://media.lumenloop.com/projects/stellarcarbon/favicon.ico
   avatar: https://media.lumenloop.com/projects/stellarcarbon/github_avatar.png
+  icon: https://media.lumenloop.com/projects/stellarcarbon/favicon.ico
+mainnet:
+  tokens:
+    -
+      code: CARBON
+      issuer: GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON
+      decimals: 3
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
@@ -41,9 +51,6 @@ scf:
     - communityfund.stellar.org/submissions/recLcwrhYkZd6qH2o
     - communityfund.stellar.org/submissions/recenP9txM5nrDzjs
     - communityfund.stellar.org/submissions/recv1OdCUKlERWHLi
-mainnet:
-  audits: []
-  tokens:
-    - code: CARBON
-      issuer: GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON
-      decimals: 3
+  total_paid_usd: 150000
+parts: []
+relations: []

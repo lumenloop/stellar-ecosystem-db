@@ -1,4 +1,5 @@
 title: Liquify
+type: project
 other_names:
   - Infrastructure Support Liquify
 parent: null
@@ -6,41 +7,46 @@ description: UK-based bare-metal blockchain infrastructure provider focused on p
 links:
   website:
     - liquify.com
-  blog:
-    - medium.com/@liquify
   x:
     - liquify_ltd
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@liquifyltd
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/liquify-validation
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@liquifyltd
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@liquify
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - Nodes
     - RPC
-    - Hosting
   operating_region:
-    - United Kingdom
+    - Global
   based_in: United Kingdom
 images:
-  icon: https://media.lumenloop.com/projects/liquify/favicon.svg
   avatar: https://media.lumenloop.com/projects/liquify/github_avatar.png
+  icon: https://media.lumenloop.com/projects/liquify/favicon.svg
   logo: https://media.lumenloop.com/projects/liquify/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
   awarded_total: 12500
   submission_urls:
     - communityfund.stellar.org/submissions/recwmnjnzr62St3sf
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 12500
+parts: []
+relations: []

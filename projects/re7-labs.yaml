@@ -1,0 +1,51 @@
+title: Re7 Labs
+type: service-provider
+other_names:
+  - Re7
+  - Re7 Capital
+parent: null
+description: DeFi risk curation, research, and vault management arm of Re7 Capital that designs and manages institutional lending and liquidity strategies across blockchains, including Stellar.
+links:
+  website:
+    - re7labs.xyz
+  x:
+    - re7labs
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/showcase/re7-labs
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - DeFi
+    - Institutions
+    - Yield
+  operating_region:
+    - Global
+  based_in: United Kingdom
+images:
+  logo: https://media.lumenloop.com/projects/01a25d04-7075-7195-b8e0-545d6521dec5/logo/f7b89c0395e0ece0/2026-12-09T22-56-25-421Z-73967ca6a82fd1ea.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: partner_of
+    source_part: null
+    target: templar-protocol
+    target_part: null

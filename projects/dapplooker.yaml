@@ -1,47 +1,56 @@
 title: Dapplooker
+type: project
 other_names: null
 parent: null
 description: Stellar Network integration for No-Code Web3 Business Intelligence, Community Analytics, and Visualization.
 links:
   website:
     - dapplooker.com
-  blog:
-    - blog.dapplooker.com
   x:
     - dapplooker
-  linkedin:
-    - linkedin.com/company/dapplooker
+  github:
+    - github.com/dapplooker
   discord:
     - discord.gg/s2bywumtq4
   telegram:
     - t.me/dapplooker
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/uc1kjmtb3uhnwsn_sdv71_fg
+  linkedin:
+    - linkedin.com/company/dapplooker
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@dapplooker
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/dapplooker
 attributes:
   category: Infrastructure & Services
   tags:
+    - APIs
     - Analytics
-    - API
   operating_region:
-    - India
+    - Global
   based_in: India
 images:
-  icon: https://media.lumenloop.com/projects/dapplooker/favicon.ico
   avatar: https://media.lumenloop.com/projects/dapplooker/github_avatar.png
+  icon: https://media.lumenloop.com/projects/dapplooker/favicon.ico
   logo: https://media.lumenloop.com/projects/dapplooker/logo.svg
   og_image: https://media.lumenloop.com/projects/dapplooker/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
   awarded_total: 27700
   submission_urls:
     - communityfund.stellar.org/submissions/recRWimCH2fHeod4L
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 27700
+parts: []
+relations: []

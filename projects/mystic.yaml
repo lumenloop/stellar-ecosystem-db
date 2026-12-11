@@ -1,46 +1,56 @@
 title: Mystic
+type: project
 other_names:
-  - Mystic - RWA lending market
   - Mystic Finance
 parent: null
-description: Mystic is building a lending market for RWAs, which lets borrowers take out stablecoins using their tokenized real-world assets.
+description: Mystic is a lending app for tokenized real-world assets. Users deposit into curated vaults that professional risk managers allocate across isolated lending markets, and borrow stablecoins against collateral like tokenized treasuries, gold and private credit.
 links:
   website:
     - mysticfinance.xyz
-  blog:
-    - medium.com/@mystic_finance
-    - mirror.xyz/0xeb0700e0526471858c756d2074944edecb547d92
   x:
     - mystic_finance
-  linkedin:
-    - linkedin.com/company/mysticfinancexyz
+  github:
+    - github.com/mystic-finance
   discord:
     - discord.gg/7Jz6v7jZ7C
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/mysticfinancexyz
+  farcaster: []
+  docs:
+    - docs.mysticfinance.xyz
+  blog:
+    - medium.com/@mystic_finance
+    - mirror.xyz/0xeb0700e0526471858c756d2074944edecb547d92
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/mystic-finance
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
+    - Lending
+    - Real-World Assets
   operating_region:
-    - Nigeria
+    - Global
   based_in: Portugal
 images:
   logo: https://media.lumenloop.com/projects/mystic/logo.png
   og_image: https://media.lumenloop.com/projects/mystic/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 29
   awarded_total: 47000
   submission_urls:
     - communityfund.stellar.org/submissions/recqCzftyJOhfSKmB
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 47000
+parts: []
+relations: []

@@ -1,44 +1,53 @@
 title: Microvault
+type: project
 other_names:
-  - Microvault by Shamba Records
-  - Microvault — Microlending on Stellar
   - Shamba Records
 parent: null
-description: Microlending engine by Kenya-based Shamba Records that uses SEP-56 tokenized vaults on Stellar's Soroban platform to deliver undercollateralized credit to smallholder farmers in East Africa, with loans requested via USSD/SMS and disbursed in local currency.
+description: Microvault is a lending platform from Shamba Records that pools capital in tokenized vaults to fund small loans for farmers and small businesses in East Africa. Borrowers request loans by USSD or SMS and receive them in local currency.
 links:
   website:
     - microvault.shambarecords.com
-  blog: []
   x:
     - recordsshamba
-  linkedin:
-    - linkedin.com/company/shamba-records
+  github:
+    - github.com/shamba-records-limited/microvault
   discord:
     - discord.gg/CrmpMc2Mjw
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/shamba-records
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/shamba-records-limited/microvault
 attributes:
   category: Financial Protocols
   tags:
-    - Lending & Borrowing
     - DeFi
-    - Unbanked
+    - Financial Inclusion
+    - Lending
+    - Tokenization
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Kenya
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-f71c-713e-9647-9bbc67eec80d/logo/541824af3b399084/2026-12-06T07-56-59-296Z-97309873a325b84a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-  awarded_total: 48000
+  awarded_total: 80000
   submission_urls:
     - communityfund.stellar.org/submissions/recvNshb1L59hprMV
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 48000
+parts: []
+relations: []

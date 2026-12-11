@@ -1,43 +1,49 @@
 title: Turbolong
-other_names:
-  - Leveraged DeFi on Stellar
+type: project
+other_names: null
 parent: null
-description: |-
-  Turbolong is a one-click leveraged trading platform on Stellar. Users open amplified long positions on Blend Protocol pools through atomic recursive lending loops: no perpetual futures, no funding rates, just direct on-chain leverage with sub-5-second finality. The platform supports up to 12.9× leverage across 8+ assets and 3 Blend pools today, with a managed-vault version (auto-rebalancing) built on DeFindex.
-
-  Our vision is to make leveraged DeFi accessible on Stellar by combining (a) the speed and cost advantages of Soroban, (b) recursive lending strategies that earn BLND emissions on top of the underlying asset yield, and (c) one-click UX that hides multi-step DeFi complexity behind a single signed transaction.
-
-  We want Turbolong to be the default leverage venue on Stellar: for retail users seeking yield amplification, for vault depositors looking for managed leveraged real-world-yield products, and for cross-chain capital that has never had a reason to come to Stellar before.
+description: Turbolong is a leveraged trading app built on Blend lending pools. Users open leveraged long positions in one click through recursive lending loops, see their liquidation risk at each step, and can compare leveraged yields across pools.
 links:
   website:
     - turbolong.com
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/dgetsylver/turbolong
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
+    - Lending
     - Trading
+    - Yield
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-fa29-7313-9252-9c91583a2191/logo/9c42f3ae3bc47129/2026-12-06T08-47-02-922Z-2688e5e9eef02fa9.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
   awarded_total: 99000
   submission_urls:
     - communityfund.stellar.org/submissions/rec3XPXsjkWBdR107
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 99000
+parts: []
+relations: []

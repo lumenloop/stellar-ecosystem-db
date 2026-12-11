@@ -1,32 +1,50 @@
 title: BVNK
+type: institution
 other_names: null
-parent: null
+parent: Mastercard
 description: Enterprise stablecoin payments infrastructure, now part of Mastercard. Build financial products, unlock new markets, and move money across 130+ countries.
 links:
   website:
     - bvnk.com
-  blog: []
   x:
     - bvnkfinance
-  linkedin: []
+  github:
+    - github.com/bvnk
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Stablecoins
     - Cross-Border Payments
-    - B2B
+    - Merchant Payments
+    - Payments
+    - Payouts
+    - Stablecoins
   operating_region:
-    - global
+    - Global
   based_in: United Kingdom
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-188e-77a8-bc55-1707e6f136fc/logo/bdf1c3e0aa3322b3/2026-12-07T23-19-33-522Z-0ce8e996142d39c4.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: mastercard
+    target_part: null

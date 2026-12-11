@@ -1,0 +1,45 @@
+title: Rabet
+type: project
+other_names: null
+parent: null
+description: Open-source non-custodial browser extension wallet and dApp connector built for the Stellar network.
+links:
+  website:
+    - rabet.io
+  x:
+    - rabetofficial
+  github:
+    - github.com/rabetofficial
+  discord:
+    - discord.gg/VkYdnRKUtZ
+  telegram:
+    - t.me/rabet_announcement
+  reddit: []
+  medium:
+    - medium.com/rabetofficial
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.rabet.io
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Wallets
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a25cee-88c7-72bb-9785-e3d3ef995bec/logo/b94db58d82adb578/2026-12-09T22-31-31-945Z-3574256fb0384ed8.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

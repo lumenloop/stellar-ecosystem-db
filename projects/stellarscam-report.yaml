@@ -1,37 +1,46 @@
 title: Stellarscam.report
+type: project
 other_names: null
 parent: null
 description: Collect scam reports and assist with taking site down and spreading info.
 links:
   website:
     - stellarscam.report
-  blog:
-    - stellarscam-report.medium.com
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - stellarscam-report.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
-    - Security
     - Community
+    - Security
   operating_region:
     - Global
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 6
   awarded_total: 5445
   submission_urls:
     - communityfund.stellar.org/submissions/recGmQ4CAX2gjf7qz
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 5445
+parts: []
+relations: []

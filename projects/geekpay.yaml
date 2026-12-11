@@ -1,0 +1,51 @@
+title: GeekPay
+type: project
+other_names: null
+parent: null
+description: GeekPay is a non-custodial stablecoin payments platform for companies, contractors, and AI agents. It supports batch payroll, invoicing, claimable payment links, and automated agent payments across wallets.
+links:
+  website:
+    - geekpay.co
+  x:
+    - geekpayco
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/geekpay
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - AI
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: United Kingdom
+images:
+  logo: https://media.lumenloop.com/projects/01a261fa-8382-79b6-b19b-5305b3ef30f4/logo/b60c2c32463ea767/2026-12-10T22-03-19-167Z-dfd4369c9a81fab4.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 46
+  awarded_total: 42000
+  submission_urls:
+    - communityfund.stellar.org/submissions/rec9aQw2g5pM7U7ep
+  total_paid_usd: 0
+parts: []
+relations: []

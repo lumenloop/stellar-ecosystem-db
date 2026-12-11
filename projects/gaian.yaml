@@ -1,0 +1,44 @@
+title: Gaian
+type: project
+other_names: null
+parent: null
+description: Gaian is a stablecoin payments platform and API for wallets, fintechs, and global founders. Users pay local merchant bank QR codes with USDC, settling in local currency to the merchant's bank account.
+links:
+  website:
+    - gaian.network
+  x:
+    - gaian_hq
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - developer.gaian.network
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Merchant Payments
+    - Payments
+  operating_region:
+    - Asia Pacific
+    - Latin America
+  based_in: Vietnam
+images:
+  logo: https://media.lumenloop.com/projects/01a232ba-0252-791c-b940-204e2867ca1f/logo/077b9584ab9c0005/2026-12-06T08-46-56-620Z-a7972c1aac5ed691.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

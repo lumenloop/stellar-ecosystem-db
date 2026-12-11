@@ -1,0 +1,52 @@
+title: BLNT Protocol
+type: project
+other_names:
+  - BLNT Trade
+  - BLNT V3
+  - Blent
+  - Blent-v3
+parent: null
+description: Immutable Soroban lending protocol derived from Blend and designed to support real-world assets and issuer-controlled tokens on Stellar.
+links:
+  website:
+    - blnt.trade
+  x:
+    - blntprotocol
+  github:
+    - github.com/blnt-protocol
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Lending
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a25cca-6af0-7788-ab46-6e2718a9279e/logo/caa28fe3bb010181/2026-12-09T21-52-07-858Z-356a70574e0341dc.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: fork_of
+    source_part: null
+    target: blend
+    target_part: null

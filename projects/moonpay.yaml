@@ -1,0 +1,44 @@
+title: MoonPay
+type: service-provider
+other_names: null
+parent: null
+description: Global fiat-to-crypto payments and ramp infrastructure provider enabling users and wallets to buy, sell, and convert XLM, Stellar USDC, and other digital assets.
+links:
+  website:
+    - moonpay.com
+  x:
+    - moonpay
+  github:
+    - github.com/moonpay
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - dev.moonpay.com
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Payments
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a25cea-0082-7b17-aff8-65a3bcc37266/logo/19458804ca8b8e89/2026-12-09T22-26-38-371Z-48830298957730ec.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

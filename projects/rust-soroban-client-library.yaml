@@ -1,30 +1,39 @@
 title: Rust Soroban Client Library
+type: project
 other_names: null
 parent: null
 description: Rust library for communicating with Soroban RPC servers and building client-side Stellar applications.
 links:
-  website:
-    - github.com/rahul-soshte/rs-soroban-client
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/rahul-soshte/rs-soroban-client
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - SDK
+    - RPC
+    - SDKs
   operating_region:
     - Global
   based_in: India
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -35,6 +44,6 @@ scf:
     - communityfund.stellar.org/submissions/recJ1m2AzJdAiqm8Q
     - communityfund.stellar.org/submissions/rec2Va7FjwZ5EM8y8
     - communityfund.stellar.org/submissions/recj0uyd97Wu5y4Ul
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 63500
+parts: []
+relations: []

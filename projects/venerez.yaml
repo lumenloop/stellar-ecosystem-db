@@ -1,39 +1,48 @@
 title: Venerez
+type: project
 other_names: null
 parent: null
 description: Programmable spend platform on Stellar enabling businesses to issue branded payment cards with built-in spending rules, rewards, and compliance controls.
 links:
   website:
     - venerez.com
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/venerez
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/venerezhugo
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/venerez
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Payments
     - Automation
-    - B2B
-  operating_region:
-    - Global
+    - Payments
+    - Wallet Infrastructure
+  operating_region: []
   based_in: Bahamas
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-db23-720a-a48e-446f9d54d0d1/logo/e833393cda14cee1/2026-12-10T03-07-10-569Z-88c2392ac78ab3c5.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
   awarded_total: 99675
   submission_urls:
     - communityfund.stellar.org/submissions/recGS03TJ8IugLHDq
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 99675
+parts: []
+relations: []

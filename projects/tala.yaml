@@ -1,43 +1,52 @@
 title: Tala
+type: project
 other_names: null
 parent: null
 description: Tala is a digital financial services provider in emerging markets, offering credit, payments, savings, and other financial tools to underserved populations.
 links:
   website:
     - tala.co
-  blog:
-    - tala.co/blog
   x:
     - talamobile
-  linkedin:
-    - linkedin.com/company/tala-mobile
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/UCwOxJtVFsb1dYATcuGMpBNQ
-  instagram:
-    - talamobile
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/inventure
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/UCwOxJtVFsb1dYATcuGMpBNQ
+  linkedin:
+    - linkedin.com/company/tala-mobile
+  farcaster: []
+  docs: []
+  blog:
+    - tala.co/blog
+  other: []
+  instagram:
+    - talamobile
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
+    - Financial Inclusion
     - Payments
-    - Unbanked
-    - Mobile
+    - Savings
   operating_region:
-    - Latin America & Caribbean
-    - East Asia & Pacific
-    - Sub-Saharan Africa
+    - Africa
+    - Asia Pacific
+    - Latin America
   based_in: New Zealand
 images:
-  icon: https://media.lumenloop.com/projects/tala/apple_touch.png
   avatar: https://media.lumenloop.com/projects/tala/github_avatar.png
+  icon: https://media.lumenloop.com/projects/tala/apple_touch.png
   logo: https://media.lumenloop.com/projects/tala/logo.svg
   og_image: https://media.lumenloop.com/projects/tala/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

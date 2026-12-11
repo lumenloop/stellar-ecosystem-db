@@ -1,43 +1,51 @@
 title: Cables
+type: project
 other_names: null
 parent: null
 description: Cables Finance is a hybrid decentralized exchange on the Stellar network, combining centralized liquidity with on-chain settlement to bring FX markets to the blockchain.
 links:
   website:
     - cables.finance
-  blog:
-    - cables-finance.medium.com
   x:
     - cablesfinance
-  linkedin:
-    - linkedin.com/company/cables-finance
+  github: []
   discord:
     - discord.gg/3yudhjku5y
   telegram:
     - t.me/cablesfinance
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/cables-finance
+  farcaster: []
+  docs: []
+  blog:
+    - cables-finance.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - DEX
     - DeFi
-    - Liquidity
-  operating_region:
-    - Global
+    - Trading
+  operating_region: []
   based_in: Canada
 images:
   icon: https://media.lumenloop.com/projects/cables/apple_touch.png
   logo: https://media.lumenloop.com/projects/cables/logo.svg
   og_image: https://media.lumenloop.com/projects/cables/og.png
 mainnet:
-  audits:
-    - name: Security Assessment Report Cables Finance
-      url: sorobansecurity.com/report/50
-      date: '2024-04-09T15:00:00Z'
-      auditor: certora
   tokens: []
+  audits:
+    -
+      name: Security Assessment Report Cables Finance
+      url: sorobansecurity.com/report/50
+      date: '2024-04-09'
+      auditor: certora
+is_scf: false
+scf: null
+parts: []
+relations: []

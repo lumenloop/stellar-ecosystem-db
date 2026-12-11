@@ -1,0 +1,66 @@
+title: LayerZero
+type: project
+other_names:
+  - LayerZero Labs
+  - Layer Zero
+parent: null
+description: LayerZero is an omnichain interoperability protocol enabling cross-chain messaging and token transfers across blockchains through immutable endpoints, Decentralized Verifier Networks (DVNs), and the Omnichain Fungible Token (OFT) standard. On Stellar, LayerZero supports cross-chain assets including USDT0 and Ondo USDY.
+links:
+  website:
+    - layerzero.network
+  x:
+    - layerzero_core
+  github:
+    - github.com/layerzero-labs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.layerzero.network
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Bridges
+    - Developer Tools
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: Canada
+images:
+  logo: https://media.lumenloop.com/projects/01a25bea-a9b7-7452-a41a-cb297bc359ef/logo/96eab6b96248b35e/2026-12-09T17-47-57-713Z-19a327155a7c3506.png
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: LayerZero Stellar Application Security Assessment
+      url: sorobansecurity.com/report/94
+      date: '2026-03-11'
+      auditor: Zellic
+    -
+      name: LayerZero Stellar Endpoint
+      url: sorobansecurity.com/report/91
+      date: '2026-05-05'
+      auditor: Code4rena
+    -
+      name: LayerZero Stellar Security Assessment
+      url: sorobansecurity.com/report/95
+      date: '2026-07-14'
+      auditor: OtterSec
+    -
+      name: LayerZero V2 on Stellar (TCE Review)
+      url: sorobansecurity.com/report/96
+      date: '2026-07-30'
+      auditor: Halborn
+is_scf: false
+scf: null
+parts: []
+relations: []

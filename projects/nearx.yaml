@@ -1,4 +1,5 @@
 title: NearX
+type: service-provider
 other_names:
   - NearX - Dev Educational Program
 parent: null
@@ -6,35 +7,43 @@ description: Comprehensive educational program for web2 developers to master Ste
 links:
   website:
     - nearx.com.br
-  blog:
-    - portal.nearx.com.br
   x:
     - nearxschool
-  linkedin:
-    - linkedin.com/company/nearxschool
+  github:
+    - github.com/nrxschool
   discord:
     - discord.gg/nearx
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@nearxschool
+  linkedin:
+    - linkedin.com/company/nearxschool
+  farcaster: []
+  docs: []
+  blog:
+    - portal.nearx.com.br
+  other: []
   instagram:
     - nearxschool
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/nrxschool
 attributes:
   category: Education & Community
   tags:
-    - Community
+    - Education
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Brazil
 images:
-  icon: https://media.lumenloop.com/projects/nearx/apple_touch.svg
   avatar: https://media.lumenloop.com/projects/nearx/github_avatar.png
+  icon: https://media.lumenloop.com/projects/nearx/apple_touch.svg
   logo: https://media.lumenloop.com/projects/nearx/logo.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 25
@@ -43,6 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec0XaDF02evmi06n
     - communityfund.stellar.org/submissions/recgSPiti9D1KPRG3
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 79990
+parts: []
+relations: []

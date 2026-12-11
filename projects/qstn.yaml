@@ -1,45 +1,53 @@
 title: QSTN
+type: project
 other_names: null
 parent: null
 description: QSTN is a Web3 survey marketplace where businesses fund surveys and reward participants through our data wallet-driven profiles.
 links:
   website:
     - qstn.us
-  blog:
-    - medium.com/@qstnus
   x:
     - qstnus
-  linkedin: []
+  github:
+    - github.com/qstn-us
   discord:
     - discord.gg/er59zxwrqw
   telegram:
     - t.me/qstnus
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@qstnus
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/qstn-us
 attributes:
   category: Applications
   tags:
     - Community
-    - Social
-    - Marketplace
+    - Creators
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/qstn/apple_touch.png
   avatar: https://media.lumenloop.com/projects/qstn/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/qstn/apple_touch.png
   og_image: https://media.lumenloop.com/projects/qstn/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
   awarded_total: 2500
   submission_urls:
     - communityfund.stellar.org/submissions/recZdJNenl5amnxbv
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 2500
+parts: []
+relations: []

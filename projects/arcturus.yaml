@@ -1,38 +1,51 @@
 title: Arcturus
+type: project
 other_names: null
-parent: null
+parent: Soneso
 description: Arcturus is a ChatGPT plugin that can access and combine real-time data from the Stellar Blockchain and Soroban.
 links:
-  website:
-    - arcturus-gpt.com
-  blog: []
+  website: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/soneso/arcturus
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - AI
-    - API
-    - DevX
+    - APIs
+    - Developer Tools
   operating_region:
     - Global
   based_in: Germany
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
   awarded_total: 105120
   submission_urls:
     - communityfund.stellar.org/submissions/rec01tLmsvSK8wwj4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 105120
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: soneso
+    target_part: null

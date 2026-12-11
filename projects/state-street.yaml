@@ -1,0 +1,52 @@
+title: State Street
+type: institution
+other_names:
+  - State Street Investment Management
+  - SSGA
+parent: null
+description: State Street is a global financial services and institutional investment management firm. On Stellar it issues the State Street Galaxy Onchain Liquidity Sweep Fund (SWEEP), a tokenized liquidity fund built with Galaxy that uses Stellar's native issuer controls.
+links:
+  website:
+    - statestreet.com
+  x:
+    - statestreet
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Asset Management
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a256ea-6aff-79d4-860d-77168d5caff6/logo/6f7c7595cd4532c4/2026-12-08T19-06-45-755Z-16b0025a1af42c84.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: sweep
+    name: SWEEP
+    kind: product
+    status: active
+    one_liner: State Street Galaxy Onchain Liquidity Sweep Fund, a tokenized liquidity fund issued on Stellar and Solana using native issuer controls.
+    parent_part: null
+relations: []

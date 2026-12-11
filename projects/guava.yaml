@@ -1,0 +1,42 @@
+title: Guava
+type: service-provider
+other_names: null
+parent: null
+description: Guava Global is a web3 marketing, events, and ecosystem growth agency supporting developer workshops, community activations, and builder initiatives.
+links:
+  website:
+    - guavaglobal.io
+  x:
+    - guavaglobal
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+    - Education
+    - Partnerships
+  operating_region:
+    - Global
+  based_in: null
+images:
+  icon: https://media.lumenloop.com/projects/01a252c0-513c-739d-8504-4065c36e20c3/icon/08cab0bcb503d2f1/2026-12-09T23-44-31-437Z-a57c0a6ad6486985.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

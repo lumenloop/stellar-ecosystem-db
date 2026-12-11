@@ -1,34 +1,44 @@
 title: CommuniDAO
+type: project
 other_names: null
 parent: null
 description: Initially conceived as a Discord bot, the project has evolved into a comprehensive DAO tooling suite, complete with an Integrations SDK that allows for custom app development. The platform leverages Soroban, to manage memberships and facilitate governance, aiming to create a more democratic and scalable community ecosystem.
 links:
-  website:
-    - communidao.cc
-  blog: []
+  website: []
   x: []
-  linkedin: []
+  github:
+    - github.com/communidao
   discord:
     - discord.gg/trppmYjVJJ
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/communidao
 attributes:
   category: Developer Tooling
   tags:
-    - DAO Tool
-    - Governance
     - Community
+    - Governance
+    - SDKs
+    - Smart Contracts
   operating_region:
     - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/communidao/github_avatar.png
+  icon: https://media.lumenloop.com/projects/communidao/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 14
@@ -39,6 +49,6 @@ scf:
     - communityfund.stellar.org/submissions/recTGMVa9Utt1JQg5
     - communityfund.stellar.org/submissions/recxH0eXulsk9NUBp
     - communityfund.stellar.org/submissions/recJqAK96rS4QEe0v
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 219200
+parts: []
+relations: []

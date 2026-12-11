@@ -1,36 +1,44 @@
 title: Veridise
+type: service-provider
 other_names: null
 parent: null
 description: Smart contract audits and blockchain security tools using formal methods and automated analysis.
 links:
   website:
     - veridise.com
-  blog: []
   x:
     - veridiseinc
-  linkedin:
-    - linkedin.com/company/veridise
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@veridise
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/veridise
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@veridise
+  linkedin:
+    - linkedin.com/company/veridise
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Security
-    - Auditing
-    - Formal Verification
   operating_region:
     - Global
-  based_in: Hong Kong
+  based_in: Hong Kong SAR China
 images:
   avatar: https://media.lumenloop.com/projects/veridise/github_avatar.png
+  icon: https://media.lumenloop.com/projects/veridise/github_avatar.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

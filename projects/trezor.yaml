@@ -1,41 +1,50 @@
 title: Trezor
+type: project
 other_names: null
 parent: null
 description: Trezor is a hardware wallet designed to securely store and manage cryptocurrencies offline, protecting assets from online threats. It supports a wide range of cryptocurrencies, including Bitcoin (BTC), Ethereum (ETH), and Stellar (XLM).
 links:
   website:
     - trezor.io
-  blog:
-    - blog.trezor.io
   x:
     - trezor
-  linkedin:
-    - linkedin.com/company/trezor
+  github:
+    - github.com/trezor
   discord: []
   telegram: []
-  youtube:
-    - youtube.com/@TrezorWallet
-  instagram:
-    - trezor.io
   reddit:
     - r/trezor
+  medium: []
+  youtube:
+    - youtube.com/@TrezorWallet
+  linkedin:
+    - linkedin.com/company/trezor
+  farcaster: []
+  docs: []
+  blog:
+    - blog.trezor.io
+  other: []
+  instagram:
+    - trezor.io
   tiktok:
     - trezor.io_official
   linktree: []
-  github:
-    - github.com/trezor
 attributes:
   category: Applications
   tags:
     - Security
-    - Infrastructure
+    - Wallets
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/trezor/apple_touch.png
   avatar: https://media.lumenloop.com/projects/trezor/github_avatar.png
+  icon: https://media.lumenloop.com/projects/trezor/apple_touch.png
   og_image: https://media.lumenloop.com/projects/trezor/og.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

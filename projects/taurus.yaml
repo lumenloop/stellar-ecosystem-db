@@ -1,38 +1,48 @@
 title: Taurus
+type: institution
 other_names: null
 parent: null
 description: Taurus is a European leader in digital asset infrastructure, providing enterprise-grade solutions for custody, tokenization, and management of cryptocurrencies, tokenized assets, and digital currencies.Their platform enables financial institutions to securely issue, book, transfer, and trade digital assets, integrating seamlessly with existing banking systems.
 links:
   website:
     - taurushq.com
-  blog:
-    - taurushq.com/blog
   x:
     - taurus_hq
-  linkedin:
-    - linkedin.com/company/taurus-sa
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/ucr2zjp7do4glgor-wei6psw
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/taurushq-io
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/ucr2zjp7do4glgor-wei6psw
+  linkedin:
+    - linkedin.com/company/taurus-sa
+  farcaster: []
+  docs: []
+  blog:
+    - taurushq.com/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - Custody
+    - Institutions
     - Tokenization
-    - Institutional
-    - Infrastructure
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: Switzerland
 images:
   avatar: https://media.lumenloop.com/projects/taurus/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/taurus/github_avatar.jpg
   logo: https://media.lumenloop.com/projects/taurus/logo.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

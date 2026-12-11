@@ -1,0 +1,43 @@
+title: Zenith Protocols
+type: project
+other_names: null
+parent: null
+description: Zenith Protocols is a DeFi engineering team building financial protocols on Stellar (Soroban), including the Zenex perpetual futures exchange and OrbitCDP, and maintaining the Blend lending protocol.
+links:
+  website: []
+  x:
+    - zenithprotocols
+  github:
+    - github.com/zenith-protocols
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Smart Contracts
+    - Trading
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  icon: https://media.lumenloop.com/projects/01a2572e-b6d2-7f74-8d9f-c209fb6b8d2e/icon/a762d07fcd5c06ac/2026-12-08T19-44-17-559Z-c07f29be01b8c9ab.png
+  logo: https://media.lumenloop.com/projects/01a2572e-b6d2-7f74-8d9f-c209fb6b8d2e/logo/222212b34b3fe124/2026-12-08T19-44-17-861Z-e6c4f81f5569d9ff.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

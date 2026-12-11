@@ -1,27 +1,32 @@
 title: Flipside
+type: project
 other_names: null
 parent: null
 description: Flipside orchestrates blockchain growth through a powerful mix of data science, community activation, and measurable strategies that drive market cap.
 links:
   website:
     - flipsidecrypto.xyz
-  blog:
-    - blog.flipsidecrypto.com
   x:
     - flipsidecrypto
-  linkedin:
-    - linkedin.com/company/flipside-crypto
+  github:
+    - github.com/flipsidecrypto
   discord:
     - discord.gg/flipside
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/flipsidecrypto
+  linkedin:
+    - linkedin.com/company/flipside-crypto
+  farcaster: []
+  docs: []
+  blog:
+    - blog.flipsidecrypto.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/flipsidecrypto
 attributes:
   category: Infrastructure & Services
   tags:
@@ -31,10 +36,14 @@ attributes:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/flipside/favicon.png
   avatar: https://media.lumenloop.com/projects/flipside/github_avatar.png
+  icon: https://media.lumenloop.com/projects/flipside/favicon.png
   logo: https://media.lumenloop.com/projects/flipside/logo.svg
   og_image: https://media.lumenloop.com/projects/flipside/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

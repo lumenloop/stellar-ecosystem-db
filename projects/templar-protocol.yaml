@@ -1,4 +1,5 @@
 title: Templar Protocol
+type: project
 other_names:
   - Templar
 parent: null
@@ -6,36 +7,45 @@ description: Decentralized lending protocol allowing users to borrow dollars aga
 links:
   website:
     - templarfi.org
-  blog: []
   x:
     - templarprotocol
-  linkedin: []
+  github:
+    - github.com/templar-protocol
   discord:
     - discord.gg/KAvMtYpbep
   telegram:
     - t.me/templarprotocol
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/templar-protocol
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
-    - Cross-Chain
+    - Lending
   operating_region:
     - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/templar-protocol/github_avatar.gif
+  icon: https://media.lumenloop.com/projects/templar-protocol/github_avatar.gif
 mainnet:
-  audits:
-    - name: Smart Contract Assessment Templar Protocol
-      url: sorobansecurity.com/report/99
-      date: '2026-05-11T08:04:58.575Z'
-      auditor: Halborn
   tokens: []
+  audits:
+    -
+      name: Smart Contract Assessment Templar Protocol
+      url: sorobansecurity.com/report/99
+      date: '2026-05-11'
+      auditor: Halborn
+is_scf: false
+scf: null
+parts: []
+relations: []

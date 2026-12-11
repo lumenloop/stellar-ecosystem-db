@@ -1,0 +1,45 @@
+title: Allium
+type: project
+other_names: null
+parent: null
+description: Allium is an enterprise blockchain data platform providing enriched real-time and historical on-chain datasets, analytics dashboards, and APIs for financial institutions, protocols, and ecosystem teams.
+links:
+  website:
+    - allium.so
+  x:
+    - alliumlabs
+  github:
+    - github.com/allium-labs
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.allium.so
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Analytics
+    - Indexing
+    - Institutions
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  icon: https://media.lumenloop.com/projects/01a252b8-3534-7ae9-9f6e-f44ad0909c23/icon/f74aebc891175ca7/2026-12-07T22-57-55-702Z-6a32b4d17e1322b0.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

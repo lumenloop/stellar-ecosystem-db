@@ -1,40 +1,51 @@
 title: Sentinel
+type: project
 other_names:
   - Sentinel Protocol
 parent: null
-description: Sentinel Protocol is a parametric insurance framework built on the Soroban blockchain, enabling trustless, automated coverage through smart contracts and decentralized oracles. It can support insurance in any vertical with a reliable data source. The first vertical we are building is flight delay insurance, which offers travelers automatic payouts if a flight is delayed beyond a set threshold, with no claims process or approvals.
+description: Sentinel is a parametric insurance protocol built with Soroban smart contracts and decentralized oracles, automating coverage and payouts such as flight delay insurance without manual claims processing.
 links:
   website:
     - sentinel-finance.vercel.app
-  blog: []
   x:
     - sentinel_fi
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/sentinelfi
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - DeFi
     - Automation
+    - DeFi
+    - Oracles
+    - Smart Contracts
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/sentinel/favicon.ico
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 36
-  awarded_total: 85333
+  awarded_total: 128000
   submission_urls:
     - communityfund.stellar.org/submissions/recvmpd1gNE6KIGt6
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 85333.33
+parts: []
+relations: []

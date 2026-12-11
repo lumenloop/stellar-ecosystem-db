@@ -1,4 +1,5 @@
 title: Adamik
+type: project
 other_names:
   - Stellar Integration in Adamik API
 parent: null
@@ -6,38 +7,45 @@ description: Blockchain-agnostic, non-custodial API that simplifies wallet, cust
 links:
   website:
     - adamik.io
-  blog: []
   x:
     - adamik_io
-  linkedin:
-    - linkedin.com/company/adamik
+  github:
+    - github.com/adamikhq
   discord:
     - discord.gg/qe4HEQSQ7b
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/adamik
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/adamikhq
 attributes:
   category: Infrastructure & Services
   tags:
-    - API
-    - Multi-Chain
-    - Wallet Infra
+    - APIs
   operating_region:
-    - Europe & Central Asia
+    - Global
   based_in: France
 images:
   avatar: https://media.lumenloop.com/projects/adamik/github_avatar.png
+  icon: https://media.lumenloop.com/projects/adamik/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
   awarded_total: 74800
   submission_urls:
     - communityfund.stellar.org/submissions/recnpw3dhbKkKj4ZM
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 74800
+parts: []
+relations: []

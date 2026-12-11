@@ -1,39 +1,47 @@
 title: Code4rena
+type: service-provider
 other_names: null
 parent: null
 description: Top auditors compete to keep high severity bugs out of production. Start a public or private audit within 48 hours.
 links:
   website:
     - code4rena.com
-  blog:
-    - code4rena.com/blog
   x:
     - code4rena
-  linkedin:
-    - linkedin.com/company/code4rena
+  github:
+    - github.com/code-423n4
   discord:
     - discord.gg/code4rena
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/code4rena
+  farcaster: []
+  docs: []
+  blog:
+    - code4rena.com/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/code-423n4
 attributes:
   category: Infrastructure & Services
   tags:
     - Security
-    - Auditing
   operating_region:
     - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/code4rena/apple_touch.png
   avatar: https://media.lumenloop.com/projects/code4rena/github_avatar.png
+  icon: https://media.lumenloop.com/projects/code4rena/apple_touch.png
   logo: https://media.lumenloop.com/projects/code4rena/logo.svg
   og_image: https://media.lumenloop.com/projects/code4rena/og.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

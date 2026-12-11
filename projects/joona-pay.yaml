@@ -1,40 +1,50 @@
 title: Joona Pay
+type: project
 other_names:
   - JoonaPay
 parent: null
-description: 'JoonaPay is an enterprise financial platform for Francophone West Africa (UEMOA region). We provide treasury management, payments, expense management, and accounting in one unified platform. Businesses in the region currently juggle 5-9 disconnected tools (banks, mobile money, ERPs, spreadsheets). We replace all of that with a single dashboard. Our goal: become the financial operating system for businesses in the CFA franc zone.'
+description: JoonaPay is a financial platform for businesses in French-speaking West Africa. It combines invoicing and collections, supplier payments, payroll, treasury and reconciliation in one dashboard, with an API and e-commerce plugins.
 links:
   website:
     - joonapay.com
-  blog: []
   x:
     - joona_pay
-  linkedin:
-    - linkedin.com/company/joonapay
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/joonapay
+  farcaster: []
+  docs:
+    - docs.joonapay.com
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/bp-ventures
 attributes:
   category: Applications
   tags:
-    - Payment Gateway
-    - Merchant
+    - Merchant Payments
+    - Payouts
   operating_region:
-    - Sub-Saharan Africa
-  based_in: Côte d'Ivoire
-images: null
+    - Africa
+  based_in: Côte d’Ivoire
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-5822-71db-8e91-18fdc53a478f/logo/f689671848f377cc/2026-12-06T08-30-01-734Z-4dec540ac6435aa4.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
   awarded_total: 90000
   submission_urls:
     - communityfund.stellar.org/submissions/recwPNpZYSpmNEEMY
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 90000
+parts: []
+relations: []

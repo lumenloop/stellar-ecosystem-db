@@ -1,4 +1,5 @@
 title: Benkiko
+type: project
 other_names:
   - Benkiko Finance
   - Benkiko REST APIs
@@ -7,41 +8,55 @@ description: A community scaling micropayment protocol for projects and digital 
 links:
   website:
     - benkiko.xyz
-  blog:
-    - benkiko.substack.com
   x:
     - benkikodao
-    - benkikoapis
-  linkedin: []
+  github:
+    - github.com/benkikodao
+    - github.com/benkikodao/benkiko-api
   discord:
     - discord.gg/ucdnm7jdv3
   telegram:
     - t.me/+ofx5dupqlre4ytm0
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/ucddjsrsde1bjfr2gqutq9jq
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - benkiko.substack.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/benkikodao
-    - github.com/benkikodao/benkiko-api
 attributes:
   category: Developer Tooling
   tags:
+    - APIs
+    - Creators
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Merchant Payments
     - Payments
-    - API
+    - SDKs
+    - Tokenization
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Kenya
 images:
   avatar: https://media.lumenloop.com/projects/benkiko/github_avatar.jpg
+  icon: https://media.lumenloop.com/projects/benkiko/github_avatar.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 9
-  awarded_total: 38349
+  awarded_total: 40000
   submission_urls:
     - communityfund.stellar.org/submissions/recgkswpYe1ft72DP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 38348.96
+parts: []
+relations: []

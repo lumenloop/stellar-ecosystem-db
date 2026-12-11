@@ -1,36 +1,45 @@
 title: GetPaid
+type: project
 other_names: null
 parent: null
 description: Provides creators, traders and freelancers in Africa with opportunities to create income through connecting and learning. Live, Work and GetPaid.
 links:
-  website:
-    - getpaid.africa
-  blog: []
+  website: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Talent Platform
-    - Freelancers
+    - Creators
+    - Education
+    - Freelance
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Tanzania
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 9
   awarded_total: 192500
   submission_urls:
     - communityfund.stellar.org/submissions/recNDS0b5hl2VKuFI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 192500
+parts: []
+relations: []

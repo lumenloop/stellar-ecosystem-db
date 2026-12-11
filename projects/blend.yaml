@@ -1,70 +1,95 @@
 title: Blend Capital
+type: project
 other_names:
   - Blend
-parent: Script3
+parent: null
 description: Blend is a decentralized finance (DeFi) protocol built on Stellar's Soroban smart contract platform, enabling users, DAOs, and institutions to create and manage lending pools with customizable assets and specifications. It offers permissionless deployment of isolated lending pools, ensuring security and capital efficiency without the need for centralized governance.
 links:
   website:
     - blend.capital
-  blog: []
   x:
     - blend_capital
-  linkedin: []
+  github:
+    - github.com/blend-capital
   discord:
     - discord.gg/a6CDBQQcjW
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@blend_capital
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/blend-capital
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
-    - Liquidity
+    - Lending
   operating_region:
     - Global
   based_in: United States
 images:
-  logo: https://media.lumenloop.com/projects/blend.webp
+  logo: https://media.lumenloop.com/projects/01a1da4c-2a9f-79c0-979d-cccff5faf1af/logo/b907d84184159779/2026-12-06T08-06-04-485Z-255df493fb2696a7.png
+mainnet:
+  tokens:
+    -
+      code: BLND
+      issuer: GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY
+      decimals: 7
+  audits:
+    -
+      name: Blend Security Assessment Report
+      url: sorobansecurity.com/report/9
+      date: '2023-12-31'
+      auditor: certora
+    -
+      name: Blend Capital Security Assessment
+      url: sorobansecurity.com/report/1
+      date: '2024-02-28'
+      auditor: OtterSec
+    -
+      name: Blend-Contract Formal Verification Report
+      url: sorobansecurity.com/report/10
+      date: '2025-01-14'
+      auditor: certora
+    -
+      name: Blend v2 - Formal Verification Draft v2 Report
+      url: sorobansecurity.com/report/51
+      date: '2025-05-31'
+      auditor: certora
+    -
+      name: Blend Smart Contract Security Assessment
+      url: sorobansecurity.com/report/38
+      date: '2025-08-12'
+      auditor: Code4rena
+    -
+      name: Security Assessment DRAFT v3 Report Blend v2
+      url: sorobansecurity.com/report/40
+      date: '2025-08-13'
+      auditor: certora
+is_scf: true
 scf:
   awarded_round:
     - Liquidity Award - '24 Q1
   awarded_total: 50000
   submission_urls:
     - communityfund.stellar.org/submissions/recRSgNDEycVg2xG8
-mainnet:
-  audits:
-    - name: Blend Security Assessment Report
-      url: sorobansecurity.com/report/9
-      date: '2023-12-31T15:00:00Z'
-      auditor: certora
-    - name: Blend Capital Security Assessment
-      url: sorobansecurity.com/report/1
-      date: '2024-02-28T15:00:00Z'
-      auditor: OtterSec
-    - name: Blend-Contract Formal Verification Report
-      url: sorobansecurity.com/report/10
-      date: '2025-01-14T15:00:00Z'
-      auditor: certora
-    - name: Blend v2 - Formal Verification Draft v2 Report
-      url: sorobansecurity.com/report/51
-      date: '2025-05-31T15:00:00Z'
-      auditor: certora
-    - name: Blend Smart Contract Security Assessment
-      url: sorobansecurity.com/report/38
-      date: '2025-08-12T15:00:00Z'
-      auditor: Code4rena
-    - name: Security Assessment DRAFT v3 Report Blend v2
-      url: sorobansecurity.com/report/40
-      date: '2025-08-13T15:00:00Z'
-      auditor: certora
-  tokens:
-    - code: BLND
-      issuer: GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY
-      decimals: 7
+  total_paid_usd: 50000
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: script3
+    target_part: null
+  -
+    relation: affiliated_with
+    source_part: null
+    target: zenith-protocols
+    target_part: null

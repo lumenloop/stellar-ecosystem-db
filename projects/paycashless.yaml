@@ -1,34 +1,53 @@
 title: Paycashless
+type: project
 other_names: null
 parent: null
-description: Paycashless is a payments and financial management platform for Nigerian small and medium-sized businesses (SMEs). It combines everything an SME needs to accept money, send money, manage cash flow, and access working capital in a single merchant account.
+description: 'Paycashless is a payments and money-management platform for Nigerian small businesses: a dedicated business account, a virtual POS for in-store bank-transfer payments, online checkout with API access, e-invoicing and vendor payouts with approval workflows. It also maintains QPI, an open-source library for QR payment intent data.'
 links:
   website:
     - paycashless.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - paycashless_
   github:
     - github.com/paycashless
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/paycashless
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
-  tags: []
-  operating_region: []
-  based_in: null
-images: null
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Payouts
+    - Ramps
+  operating_region:
+    - Africa
+  based_in: Nigeria
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-10a8-7045-bbf5-094ed8baa406/logo/b7032e9be86c7512/2026-12-06T09-15-44-911Z-885a73e0b6db7f29.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 23400
+  awarded_total: 78000
   submission_urls:
     - communityfund.stellar.org/submissions/recnS4XjkADmGtmDb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 46800
+parts: []
+relations: []

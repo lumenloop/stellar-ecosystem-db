@@ -1,0 +1,43 @@
+title: Stellar Ambassador Program
+type: project
+other_names: null
+parent: Stellar Development Foundation
+description: The Stellar Development Foundation's program of local Stellar community chapters around the world.
+links:
+  website:
+    - stellar.gitbook.io/ambassador-program
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Global
+  based_in: null
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: stellar-development-foundation
+    target_part: null

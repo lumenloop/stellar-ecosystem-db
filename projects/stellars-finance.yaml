@@ -1,42 +1,46 @@
 title: Stellars Finance
-other_names:
-  - 'Stellars Finance: Cross-Chain Perpetuals'
+type: project
+other_names: null
 parent: null
-description: Decentralized perpetual trading protocol on Stellar, offering leveraged futures trading with on-chain settlement and liquidity pools.
+description: Perpetual futures exchange for leveraged trading on synthetic markets, with a shared liquidity pool and prices drawn from several oracles.
 links:
-  website:
-    - stellars.finance
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  website: []
+  x:
+    - stellarsfinance
   github:
     - github.com/stellarsfinance
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
     - Trading
-    - Liquidity
   operating_region:
-    - East Asia & Pacific
-    - Middle East & North Africa
-    - Europe & Central Asia
-    - Latin America & Caribbean
+    - Global
   based_in: Germany
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 40
-  awarded_total: 79533
+  awarded_total: 119300
   submission_urls:
     - communityfund.stellar.org/submissions/reczPDg8Pju5sFGLB
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 79533.33
+parts: []
+relations: []

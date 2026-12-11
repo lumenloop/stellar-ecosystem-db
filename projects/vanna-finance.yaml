@@ -1,46 +1,58 @@
 title: Vanna Finance
+type: project
 other_names:
   - Vanna Protocol
   - Vanna
 parent: null
-description: Vanna is building DeFAI's 1st Proprietary Trading Protocol using Composable Leverage & Chain Abstraction to let users Borrow upto 10x capital, trade borrowed capital on aggregated leveraged Derivatives & spot markets, earn leveraged yields across DeFi protocols & optimise risk exposure of delta-neutral strategies with sophisticated risk-management tools like Greeks.
+description: Credit protocol where traders, funds and AI agents post the assets they hold into one margin account and borrow against it to trade, lend and earn across spot, perpetuals, options and prediction markets, with a single health check, an AI copilot and an MCP server for agents.
 links:
   website:
     - vanna.finance
-  blog: []
   x:
     - vannaprotocol
-  linkedin:
-    - linkedin.com/company/vannaprotocol
+  github:
+    - github.com/vannafinance
   discord:
     - discord.gg/MmK9rsWdzS
   telegram:
     - t.me/vannaprotocol
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/vannaprotocol
+  farcaster: []
+  docs:
+    - docs.vanna.finance
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/vannafinance/protocol_v1_soroban
 attributes:
   category: Financial Protocols
   tags:
+    - AI
     - DeFi
+    - Lending
     - Trading
-    - Cross-Chain
   operating_region:
-    - India
+    - Global
   based_in: India
 images:
   avatar: https://media.lumenloop.com/projects/vanna-finance/vanna-finance-github_avatar-tdm8cc.webp
+  icon: https://media.lumenloop.com/projects/vanna-finance/vanna-finance-github_avatar-tdm8cc.webp
   logo: https://media.lumenloop.com/projects/vanna-finance/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 38
-  awarded_total: 96667
+  awarded_total: 145000
   submission_urls:
     - communityfund.stellar.org/submissions/recZvgmTQXLR9c52P
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 96666.67
+parts: []
+relations: []

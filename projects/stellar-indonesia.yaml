@@ -1,0 +1,49 @@
+title: Stellar Indonesia
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Indonesia.
+links:
+  website: []
+  x:
+    - indo_stellar
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Asia Pacific
+  based_in: Indonesia
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-f57d-7738-83d1-801d727603fd/logo/7507bf7f0a6b6485/2026-12-06T00-42-10-483Z-30d6d64d037ec573.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null
+  -
+    relation: operated_by
+    source_part: null
+    target: rise-in
+    target_part: null

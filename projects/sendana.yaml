@@ -1,37 +1,50 @@
 title: Sendana
+type: project
 other_names: null
 parent: null
-description: Sendana is a stablecoin-powered global banking platform that enables freelance professionals, remote workers, and content creators across the Global South to earn globally and spend locally with ease.
+description: Sendana is a global account for freelancers, remote workers and content creators, starting with the Caribbean. Users get a virtual USD account to receive payments from clients and platforms, hold the funds as digital dollars, cash out to a local bank or at MoneyGram, and spend with a Sendana card.
 links:
   website:
     - usesendana.com
-  blog: []
   x:
     - sendanaglobal
-  linkedin:
-    - linkedin.com/company/sendana
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/sendana
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
-  tags: []
+  tags:
+    - Cross-Border Payments
+    - Freelance
+    - Payments
+    - Ramps
   operating_region:
-    - Latin America & Caribbean
-    - Sub-Saharan Africa
+    - Global
   based_in: Jamaica
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-15ae-7d29-ab49-643b052e61b0/logo/0c68b17d6299c864/2026-12-06T09-17-32-943Z-c898242a27f286a4.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 10000
+  awarded_total: 100000
   submission_urls:
     - communityfund.stellar.org/submissions/recCdCU3fL28whRZW
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 10000
+parts: []
+relations: []

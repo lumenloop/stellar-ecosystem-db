@@ -1,0 +1,50 @@
+title: Stellar Brazil
+type: chapter
+other_names: null
+parent: null
+description: The Stellar Ambassador Program's chapter in Brazil.
+links:
+  website: []
+  x:
+    - stellar_brazil
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - luma.com/user/stellarbrazil
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Education & Community
+  tags:
+    - Community
+  operating_region:
+    - Latin America
+  based_in: Brazil
+images:
+  logo: https://media.lumenloop.com/projects/01a247aa-c85b-7f1b-8580-142bf1cfcdc9/logo/4af47967c6ebd16d/2026-12-06T00-42-02-307Z-b080885f3050ad33.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: stellar-ambassador-program
+    target_part: null
+  -
+    relation: operated_by
+    source_part: null
+    target: nearx
+    target_part: null

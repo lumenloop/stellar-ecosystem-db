@@ -1,39 +1,47 @@
 title: AnChain.AI
+type: project
 other_names: null
 parent: null
 description: The AnChain.AI Catalog is an open-source catalog of audited smart contracts designed to help companies build web3 projects faster.
 links:
   website:
     - anchain.ai
-  blog:
-    - anchain.ai/blog
   x:
     - anchainai
-  linkedin:
-    - linkedin.com/company/anchainai
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/anchainai
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/anchainai
+  farcaster: []
+  docs: []
+  blog:
+    - anchain.ai/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
     - Security
-    - AI
-    - Multi-Chain
+    - Smart Contracts
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/anchain-ai/apple_touch.png
   avatar: https://media.lumenloop.com/projects/anchain-ai/github_avatar.png
+  icon: https://media.lumenloop.com/projects/anchain-ai/apple_touch.png
   logo: https://media.lumenloop.com/projects/anchain-ai/logo.svg
   og_image: https://media.lumenloop.com/projects/anchain-ai/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
@@ -46,6 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/rec8A43DCXVKh78FI
     - communityfund.stellar.org/submissions/rec0XJ3vYm5B0cls9
     - communityfund.stellar.org/submissions/recJS3CwdA4WWlQZx
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 435000
+parts: []
+relations: []

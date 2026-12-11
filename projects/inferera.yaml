@@ -1,49 +1,57 @@
-title: Inferera
-other_names:
-  - Soroban Disassembler (Working Title)
-  - Inference
+title: Inferara
+type: project
+other_names: null
 parent: null
-description: Domain-specific formal specification language for Soroban smart contracts, enabling verifiable correctness proofs and automated security analysis.
+description: Inferara builds formal verification and security tools for smart contracts. Its work includes the Inference programming language, a Soroban contract reverse-engineering tool and the Stellar Security Portal.
 links:
   website:
     - inferara.com
-  blog: []
   x:
     - inferara_kk
-  linkedin:
-    - linkedin.com/company/inferara
+  github:
+    - github.com/inferara
   discord:
     - discord.gg/NgWfmnmS5C
   telegram:
     - t.me/inferara
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/inferara
+  farcaster: []
+  docs: []
+  blog: []
+  other:
+    - stellarsecurityportal.com
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/inferara
 attributes:
   category: Developer Tooling
   tags:
-    - Formal Verification
+    - Developer Tools
     - Security
-    - DevX
+    - Smart Contracts
   operating_region:
-    - South Asia
+    - Global
   based_in: Japan
 images:
-  icon: https://media.lumenloop.com/projects/inference/apple_touch.png
-  avatar: https://media.lumenloop.com/projects/inference/github_avatar.jpg
-  logo: https://media.lumenloop.com/projects/inference/logo.svg
+  logo: https://media.lumenloop.com/projects/01a1da4c-cbd7-7477-9325-ce454f54da11/logo/da756c2bba6b0afc/2026-12-06T08-16-22-999Z-3a51f5e7b8e636cd.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 39
     - 41
-  awarded_total: 249730
+    - SCF Public Goods - Q4 '26
+  awarded_total: 259730
   submission_urls:
     - communityfund.stellar.org/submissions/recXo2i8gaESnXd2Y
     - communityfund.stellar.org/submissions/recNoycw142XsaEvq
-mainnet:
-  audits: []
-  tokens: []
+    - communityfund.stellar.org/submissions/recxnqTTSyKakLFtu
+  total_paid_usd: 259730
+parts: []
+relations: []

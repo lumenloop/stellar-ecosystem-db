@@ -1,29 +1,34 @@
 title: Ondo
+type: project
 other_names: null
 parent: null
 description: Ondo Finance delivers institutional-grade tokenized real-world assets (RWAs) onchain. Products include USDY (a yield-bearing stablecoin backed by US Treasuries), OUSG (tokenized US Treasuries), and Ondo Global Markets (tokenized stocks and ETFs), available across multiple blockchains including Stellar.
 links:
   website:
     - ondo.finance
-  blog:
-    - blog.ondo.finance
   x:
     - ondofinance
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - blog.ondo.finance
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - RWA
-    - Tokenization
+    - Real-World Assets
     - Stablecoins
+    - Tokenization
   operating_region:
     - Global
   based_in: United States
@@ -31,8 +36,20 @@ images:
   icon: https://media.lumenloop.com/projects/ondo/ondo-favicon-tgb2o1.ico
   og_image: https://media.lumenloop.com/projects/ondo/ondo-og-tgb2o0.webp
 mainnet:
-  audits: []
   tokens:
-    - code: USDY
+    -
+      code: USDY
       issuer: GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6
       decimals: 7
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: usdy
+    name: USDY
+    kind: product
+    status: active
+    one_liner: Tokenized note secured by short-term U.S. Treasuries and bank demand deposits.
+    parent_part: null
+relations: []

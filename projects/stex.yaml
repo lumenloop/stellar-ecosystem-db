@@ -1,46 +1,58 @@
 title: sTeX
+type: project
 other_names: null
-parent: Xycloo
+parent: Xycloo Labs
 description: sTeX is a cloud environment to write, compile, share, and tokenize LaTeX documents.
 links:
   website:
     - stex.xycloo.com
-  blog:
-    - blog.xycloo.com
   x:
     - xycloolabs
-  linkedin:
-    - linkedin.com/company/xycloolabs
+  github:
+    - github.com/xycloo/documents-marketplace-devenv
   discord:
     - discord.gg/hsrsvbmest
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/xycloolabs
+  farcaster: []
+  docs: []
+  blog:
+    - blog.xycloo.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/xycloo/documents-marketplace-devenv
 attributes:
   category: Developer Tooling
   tags:
-    - Infrastructure
+    - NFTs
     - Tokenization
+    - Trading
   operating_region:
-    - Argentina
+    - Global
   based_in: Italy
 images:
   avatar: https://media.lumenloop.com/projects/stex/github_avatar.png
+  icon: https://media.lumenloop.com/projects/stex/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 11
   awarded_total: 17000
   submission_urls:
     - communityfund.stellar.org/submissions/recYsvymcjyhXY4XV
-mainnet:
-  audits:
-    - name: xycLoans Audit
-      url: sorobansecurity.com/report/33
-      date: '2024-01-18T15:00:00Z'
-      auditor: OtterSec
-  tokens: []
+  total_paid_usd: 17000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: xycloo-labs
+    target_part: null

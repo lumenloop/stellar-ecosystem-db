@@ -1,40 +1,50 @@
 title: Blaze
+type: project
 other_names: null
 parent: null
 description: Blaze is a financial technology company offering a global payments app designed for modern nomads, enabling users to send and receive funds across multiple currencies instantly and with minimal fees.
 links:
   website:
-    - useblaze.app
-  blog: []
+    - blaze.money
   x:
     - blaze_payments
-  linkedin:
-    - linkedin.com/company/useblazeapp
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - blaze.payments
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blaze-xyz
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/useblazeapp
+  farcaster: []
+  docs: []
+  blog:
+    - blaze.money/blog
+  other: []
+  instagram:
+    - blaze.payments
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Mobile
-    - P2P
     - Cross-Border Payments
-    - Multi-Chain
+    - Payments
+    - Wallets
   operating_region:
-    - Austria
+    - Europe
+    - Latin America
+    - North America
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/blaze/favicon.ico
   avatar: https://media.lumenloop.com/projects/blaze/github_avatar.png
+  icon: https://media.lumenloop.com/projects/blaze/favicon.ico
   og_image: https://media.lumenloop.com/projects/blaze/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 18
@@ -43,6 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQVkzclAdYosQ1y
     - communityfund.stellar.org/submissions/recxcytdsU9FsAjTA
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 180000
+parts: []
+relations: []

@@ -1,0 +1,57 @@
+title: Société Générale
+type: institution
+other_names:
+  - Societe Generale
+  - SocGen
+parent: null
+description: French banking group whose digital-assets subsidiary, SG-FORGE, issues the EURCV euro stablecoin on Stellar.
+links:
+  website:
+    - societegenerale.com
+  x:
+    - societegenerale
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Institutions
+    - Stablecoins
+  operating_region:
+    - Europe
+  based_in: France
+images:
+  logo: https://media.lumenloop.com/projects/01a2308b-285a-749d-bdb5-8ff8da5c1d61/logo/ce189666d4e7e5e9/2026-12-06T08-12-36-870Z-8c0eb90894afc36a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: eurcv
+    name: EURCV
+    kind: product
+    status: active
+    one_liner: Euro stablecoin issued by SG-FORGE as a MiCA e-money token, available on Stellar.
+    parent_part: sg-forge
+  -
+    slug: sg-forge
+    name: SG-FORGE
+    kind: team
+    status: active
+    one_liner: Société Générale's digital-assets subsidiary, issuer of the EURCV euro stablecoin.
+    parent_part: null
+relations: []

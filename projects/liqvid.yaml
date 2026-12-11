@@ -1,45 +1,56 @@
 title: Liqvid
+type: project
 other_names:
   - Liqvid.xyz
 parent: null
-description: Liqvid.xyz is a compliant infrastructure layer powering tokenization, capital formation, and secondary liquidity across private mid-market alternative assets including private credit, real estate, private equity, bonds, royalties, and more. At Liqvid, we tokenize yield-generating assets and strategies - enabling investors to allocate into diversified private markets, access on-chain collateralized loans, and unlock secondary liquidity with instant settlement.
+description: Liqvid is a platform for tokenized private market assets such as private credit, private equity, fund positions and real estate. It connects qualified and institutional investors with curated opportunities, and gives originators access to capital and tokenization tools.
 links:
   website:
     - liqvid.xyz
-  blog: []
   x:
     - liqvid_xyz
-  linkedin:
-    - linkedin.com/company/liqvidprotocol
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/asterizm-protocol/asterizm-contracts-stellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/liqvidprotocol
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
+    - DeFi
+    - Institutions
+    - Lending
+    - Real Estate
+    - Real-World Assets
     - Tokenization
-    - Institutional
-    - Liquidity
-  operating_region:
-    - Cyprus
+  operating_region: []
   based_in: Serbia
 images:
   icon: https://media.lumenloop.com/projects/liqvid-xyz/favicon.png
   logo: https://media.lumenloop.com/projects/liqvid-xyz/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
     - 45
-  awarded_total: 166750
+  awarded_total: 235000
   submission_urls:
     - communityfund.stellar.org/submissions/rec2aZKPZ8SmvFoGS
     - communityfund.stellar.org/submissions/recLauVL3boo779AG
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 166750
+parts: []
+relations: []

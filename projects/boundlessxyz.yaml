@@ -1,4 +1,5 @@
 title: Boundless
+type: project
 other_names:
   - Risc0
 parent: null
@@ -6,35 +7,42 @@ description: Boundless is a universal verifiable compute layer designed to offlo
 links:
   website:
     - boundless.network
-  blog:
-    - boundless.network/blog
   x:
     - boundless_xyz
-  linkedin:
-    - linkedin.com/company/boundlesshq
+  github:
+    - github.com/boundless-xyz
   discord:
     - discord.gg/boundlessxyz
   telegram:
     - t.me/+85-aipvvj9y0n2e0
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/boundless-networks
+  farcaster: []
+  docs: []
+  blog:
+    - boundless.network/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/boundless-xyz
 attributes:
   category: Infrastructure & Services
   tags:
-    - Infrastructure
-    - ZK
+    - Privacy
   operating_region:
     - Global
-  based_in: Nigeria
+  based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/boundlessxyz/favicon.svg
   avatar: https://media.lumenloop.com/projects/boundlessxyz/github_avatar.png
+  icon: https://media.lumenloop.com/projects/boundlessxyz/favicon.svg
   logo: https://media.lumenloop.com/projects/boundlessxyz/logo.svg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

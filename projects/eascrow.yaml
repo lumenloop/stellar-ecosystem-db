@@ -1,39 +1,45 @@
 title: Eascrow
+type: project
 other_names: null
 parent: null
 description: Eascrow is a web3 escrow platform powered by Stellar smart contracts, ensuring secure and transparent online transactions. It simplifies cross-border payments and builds trust for freelancers, businesses, and individuals.
 links:
-  website:
-    - eascrow.xyz
-  blog: []
+  website: []
   x: []
-  linkedin:
-    - linkedin.com/company/eascrow
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/eascrow/eascrow
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/eascrow
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Financial Protocols
   tags:
-    - Web
+    - Creators
     - Cross-Border Payments
-    - Freelancers
+    - Freelance
     - Payments
-    - Art
     - Security
-  operating_region:
-    - Europe & Central Asia
-    - Latin America & Caribbean
+  operating_region: []
   based_in: France
 images:
   avatar: https://media.lumenloop.com/projects/eascrow/github_avatar.png
+  icon: https://media.lumenloop.com/projects/eascrow/github_avatar.png
   logo: https://media.lumenloop.com/projects/eascrow/logo.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 23
@@ -42,6 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5SQUCL0doQ1r5M
     - communityfund.stellar.org/submissions/rec6VkAae8WVHS0XA
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 147950
+parts: []
+relations: []

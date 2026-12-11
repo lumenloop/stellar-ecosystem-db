@@ -1,0 +1,59 @@
+title: Thaw Digital
+type: project
+other_names: null
+parent: null
+description: Thaw Digital builds institutional on-chain vault and stablecoin settlement infrastructure for investment managers, fintechs, and lending venues.
+links:
+  website:
+    - thawdigital.com
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/thaw-digital
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Custody
+    - DeFi
+    - Institutions
+    - Lending
+    - Real-World Assets
+    - Stablecoins
+    - Tokenization
+    - Yield
+  operating_region: []
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-c93b-7862-b02c-a1e0b4dcef66/logo/869fbb860900295b/2026-12-06T08-50-00-082Z-fb12d67b8296035b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 37
+  awarded_total: 120000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recghVchvFzCaKCpO
+  total_paid_usd: 80000
+parts:
+  -
+    slug: indentura-platform
+    name: Indentura Platform
+    kind: product
+    status: active
+    one_liner: Institutional on-chain bond and credit tokenization platform by Thaw Digital.
+    parent_part: null
+relations: []

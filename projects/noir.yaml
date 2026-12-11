@@ -1,33 +1,43 @@
 title: Noir
+type: project
 other_names: null
 parent: null
 description: A domain-specific language for writing zero-knowledge circuits, developed by Aztec Labs. Used by Stellar/Soroban developers for privacy-preserving smart contract verification.
 links:
   website:
     - noir-lang.org
-  blog: []
   x:
     - noirlang
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/noir-lang/noir
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - ZK
-    - DevX
+    - Developer Tools
+    - Privacy
   operating_region:
     - Global
   based_in: United Kingdom
 images:
   avatar: https://media.lumenloop.com/projects/noir/github_avatar.png
+  icon: https://media.lumenloop.com/projects/noir/github_avatar.png
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

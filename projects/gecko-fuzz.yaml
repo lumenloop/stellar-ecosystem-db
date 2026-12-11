@@ -1,38 +1,44 @@
 title: Gecko Fuzz
+type: project
 other_names:
   - 'Gecko Fuzz: Automated Fuzzing'
 parent: null
 description: Gecko uses formal verification and fuzzing guided by dataflow patterns and LLMs to audit smart contracts on-chain autonomously.
 links:
-  website:
-    - github.com/jjjutla/geckofuzz
-  blog: []
+  website: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Developer Tooling
   tags:
-    - Security
-    - Formal Verification
     - AI
-  operating_region:
-    - Global
+    - Security
+  operating_region: []
   based_in: United States
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
   awarded_total: 30000
   submission_urls:
     - communityfund.stellar.org/submissions/recgaYJqkY6XAjubP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 30000
+parts: []
+relations: []

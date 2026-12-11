@@ -1,38 +1,47 @@
 title: Triiyo
+type: project
 other_names: null
 parent: null
 description: Triiyo makes it easy for foreign employees to pay for well-being services back home.
 links:
   website:
     - triiyo.com
-  blog: []
   x:
     - hellotriiyo
-  linkedin:
-    - linkedin.com/company/triiyo
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/triiyo
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
     - Remittances
-  operating_region:
-    - Australia
+  operating_region: []
   based_in: Australia
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
   awarded_total: 50303
   submission_urls:
     - communityfund.stellar.org/submissions/reciecXOCIKXi5Urb
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 50303
+parts: []
+relations: []

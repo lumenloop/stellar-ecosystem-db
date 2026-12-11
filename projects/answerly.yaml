@@ -1,45 +1,52 @@
 title: Answerly
+type: project
 other_names: null
 parent: null
-description: Offers content ownership & rewards for HQ answers.
+description: Answerly is a blockchain-based Q&A platform that gives contributors content ownership, optional anonymity, and crypto rewards for high-quality answers.
 links:
   website:
     - answerly.app
-  blog:
-    - imrazarizvi.medium.com
   x:
     - answerlyapp
-  linkedin: []
+  github:
+    - github.com/answerly-app
   discord: []
   telegram:
     - t.me/answerlyofficial
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/c/answerlyapp
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - imrazarizvi.medium.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/answerly-app
 attributes:
   category: Applications
   tags:
-    - Community
-    - NFT
-    - Social
+    - Creators
   operating_region:
-    - Pakistan
+    - Global
   based_in: Pakistan
 images:
-  icon: https://media.lumenloop.com/projects/answerly/favicon.png
   avatar: https://media.lumenloop.com/projects/answerly/github_avatar.png
+  icon: https://media.lumenloop.com/projects/answerly/favicon.png
   logo: https://media.lumenloop.com/projects/answerly/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 9
   awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recP1Xp2YnSfxoXHE
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

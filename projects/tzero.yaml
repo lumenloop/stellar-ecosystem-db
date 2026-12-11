@@ -1,0 +1,45 @@
+title: tZERO
+type: project
+other_names:
+  - tZERO Group
+  - tZERO Digital Asset Securities
+parent: null
+description: tZERO is a regulated tokenization and broker-dealer infrastructure platform for digital asset securities. It provides institutional custody, primary issuance, and secondary trading access for tokenized treasuries, bonds, and private assets.
+links:
+  website:
+    - tzero.com
+  x:
+    - tzero
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Custody
+    - Institutions
+    - Real-World Assets
+    - Tokenization
+  operating_region:
+    - North America
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a259d3-feb1-7e4b-b990-c4af545817a4/logo/ea748c1f1a6bcd53/2026-12-09T08-04-33-872Z-041fa2de4d3c74a4.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

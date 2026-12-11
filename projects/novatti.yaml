@@ -1,32 +1,42 @@
 title: Novatti
+type: institution
 other_names: null
 parent: null
 description: 'Novatti is an Australian payments company (ASX: NOV) that delivers payment solutions enabling businesses to accept Visa, Mastercard, Amex, Apple Pay, Alipay, WeChat Pay and more. On Stellar, Novatti issued AUDD — an Australian Dollar stablecoin that surpassed $1 billion in on-chain transactions in 2025.'
 links:
   website:
     - novatti.com
-  blog: []
-  x: []
-  linkedin: []
+  x:
+    - novattigroup
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Merchant Payments
+    - Payments
     - Stablecoins
-    - Payment Gateway
-    - B2B
   operating_region:
-    - East Asia & Pacific
+    - Asia Pacific
   based_in: Australia
 images:
   icon: https://media.lumenloop.com/projects/novatti/novatti-apple_touch-tgb2nz.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

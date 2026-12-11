@@ -1,36 +1,47 @@
 title: Arrel
-other_names:
-  - Institutional Treasury - XLM
+type: project
+other_names: null
 parent: null
-description: Arrel Technology is a B2B cloud platform provider that enables clients and partners to launch innovative multi-asset solutions in the financial industry.  They offer a Digital Asset Platform (DAPL) designed to integrate various digital assets, including cryptocurrencies, into existing financial systems.
+description: Digital asset infrastructure for African financial institutions, with one API that connects custody providers, exchanges, stablecoin settlement and compliance tools for payments, trading, treasury and tokenization.
 links:
   website:
     - arreltech.com
-  blog: []
   x:
     - arreltechnology
-  linkedin:
-    - linkedin.com/company/arrel-technology
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/arrel-technology
+  farcaster: []
+  docs: []
+  blog:
+    - arreltech.com/resources/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Institutional
+    - APIs
+    - Institutions
+    - Stablecoins
+    - Wallet Infrastructure
   operating_region:
-    - Sub-Saharan Africa
-    - Europe & Central Asia
-    - North America (without Mexico)
-  based_in: South Africa
+    - Africa
+    - Middle East
+  based_in: Mauritius
 images:
   icon: https://media.lumenloop.com/projects/arrel/favicon.png
   logo: https://media.lumenloop.com/projects/arrel/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 27
@@ -39,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recb03CISF3JCSdeW
     - communityfund.stellar.org/submissions/recL7TgbOTRyALF2W
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts: []
+relations: []

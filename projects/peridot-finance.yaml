@@ -1,48 +1,62 @@
 title: Peridot Finance
+type: project
 other_names: null
 parent: null
-description: Cross-chain lending and borrowing protocol on Stellar, enabling users to supply and borrow assets across multiple blockchains.
+description: Lending and borrowing app across several networks, where people supply crypto to earn interest and borrow against it from one account, with margin trading and an open toolkit for AI agents.
 links:
   website:
     - peridot.finance
-  blog: []
   x:
     - peridotprotocol
-  linkedin:
-    - linkedin.com/company/peridotlabs
+  github:
+    - github.com/peridotfinance/peridot-soroban
   discord: []
   telegram:
     - t.me/peridotlabs
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/peridotlabs
+  farcaster: []
+  docs:
+    - peridot-finance.gitbook.io/peridot-protocol
+  blog:
+    - peridot.finance/blog
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/peridotfinance/peridot-soroban
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
-    - Cross-Chain
+    - Lending
+    - Trading
   operating_region:
-    - North America (without Mexico)
+    - Global
   based_in: Germany
 images:
   icon: https://media.lumenloop.com/projects/peridot-finance/apple_touch.ico
   logo: https://media.lumenloop.com/projects/peridot-finance/logo.svg
   og_image: https://media.lumenloop.com/projects/peridot-finance/og.webp
+mainnet:
+  tokens: []
+  audits:
+    -
+      name: Smart Contract Assessment - Peridot Protocol
+      url: sorobansecurity.com/report/83
+      date: '2026-03-09'
+      auditor: Halborn
+is_scf: true
 scf:
   awarded_round:
     - 38
-  awarded_total: 91750
+    - Liquidity Award - '26 Q2
+  awarded_total: 141750
   submission_urls:
     - communityfund.stellar.org/submissions/recAvz5NtVxVvLcMo
-mainnet:
-  audits:
-    - name: Smart Contract Assessment - Peridot Protocol
-      url: sorobansecurity.com/report/83
-      date: '2026-03-09T02:37:15.294Z'
-      auditor: Halborn
-  tokens: []
+    - communityfund.stellar.org/submissions/rec4zDv11iL69Rb4Z
+  total_paid_usd: 141750
+parts: []
+relations: []

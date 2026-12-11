@@ -1,42 +1,53 @@
 title: Lend
+type: project
 other_names:
   - lend.xyz
   - Lend - Tokenized real estate on Stellar
 parent: null
-description: Lend is building compliant infrastructure for tokenized real estate on-chain, connecting global digital capital with high-yielding real estate operations through legally structured, asset-backed tokens. Users can invest stablecoins into professionally originated deals targeting 8–15% APR, with programmable yield distribution and secondary market liquidity. By integrating with Stellar, Lend leverages its fast, low-cost settlement layer to issue and manage tokenized real estate assets efficiently, enabling DeFi composability, cross-border access, and scalable compliance.
+description: Lend is a real estate tokenization platform that connects investors with asset-backed property offerings. Users invest stablecoins into structured real estate deals with on-chain yield distributions.
 links:
   website:
     - app.lend.xyz
-  blog: []
   x:
     - lend_xyz
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
+    - Compliance
     - Real Estate
-    - RWA
+    - Real-World Assets
     - Tokenization
   operating_region:
     - Global
   based_in: France
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-fd24-7e62-ae39-cad199cc3e4e/logo/ac36a1190f6c3ea9/2026-12-06T09-12-39-991Z-bfbc0baee617d28d.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
     - 45
-  awarded_total: 177506
+  awarded_total: 213460
   submission_urls:
     - communityfund.stellar.org/submissions/rec2QeA1y7ln6D3Ii
     - communityfund.stellar.org/submissions/reciJ66GV514CRUi4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 177505.6
+parts: []
+relations: []

@@ -1,43 +1,52 @@
 title: Tilt Pay
+type: project
 other_names: null
 parent: null
-description: |-
-  Tilt Pay is a mobile payment app enabling contactless Tap-to-Pay, instant global transfers, and built-in USD/EUR bank accounts for freelancers, travelers, and merchants underserved by traditional payment networks.  
-
-  Our app is live and monetizing: 1,045 users, $30,000 in payment volume, 194 completed NFC transactions, growing at 25+ new users per day organically. We have a signed B2B contract with a Canadian fintech projecting 2,000+ users per month.  
-
-  We are migrating our entire settlement infrastructure to Stellar. Its multi-currency stablecoin ecosystem and native compliance controls make it the right foundation for cross-border payments at scale.  
-
-  This migration brings real, recurring payment activity to Stellar. Every Tap-to-Pay transaction, fiat deposit, and cross-border transfer will settle as a USDC operation on the network. Primary ecosystem contribution: stablecoin transfer volume, supported by new active wallets, on/off-ramp flows, and DEX activity.  
-    
-  Presentation video.
+description: Tilt Pay is a mobile payments app with NFC Tap-to-Pay that needs no card or terminal, plus instant transfers and USD/EUR accounts for freelancers, travelers and merchants.
 links:
   website:
     - tilt-pay.com
-  blog: []
-  x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
+  x:
+    - tiltpay
   github:
     - github.com/e2liotp/tiltpayappstellar
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tilt-pay
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
-  tags: []
-  operating_region: []
+  tags:
+    - Cross-Border Payments
+    - Freelance
+    - Merchant Payments
+    - Payments
+    - Stablecoins
+  operating_region:
+    - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-141d-7a08-8df0-1f0112467dc7/logo/0726cc619d91bb90/2026-12-06T09-20-22-376Z-f47f1ee61566df93.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 37200
+  awarded_total: 124000
   submission_urls:
     - communityfund.stellar.org/submissions/recTMTs7sqkQJZdgc
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 74400
+parts: []
+relations: []

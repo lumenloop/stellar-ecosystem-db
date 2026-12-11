@@ -1,35 +1,54 @@
 title: MYKOBO
+type: project
 other_names: null
 parent: null
 description: MYKOBO is a financial platform that facilitates seamless Euro transactions through EURC, a Euro-backed stablecoin issued by Circle, enabling individuals and businesses to deposit, withdraw, and swap EURC for other supported currencies like XLM and USDC.
 links:
   website:
     - mykobo.co
-  blog:
-    - medium.com/@myk0b0
   x:
     - myk0b0
-  linkedin:
-    - linkedin.com/company/myk0b0
+  github: []
   discord:
     - discord.gg/6bypskgfwr
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/myk0b0
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@myk0b0
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Financial Protocols
   tags:
-    - Anchor
+    - Cross-Border Payments
+    - Payments
+    - Ramps
+    - Remittances
+    - Stablecoins
   operating_region:
-    - Global
+    - Asia Pacific
+    - Europe
+    - North America
   based_in: Poland
 images:
   icon: https://media.lumenloop.com/projects/mykobo/favicon.png
   logo: https://media.lumenloop.com/projects/mykobo/logo.png
+mainnet:
+  tokens:
+    -
+      code: EURC
+      issuer: GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM
+      decimals: 2
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 16
@@ -42,9 +61,6 @@ scf:
     - communityfund.stellar.org/submissions/recC3UjMDACs8QAc5
     - communityfund.stellar.org/submissions/recOzgAzEdNvCHOXN
     - communityfund.stellar.org/submissions/rec3sQ468s3T2l5yD
-mainnet:
-  audits: []
-  tokens:
-    - code: EURC
-      issuer: GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM
-      decimals: 2
+  total_paid_usd: 269896
+parts: []
+relations: []

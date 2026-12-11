@@ -1,38 +1,47 @@
 title: EasyA
+type: project
 other_names: null
 parent: null
 description: EasyA is an educational platform that offers interactive challenges and resources to help users learn about blockchain and Web3 technologies, including the Stellar network and Soroban smart contracts. EasyA has organized hackathons in partnership with the Stellar Development Foundation.
 links:
   website:
     - easya.io
-  blog:
-    - easya.io/blog
   x:
     - easya_app
-  linkedin:
-    - linkedin.com/company/easya
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@easya_app
+  linkedin:
+    - linkedin.com/company/easya
+  farcaster: []
+  docs: []
+  blog:
+    - easya.io/blog
+  other: []
   instagram:
     - easya_app
-  reddit: []
   tiktok:
     - easya_app
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
-    - e-learning
+    - Education
   operating_region:
-    - United States
+    - Global
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/easya/apple_touch.png
   logo: https://media.lumenloop.com/projects/easya/logo.svg
   og_image: https://media.lumenloop.com/projects/easya/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 17
@@ -41,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recOiKOyCVxtjSbaG
     - communityfund.stellar.org/submissions/recTQdI9l50TRAYin
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 231800
+parts: []
+relations: []

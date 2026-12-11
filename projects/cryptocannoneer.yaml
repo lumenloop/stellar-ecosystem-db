@@ -1,39 +1,49 @@
 title: CryptoCannoneer
+type: project
 other_names: null
 parent: null
 description: CryptoCannoneer is an interactive game that allows players to control real-world turrets via messaging platforms like Telegram, utilizing cryptocurrency transactions for in-game actions.
 links:
   website:
     - blockshangerous.com/cryptocannoneer
-  blog: []
   x: []
-  linkedin: []
+  github: []
   discord: []
   telegram:
     - t.me/cannoneers
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Education
     - Gaming
-    - NFT
-  operating_region:
-    - Global
+    - NFTs
+    - SDKs
+  operating_region: []
   based_in: null
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 8
     - 8
   awarded_total: 20000
   submission_urls:
-    - communityfund.stellar.org/submissions/recldMd7LbhGVEOB5
     - communityfund.stellar.org/submissions/recgqIwRqnhPG0BD7
-mainnet:
-  audits: []
-  tokens: []
+    - communityfund.stellar.org/submissions/recldMd7LbhGVEOB5
+  total_paid_usd: 20000
+parts: []
+relations: []

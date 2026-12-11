@@ -1,28 +1,33 @@
 title: Bridge
+type: institution
 other_names: null
 parent: null
-description: Bridge is a stablecoin infrastructure platform providing APIs for developers and businesses to accept, store, convert, issue, and spend stablecoins. It enables cross-border payments, stablecoin card programs, dollar-backed savings accounts, and global money movement — acquired by Stripe in 2024.
+description: Bridge is a stablecoin infrastructure platform providing APIs for developers and businesses to accept, store, convert, issue, and spend stablecoins. It enables cross-border payments, stablecoin card programs, dollar-backed savings accounts, and global money movement.
 links:
   website:
     - bridge.xyz
-  blog: []
   x:
     - stablecoin
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - Stablecoins
+    - APIs
     - Cross-Border Payments
-    - API
+    - Stablecoins
   operating_region:
     - Global
   based_in: United States
@@ -31,5 +36,9 @@ images:
   logo: https://media.lumenloop.com/projects/bridge/bridge-logo-tgb2n0.svg
   og_image: https://media.lumenloop.com/projects/bridge/bridge-og-tgb2n1.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

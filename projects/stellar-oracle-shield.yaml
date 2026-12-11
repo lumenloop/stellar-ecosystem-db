@@ -1,36 +1,50 @@
 title: Stellar Oracle Shield
+type: project
 other_names: null
 parent: null
-description: An oracle monitoring and protection tool for the Stellar network, built by Sun Zu Lab. Applies data analytics and AI-powered detection to identify price feed anomalies and manipulation attempts in real time, helping Soroban DeFi developers shield their protocols from oracle-based attacks.
+description: Stellar Oracle Shield is an oracle risk monitoring tool for DeFi protocols, built by Sun Zu Lab. Before an oracle-dependent action such as a swap, liquidation or mint, a protocol queries its smart contract for an asset pair's health score and a status of healthy, degraded or unsafe, then applies its own circuit-breaker rules.
 links:
   website:
     - sunzulab.com
-  blog: []
   x: []
-  linkedin: []
+  github:
+    - github.com/sunzu-lab/stellar-oracle-shield
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/sun-zu-lab
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Developer Tooling
   tags:
-    - Oracle
-    - Security
+    - Analytics
     - DeFi
-  operating_region: []
-  based_in: null
-images: null
+    - Oracles
+    - SDKs
+  operating_region:
+    - Global
+  based_in: France
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-07d2-7a40-8a78-cc645c5583a8/logo/0bafd9e5502d8b9a/2026-12-10T03-44-14-840Z-4b6b33f23855a94e.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 43
-  awarded_total: 72000
+  awarded_total: 120000
   submission_urls:
     - communityfund.stellar.org/submissions/recQ4g4OKMNXnHQX4
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 72000
+parts: []
+relations: []

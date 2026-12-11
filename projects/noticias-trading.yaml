@@ -1,43 +1,49 @@
 title: Noticias Trading
+type: project
 other_names:
   - Soroban and Stellar Content
 parent: null
 description: Educational video content about Soroban and Stellar for over 160.000 followers. Cross border payments, CBDCs and smart contracts.
 links:
   website:
-    - beacons.ai/noticiastrading
-  blog: []
+    - noticiastrading.com
   x:
     - noticiastrading
-  linkedin: []
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@noticiastrading
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok:
     - noticiastrading
   linktree: []
-  github: []
 attributes:
   category: Education & Community
   tags:
-    - e-learning
-    - Community
-  operating_region:
-    - Latin America & Caribbean
-    - Spain
+    - Education
+  operating_region: []
   based_in: Spain
 images:
   icon: https://media.lumenloop.com/projects/noticias-trading/apple_touch.png
   og_image: https://media.lumenloop.com/projects/noticias-trading/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 25
   awarded_total: 10000
   submission_urls:
     - communityfund.stellar.org/submissions/recGYi64cLQpzppJU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 10000
+parts: []
+relations: []

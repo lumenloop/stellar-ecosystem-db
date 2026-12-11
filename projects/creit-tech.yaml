@@ -1,0 +1,62 @@
+title: Creit Tech
+type: studio
+other_names: null
+parent: null
+description: Software development studio building open-source SDKs, domain infrastructure, and indexing tools for developers and applications.
+links:
+  website:
+    - creit.tech
+  x:
+    - creittech_
+  github:
+    - github.com/creit-tech
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Developer Tooling
+  tags:
+    - Developer Tools
+    - Indexing
+    - SDKs
+  operating_region:
+    - Global
+  based_in: Canada
+images:
+  logo: https://media.lumenloop.com/projects/01a25143-75cb-7b44-baf5-404b474ce739/logo/1657839e1dbd866d/2026-12-07T16-10-04-321Z-4fce31cea2e6a8bd.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: stellar-indexer
+    name: Stellar Indexer
+    kind: product
+    status: active
+    one_liner: Real-time network state indexing API and JavaScript SDK for querying live ledger data.
+    parent_part: null
+  -
+    slug: stellar-wallets-kit
+    name: Stellar Wallets Kit
+    kind: product
+    status: active
+    one_liner: Framework-agnostic library for integrating multiple wallets into applications through a single API.
+    parent_part: null
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: reflector
+    target_part: null

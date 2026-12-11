@@ -1,45 +1,55 @@
 title: Peer
+type: project
 other_names:
   - usepeer
-parent: honeycoin
+parent: Honeycoin
 description: Peer is a financial "everything app" created by HoneyCoin that provides a broad suite of services, including money transfers, bill payments, and flight or hotel bookings. It is designed as a global super app that allows users to manage their finances, activate virtual cards, and even deposit or withdraw funds through partners like MoneyGram in over 180 countries.
 links:
   website:
     - usepeer.co
-  blog:
-    - blog.honeycoin.app
   x:
     - peerwallet_
-  linkedin:
-    - linkedin.com/company/67899570
+  github: []
   discord: []
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@Peer.Pressure.Podcast
+  linkedin:
+    - linkedin.com/company/67899570
+  farcaster: []
+  docs: []
+  blog:
+    - blog.honeycoin.app
+  other: []
   instagram:
     - peerwallet.hc
-  reddit: []
   tiktok:
     - peerwallet_
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
-    - P2P
-    - Mobile
-    - Software Wallet
+    - Bridges
     - Cross-Border Payments
-    - On-Off Ramp
     - Payments
-    - Moneygram
+    - Ramps
+    - Remittances
+    - Trading
+    - Wallets
   operating_region:
-    - Kenya
-    - Sub-Saharan Africa
+    - Africa
+    - Europe
+    - North America
   based_in: Kenya
 images:
   icon: https://media.lumenloop.com/projects/peer/apple_touch.png
   logo: https://media.lumenloop.com/projects/peer/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 22
@@ -48,6 +58,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUT585587cLfVlX
     - communityfund.stellar.org/submissions/recQmFbAAi5u83EE5
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 145000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: honeycoin
+    target_part: null

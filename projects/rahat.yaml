@@ -1,47 +1,54 @@
 title: Rahat
+type: project
 other_names: null
 parent: null
 description: Financial access platform on Stellar for humanitarian agencies, enabling efficient and transparent aid delivery with automated climate disaster early-warning triggers.
 links:
   website:
     - rahat.io
-  blog:
-    - rahat.io/blogs
   x:
     - rahataid
-  linkedin:
-    - linkedin.com/company/rumsan
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/rahataid
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/rumsan
+  farcaster: []
+  docs: []
+  blog:
+    - rahat.io/blogs
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Aid
-    - Art
-    - API
-    - Community
-    - Ecosystem Discovery
     - Automation
+    - Financial Inclusion
+    - Humanitarian Aid
+    - Payments
+    - Payouts
   operating_region:
-    - South Asia
-    - East Asia & Pacific
+    - Asia Pacific
   based_in: Nepal
 images:
   icon: https://media.lumenloop.com/projects/rahat/favicon.png
   logo: https://media.lumenloop.com/projects/rahat/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 30
   awarded_total: 149962
   submission_urls:
     - communityfund.stellar.org/submissions/rec1ZJuYde6wkjlWJ
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 149962
+parts: []
+relations: []

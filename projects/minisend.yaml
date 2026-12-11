@@ -1,0 +1,50 @@
+title: Minisend
+type: project
+other_names: null
+parent: null
+description: Minisend is a stablecoin payments and settlement platform for Africa. Users and businesses convert USDC directly to local mobile money (M-Pesa, Airtel Money) and bank accounts across Kenya, Nigeria, Ghana, and Uganda.
+links:
+  website:
+    - minisend.xyz
+  x:
+    - minisendapp
+  github: []
+  discord: []
+  telegram:
+    - t.me/minisendapp
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Cross-Border Payments
+    - Payments
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Africa
+  based_in: Kenya
+images:
+  logo: https://media.lumenloop.com/projects/01a252a7-2c03-737c-bcf1-d043f50cb25a/logo/742a2d6a81c9a99a/2026-12-07T22-39-49-271Z-b9ef8ec47cdd0e93.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 45
+  awarded_total: 100000
+  submission_urls:
+    - communityfund.stellar.org/submissions/rec4jx1JP9g7NnfHB
+  total_paid_usd: 30000
+parts: []
+relations: []

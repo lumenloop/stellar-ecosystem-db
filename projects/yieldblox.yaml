@@ -1,46 +1,59 @@
 title: Yieldblox
+type: project
 other_names:
   - OptionBlox & YieldBlox
-parent: Script3
+parent: null
 description: YieldBlox is a decentralized, DAO-managed money market protocol on the Stellar Network, utilizing the Blend Protocol and Soroban Governor to facilitate lending and borrowing of digital assets.
 links:
   website:
     - yieldblox.finance
-  blog:
-    - script3.medium.com
   x:
     - yieldbloxdao
-  linkedin:
-    - linkedin.com/company/script3
+  github:
+    - github.com/yieldblox
   discord:
     - discord.gg/XQ6YS5usCe
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/script3
+  farcaster: []
+  docs: []
+  blog:
+    - script3.medium.com
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/yieldblox
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
-    - Governance
+    - Lending
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/yieldblox/apple_touch.png
   avatar: https://media.lumenloop.com/projects/yieldblox/github_avatar.png
+  icon: https://media.lumenloop.com/projects/yieldblox/apple_touch.png
   logo: https://media.lumenloop.com/projects/yieldblox/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 7
   awarded_total: 320972
   submission_urls:
     - communityfund.stellar.org/submissions/rec5uH1bD72BKoRPI
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 320972
+parts: []
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: script3
+    target_part: null

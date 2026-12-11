@@ -1,0 +1,48 @@
+title: Nirium
+type: project
+other_names: null
+parent: null
+description: Nirium is a non-custodial verifiable payment receipt and audit trail protocol for applications, fintech backends, and AI agents. It signs, hashes, and anchors the documents and policy records behind ledger transactions so any party can verify which version authorized a payment, escrow release, or x402 transfer.
+links:
+  website:
+    - nirium.xyz
+  x:
+    - niriumprotocol
+  github:
+    - github.com/nirium-protocol/nirium
+  discord:
+    - discord.gg/gAAznKrSQZ
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - nirium.xyz/docs
+  blog:
+    - nirium.xyz/blog
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - AI
+    - Compliance
+    - Developer Tools
+    - Payments
+    - Smart Contracts
+  operating_region:
+    - Global
+  based_in: Mexico
+images:
+  logo: https://media.lumenloop.com/projects/01a2624d-667c-786c-a18c-7cafc01b3e60/logo/f09840f4a934f88e/2026-12-10T23-33-08-727Z-7b8185bf74a28233.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

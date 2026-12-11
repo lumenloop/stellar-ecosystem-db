@@ -1,4 +1,5 @@
 title: Stellarchain
+type: project
 other_names:
   - Stellarchain.io
 parent: null
@@ -6,43 +7,49 @@ description: Stellar block explorer with Soroban smart contract analytics, audit
 links:
   website:
     - stellarchain.io
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/stellarchain
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - Block Explorer
-    - Ecosystem Discovery
     - Analytics
   operating_region:
     - Global
   based_in: Romania
 images:
   logo: https://media.lumenloop.com/projects/stellarchain/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 19
     - 23
-    - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q1 '26
+    - SCF Public Goods - Q2 '26
     - SCF Public Goods - Q3 '26
   awarded_total: 390635
   submission_urls:
     - communityfund.stellar.org/submissions/receYuwM1ucRK5MB2
     - communityfund.stellar.org/submissions/recKACcbgfiocc06L
-    - communityfund.stellar.org/submissions/recSY06rXplXdABF2
     - communityfund.stellar.org/submissions/rec0i3Zs35RSzaUz4
+    - communityfund.stellar.org/submissions/recSY06rXplXdABF2
     - communityfund.stellar.org/submissions/rec3Wnt1Z1pnTfKKL
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 390635
+parts: []
+relations: []

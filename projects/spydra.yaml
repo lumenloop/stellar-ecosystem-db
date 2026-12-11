@@ -1,4 +1,5 @@
 title: Spydra
+type: project
 other_names:
   - Spydra-Low code RWA Tokenization engine
 parent: null
@@ -6,47 +7,54 @@ description: Spydra is a low code Tokenization platform to tokenize Real world a
 links:
   website:
     - spydra.app
-  blog:
-    - spydra.hashnode.dev
   x:
     - spydra_io
-  linkedin:
-    - linkedin.com/company/spydra
-  discord:
-    - discord.gg/sNEqjP2KBs
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/spydra-tech
     - github.com/spydra-tech/erc3643
+  discord:
+    - discord.gg/sNEqjP2KBs
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/spydra
+  farcaster: []
+  docs: []
+  blog:
+    - spydra.hashnode.dev
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Tokenization
-    - Real Estate
-    - Identity
-    - KYC
-    - No-Code
     - AI
+    - Automation
+    - Compliance
+    - Identity
+    - Real Estate
+    - Tokenization
   operating_region:
-    - South Asia
-    - Middle East & North Africa
+    - Global
   based_in: India
 images:
-  icon: https://media.lumenloop.com/projects/spydra/apple_touch.png
   avatar: https://media.lumenloop.com/projects/spydra/github_avatar.png
+  icon: https://media.lumenloop.com/projects/spydra/apple_touch.png
   logo: https://media.lumenloop.com/projects/spydra/logo.png
   og_image: https://media.lumenloop.com/projects/spydra/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 31
-  awarded_total: 88000
+  awarded_total: 132000
   submission_urls:
     - communityfund.stellar.org/submissions/recFPqlkdvLeOs6WU
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 88000
+parts: []
+relations: []

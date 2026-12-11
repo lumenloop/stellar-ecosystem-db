@@ -1,46 +1,53 @@
 title: ChainsAtlas
+type: project
 other_names: null
 parent: null
 description: Integrates ChainsAtlas' Virtualization Unit with Soroban, enabling devs to run Solidity on Soroban natively with no adjustments.
 links:
   website:
     - chainsatlas.com
-  blog:
-    - chainsatlas.com/announcements
   x:
     - chainsatlas
-  linkedin:
-    - linkedin.com/company/chainsatlas
+  github:
+    - github.com/chainsatlas
   discord:
     - discord.gg/deqmcp4sb8
   telegram:
     - t.me/chainsatlasannouncement
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/chainsatlas
+  farcaster: []
+  docs: []
+  blog:
+    - chainsatlas.com/announcements
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/chainsatlas
 attributes:
   category: Developer Tooling
   tags:
-    - DevX
-    - Multi-Chain
-    - SDK
+    - Smart Contracts
   operating_region:
-    - Japan
+    - Global
   based_in: Brazil
 images:
-  icon: https://media.lumenloop.com/projects/chainsatlas/apple_touch.png
   avatar: https://media.lumenloop.com/projects/chainsatlas/github_avatar.png
+  icon: https://media.lumenloop.com/projects/chainsatlas/apple_touch.png
   og_image: https://media.lumenloop.com/projects/chainsatlas/og.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
   awarded_total: 49240
   submission_urls:
     - communityfund.stellar.org/submissions/rec6i1x0pe4BSySPD
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 49240
+parts: []
+relations: []

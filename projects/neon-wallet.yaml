@@ -1,39 +1,48 @@
 title: Neon Wallet
+type: project
 other_names: null
 parent: null
-description: Neon Wallet is a fast, secure, and open-source self-custody desktop wallet by City of Zion (COZ), enabling users to manage digital assets across multiple blockchains including Stellar, Ethereum, and NEO. Available on Windows, macOS, and Linux.
+description: Neon Wallet is an open-source self-custody wallet from City of Zion for desktop and mobile, for managing assets across several blockchains in one app.
 links:
   website:
     - coz.io/neon-wallet
-  blog: []
   x:
     - coz_official
-  linkedin: []
-  discord:
-    - discord.gg/m7jgtepjh4
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cityofzion/neon-wallet-desktop
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/coz
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Multi-Chain
+    - Wallets
   operating_region:
     - Global
   based_in: Brazil
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0650-7d05-b10b-93e9cf1edba5/logo/86df831fa2257abe/2026-12-06T08-37-02-912Z-20c93e3d32e24d76.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 41
-  awarded_total: 38700
+  awarded_total: 129000
   submission_urls:
     - communityfund.stellar.org/submissions/recAWuToMsPa2Fops
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 38700
+parts: []
+relations: []

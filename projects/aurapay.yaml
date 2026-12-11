@@ -1,32 +1,40 @@
 title: AuraPay
+type: project
 other_names: null
 parent: null
 description: A licensed Fintech company in Europe allowing Latin Americans to send money back home.
 links:
-  website:
-    - somosaurapay.com
-  blog: []
+  website: []
   x:
     - somosaurapay
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Cross-Border Payments
     - Payments
     - Remittances
-  operating_region:
-    - Latin America & Caribbean
-    - Spain
+    - Wallet Infrastructure
+  operating_region: []
   based_in: Spain
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -35,6 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recjKlTlDgoV5dgAr
     - communityfund.stellar.org/submissions/recziPrVKcJ52HPDT
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 120300
+parts: []
+relations: []

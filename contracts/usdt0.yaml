@@ -1,0 +1,19 @@
+- id: CBCZ5CETG3XR5MZVDC7QBDOTIH6P7MOLUH2SSC52J3NVBYIV45D4QKR6
+  label: USDT0 - OneSig
+  is_pool: false
+  tags:
+    - application
+    - defi
+    - issuer
+- id: CBOWOLFSDM5PZXNFIVDMP5NZ7U2GSIHED6H6R446QOHF266XINKUMMF6
+  label: USDT0 - OFT
+  is_pool: false
+  tags:
+    - application
+    - defi
+    - issuer
+- id: CBSJZEIO5C7KC2SF3MKSNXXJSW5G3VTNBX4ATMKUI3B2MR4JKM4R26YF
+  label: USDT0
+  is_pool: false
+  tags:
+    - issuer

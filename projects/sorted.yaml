@@ -1,40 +1,50 @@
 title: Sorted
+type: project
 other_names: null
 parent: null
 description: Sorted is a non-custodial mobile wallet for Android and Android Go phones, built for users in Africa and South Asia. It enables Stellar USDC send and receive, Polygon-to-Stellar USDC bridging, and local cash withdrawals via MoneyGram Ramps (SEP-10/SEP-24) — designed for low-spec devices, intermittent connectivity, and users without access to traditional banking.
 links:
   website:
     - sorted.io
-  blog: []
   x:
     - sortedwallet
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Financial Inclusion
+    - Payments
+    - Ramps
     - Stablecoins
-    - Mobile
-    - Unbanked
+    - Wallets
   operating_region:
-    - Africa
-    - South Asia
-    - Middle East
-  based_in: null
-images: null
+    - Global
+  based_in: Hong Kong SAR China
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-1656-7e50-b84b-dcb204c35a46/logo/d0a1269a1e25a669/2026-12-06T08-26-52-697Z-8e6a46bb5218555b.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 45
-  awarded_total: 90000
+  awarded_total: 150000
   submission_urls:
     - communityfund.stellar.org/submissions/recJcc0ZPrNK6m4Rp
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 90000
+parts: []
+relations: []

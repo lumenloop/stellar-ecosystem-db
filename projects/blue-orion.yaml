@@ -1,40 +1,49 @@
 title: Blue Orion
+type: project
 other_names: null
 parent: null
 description: Providing workshops on token creation and smart contracts based on Stellar.
 links:
   website:
     - blueorion.cc
-  blog: []
   x:
     - blueorioncc
-  linkedin:
-    - linkedin.com/company/blueorion
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/blueorionblockchain
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/blueorion
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
-    - e-learning
-    - Workshops
+    - Education
   operating_region:
-    - Germany
+    - Europe
   based_in: Germany
 images:
   avatar: https://media.lumenloop.com/projects/blue-orion/github_avatar.png
+  icon: https://media.lumenloop.com/projects/blue-orion/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 3
   awarded_total: 26171
   submission_urls:
     - communityfund.stellar.org/submissions/receayD2QsCLZdyXP
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 26170.7
+parts: []
+relations: []

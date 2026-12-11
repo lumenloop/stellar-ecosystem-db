@@ -1,44 +1,47 @@
 title: Lumen Loop
+type: project
 other_names: null
 parent: null
 description: Lumen Loop aggregates the latest news, projects and events from the Stellar ecosystem into one central hub.
 links:
   website:
     - lumenloop.com
-  blog: []
   x:
     - lumenloop
-  linkedin:
-    - linkedin.com/company/lumenloop
+  github:
+    - github.com/lumenloop
   discord:
     - discord.gg/lumenloop
   telegram:
     - t.me/lumenloop
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@lumenloopstudio
+  linkedin:
+    - linkedin.com/company/lumenloop
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/lumenloop
 attributes:
   category: Applications
   tags:
-    - Ecosystem Discovery
-    - AI
-    - Community
     - Analytics
-    - Database
-    - Automation
-    - Social
-    - Identity
+    - Indexing
   operating_region:
     - Global
   based_in: Canada
 images:
   icon: https://media.lumenloop.com/projects/lumen-loop/lumen-loop-apple_touch-th7tuw.webp
   logo: https://media.lumenloop.com/projects/lumen-loop/lumen-loop-logo-tfen8m.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
@@ -49,6 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recIejuRkvbm4kZSv
     - communityfund.stellar.org/submissions/recvuncPCLe4CJJZE
     - communityfund.stellar.org/submissions/recykPUbTomMW5wis
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 155720
+parts: []
+relations: []

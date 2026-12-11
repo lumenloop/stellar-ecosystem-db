@@ -1,42 +1,54 @@
 title: Blink
+type: project
 other_names: null
-parent: null
-description: Soroban-native yield-bearing payment protocol built by Bingtellar. Blink holds USDC in programmable escrow smart contracts where it earns DeFi yield (via Blend Capital and DeFindex) while in transit, then settles to recipients via email claim link, mobile money, or bank transfer — no public key required. Designed for remittances, NGO disbursements, payroll, and B2B payments across Africa, LatAm, and SE Asia.
+parent: Bingtellar
+description: Blink is a payment escrow protocol from Bingtellar for businesses sending payouts, payroll and remittances. The sender locks USDC in a smart contract that earns yield until the recipient claims it through a link, and the recipient can take the funds to a wallet, bank account or mobile money.
 links:
   website:
-    - ourblink.cash
-  blog: []
+    - app.ourblink.cash
   x: []
-  linkedin: []
+  github:
+    - github.com/bingtellar/blink-build
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/bingtellar
 attributes:
   category: Applications
   tags:
-    - Yield
     - Cross-Border Payments
-    - On-Off Ramp
-  operating_region:
-    - africa
-    - latam
-    - asia
+    - Payments
+    - Payouts
+    - Remittances
+    - Yield
+  operating_region: []
   based_in: Nigeria
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-08b5-7127-95bb-6cfdd776ab9a/logo/c039f106259ecbc8/2026-12-10T03-44-23-735Z-07934ea4d98eb62b.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 42
-    - 44
-  awarded_total: 143439
+  awarded_total: 112815
   submission_urls:
     - communityfund.stellar.org/submissions/recs6IBzjkzTgjtQQ
-    - communityfund.stellar.org/submissions/recrSz2Ayxwr5axdC
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 67689
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: bingtellar
+    target_part: null

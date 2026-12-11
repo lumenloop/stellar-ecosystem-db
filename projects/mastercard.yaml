@@ -1,0 +1,44 @@
+title: Mastercard
+type: institution
+other_names: null
+parent: null
+description: Mastercard is a global payments technology network connecting consumers, financial institutions, and merchants worldwide. It partners with ecosystem wallets and exchanges on Mastercard Crypto Credential for verified cross-border transfers.
+links:
+  website:
+    - mastercard.com
+  x:
+    - mastercard
+  github:
+    - github.com/mastercard
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Cross-Border Payments
+    - Identity
+    - Institutions
+    - Payments
+  operating_region:
+    - Global
+  based_in: United States
+images:
+  logo: https://media.lumenloop.com/projects/01a252c0-51d7-729c-845b-a509e5298ed9/logo/987d161ca5fd6aa5/2026-12-09T23-45-18-334Z-c4b2359db7830c61.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

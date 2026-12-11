@@ -1,4 +1,5 @@
 title: Ultra Stellar
+type: studio
 other_names:
   - Ultra Stellar + Lobstr
 parent: null
@@ -6,33 +7,79 @@ description: Blockchain company building core Stellar ecosystem products includi
 links:
   website:
     - ultrastellar.com
-  blog: []
   x:
     - ultrastellar
-  linkedin:
-    - linkedin.com/company/ultra-stellar
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/channel/uczowdrjm-z1vekm_ssyaikg
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/lobstrco
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/channel/uczowdrjm-z1vekm_ssyaikg
+  linkedin:
+    - linkedin.com/company/ultra-stellar
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - DEX
-    - Infrastructure
+    - Custody
+    - Trading
+    - Wallets
   operating_region:
     - Global
-  based_in: Indonesia
+  based_in: Estonia
 images:
   icon: https://media.lumenloop.com/projects/ultra-stellar/apple_touch.png
   og_image: https://media.lumenloop.com/projects/ultra-stellar/og.jpg
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts:
+  -
+    slug: lobstr-vault
+    name: LOBSTR Vault
+    kind: product
+    status: active
+    one_liner: Non-custodial multisignature signer app for protecting accounts and co-signing transactions.
+    parent_part: null
+  -
+    slug: stellar-defi-hub
+    name: Stellar DeFi Hub
+    kind: product
+    status: active
+    one_liner: Unified DeFi interface for depositing Stellar assets into curated, non-custodial yield vaults.
+    parent_part: null
+  -
+    slug: ultra-capital
+    name: Ultra Capital
+    kind: product
+    status: active
+    one_liner: Custodial anchor issuing Classic yield-bearing (yXLM, yUSDC, yETH, yBTC) and tethered (BTC, ETH) assets on Stellar.
+    parent_part: null
+  -
+    slug: ultra-token
+    name: Ultra Token
+    kind: product
+    status: active
+    one_liner: Non-custodial bridged and yield-bearing assets on Stellar powered by Soroban and Axelar ITS.
+    parent_part: null
+relations:
+  -
+    relation: affiliated_with
+    source_part: null
+    target: reflector
+    target_part: null
+  -
+    relation: uses
+    source_part: ultra-token
+    target: axelar
+    target_part: null

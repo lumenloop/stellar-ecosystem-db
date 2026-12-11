@@ -1,4 +1,5 @@
 title: Pretium
+type: project
 other_names:
   - Pretium Finance
 parent: null
@@ -6,38 +7,48 @@ description: Revolutionizing African cross-border payments and integrating crypt
 links:
   website:
     - pretium.africa
-  blog: []
   x:
     - pretiumapp
-  linkedin:
-    - linkedin.com/company/pretium-finance
+  github:
+    - github.com/derrickbundi
   discord: []
   telegram:
     - t.me/+-8nyvglheghkzja0
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/pretium-finance
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/derrickbundi
 attributes:
   category: Applications
   tags:
-    - Payments
     - Cross-Border Payments
+    - Merchant Payments
+    - Payments
+    - Remittances
   operating_region:
-    - Sub-Saharan Africa
+    - Africa
   based_in: Kenya
 images:
   icon: https://media.lumenloop.com/projects/pretium/favicon.png
   logo: https://media.lumenloop.com/projects/pretium/logo.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 26
   awarded_total: 10000
   submission_urls:
     - communityfund.stellar.org/submissions/rec5qqmSTk1OR3njh
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 10000
+parts: []
+relations: []

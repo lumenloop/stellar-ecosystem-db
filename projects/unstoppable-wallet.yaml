@@ -1,54 +1,54 @@
 title: Unstoppable Wallet
+type: project
 other_names:
   - Unstoppable Money
 parent: null
-description: |-
-  Unstoppable Wallet is an open-source, non-custodial mobile wallet built around user privacy and self-custody, with no tracking, analytics, or intermediaries by design.  
-
-  The wallet supports multiple blockchains, including Stellar, and allows users to securely manage assets, send and receive transactions, and interact with on-chain infrastructure directly from a mobile interface.  
-
-  In 2025, Unstoppable Wallet expanded its native Stellar integration, enabling seamless asset management and transaction support, as well as cross-chain bridging to improve interoperability between Stellar and other ecosystems.  
-
-  By offering a privacy-first, open-source wallet with native Stellar support, Unstoppable Wallet lowers the barrier to self-custody adoption and provides users with a trusted gateway to the Stellar network. Growth is entirely organic, driven by product quality and community trust, with a strong focus on long-term, open infrastructure rather than centralized distribution.
+description: Unstoppable Wallet is an open-source, non-custodial multi-chain mobile wallet focused on privacy and self-custody without tracking or analytics. Users can hold, send, receive, and swap assets directly from their device.
 links:
   website:
     - unstoppable.money
-  blog: []
   x:
     - unstoppablebyhs
-  linkedin: []
+  github:
+    - github.com/horizontalsystems
   discord: []
   telegram:
     - t.me/unstoppable_announcements
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/horizontalsystems
-    - github.com/horizontalsystems/stellarkit.swift / https://github.com/horizontalsystems/stellar-kit-android
 attributes:
   category: Applications
   tags:
-    - Software Wallet
-    - Cross-Chain
-    - DeFi
-    - Multi-Chain
+    - Bridges
+    - Trading
+    - Wallets
   operating_region:
-    - North America (without Mexico)
-  based_in: Turkey
+    - Global
+  based_in: Türkiye
 images:
   icon: https://media.lumenloop.com/projects/unstoppable-wallet/favicon.ico
   logo: https://media.lumenloop.com/projects/unstoppable-wallet/logo.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 34
     - 42
-  awarded_total: 269837
+  awarded_total: 225900
   submission_urls:
     - communityfund.stellar.org/submissions/recGPKPvcFrv1MYwW
     - communityfund.stellar.org/submissions/recr9Xro5FCtZngRX
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 269836.67
+parts: []
+relations: []

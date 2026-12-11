@@ -1,4 +1,5 @@
 title: TuCambio
+type: project
 other_names:
   - TuCambio Wallets
   - Seasonal Workers Payroll
@@ -7,34 +8,42 @@ description: Stellar-based API on/off-ramp infrastructure for Latin American mar
 links:
   website:
     - tucambio.app
-  blog: []
   x: []
-  linkedin:
-    - linkedin.com/company/tucambiospa
-  discord: []
-  telegram: []
-  youtube: []
-  instagram:
-    - tucambio.app
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/tucambioapp
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/tucambiospa
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram:
+    - tucambio.app
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - On-Off Ramp
-    - API
+    - APIs
+    - Ramps
   operating_region:
-    - Latin America & Caribbean
-    - Europe & Central Asia
-    - North America (without Mexico)
+    - Europe
+    - Latin America
+    - North America
   based_in: Chile
 images:
   icon: https://media.lumenloop.com/projects/tucambio/favicon.png
   logo: https://media.lumenloop.com/projects/tucambio/logo.svg
   og_image: https://media.lumenloop.com/projects/tucambio/og.svg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 37
@@ -43,6 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFH2PYipPQHaeDN
     - communityfund.stellar.org/submissions/rec3f4jEhhyzxRcmo
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 175000
+parts: []
+relations: []

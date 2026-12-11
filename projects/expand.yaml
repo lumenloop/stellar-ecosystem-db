@@ -1,43 +1,50 @@
 title: Expand
+type: project
 other_names:
   - Expand Network
-parent: null
+parent: Blockdaemon
 description: Expand.network offers a unified API that connects developers to over 100 decentralized finance (DeFi) endpoints across more than 40 blockchains and protocols, including both EVM and non-EVM platforms.
 links:
-  website:
-    - expand.network
-  blog:
-    - medium.com/@expand.network
+  website: []
   x:
     - expand_network
-  linkedin:
-    - linkedin.com/company/expandnetwork
+  github:
+    - github.com/expand-network
   discord:
     - discord.gg/UFMK7s5fwC
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@expandnetworkofficial
+  linkedin:
+    - linkedin.com/company/expandnetwork
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@expand.network
+  other: []
   instagram:
     - expand.network_official
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/expand-network
 attributes:
   category: Developer Tooling
   tags:
-    - API
+    - APIs
     - DeFi
-    - Multi-Chain
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
-  icon: https://media.lumenloop.com/projects/expand/favicon.png
   avatar: https://media.lumenloop.com/projects/expand/github_avatar.png
+  icon: https://media.lumenloop.com/projects/expand/favicon.png
   logo: https://media.lumenloop.com/projects/expand/logo.svg
   og_image: https://media.lumenloop.com/projects/expand/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 24
@@ -46,6 +53,11 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recuWJCnqLfUFlLke
     - communityfund.stellar.org/submissions/recCaiDDtiKwH9Dah
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 137000
+parts: []
+relations:
+  -
+    relation: part_of
+    source_part: null
+    target: blockdaemon
+    target_part: null

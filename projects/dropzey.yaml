@@ -1,39 +1,47 @@
 title: Dropzey
+type: project
 other_names: null
 parent: null
 description: Decentralized Airdrop Hub on Stellar Network. Create, manage, and participate in airdrops, with transparency and efficiency.
 links:
   website:
     - dropzey.com
-  blog:
-    - medium.com/@dropzeyofficial
   x:
     - dropzeyofficial
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube:
-    - youtube.com/@dropzeyofficial
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/zainh332/dropzey
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube:
+    - youtube.com/@dropzeyofficial
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog:
+    - medium.com/@dropzeyofficial
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Applications
   tags:
-    - Airdrop
-  operating_region:
-    - Pakistan
+    - Token Launches
+  operating_region: []
   based_in: Pakistan
 images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 23
   awarded_total: 38500
   submission_urls:
     - communityfund.stellar.org/submissions/recERxnKE8etaSrMs
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 38500
+parts: []
+relations: []

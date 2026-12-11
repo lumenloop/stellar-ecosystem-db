@@ -1,35 +1,43 @@
 title: SAW
+type: project
 other_names:
   - Formal VerSo
-parent: Galois
+parent: null
 description: A semi-automated tool for Formal Verification of Soroban contracts using the Software Analysis Workbench (SAW).
 links:
   website:
     - saw.galois.com
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/galoisinc/formal-verso
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Developer Tooling
   tags:
-    - Formal Verification
     - Security
-    - Rust
-    - SDK
-    - Art
+    - Smart Contracts
   operating_region:
     - Global
   based_in: United States
-images: null
+images:
+  avatar: https://media.lumenloop.com/projects/saw/saw-github_avatar-tof4vz.webp
+  icon: https://media.lumenloop.com/projects/saw/saw-github_avatar-tof4vz.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 20
@@ -40,6 +48,6 @@ scf:
     - communityfund.stellar.org/submissions/recSrr56oFNwtem56
     - communityfund.stellar.org/submissions/recY8VYgnjVw1jIBz
     - communityfund.stellar.org/submissions/recWlKfh0BaVkHuXD
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 249700
+parts: []
+relations: []

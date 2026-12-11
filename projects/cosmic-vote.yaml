@@ -1,38 +1,47 @@
 title: Cosmic.vote
+type: project
 other_names: null
 parent: null
 description: CosmicVote is a platform aimed at enabling decentralized decision-making for organizations, leveraging Stellar to facilitate secure, transparent, and efficient voting processes.
 links:
   website:
     - cosmic.vote
-  blog: []
   x: []
-  linkedin: []
-  discord: []
-  telegram: []
-  youtube: []
-  instagram: []
-  reddit: []
-  tiktok: []
-  linktree: []
   github:
     - github.com/cosmic-plus/https-cosmic-vote
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
   category: Infrastructure & Services
   tags:
     - Governance
-    - DAO Tool
   operating_region:
     - Global
   based_in: null
 images:
   avatar: https://media.lumenloop.com/projects/cosmic-vote/github_avatar.png
+  icon: https://media.lumenloop.com/projects/cosmic-vote/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 5
   awarded_total: 17947
   submission_urls:
     - communityfund.stellar.org/submissions/recFHsO8eBVbiOIAg
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 17947.28
+parts: []
+relations: []

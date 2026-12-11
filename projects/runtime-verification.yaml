@@ -1,40 +1,49 @@
 title: Runtime Verification
-other_names:
-  - 'Komet: Formal Verification'
-parent: Runtime Verification
-description: Open-source tool for Soroban smart contract developers, enabling them to perform robust formal verification.
+type: service-provider
+other_names: null
+parent: null
+description: Runtime Verification is a formal verification and smart contract security audit firm. In the Stellar ecosystem, it audits Soroban smart contracts (including through SDF's Soroban Audit Bank) and builds open-source developer tools including Simbolik (Stellar Debugger) and Komet.
 links:
   website:
     - runtimeverification.com
-  blog:
-    - runtimeverification.medium.com
   x:
     - rv_inc
-  linkedin:
-    - linkedin.com/company/3142238
+  github:
+    - github.com/runtimeverification
+    - github.com/runtimeverification/komet
   discord:
     - discord.gg/CurfmXNtbN
   telegram:
     - t.me/rv_inc
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/channel/UCZeDdn8F5ARtK5LmRngiLnA
+  linkedin:
+    - linkedin.com/company/3142238
+  farcaster: []
+  docs: []
+  blog:
+    - runtimeverification.medium.com
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/runtimeverification
-    - github.com/runtimeverification/komet
 attributes:
   category: Developer Tooling
   tags:
     - Security
-    - Formal Verification
+    - Smart Contracts
   operating_region:
-    - United States
+    - Global
   based_in: United States
 images:
   avatar: https://media.lumenloop.com/projects/runtime-verification/github_avatar.png
+  icon: https://media.lumenloop.com/projects/runtime-verification/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 28
@@ -43,6 +52,13 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reciIW33y5UCN7CLd
     - communityfund.stellar.org/submissions/recX2wXDG0aIJ4z4I
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 150000
+parts:
+  -
+    slug: komet
+    name: Komet
+    kind: product
+    status: active
+    one_liner: Open-source property-testing, fuzzing, and formal verification tool for Soroban smart contracts built by Runtime Verification.
+    parent_part: null
+relations: []

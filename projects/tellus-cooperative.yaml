@@ -1,40 +1,50 @@
 title: Tellus Cooperative
+type: service-provider
 other_names: null
 parent: null
 description: Advocates for sustainable finance in LATAM with open source software, educational materials, and solutions for everyday people.
 links:
   website:
     - telluscoop.com
-  blog:
-    - blog.telluscoop.com
   x:
     - telluscoop
-  linkedin:
-    - linkedin.com/company/tellus-cooperative
+  github:
+    - github.com/tellus-cooperative
   discord:
     - discord.gg/V4eSGWA3PK
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/@telluscoop
+  linkedin:
+    - linkedin.com/company/tellus-cooperative
+  farcaster: []
+  docs: []
+  blog:
+    - blog.telluscoop.com
+  other: []
   instagram:
     - telluscoop
-  reddit: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/tellus-cooperative
 attributes:
   category: Education & Community
   tags:
     - Community
+    - Education
   operating_region:
-    - Latin America & Caribbean
+    - Latin America
   based_in: Chile
 images:
-  icon: https://media.lumenloop.com/projects/tellus-cooperative/apple_touch.jpg
   avatar: https://media.lumenloop.com/projects/tellus-cooperative/github_avatar.png
+  icon: https://media.lumenloop.com/projects/tellus-cooperative/apple_touch.jpg
   logo: https://media.lumenloop.com/projects/tellus-cooperative/logo.png
   og_image: https://media.lumenloop.com/projects/tellus-cooperative/og.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 8
@@ -43,6 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recNO4RNaF9ack4Kq
     - communityfund.stellar.org/submissions/recxS5yNLj2xXzQiO
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 114732.96
+parts: []
+relations: []

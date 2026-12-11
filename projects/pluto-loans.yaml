@@ -1,37 +1,47 @@
 title: Pluto Loans
+type: project
 other_names:
   - Pluto Loans B2B
 parent: null
-description: 'Self-repaying loans: Spend your future yield today.'
+description: Pluto Loans is a self-repaying lending protocol where users deposit yield-bearing collateral such as yUSDC to borrow against their future yield, with the loan automatically repaid over time by generated interest.
 links:
   website:
     - plutoloans.com
-  blog: []
   x:
     - plutodaofinance
-  linkedin:
-    - linkedin.com/company/plutodao
+  github:
+    - github.com/plutodao
   discord:
     - discord.gg/9hkx2avhpc
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/plutodao
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github:
-    - github.com/plutodao
 attributes:
   category: Financial Protocols
   tags:
     - DeFi
-    - Lending & Borrowing
+    - Lending
     - Yield
   operating_region:
-    - Argentina
+    - Latin America
   based_in: Argentina
 images:
   avatar: https://media.lumenloop.com/projects/pluto-loans/github_avatar.png
+  icon: https://media.lumenloop.com/projects/pluto-loans/github_avatar.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 10
@@ -40,6 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reccHsP7ESotRVcIv
     - communityfund.stellar.org/submissions/recVYQzThUCdFa0N5
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 141180
+parts: []
+relations: []

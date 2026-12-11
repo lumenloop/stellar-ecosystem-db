@@ -1,45 +1,47 @@
 title: Amulets
+type: project
 other_names: null
 parent: null
-description: |-
-  Amulets is a live stablecoin banking app for LatAm users.  
-
-  We give crypto users a simple dollar account to hold stablecoins, swap assets, spend globally with a Visa card, and earn crypto rewards.  
-
-  The product is already live, has real users and is generating revenue.  
-
-  Our goal is to become the primary dollar account for crypto-native users in LatAm.
+description: Amulets is a stablecoin banking app for Latin American crypto users. It offers a dollar account to hold, send and swap stablecoins, plus a Visa card for everyday and travel spending, with cashback and referral rewards.
 links:
   website:
     - amulets.io
-  blog: []
   x:
     - amuletslabs
-  linkedin: []
+  github: []
   discord: []
   telegram: []
-  youtube: []
-  instagram: []
   reddit: []
+  medium: []
+  youtube: []
+  linkedin:
+    - linkedin.com/company/amulets
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Applications
   tags:
+    - Payments
     - Stablecoins
-    - On-Off Ramp
-    - Mobile
-  operating_region:
-    - latam
+  operating_region: []
   based_in: Brazil
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4d-0bc7-7071-aeee-4df37e4ad00c/logo/d2f0b1e75df4572b/2026-12-06T09-07-29-241Z-716e0771d11b6a6c.jpg
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
 scf:
   awarded_round:
     - 44
-  awarded_total: 33000
+  awarded_total: 110000
   submission_urls:
     - communityfund.stellar.org/submissions/recL4xKNl5sGo9F7A
-mainnet:
-  audits: []
-  tokens: []
+  total_paid_usd: 33000
+parts: []
+relations: []

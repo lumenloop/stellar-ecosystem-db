@@ -1,31 +1,37 @@
 title: Alchemy
+type: project
 other_names: null
 parent: null
 description: Alchemy is a web3 developer platform providing enterprise-grade RPC infrastructure, enhanced APIs, and developer tooling across 10+ blockchains including Stellar.
 links:
   website:
     - alchemy.com
-  blog: []
   x:
     - alchemy
-  linkedin:
-    - linkedin.com/company/alchemyinc
+  github: []
   discord:
     - discord.gg/9GnAcXQYZ6
   telegram: []
+  reddit: []
+  medium: []
   youtube:
     - youtube.com/c/alchemyplatform
+  linkedin:
+    - linkedin.com/company/alchemyinc
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
   instagram: []
-  reddit: []
   tiktok: []
   linktree: []
-  github: []
 attributes:
   category: Infrastructure & Services
   tags:
+    - APIs
+    - Developer Tools
+    - Indexing
     - RPC
-    - DevX
-    - Multi-Chain
   operating_region:
     - Global
   based_in: United States
@@ -34,5 +40,9 @@ images:
   logo: https://media.lumenloop.com/projects/alchemy/alchemy-logo-tgcds5.svg
   og_image: https://media.lumenloop.com/projects/alchemy/alchemy-og-tgcds5.webp
 mainnet:
-  audits: []
   tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []
