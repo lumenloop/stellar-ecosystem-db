@@ -1,0 +1,45 @@
+title: Yield.xyz
+type: project
+other_names:
+  - StakeKit
+parent: null
+description: Yield.xyz is a non-custodial Web3 yield infrastructure platform offering unified APIs and an MCP server for discovering, entering, exiting, and tracking on-chain lending, vault, and staking yields across 85+ networks. On Stellar, Yield.xyz integrates Blend Soroban lending pools with Fee Vault routing and the Sentora vault, returning unsigned transactions for wallets and applications to sign.
+links:
+  website:
+    - yield.xyz
+  x:
+    - yield_xyz
+  github:
+    - github.com/stakekit
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.yield.xyz
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - DeFi
+    - Lending
+    - Yield
+  operating_region:
+    - Global
+  based_in: Bermuda
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

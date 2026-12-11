@@ -4,9 +4,9 @@
 
 | Metric | Count |
 |--------|------:|
-| Exported projects | **949** |
+| Exported projects | **950** |
 | SCF-funded projects | 724 |
-| Community projects | 225 |
+| Community projects | 226 |
 
 dropped_wire_keys: 0
 
@@ -14,47 +14,47 @@ dropped_wire_keys: 0
 
 | Field | Count | Coverage |
 |-------|------:|---------:|
-| description | 949/949 | 100.0% |
-| website | 825/949 | 86.9% |
-| x | 689/949 | 72.6% |
-| github | 643/949 | 67.8% |
-| discord | 211/949 | 22.2% |
-| telegram | 162/949 | 17.1% |
-| reddit | 15/949 | 1.6% |
-| medium | 2/949 | 0.2% |
-| youtube | 176/949 | 18.5% |
-| linkedin | 453/949 | 47.7% |
-| farcaster | 0/949 | 0.0% |
-| docs | 115/949 | 12.1% |
-| blog | 281/949 | 29.6% |
-| other | 18/949 | 1.9% |
-| instagram | 109/949 | 11.5% |
-| tiktok | 23/949 | 2.4% |
-| linktree | 5/949 | 0.5% |
-| category | 949/949 | 100.0% |
-| tags | 949/949 | 100.0% |
-| operating_region | 819/949 | 86.3% |
-| based_in | 844/949 | 88.9% |
+| description | 950/950 | 100.0% |
+| website | 826/950 | 86.9% |
+| x | 690/950 | 72.6% |
+| github | 644/950 | 67.8% |
+| discord | 211/950 | 22.2% |
+| telegram | 162/950 | 17.1% |
+| reddit | 15/950 | 1.6% |
+| medium | 2/950 | 0.2% |
+| youtube | 176/950 | 18.5% |
+| linkedin | 453/950 | 47.7% |
+| farcaster | 0/950 | 0.0% |
+| docs | 116/950 | 12.2% |
+| blog | 281/950 | 29.6% |
+| other | 18/950 | 1.9% |
+| instagram | 109/950 | 11.5% |
+| tiktok | 23/950 | 2.4% |
+| linktree | 5/950 | 0.5% |
+| category | 950/950 | 100.0% |
+| tags | 950/950 | 100.0% |
+| operating_region | 820/950 | 86.3% |
+| based_in | 845/950 | 88.9% |
 
 ## Enrichment vs SCF Airtable
 
-Per-project comparison of our **949** projects (incl. **221** community projects not in SCF) against **741** in SCF Airtable:
+Per-project comparison of our **950** projects (incl. **222** community projects not in SCF) against **741** in SCF Airtable:
 
 | Field | We Added | We Modified |
 |-------|------:|------:|
-| description | +276 | 673 |
-| website | +243 | 582 |
-| github | +284 | 359 |
-| x | +399 | 290 |
+| description | +277 | 673 |
+| website | +244 | 582 |
+| github | +285 | 359 |
+| x | +400 | 290 |
 | linkedin | +247 | 206 |
 | discord | +113 | 98 |
-| based_in | +366 | 478 |
+| based_in | +367 | 478 |
 | telegram | +162 | 0 |
 | reddit | +15 | 0 |
 | medium | +2 | 0 |
 | youtube | +176 | 0 |
 | farcaster | +0 | 0 |
-| docs | +115 | 0 |
+| docs | +116 | 0 |
 | blog | +281 | 0 |
 | other | +18 | 0 |
 | instagram | +109 | 0 |
@@ -82,8 +82,8 @@ Of **724** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 560 | 513 |
-| Active last week | 170 | 166 |
-| Active last month | 261 | 228 |
+| Active last week | 170 | 167 |
+| Active last month | 261 | 227 |
 | Active last 3 months | 344 | 315 |
 | Active last year | 439 | 405 |
 
