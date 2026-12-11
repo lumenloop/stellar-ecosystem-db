@@ -1,0 +1,45 @@
+title: WhaleHub
+type: project
+other_names:
+  - Whale Hub
+parent: null
+description: WhaleHub is a yield-optimization and liquid staking protocol built on Stellar and Soroban. Users deposit AQUA to receive BLUB, a liquid staking token, while WhaleHub pools ICE voting power to vote on Aquarius markets and distribute voting rewards back to stakers in AQUA with optional Auto-Restake compounding.
+links:
+  website:
+    - whalehub.io
+  x:
+    - whalehubdefi
+  github:
+    - github.com/whalehubdev
+  discord:
+    - discord.gg/DmGKxgSdTP
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - whalehub-1.gitbook.io/whalehub
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - DeFi
+    - Governance
+    - Yield
+  operating_region:
+    - Global
+  based_in: null
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

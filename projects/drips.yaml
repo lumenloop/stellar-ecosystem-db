@@ -41,5 +41,12 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-parts: []
+parts:
+  -
+    slug: drips-wave
+    name: Drips Wave
+    kind: program
+    status: active
+    one_liner: null
+    parent_part: null
 relations: []

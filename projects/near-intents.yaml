@@ -1,0 +1,47 @@
+title: NEAR Intents
+type: project
+other_names:
+  - Defuse Protocol
+parent: null
+description: NEAR Intents is a cross-chain intent execution and liquidity protocol developed by Defuse Labs that settles atomic multi-chain swaps through the intents.near verifier contract on NEAR. Competing market makers bid to fulfill user intents across dozens of networks, accessible directly or through the 1Click Swap API. On Stellar, NEAR Intents launched in August 2025 with SEP-53 wallet signing support and routes native XLM and USDC via HOT Bridge.
+links:
+  website:
+    - intents.near.org
+  x:
+    - near_intents
+  github:
+    - github.com/near/intents
+  discord:
+    - discord.gg/nearprotocol
+  telegram:
+    - t.me/near_intents
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs:
+    - docs.near-intents.org
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - APIs
+    - Bridges
+    - DeFi
+    - Trading
+  operating_region:
+    - Global
+  based_in: null
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []
