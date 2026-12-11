@@ -25,8 +25,6 @@ The image wire keys are `icon`, `logo`, `og_image`, `avatar`. Every value is an 
 
 `apple_touch` is retired as a wire key; its storage-era value folds into `icon`.
 
-Wire accounting versus V1 is explicit. In the executed single-row V1→NG matrix, `(avatar, manual_avatar)` and `(avatar, community)` formerly emitted `images.avatar`; after the storage alias they contribute only to the unrestricted `images.icon` winner, so `avatar` is lost for those rows. A `(avatar, github_avatar)` row formerly emitted only `images.avatar`; NG emits the source-restricted `images.avatar` projection and also lets that row win unrestricted `images.icon`, so `icon` is added.
-
 The public, timestamp-free `report.md` records only the bare `dropped_wire_keys: N` count. Per-key `slug`/`wireKey`/`imageId` identity remains private in the `projects.export` capability result and structured warning.
 
 ## `projects/<slug>.yaml`
