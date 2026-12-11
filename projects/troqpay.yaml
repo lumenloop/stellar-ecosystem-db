@@ -1,8 +1,9 @@
 title: TroqPay
 type: project
-other_names: null
+other_names:
+  - Troq
 parent: null
-description: TroqPay is a business account for companies that sell locally and pay across borders, starting with Brazil. Businesses accept local payments such as Pix through checkout, payment links and an API, collect USD and EUR through virtual accounts, hold a USDC balance and pay suppliers in other markets, with an AI assistant that summarizes their operations.
+description: TroqPay is a self-custodial business account built on the Stellar network. Companies receive US dollar and euro account details in their own name so clients can pay by ACH or wire in the United States and SEPA in Europe. Balances are held in USDC inside a wallet on Stellar controlled by the company, with role-based team access and optional variable yield. Businesses can collect payments via Pix, send payouts to Brazil, Mexico, Argentina, Europe, and the United States, or transfer stablecoins to external wallets.
 links:
   website:
     - troqpay.com
@@ -35,7 +36,7 @@ attributes:
     - Stablecoins
   operating_region:
     - Latin America
-  based_in: Brazil
+  based_in: Spain
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/logo/17f5e32e12c2c2ea/2026-12-06T09-20-27-835Z-6e071bd0d488d403.jpg
 mainnet:
