@@ -21,6 +21,7 @@ links:
   farcaster: []
   docs:
     - docs.troqpay.com
+    - help.troqpay.com
   blog:
     - troqpay.com/blog
   other: []
@@ -38,7 +39,9 @@ attributes:
     - Latin America
   based_in: Spain
 images:
+  icon: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/icon/001db26be63ba5b9/2026-12-12T11-15-05-333Z-3b81ffb405781a29.png
   logo: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/logo/17f5e32e12c2c2ea/2026-12-06T09-20-27-835Z-6e071bd0d488d403.jpg
+  og_image: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/og/b8752f9d31a3588d/2026-12-12T11-14-34-674Z-3ca6ba8c9155d06e.png
 mainnet:
   tokens: []
   audits: []
@@ -50,5 +53,12 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recidiiEnQNycc3LA
   total_paid_usd: 60000
-parts: []
+parts:
+  -
+    slug: troqpay-api
+    name: TroqPay API
+    kind: product
+    status: active
+    one_liner: Public API and TypeScript SDK for payouts, quotes, recipients and webhooks, with a sandbox on Stellar testnet.
+    parent_part: null
 relations: []
