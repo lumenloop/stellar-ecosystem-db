@@ -8,6 +8,7 @@ links:
     - astrostellar.xyz
   x: []
   github:
+    - github.com/codemelt-dev/astrolabe-be
     - github.com/codemelt-dev/stellarexplorer
   discord: []
   telegram: []
@@ -16,7 +17,8 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - codemelt.gitbook.io/astrolabe-docs
   blog: []
   other: []
   instagram: []

@@ -6,8 +6,10 @@ description: Nectar Network is a keeper network for Soroban DeFi. Depositors poo
 links:
   website:
     - nectarnetwork.fun
-  x: []
+  x:
+    - nectar_xlm
   github:
+    - github.com/nectar-network/nectar
     - github.com/nectarlabsio/nectar
   discord: []
   telegram: []

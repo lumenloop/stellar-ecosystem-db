@@ -10,6 +10,7 @@ links:
     - rv_inc
   github:
     - github.com/runtimeverification/simbolik-vscode
+    - github.com/runtimeverification/stellar-debugger
   discord: []
   telegram: []
   reddit: []

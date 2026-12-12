@@ -19,7 +19,8 @@ links:
   linkedin:
     - linkedin.com/company/alchemyinc
   farcaster: []
-  docs: []
+  docs:
+    - alchemy.com/docs/reference/stellar-api-quickstart
   blog: []
   other: []
   instagram: []

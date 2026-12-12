@@ -29,7 +29,9 @@ attributes:
   tags:
     - Cross-Border Payments
     - Payments
-  operating_region: []
+  operating_region:
+    - Africa
+    - Global
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/cedar/apple_touch.svg

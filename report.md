@@ -16,24 +16,24 @@ dropped_wire_keys: 0
 |-------|------:|---------:|
 | description | 965/965 | 100.0% |
 | website | 841/965 | 87.2% |
-| x | 703/965 | 72.8% |
+| x | 704/965 | 73.0% |
 | github | 653/965 | 67.7% |
-| discord | 213/965 | 22.1% |
-| telegram | 164/965 | 17.0% |
+| discord | 214/965 | 22.2% |
+| telegram | 165/965 | 17.1% |
 | reddit | 15/965 | 1.6% |
 | medium | 2/965 | 0.2% |
 | youtube | 176/965 | 18.2% |
 | linkedin | 453/965 | 46.9% |
 | farcaster | 0/965 | 0.0% |
-| docs | 127/965 | 13.2% |
-| blog | 281/965 | 29.1% |
+| docs | 132/965 | 13.7% |
+| blog | 282/965 | 29.2% |
 | other | 18/965 | 1.9% |
 | instagram | 109/965 | 11.3% |
 | tiktok | 23/965 | 2.4% |
 | linktree | 5/965 | 0.5% |
 | category | 965/965 | 100.0% |
 | tags | 965/965 | 100.0% |
-| operating_region | 835/965 | 86.5% |
+| operating_region | 836/965 | 86.6% |
 | based_in | 854/965 | 88.5% |
 
 ## Enrichment vs SCF Airtable
@@ -45,17 +45,17 @@ Per-project comparison of our **965** projects (incl. **231** community projects
 | description | +292 | 673 |
 | website | +259 | 582 |
 | github | +294 | 359 |
-| x | +413 | 290 |
+| x | +414 | 290 |
 | linkedin | +247 | 206 |
-| discord | +115 | 98 |
+| discord | +116 | 98 |
 | based_in | +376 | 478 |
-| telegram | +164 | 0 |
+| telegram | +165 | 0 |
 | reddit | +15 | 0 |
 | medium | +2 | 0 |
 | youtube | +176 | 0 |
 | farcaster | +0 | 0 |
-| docs | +127 | 0 |
-| blog | +281 | 0 |
+| docs | +132 | 0 |
+| blog | +282 | 0 |
 | other | +18 | 0 |
 | instagram | +109 | 0 |
 | tiktok | +23 | 0 |

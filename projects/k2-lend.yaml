@@ -9,14 +9,17 @@ links:
   x:
     - k2_lend
   github: []
-  discord: []
-  telegram: []
+  discord:
+    - discord.gg/345zrBZMAm
+  telegram:
+    - t.me/kineticsoro
   reddit: []
   medium: []
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs.k2lend.com
   blog: []
   other: []
   instagram: []
