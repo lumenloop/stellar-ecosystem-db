@@ -1,5 +1,7 @@
 title: Stellarmint
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarmint
 other_names: null
 parent: null
 description: Stellarmint is a platform that simplifies the creation of tokens on the Stellar network, allowing users to define token attributes and issue them directly to their Stellar wallets without technical complexities.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqwxZuu8Ox6MgqP
   total_paid_usd: 51277.94
+funding: []
 parts: []
 relations: []

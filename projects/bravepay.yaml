@@ -1,5 +1,7 @@
 title: BravePay
 type: project
+status: unknown
+page: lumenloop.com/projects/bravepay
 other_names:
   - BraveCorp
   - Brave Security Corporation
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTgnhXkShvxMuZb
   total_paid_usd: 200000
+funding: []
 parts: []
 relations: []

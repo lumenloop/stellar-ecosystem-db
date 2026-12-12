@@ -1,5 +1,7 @@
 title: AutoAction
 type: project
+status: unknown
+page: lumenloop.com/projects/autoaction
 other_names: null
 parent: 57Blocks
 description: AutoAction is a smart contract automation tool for implementing custom logic, time-based, and event-based automated transactions.
@@ -44,6 +46,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYCCDvRv9w5fGoe
   total_paid_usd: 50000
+funding: []
 parts: []
 relations:
   -

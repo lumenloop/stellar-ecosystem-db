@@ -1,5 +1,7 @@
 title: Nila
 type: project
+status: operating
+page: lumenloop.com/projects/nila
 other_names: null
 parent: null
 description: Nila is a smallholder agricultural credit protocol operating with farmer credit-union cooperatives in Tamil Nadu, India. It combines member-funded joint-liability lending, satellite crop verification, and a public on-chain loan audit.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recm3bptaNYYZ4fK5
   total_paid_usd: 28500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: TuCambio
 type: project
+status: operating
+page: lumenloop.com/projects/tucambio
 other_names:
   - TuCambio Wallets
   - Seasonal Workers Payroll
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recFH2PYipPQHaeDN
     - communityfund.stellar.org/submissions/rec3f4jEhhyzxRcmo
   total_paid_usd: 175000
+funding: []
 parts: []
 relations: []

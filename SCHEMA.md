@@ -4,7 +4,7 @@ This file is generated from the export wire Zod schemas in `@lumenloop/contracts
 
 ## Whole-tree manifest
 
-The complete desired tree contains this `SCHEMA.md`, zero or more `projects/<slug>.yaml` files, zero or more `contracts/<slug>.yaml` files, and `report.md`. Networks are not exported: no network entry, part, token, contract or report row is published. A relation or `parent` whose surviving endpoint is a network or its part is omitted. An existing target `networks/` root is removed by the publisher; it is never accepted in a desired manifest. Other paths absent from the desired managed tree are removed by omission, without per-path action entries. Unmanaged roots are preserved.
+The complete desired tree contains this `SCHEMA.md`, `README.md`, `CONTRIBUTING.md`, zero or more `projects/<slug>.yaml` files, zero or more `contracts/<slug>.yaml` files, one `funding/<program>.yaml` file for each program beyond SCF that has a standing record, and `report.md`. Networks are not exported: no network entry, part, token, contract or report row is published. A relation or `parent` whose surviving endpoint is a network or its part is omitted. An existing target `networks/` root is removed by the publisher; it is never accepted in a desired manifest. Other paths absent from the desired managed tree are removed by omission, without per-path action entries. Unmanaged roots are preserved.
 
 ## Public stored values
 
@@ -13,6 +13,23 @@ Hidden and test entries are excluded even when they hold SCF awards, along with 
 ## Entity types
 
 Every exported entry has a top-level `type` immediately after `title`: its active terminal `entity_type` taxonomy slug, including a subtype such as `foundation`, rather than a display name or category. The vocabulary is described in the project schema below. An entry with no assigned type exports `project`, matching the directory kind rule without writing that default back to the database. An unavailable assigned type remains `null`; it is never relabelled as a project. Tokens and contracts remain nested or owner-keyed records, not independently typed directory entries.
+
+## Status and page
+
+`status` is the project's operating status as its team or Lumen Loop staff stated it: one of `operating`, `paused`, `shut_down`, `acquired`, `became_another`, `unknown`; a project whose status no one has stated is `unknown`. Both follow `type`. `page` is its page on Lumen Loop, without the scheme.
+
+## Funding
+
+`scf` carries a project's Stellar Community Fund awards, as before. Funding from every other program is a funding record: a project's `funding` list holds the records linked to it, and `funding/<program>.yaml` holds every standing record of that program, linked or not, each with the `projects` it is linked to. No SCF award appears in `funding`, so the two never count the same money twice. A record names its `recipient` as its sources do, and a recipient the directory does not list has `projects: []`. An undisclosed amount is `amount_usd: null` with `undisclosed: true`, never 0. The records are the ones Lumen Loop's funding search shows anyone, with the same fields; their `sources` are the public addresses of their citations, so a citation with no public page is left out.
+
+| Program | Name | Tracks |
+|---------|------|--------|
+| `enterprise_fund` | Stellar Enterprise Fund | `core` (Core), `matching_fund` (Matching Fund) |
+| `sdf_grant` | SDF grant | `rnd` (Research and development) |
+| `sdf_treasury` | SDF operational treasury | none |
+| `sdf_assets_liquidity` | SDF Assets and Liquidity | none |
+
+Instruments: `grant` (Grant), `equity` (Equity), `convertible` (Convertible), `debt` (Debt), `fund_lp` (Fund LP stake), `asset_allocation` (Asset allocation). Standings: `active` (Active), `exited` (Exited), `wound_down` (Wound down).
 
 ## Project images
 
@@ -43,6 +60,22 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
         "string",
         "null"
       ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "operating",
+        "paused",
+        "shut_down",
+        "acquired",
+        "became_another",
+        "unknown"
+      ],
+      "description": "Its operating status as its team or Lumen Loop staff stated it; unknown until someone states one."
+    },
+    "page": {
+      "type": "string",
+      "description": "Its page on Lumen Loop, without the scheme."
     },
     "other_names": {
       "anyOf": [
@@ -396,6 +429,133 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
         }
       ]
     },
+    "funding": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The record id, the same in every file and on Lumen Loop."
+          },
+          "program": {
+            "type": "string",
+            "enum": [
+              "enterprise_fund",
+              "sdf_grant",
+              "sdf_treasury",
+              "sdf_assets_liquidity"
+            ]
+          },
+          "recipient": {
+            "type": "string",
+            "description": "Who received it, as its sources name them."
+          },
+          "title": {
+            "type": "string"
+          },
+          "track": {
+            "description": "The track within the program, or null.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "instrument": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "grant",
+                  "equity",
+                  "convertible",
+                  "debt",
+                  "fund_lp",
+                  "asset_allocation"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "What the money bought; null when not disclosed."
+          },
+          "amount_usd": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The amount in US dollars at announcement; null when undisclosed, never 0."
+          },
+          "undisclosed": {
+            "type": "boolean",
+            "description": "True when the amount was not disclosed."
+          },
+          "announced_on": {
+            "anyOf": [
+              {
+                "type": "string",
+                "description": "When it was announced, to the precision its sources give: a year, a month or a day."
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "When it was announced, as precisely as its sources say: YYYY, YYYY-MM or YYYY-MM-DD."
+          },
+          "standing": {
+            "type": "string",
+            "enum": [
+              "active",
+              "exited",
+              "wound_down"
+            ]
+          },
+          "acquirer": {
+            "description": "Who acquired the recipient; named only on an exited record.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Its public sources without their scheme: a link as cited, a Lumen Loop document as its page, with ?t=<seconds> for a moment in a recording. A source that is not public is left out."
+          }
+        },
+        "required": [
+          "id",
+          "program",
+          "recipient",
+          "title",
+          "track",
+          "instrument",
+          "amount_usd",
+          "undisclosed",
+          "announced_on",
+          "standing",
+          "acquirer",
+          "note",
+          "sources"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Its funding records beyond SCF, newest announcement first, then by id; SCF awards are in scf alone. funding/<program>.yaml holds every record of each program, the ones linked to no exported project included."
+    },
     "parts": {
       "type": "array",
       "items": {
@@ -524,6 +684,8 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
   "required": [
     "title",
     "type",
+    "status",
+    "page",
     "other_names",
     "parent",
     "description",
@@ -533,6 +695,7 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
     "mainnet",
     "is_scf",
     "scf",
+    "funding",
     "parts",
     "relations"
   ],
@@ -578,5 +741,148 @@ Each contract file is an array with this schema:
     ],
     "additionalProperties": false
   }
+}
+```
+
+## `funding/<program>.yaml`
+
+Each funding file is an array with this schema:
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "The record id, the same in every file and on Lumen Loop."
+      },
+      "program": {
+        "type": "string",
+        "enum": [
+          "enterprise_fund",
+          "sdf_grant",
+          "sdf_treasury",
+          "sdf_assets_liquidity"
+        ]
+      },
+      "recipient": {
+        "type": "string",
+        "description": "Who received it, as its sources name them."
+      },
+      "title": {
+        "type": "string"
+      },
+      "track": {
+        "description": "The track within the program, or null.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "instrument": {
+        "anyOf": [
+          {
+            "type": "string",
+            "enum": [
+              "grant",
+              "equity",
+              "convertible",
+              "debt",
+              "fund_lp",
+              "asset_allocation"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "What the money bought; null when not disclosed."
+      },
+      "amount_usd": {
+        "anyOf": [
+          {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "The amount in US dollars at announcement; null when undisclosed, never 0."
+      },
+      "undisclosed": {
+        "type": "boolean",
+        "description": "True when the amount was not disclosed."
+      },
+      "announced_on": {
+        "anyOf": [
+          {
+            "type": "string",
+            "description": "When it was announced, to the precision its sources give: a year, a month or a day."
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "description": "When it was announced, as precisely as its sources say: YYYY, YYYY-MM or YYYY-MM-DD."
+      },
+      "standing": {
+        "type": "string",
+        "enum": [
+          "active",
+          "exited",
+          "wound_down"
+        ]
+      },
+      "acquirer": {
+        "description": "Who acquired the recipient; named only on an exited record.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Its public sources without their scheme: a link as cited, a Lumen Loop document as its page, with ?t=<seconds> for a moment in a recording. A source that is not public is left out."
+      },
+      "projects": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "The slugs of the exported projects it is linked to, sorted; empty for a recipient the directory does not list."
+      }
+    },
+    "required": [
+      "id",
+      "program",
+      "recipient",
+      "title",
+      "track",
+      "instrument",
+      "amount_usd",
+      "undisclosed",
+      "announced_on",
+      "standing",
+      "acquirer",
+      "note",
+      "sources",
+      "projects"
+    ],
+    "additionalProperties": false
+  },
+  "description": "Every standing record of one program, newest announcement first, then by id."
 }
 ```

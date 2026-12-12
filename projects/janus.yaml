@@ -1,5 +1,7 @@
 title: Janus
 type: project
+status: operating
+page: lumenloop.com/projects/janus
 other_names: null
 parent: null
 description: Janus is the financial operating system for global freight. It uses AI to extract and structure freight documents in real time, enabling stablecoin-powered cross-border payments and working capital financing for freight forwarders.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recdetr6trk3L0FPX
   total_paid_usd: 11037.6
+funding: []
 parts: []
 relations: []

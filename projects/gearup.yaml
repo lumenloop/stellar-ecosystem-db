@@ -1,5 +1,7 @@
 title: Gearup
 type: project
+status: unknown
+page: lumenloop.com/projects/gearup
 other_names:
   - Gearup - Marketplace
 parent: null
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/rec6upUevElzRhgCs
     - communityfund.stellar.org/submissions/recDsUIvFwd7tIAXc
   total_paid_usd: 124500
+funding: []
 parts: []
 relations: []

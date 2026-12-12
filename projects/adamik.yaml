@@ -1,5 +1,7 @@
 title: Adamik
 type: project
+status: unknown
+page: lumenloop.com/projects/adamik
 other_names:
   - Stellar Integration in Adamik API
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recnpw3dhbKkKj4ZM
   total_paid_usd: 74800
+funding: []
 parts: []
 relations: []

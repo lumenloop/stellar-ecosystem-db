@@ -1,5 +1,7 @@
 title: Bexo
 type: project
+status: unknown
+page: lumenloop.com/projects/bexo
 other_names: null
 parent: null
 description: Bexo is a self-custodial crypto wallet and payments app for Latin America. Users can buy, sell and swap crypto against pesos, pay at merchant QR codes, and send funds to other users by nickname.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6fLkb1FwSPyujG
   total_paid_usd: 9000
+funding: []
 parts: []
 relations: []

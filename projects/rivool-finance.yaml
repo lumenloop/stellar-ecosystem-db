@@ -1,5 +1,7 @@
 title: Rivool Finance
 type: project
+status: operating
+page: lumenloop.com/projects/rivool-finance
 other_names:
   - 'Rivool Finance: RWA in Emerging Markets'
   - Rivool
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqDT4SC63de4JdX
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

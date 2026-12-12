@@ -1,5 +1,7 @@
 title: Shiga
 type: project
+status: unknown
+page: lumenloop.com/projects/shiga
 other_names: null
 parent: null
 description: Shiga Digital Inc. is a U.S.-based fintech company specializing in blockchain and cloud technology, offering decentralized finance solutions to enhance financial accessibility in Africa. Their services include a decentralized banking platform that allows enterprises to manage wallets and access real-world finance, facilitating seamless transactions between stablecoins and fiat currencies.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

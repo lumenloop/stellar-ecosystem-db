@@ -1,5 +1,7 @@
 title: Astrograph
 type: project
+status: shut_down
+page: lumenloop.com/projects/astrograph
 other_names: null
 parent: null
 description: Astrograph is a GraphQL server for the Stellar network that simplifies the development of Stellar-based applications by providing a single interface to access both current and historical ledger data, including real-time updates.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpR7pkCjncJOfT3
   total_paid_usd: 10050.82
+funding: []
 parts: []
 relations: []

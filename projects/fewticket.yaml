@@ -1,5 +1,7 @@
 title: Fewticket
 type: project
+status: operating
+page: lumenloop.com/projects/fewticket
 other_names: null
 parent: null
 description: Fewticket is a digital ticketing platform where organizers create events, sell tickets and check in attendees with QR codes, and attendees discover and buy tickets.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recV2lnVEljSRjLjo
   total_paid_usd: 65650
+funding: []
 parts: []
 relations: []

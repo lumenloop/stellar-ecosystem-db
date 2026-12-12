@@ -1,5 +1,7 @@
 title: Kotani Pay
 type: project
+status: unknown
+page: lumenloop.com/projects/kotani-pay
 other_names: null
 parent: null
 description: Stablecoin payments without the need for an Internet connection or a bank account.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9ylKAGxTVT4Lex
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

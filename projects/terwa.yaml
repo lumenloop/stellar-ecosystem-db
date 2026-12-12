@@ -1,5 +1,7 @@
 title: TERWA
 type: project
+status: operating
+page: lumenloop.com/projects/terwa
 other_names: null
 parent: null
 description: TERWA is an en primeur platform for buying fine wine allocations reserved directly from estates, run by the Bordeaux wine merchant BTC-WINE. Buyers pay with stablecoins and receive a certificate of ownership in their wallet for a set of bottles across several vintages, which they can have delivered at each release, keep or resell.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recub0G7qf25j381y
   total_paid_usd: 97240
+funding: []
 parts: []
 relations: []

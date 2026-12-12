@@ -1,5 +1,7 @@
 title: Talwex
 type: project
+status: unknown
+page: lumenloop.com/projects/talwex
 other_names: null
 parent: null
 description: Talwex is a bond infrastructure platform for issuers, fund managers and investors. It handles bond onboarding, coupon distributions, the investor registry, compliance and reporting, and lets bonds trade with transfer restrictions applied automatically.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recK1Xh6hgHosxmbt
   total_paid_usd: 45000
+funding: []
 parts: []
 relations: []

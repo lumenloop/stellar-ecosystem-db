@@ -1,5 +1,7 @@
 title: Visa
 type: institution
+status: operating
+page: lumenloop.com/projects/visa
 other_names: null
 parent: null
 description: Visa is a global payments network supporting card and cross-border settlement across more than 200 countries and territories. Its stablecoin settlement platform enables issuers and acquirers to settle obligations in USDC, EURC, and other regulated stablecoins.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Tokeshare
 type: project
+status: operating
+page: lumenloop.com/projects/tokeshare
 other_names: null
 parent: null
 description: Tokeshare is a marketplace for tokenized real-world assets. Investors buy fractional shares of real estate, local businesses, vehicles, gold and stock indexes with stablecoins, receive their share of each asset's revenue on-chain, such as monthly USDC dividends, and can sell back to Tokeshare to exit.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFXz7DtcwZ9JzFJ
   total_paid_usd: 39900
+funding: []
 parts: []
 relations: []

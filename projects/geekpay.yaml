@@ -1,5 +1,7 @@
 title: GeekPay
 type: project
+status: operating
+page: lumenloop.com/projects/geekpay
 other_names: null
 parent: null
 description: GeekPay is a non-custodial stablecoin payments platform for companies, contractors, and AI agents. It supports batch payroll, invoicing, claimable payment links, and automated agent payments across wallets.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9aQw2g5pM7U7ep
   total_paid_usd: 0
+funding: []
 parts: []
 relations: []

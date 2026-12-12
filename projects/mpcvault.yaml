@@ -1,5 +1,7 @@
 title: MPCVault
 type: project
+status: operating
+page: lumenloop.com/projects/mpcvault
 other_names: null
 parent: null
 description: MPCVault is a self-custody MPC wallet and treasury platform for crypto funds, market makers, OTC desks, exchanges and DAOs. Teams hold assets in shared vaults with approval policies and use it for payments, trading, DeFi and API-based operations.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqthdtpf2npbyzy
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

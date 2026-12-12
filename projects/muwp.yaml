@@ -1,5 +1,7 @@
 title: MUWP
 type: project
+status: unknown
+page: lumenloop.com/projects/muwp
 other_names:
   - MUWPAY
 parent: null
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/rec0qoMTxCX2xgOAZ
     - communityfund.stellar.org/submissions/recmvpMI0UZ6fy1ab
   total_paid_usd: 133950
+funding: []
 parts: []
 relations: []

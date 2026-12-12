@@ -1,5 +1,7 @@
 title: Allium
 type: project
+status: operating
+page: lumenloop.com/projects/allium
 other_names: null
 parent: null
 description: Allium is an enterprise blockchain data platform providing enriched real-time and historical on-chain datasets, analytics dashboards, and APIs for financial institutions, protocols, and ecosystem teams.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

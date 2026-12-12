@@ -1,5 +1,7 @@
 title: Certik
 type: service-provider
+status: operating
+page: lumenloop.com/projects/certik
 other_names:
   - Skynet
 parent: null
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYJNdSR6lx5fl4w
   total_paid_usd: 49997
+funding: []
 parts: []
 relations: []

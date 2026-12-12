@@ -1,5 +1,7 @@
 title: ZKELLA
 type: project
+status: operating
+page: lumenloop.com/projects/zkella
 other_names: null
 parent: null
 description: ZKELLA is an open-source confidential finance layer for Soroban that enables private transfers, confidential asset flows, and compliance-ready selective disclosure using zero-knowledge proofs and opt-in viewing keys.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9KPsHHPpwSAA64
   total_paid_usd: 129078
+funding: []
 parts: []
 relations: []

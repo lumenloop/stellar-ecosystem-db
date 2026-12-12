@@ -1,5 +1,7 @@
 title: Squid Router
 type: project
+status: operating
+page: lumenloop.com/projects/squid-router
 other_names:
   - Squid
   - 0xSquid
@@ -44,6 +46,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

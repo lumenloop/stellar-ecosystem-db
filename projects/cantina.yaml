@@ -1,5 +1,7 @@
 title: Cantina
 type: service-provider
+status: unknown
+page: lumenloop.com/projects/cantina
 other_names: null
 parent: null
 description: Web3 security platform providing smart contract audits, bug bounties, security competitions, and managed detection services.
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

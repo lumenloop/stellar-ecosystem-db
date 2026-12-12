@@ -1,5 +1,7 @@
 title: Stabble
 type: project
+status: unknown
+page: lumenloop.com/projects/stabble
 other_names: null
 parent: null
 description: Stabble is a liquidity and trading protocol for stablecoins, with StableSwap pools for low-slippage swaps and multi-token liquidity vaults.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYIEeYnMBmuyBmT
   total_paid_usd: 144100
+funding: []
 parts: []
 relations: []

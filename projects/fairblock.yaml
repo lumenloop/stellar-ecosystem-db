@@ -1,5 +1,7 @@
 title: Fairblock
 type: project
+status: unknown
+page: lumenloop.com/projects/fairblock
 other_names: null
 parent: null
 description: Fairblock builds confidentiality tools for payments and applications. Developers can add encrypted transfer amounts and balances to stablecoins without users changing wallets, with selective disclosure, address screening and other compliance controls.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJbAw5nnUU1ZUmb
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

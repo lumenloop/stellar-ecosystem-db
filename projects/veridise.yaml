@@ -1,5 +1,7 @@
 title: Veridise
 type: service-provider
+status: unknown
+page: lumenloop.com/projects/veridise
 other_names: null
 parent: null
 description: Smart contract audits and blockchain security tools using formal methods and automated analysis.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

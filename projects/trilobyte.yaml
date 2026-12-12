@@ -1,5 +1,7 @@
 title: Trilobyte
 type: project
+status: unknown
+page: lumenloop.com/projects/trilobyte
 other_names: null
 parent: null
 description: Trilobyte is a non-custodial lending protocol that brings real-world credit on-chain, with loans underwritten on verified cash flow, secured by tokenized real-world assets, and settled in stablecoins.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recq35w2zW5FQu4tY
   total_paid_usd: 119000
+funding: []
 parts: []
 relations: []

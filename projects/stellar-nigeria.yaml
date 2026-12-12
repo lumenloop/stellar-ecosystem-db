@@ -1,5 +1,7 @@
 title: Stellar Nigeria
 type: chapter
+status: operating
+page: lumenloop.com/projects/stellar-nigeria
 other_names: null
 parent: null
 description: The Stellar Ambassador Program's chapter in Nigeria.
@@ -37,6 +39,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

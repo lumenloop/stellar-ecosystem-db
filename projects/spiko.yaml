@@ -1,5 +1,7 @@
 title: Spiko
 type: project
+status: operating
+page: lumenloop.com/projects/spiko
 other_names: null
 parent: null
 description: Tokenized money market fund platform enabling users to earn daily interest on cash through Treasury Bill investments.
@@ -45,5 +47,6 @@ mainnet:
       auditor: Halborn
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

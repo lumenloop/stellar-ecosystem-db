@@ -1,5 +1,7 @@
 title: Scopuly
 type: project
+status: operating
+page: lumenloop.com/projects/scopuly
 other_names: null
 parent: null
 description: Scopuly is a self-custody crypto wallet for everyday users, available on phone, desktop, web and as a browser extension. People use it to hold and send assets, trade and swap, add to liquidity pools, and buy or sell crypto with cards and bank transfers.
@@ -58,5 +60,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoGxVg899tOZr5o
   total_paid_usd: 48000
+funding: []
 parts: []
 relations: []

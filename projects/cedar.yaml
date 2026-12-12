@@ -1,5 +1,7 @@
 title: CEDAR
 type: project
+status: operating
+page: lumenloop.com/projects/cedar
 other_names: null
 parent: null
 description: Cedar Money is a platform that simplifies cross-border transactions for businesses and individuals, enabling high-volume payments globally with competitive exchange rates and efficient processing.
@@ -42,5 +44,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-9ef8-7ad0-95da-3fcba616a381
+    program: enterprise_fund
+    recipient: CEDAR
+    title: Investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: null
+    standing: active
+    acquirer: null
+    note: On the Enterprise Fund portfolio page (#18).
+    sources:
+      - stellar.org/enterprise-fund/portfolio
 parts: []
 relations: []

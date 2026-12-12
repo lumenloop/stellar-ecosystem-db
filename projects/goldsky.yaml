@@ -1,5 +1,7 @@
 title: Goldsky
 type: project
+status: operating
+page: lumenloop.com/projects/goldsky
 other_names: null
 parent: null
 description: Offering builders access to real-time, high-performance Soroban data indexing and to a CC0-licensed public good dataset.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recnHUE6Wv5qJbloO
   total_paid_usd: 128000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Neon Wallet
 type: project
+status: operating
+page: lumenloop.com/projects/neon-wallet
 other_names: null
 parent: null
 description: Neon Wallet is an open-source self-custody wallet from City of Zion for desktop and mobile, for managing assets across several blockchains in one app.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recAWuToMsPa2Fops
   total_paid_usd: 38700
+funding: []
 parts: []
 relations: []

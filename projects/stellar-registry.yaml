@@ -1,5 +1,7 @@
 title: Stellar Registry
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-registry
 other_names: null
 parent: The Aha Company
 description: A naming and discovery system for deployed smart contracts on the Stellar network. Lets developers browse WebAssembly modules (WASMs) and live contract instances by name, and import contract clients directly in Soroban projects via a Rust crate (`cargo add stellar-registry`).
@@ -52,6 +54,7 @@ scf:
     - communityfund.stellar.org/submissions/rec1VCkKFipVzksgb
     - communityfund.stellar.org/submissions/rec1Ge0O0Citp1sZG
   total_paid_usd: 117500
+funding: []
 parts: []
 relations:
   -

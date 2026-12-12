@@ -1,5 +1,7 @@
 title: Pluto Loans
 type: project
+status: shut_down
+page: lumenloop.com/projects/pluto-loans
 other_names:
   - Pluto Loans B2B
 parent: null
@@ -51,5 +53,6 @@ scf:
     - communityfund.stellar.org/submissions/reccHsP7ESotRVcIv
     - communityfund.stellar.org/submissions/recVYQzThUCdFa0N5
   total_paid_usd: 141180
+funding: []
 parts: []
 relations: []

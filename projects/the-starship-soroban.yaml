@@ -1,5 +1,7 @@
 title: The Starship Soroban
 type: project
+status: unknown
+page: lumenloop.com/projects/the-starship-soroban
 other_names: null
 parent: null
 description: Starship Soroban is a bilingual, gamified platform that teaches Soroban smart contracts to Turkish and English speakers through interactive modules and quizzes.
@@ -38,5 +40,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec2ZXjpkY4lCdRpV
   total_paid_usd: 10000
+funding: []
 parts: []
 relations: []

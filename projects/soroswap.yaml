@@ -1,5 +1,7 @@
 title: Soroswap
 type: project
+status: operating
+page: lumenloop.com/projects/soroswap
 other_names:
   - Soroswap.Finance
 parent: PaltaLabs
@@ -68,6 +70,7 @@ scf:
     - communityfund.stellar.org/submissions/recfVynUAvAjZO4Nj
     - communityfund.stellar.org/submissions/recWFIADW1gqmyvl7
   total_paid_usd: 346750
+funding: []
 parts: []
 relations:
   -

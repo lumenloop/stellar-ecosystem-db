@@ -1,5 +1,7 @@
 title: DeFa
 type: project
+status: operating
+page: lumenloop.com/projects/defa
 other_names:
   - DeFa by InvoiceMate
 parent: null
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

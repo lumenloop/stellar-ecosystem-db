@@ -1,5 +1,7 @@
 title: Privy
 type: project
+status: operating
+page: lumenloop.com/projects/privy
 other_names: null
 parent: null
 description: Wallet infrastructure platform providing low-level APIs for onboarding, authentication, and asset management. Privy powers 120M+ accounts with embedded wallets and multi-chain support — including Stellar Tier 2 — enabling developers to build seamless onchain payment and user management experiences.
@@ -38,5 +40,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

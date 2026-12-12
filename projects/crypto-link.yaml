@@ -1,5 +1,7 @@
 title: Crypto Link
 type: project
+status: unknown
+page: lumenloop.com/projects/crypto-link
 other_names: null
 parent: null
 description: Discord bot which enables p2p transactions, payments and community monetization.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recsOeH8VBQkVx4KL
   total_paid_usd: 3606.28
+funding: []
 parts: []
 relations: []

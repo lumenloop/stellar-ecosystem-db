@@ -1,5 +1,7 @@
 title: Soroban ELK
 type: project
+status: unknown
+page: lumenloop.com/projects/soroban-elk
 other_names:
   - Stellar Command Insights
   - Soroban Command Insights
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recR4ULg6RudZEquX
   total_paid_usd: 35000
+funding: []
 parts: []
 relations: []

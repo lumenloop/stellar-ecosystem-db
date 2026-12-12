@@ -1,5 +1,7 @@
 title: InfStones
 type: project
+status: unknown
+page: lumenloop.com/projects/infstones
 other_names: null
 parent: null
 description: Provide Horizon and Soroban API developer access via an auto-scaling cluster with a freemium endpoint and support structure.
@@ -52,5 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/rectOzAPw9WZwU8ec
     - communityfund.stellar.org/submissions/rec14mcRMcEixJXEg
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

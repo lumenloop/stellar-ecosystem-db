@@ -1,5 +1,7 @@
 title: Stellar Vietnam
 type: chapter
+status: operating
+page: lumenloop.com/projects/stellar-vietnam
 other_names: null
 parent: null
 description: The Stellar Ambassador Program's chapter in Vietnam.
@@ -36,6 +38,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

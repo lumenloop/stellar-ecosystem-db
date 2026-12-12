@@ -1,5 +1,7 @@
 title: Octarine
 type: project
+status: unknown
+page: lumenloop.com/projects/octarine
 other_names: null
 parent: Mystic
 description: Octarine is an RFQ marketplace for instantly selling tokenized real-world assets such as tokenized funds and T-bills. Holders list an asset and trading firms bid a discount per day of the issuer's redemption time, the winning bid settles in a single atomic transaction for stablecoins, and lending markets can plug it in as a fallback liquidator for tokenized collateral.
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recbRpXosPJ3lhhgr
   total_paid_usd: 38910
+funding: []
 parts: []
 relations:
   -

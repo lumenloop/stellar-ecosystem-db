@@ -1,5 +1,7 @@
 title: PaltaLabs
 type: studio
+status: operating
+page: lumenloop.com/projects/paltalabs
 other_names:
   - Palta Labs
 parent: null
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJQim9ECmh1eajZ
   total_paid_usd: 25000
+funding: []
 parts:
   -
     slug: create-soroban-dapp

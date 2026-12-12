@@ -1,5 +1,7 @@
 title: Alula
 type: project
+status: operating
+page: lumenloop.com/projects/alula
 other_names: null
 parent: null
 description: Alula is a lending protocol with looping functionality on Stellar. It relies on the network's low-cost transactions and efficient Soroban platform to deliver best-in-class service to its users, diversifying the DeFi ecosystem.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4psH9A8FOTGwcv
   total_paid_usd: 145000
+funding: []
 parts: []
 relations: []

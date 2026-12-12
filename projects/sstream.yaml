@@ -1,5 +1,7 @@
 title: SStream
 type: project
+status: unknown
+page: lumenloop.com/projects/sstream
 other_names: null
 parent: null
 description: Composable streaming payments on Soroban.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recnfJhEt3t2QogUI
   total_paid_usd: 36000
+funding: []
 parts: []
 relations: []

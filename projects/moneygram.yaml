@@ -1,5 +1,7 @@
 title: MoneyGram
 type: institution
+status: operating
+page: lumenloop.com/projects/moneygram
 other_names: null
 parent: null
 description: MoneyGram is a global money-transfer company operating in over 200 countries and territories. On Stellar, it runs MoneyGram Access, which lets people convert between cash and USDC at participating MoneyGram locations.
@@ -47,5 +49,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-dda7-748c-b6f0-50bd3b51a0c5
+    program: sdf_treasury
+    recipient: MoneyGram
+    title: Minority stake and board seat
+    track: null
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2023-08
+    standing: active
+    acquirer: null
+    note: From SDF's operational treasury during the Madison Dearborn Partners buyout.
+    sources:
+      - lumenloop.com/news/stellar-invests-moneygram-gets-seat-board
+      - stellar.org/blog/foundation-news/sdfs-investment-in-moneygram-international
 parts: []
 relations: []

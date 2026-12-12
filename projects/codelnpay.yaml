@@ -1,5 +1,7 @@
 title: CodeLnPay
 type: project
+status: unknown
+page: lumenloop.com/projects/codelnpay
 other_names: null
 parent: null
 description: CodeLnPay offers cross-border salary payments to help African-based remote workers seamlessly collect their income.
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/rec5hY727ovjmxujE
     - communityfund.stellar.org/submissions/recizcXIHuujAo1nU
   total_paid_usd: 147223
+funding: []
 parts: []
 relations: []

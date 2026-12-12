@@ -1,5 +1,7 @@
 title: PipeOps
 type: project
+status: unknown
+page: lumenloop.com/projects/pipeops
 other_names: null
 parent: null
 description: PipeOps is a cloud Infrastructure product that allows for devs to deploy, automate, manage and scale their cloud Operations easily.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpCRmHBSmkdBEr9
   total_paid_usd: 48000
+funding: []
 parts: []
 relations: []

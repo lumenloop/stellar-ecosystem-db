@@ -1,5 +1,7 @@
 title: Mimoto
 type: project
+status: unknown
+page: lumenloop.com/projects/mimoto
 other_names: null
 parent: null
 description: Mimoto uses ZK proofs for swift, secure identity verification in payments, protecting user privacy and financial safety.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recvAM8g3CmmFQM1p
   total_paid_usd: 30000
+funding: []
 parts: []
 relations: []

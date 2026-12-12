@@ -1,5 +1,7 @@
 title: Piggy Wallet
 type: project
+status: unknown
+page: lumenloop.com/projects/piggy-wallet
 other_names: null
 parent: null
 description: Piggy Wallet is a family finance app where parents manage allowances, chores and savings goals for their kids, with parental controls and approvals. It is self-custodial and uses USDC for balances and optional yield-based savings.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQHRnfle6xLMr1J
   total_paid_usd: 112500
+funding: []
 parts: []
 relations: []

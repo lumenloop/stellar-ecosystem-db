@@ -1,5 +1,7 @@
 title: AuraPay
 type: project
+status: unknown
+page: lumenloop.com/projects/aurapay
 other_names: null
 parent: null
 description: A licensed Fintech company in Europe allowing Latin Americans to send money back home.
@@ -44,5 +46,6 @@ scf:
     - communityfund.stellar.org/submissions/recjKlTlDgoV5dgAr
     - communityfund.stellar.org/submissions/recziPrVKcJ52HPDT
   total_paid_usd: 120300
+funding: []
 parts: []
 relations: []

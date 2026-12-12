@@ -1,5 +1,7 @@
 title: Huma
 type: project
+status: operating
+page: lumenloop.com/projects/huma
 other_names: null
 parent: null
 description: Huma Finance is the first Payment Financing (PayFi) network, designed to provide instant liquidity solutions for global payments by leveraging blockchain technology.
@@ -53,5 +55,38 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rectN6ErZmODHk69p
   total_paid_usd: 50000
+funding:
+  -
+    id: 01a26beb-b313-7aeb-8686-8cf2ba6385d3
+    program: sdf_assets_liquidity
+    recipient: Huma
+    title: Arf RWA tranche
+    track: null
+    instrument: asset_allocation
+    amount_usd: 10000000
+    undisclosed: false
+    announced_on: 2024-09
+    standing: active
+    acquirer: null
+    note: $10M into the Arf real-world-asset yield tranche on Huma.
+    sources:
+      - lumenloop.com/news/tokenized-rwa-platform-huma-finance-gets-38m-investment
+  -
+    id: 01a26beb-b086-7590-abaa-41da2303b4ae
+    program: enterprise_fund
+    recipient: Huma
+    title: Investment in 00 Holdings (Arf and Huma)
+    track: core
+    instrument: null
+    amount_usd: 1000000
+    undisclosed: false
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: Q3 2024, into 00 Holdings, the holding company of the merged Arf and Huma.
+    sources:
+      - stellar.org/enterprise-fund/portfolio
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
+      - theblock.co/post/288869
 parts: []
 relations: []

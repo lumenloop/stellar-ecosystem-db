@@ -1,5 +1,7 @@
 title: Blade
 type: project
+status: unknown
+page: lumenloop.com/projects/blade
 other_names:
   - 'Blade: TradFi to DeFi Bridge'
 parent: null
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recggPol2z3X8Ndoi
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

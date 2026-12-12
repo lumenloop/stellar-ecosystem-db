@@ -1,5 +1,7 @@
 title: Metafyed
 type: project
+status: unknown
+page: lumenloop.com/projects/metafyed
 other_names: null
 parent: null
 description: Revolutionizing access to Real World Assets in Asia through tokenization.
@@ -30,7 +32,8 @@ attributes:
   tags:
     - Real-World Assets
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Asia Pacific
   based_in: Canada
 images:
   icon: https://media.lumenloop.com/projects/metafyed/apple_touch.png
@@ -46,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec0OaOoRwjfSdS58
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

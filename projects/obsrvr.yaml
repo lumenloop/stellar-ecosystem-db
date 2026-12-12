@@ -1,5 +1,7 @@
 title: Obsrvr
 type: project
+status: operating
+page: lumenloop.com/projects/obsrvr
 other_names: null
 parent: null
 description: 'Obsrvr provides data infrastructure for developers: Prism, a block explorer that decodes transactions and contract events; data APIs and pipelines; Radar, a validator network explorer; and validator operations.'
@@ -63,6 +65,7 @@ scf:
     - communityfund.stellar.org/submissions/recIq2Bw2qTFRqVVA
     - communityfund.stellar.org/submissions/recflERuJPfc0UOvu
   total_paid_usd: 166499.7
+funding: []
 parts:
   -
     slug: nebu

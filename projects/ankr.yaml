@@ -1,5 +1,7 @@
 title: Ankr
 type: service-provider
+status: operating
+page: lumenloop.com/projects/ankr
 other_names: null
 parent: null
 description: Decentralized Web3 infrastructure provider offering public, premium, and archive Stellar Soroban RPC and Horizon API endpoints.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

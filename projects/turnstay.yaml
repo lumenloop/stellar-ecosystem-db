@@ -1,5 +1,7 @@
 title: Turnstay
 type: project
+status: operating
+page: lumenloop.com/projects/turnstay
 other_names:
   - TurnStay
 parent: null
@@ -40,5 +42,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-c20d-7e9c-abe3-3f21049b4822
+    program: enterprise_fund
+    recipient: Turnstay
+    title: Co-investment with CV VC
+    track: null
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: null
+    standing: active
+    acquirer: null
+    note: Co-invested with CV VC.
+    sources:
+      - lumenloop.com/media/stellar-x-cv-labs-founders-funds
+      - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Liquify
 type: project
+status: unknown
+page: lumenloop.com/projects/liquify
 other_names:
   - Infrastructure Support Liquify
 parent: null
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwmnjnzr62St3sf
   total_paid_usd: 12500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Perun
 type: project
+status: unknown
+page: lumenloop.com/projects/perun
 other_names:
   - Perun State Channels
 parent: null
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recka4IUGyCSpMaKW
     - communityfund.stellar.org/submissions/recWpw21bCgqWztUk
   total_paid_usd: 174800
+funding: []
 parts: []
 relations: []

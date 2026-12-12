@@ -1,5 +1,7 @@
 title: Tender
 type: project
+status: operating
+page: lumenloop.com/projects/tender
 other_names: null
 parent: null
 description: Tender is a crypto payment gateway for businesses, with checkout, point-of-sale and API tools to accept payments, convert them, and pay out to bank accounts, MoneyGram or wallets.
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recfM1KACX9MAIkfb
   total_paid_usd: 120000
+funding: []
 parts: []
 relations: []

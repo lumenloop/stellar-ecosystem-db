@@ -1,5 +1,7 @@
 title: lomi.
 type: project
+status: unknown
+page: lumenloop.com/projects/lomi
 other_names: null
 parent: null
 description: lomi. is a payment processing platform for francophone West Africa (UEMOA). Merchants use its hosted checkout, payment links, subscriptions, payouts, and APIs to accept mobile money and card payments across XOF, USD, and EUR.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recvcNxlgyqrKDusT
   total_paid_usd: 57000
+funding: []
 parts: []
 relations: []

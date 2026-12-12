@@ -1,5 +1,7 @@
 title: Assay
 type: project
+status: operating
+page: lumenloop.com/projects/assay
 other_names: null
 parent: null
 description: Assay is an open proof-of-reserves system for tokenized real-world assets and stablecoins. It provides a public reserve board, an on-chain Soroban reserve registry for signed attestations, and a fail-closed circuit breaker contract for lending markets and vaults.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recWlA8kWgkwt2Blv
   total_paid_usd: 0
+funding: []
 parts: []
 relations: []

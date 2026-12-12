@@ -1,5 +1,7 @@
 title: Solarkraft
 type: project
+status: unknown
+page: lumenloop.com/projects/solarkraft
 other_names: null
 parent: null
 description: Runtime monitoring of Soroban smart contracts to aid developers and auditors in finding critical bugs before and in production.
@@ -43,5 +45,6 @@ scf:
     - communityfund.stellar.org/submissions/rec05ielYqgWQu4OH
     - communityfund.stellar.org/submissions/recTmGxt9atX6ovnz
   total_paid_usd: 117000
+funding: []
 parts: []
 relations: []

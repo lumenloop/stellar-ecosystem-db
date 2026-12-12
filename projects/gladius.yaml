@@ -1,5 +1,7 @@
 title: Gladius
 type: project
+status: unknown
+page: lumenloop.com/projects/gladius
 other_names:
   - 'Gladius: play'
   - ' learn'
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recfsyLeAtOamI3vm
   total_paid_usd: 45000
+funding: []
 parts: []
 relations: []

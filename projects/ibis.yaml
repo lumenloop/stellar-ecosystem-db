@@ -1,5 +1,7 @@
 title: Ibis
 type: project
+status: unknown
+page: lumenloop.com/projects/ibis
 other_names: null
 parent: null
 description: Ibis is a self-custody stablecoin wallet for freelancers in Latin America to get paid by international clients, exchange and send money, with an API that lets businesses fund payouts in stablecoins and settle them in bolivares.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUoLSNwuzcfj8oL
   total_paid_usd: 60600
+funding: []
 parts: []
 relations: []

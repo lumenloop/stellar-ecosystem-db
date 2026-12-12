@@ -1,5 +1,7 @@
 title: Policywright
 type: project
+status: unknown
+page: lumenloop.com/projects/policywright
 other_names: null
 parent: null
 description: Policywright is an open-source toolkit that turns a performed or simulated transaction into a least-privilege OpenZeppelin smart-account authorization policy. It derives contract-scoped rules, composes or generates Soroban policy contracts, and verifies them with a dry-run before installation.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recdYirBtCwecAipc
   total_paid_usd: 33000
+funding: []
 parts: []
 relations: []

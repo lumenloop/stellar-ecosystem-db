@@ -1,5 +1,7 @@
 title: FijiCoin
 type: project
+status: shut_down
+page: lumenloop.com/projects/fijicoin
 other_names: null
 parent: null
 description: FijiCoin is a remittance and fiat-collateralized Fijian Dollar stablecoin initiative aimed at providing lower-cost cross-border transfers and fiat on/off-ramps across Fiji and the South Pacific.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recSS7NnNEi1Fa3eM
   total_paid_usd: 53569.87
+funding: []
 parts: []
 relations: []

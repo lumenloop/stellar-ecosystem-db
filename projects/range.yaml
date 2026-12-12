@@ -1,5 +1,7 @@
 title: Range
 type: project
+status: operating
+page: lumenloop.com/projects/range
 other_names:
   - 'Range: Cross-chain intelligence platform'
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4UKnF7XHEOHxGc
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

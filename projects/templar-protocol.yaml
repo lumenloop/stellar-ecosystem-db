@@ -1,5 +1,7 @@
 title: Templar Protocol
 type: project
+status: operating
+page: lumenloop.com/projects/templar-protocol
 other_names:
   - Templar
 parent: null
@@ -47,5 +49,6 @@ mainnet:
       auditor: Halborn
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

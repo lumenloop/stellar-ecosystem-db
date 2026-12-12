@@ -1,5 +1,7 @@
 title: Utoken
 type: project
+status: unknown
+page: lumenloop.com/projects/utoken
 other_names:
   - Upesa (formerly utoken)
   - Liquid by Upesa
@@ -59,5 +61,6 @@ scf:
     - communityfund.stellar.org/submissions/rec4AtmuZ3tC2S6WP
     - communityfund.stellar.org/submissions/recjh7svJ58hpDwNV
   total_paid_usd: 146295
+funding: []
 parts: []
 relations: []

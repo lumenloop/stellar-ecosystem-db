@@ -1,5 +1,7 @@
 title: Sub Rosa
 type: project
+status: operating
+page: lumenloop.com/projects/sub-rosa
 other_names: null
 parent: null
 description: Sub Rosa is an open-source Soroban protocol for cryptographically sealed bidding and enforceable asset settlement. It combines timelocked bid commitments with smart contract escrow so auction participants can run confidential rounds with verifiable clearing and refunds.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recIP9uD2H3Zp62iN
   total_paid_usd: 0
+funding: []
 parts: []
 relations: []

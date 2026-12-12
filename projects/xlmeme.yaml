@@ -1,5 +1,7 @@
 title: Xlmeme
 type: project
+status: unknown
+page: lumenloop.com/projects/xlmeme
 other_names:
   - XL
 parent: null
@@ -46,5 +48,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Guava
 type: service-provider
+status: operating
+page: lumenloop.com/projects/guava
 other_names: null
 parent: null
 description: Guava Global is a web3 marketing, events, and ecosystem growth agency supporting developer workshops, community activations, and builder initiatives.
@@ -38,5 +40,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

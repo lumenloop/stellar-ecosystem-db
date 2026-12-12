@@ -1,5 +1,7 @@
 title: OpenZeppelin
 type: service-provider
+status: operating
+page: lumenloop.com/projects/openzeppelin
 other_names: null
 parent: null
 description: OpenZeppelin is a recognized leader in blockchain security and smart contract development, known for creating widely-used frameworks and tooling. They are partnering with the Stellar Development Foundation to bring their expertise to Soroban—by developing the Stellar Library, conducting security audits, and providing open-source tools.
@@ -85,5 +87,6 @@ mainnet:
       auditor: OpenZeppelin
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Flutterwave
 type: project
+status: operating
+page: lumenloop.com/projects/flutterwave
 other_names: null
 parent: null
 description: Flutterwave is a fintech company that provides payment infrastructure for global merchants and service providers, enabling businesses to accept payments in over 150 currencies through various channels.
@@ -46,5 +48,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

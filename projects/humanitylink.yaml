@@ -1,5 +1,7 @@
 title: HumanityLink
 type: project
+status: unknown
+page: lumenloop.com/projects/humanitylink
 other_names: null
 parent: null
 description: 'HumanityLink is a social impact company that builds communication and payment tools for aid organizations. Its Enable product delivers aid as digital dollars: recipients get a wallet through WhatsApp, spend with a QR code at participating merchants who use a point-of-sale app, and can cash out at MoneyGram locations.'
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZeBSnr1JqjPt4C
   total_paid_usd: 45600
+funding: []
 parts: []
 relations: []

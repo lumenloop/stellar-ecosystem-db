@@ -1,5 +1,7 @@
 title: Lumen Loop
 type: project
+status: operating
+page: lumenloop.com/projects/lumen-loop
 other_names: null
 parent: null
 description: Lumen Loop aggregates the latest news, projects and events from the Stellar ecosystem into one central hub.
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recvuncPCLe4CJJZE
     - communityfund.stellar.org/submissions/recykPUbTomMW5wis
   total_paid_usd: 155720
+funding: []
 parts: []
 relations: []

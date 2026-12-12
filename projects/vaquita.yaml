@@ -1,5 +1,7 @@
 title: Vaquita
 type: project
+status: operating
+page: lumenloop.com/projects/vaquita
 other_names: null
 parent: null
 description: Vaquita is a savings app that turns saving into a game. Users lock deposits for a set period to earn yield, and those who withdraw early give up part of their returns to the savers who stay.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recf0kKLHyFBwSHmL
   total_paid_usd: 64900
+funding: []
 parts: []
 relations: []

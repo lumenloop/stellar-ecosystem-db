@@ -1,5 +1,7 @@
 title: Onboard
 type: project
+status: unknown
+page: lumenloop.com/projects/onboard
 other_names: null
 parent: null
 description: Onboard is a licensed cross-border payments platform offering a consumer mobile app, virtual accounts, cards, and a business payouts API. Users and businesses hold multi-currency balances and send local-currency payouts across global corridors.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYkVbw1IA77YLkt
   total_paid_usd: 26700
+funding: []
 parts: []
 relations: []

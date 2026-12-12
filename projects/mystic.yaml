@@ -1,5 +1,7 @@
 title: Mystic
 type: project
+status: operating
+page: lumenloop.com/projects/mystic
 other_names:
   - Mystic Finance
 parent: null
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqCzftyJOhfSKmB
   total_paid_usd: 47000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Komunitin
 type: project
+status: unknown
+page: lumenloop.com/projects/komunitin
 other_names: null
 parent: null
 description: Komunitin provides a payments system and marketplace for existing local currency exchange communities.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recNOhqg2m5UV2Eb8
   total_paid_usd: 44850
+funding: []
 parts: []
 relations: []

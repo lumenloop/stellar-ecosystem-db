@@ -1,5 +1,7 @@
 title: Lightsail
 type: studio
+status: operating
+page: lumenloop.com/projects/lightsail
 other_names: null
 parent: null
 description: Lightsail Network builds and maintains open-source infrastructure for Stellar developers and users, including SDKs, the Stellar apps for Ledger and Trezor hardware wallets, a public RPC endpoint and validators.
@@ -51,6 +53,7 @@ scf:
     - communityfund.stellar.org/submissions/rec26GYDnlt7ynMS8
     - communityfund.stellar.org/submissions/recuXNaVQvVk9xA0Y
   total_paid_usd: 67500
+funding: []
 parts: []
 relations:
   -

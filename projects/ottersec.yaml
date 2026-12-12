@@ -1,5 +1,7 @@
 title: OtterSec
 type: service-provider
+status: unknown
+page: lumenloop.com/projects/ottersec
 other_names: null
 parent: null
 description: OtterSec is a blockchain security firm specializing in comprehensive audits to protect blockchain projects across multiple networks.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUtPJPaKlIhvc6E
   total_paid_usd: 137500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Rails
 type: project
+status: operating
+page: lumenloop.com/projects/rails
 other_names: null
 parent: null
 description: Institutional-grade liquidity infrastructure on Stellar. Provides regulated vaults for crypto derivatives with high-speed settlement and on-chain verification.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

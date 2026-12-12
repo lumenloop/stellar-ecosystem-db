@@ -1,5 +1,7 @@
 title: Lend
 type: project
+status: unknown
+page: lumenloop.com/projects/lend
 other_names:
   - lend.xyz
   - Lend - Tokenized real estate on Stellar
@@ -49,5 +51,6 @@ scf:
     - communityfund.stellar.org/submissions/rec2QeA1y7ln6D3Ii
     - communityfund.stellar.org/submissions/reciJ66GV514CRUi4
   total_paid_usd: 177505.6
+funding: []
 parts: []
 relations: []

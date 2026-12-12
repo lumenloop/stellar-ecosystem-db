@@ -1,5 +1,7 @@
 title: WarpDrive
 type: project
+status: unknown
+page: lumenloop.com/projects/warpdrive
 other_names: null
 parent: null
 description: WarpDrive is a framework for running off-chain services such as bots, oracles and automation, with results verified by an operator set before Soroban contracts use them. It brings the WAVS execution model to Soroban.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recrR44zQfuU2hign
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

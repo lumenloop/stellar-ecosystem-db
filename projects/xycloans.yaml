@@ -1,5 +1,7 @@
 title: XycLoans
 type: project
+status: unknown
+page: lumenloop.com/projects/xycloans
 other_names: null
 parent: Xycloo Labs
 description: XycLoans is a decentralized flash loan protocol for Soroban smart contracts. Liquidity providers deposit tokens into pools, and borrowers access uncollateralized single-transaction loans for a fee.
@@ -56,6 +58,7 @@ scf:
     - communityfund.stellar.org/submissions/recbjvBMO5YVW5op0
     - communityfund.stellar.org/submissions/recenixBSty0Z0kdb
   total_paid_usd: 81800
+funding: []
 parts: []
 relations:
   -

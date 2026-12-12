@@ -1,5 +1,7 @@
 title: SiBorg
 type: project
+status: unknown
+page: lumenloop.com/projects/siborg
 other_names: null
 parent: null
 description: SiBorg is creating a decentralized monetization protocol that transforms media and creator visibility into a new asset class by tokenizing advertising spaces across various interfaces, enabling buyers to speculate on the future growth of publishers.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7DMQ1TCxcapjR3
   total_paid_usd: 95900
+funding: []
 parts: []
 relations: []

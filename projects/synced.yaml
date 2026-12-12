@@ -1,5 +1,7 @@
 title: Synced
 type: project
+status: unknown
+page: lumenloop.com/projects/synced
 other_names:
   - Synced Geo-Bounties
 parent: null
@@ -49,5 +51,6 @@ scf:
     - communityfund.stellar.org/submissions/reckgIzUF9nRueLhU
     - communityfund.stellar.org/submissions/recL1sSvlyjuSVJxK
   total_paid_usd: 76125
+funding: []
 parts: []
 relations: []

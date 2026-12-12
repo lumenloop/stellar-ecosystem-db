@@ -1,5 +1,7 @@
 title: Seidar
 type: project
+status: operating
+page: lumenloop.com/projects/seidar
 other_names: null
 parent: null
 description: Seidar is a non-custodial DeFi portfolio dashboard and execution workspace. Users connect wallets to track positions across protocols, swap tokens, trade perpetuals, lend and borrow, deposit into liquidity pools and vaults, and bridge assets with transaction simulation.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

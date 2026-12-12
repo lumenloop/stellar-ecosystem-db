@@ -1,5 +1,7 @@
 title: Reclaim
 type: project
+status: unknown
+page: lumenloop.com/projects/reclaim
 other_names:
   - Reclaim Protocol
   - 'zkFetch: zkTLS-Powered Oracle Solution'
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/recIJqhn2HhQ0tIFu
     - communityfund.stellar.org/submissions/recI47989fX12SZ6m
   total_paid_usd: 166000
+funding: []
 parts: []
 relations: []

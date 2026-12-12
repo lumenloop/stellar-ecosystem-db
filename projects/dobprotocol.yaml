@@ -1,5 +1,7 @@
 title: Dobprotocol
 type: project
+status: operating
+page: lumenloop.com/projects/dobprotocol
 other_names: null
 parent: null
 description: Decentralized protocol automating Real World Asset revenue distribution, enabling transparent and programmable yield sharing on Stellar.
@@ -33,7 +35,9 @@ attributes:
     - Real-World Assets
     - Tokenization
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
+    - Latin America
   based_in: Chile
 images:
   avatar: https://media.lumenloop.com/projects/dobprotocol/github_avatar.png
@@ -49,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/receknOibpqmOGkOH
   total_paid_usd: 143330
+funding: []
 parts: []
 relations: []

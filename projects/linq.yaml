@@ -1,5 +1,7 @@
 title: Linq
 type: project
+status: unknown
+page: lumenloop.com/projects/linq
 other_names: null
 parent: null
 description: Linq is a stablecoin payments app that lets people cash out crypto to Nigerian bank accounts, fund their wallet with naira, pay bills and save, with a merchant gateway for businesses to accept stablecoin payments.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recDM7afXOAQwZ3Vl
   total_paid_usd: 46800
+funding: []
 parts: []
 relations: []

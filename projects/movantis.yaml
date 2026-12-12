@@ -1,5 +1,7 @@
 title: Movantis
 type: project
+status: operating
+page: lumenloop.com/projects/movantis
 other_names: null
 parent: null
 description: Movantis is a cross-border payments infrastructure platform connecting traditional banking, local payment systems, and digital settlement rails. It enables businesses to settle cross-border stablecoin flows with regulated local fiat conversion and payout networks across the Americas.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

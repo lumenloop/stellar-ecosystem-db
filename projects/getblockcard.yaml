@@ -1,5 +1,7 @@
 title: GetBlockCard
 type: project
+status: shut_down
+page: lumenloop.com/projects/getblockcard
 other_names:
   - GetBlockCard.com
 parent: null
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTEBVyna1Qu0sly
   total_paid_usd: 28114.73
+funding: []
 parts: []
 relations: []

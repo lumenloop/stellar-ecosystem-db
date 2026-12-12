@@ -1,5 +1,7 @@
 title: Validation Cloud
 type: service-provider
+status: operating
+page: lumenloop.com/projects/validation-cloud
 other_names: null
 parent: null
 description: Enterprise Web3 infrastructure provider offering Stellar Soroban RPC, full-history archive RPC, and Horizon API endpoints for developers and institutions.
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

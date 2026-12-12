@@ -1,5 +1,7 @@
 title: Stellar Tools
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-tools
 other_names: null
 parent: null
 description: Enhancing Stellar's ecosystem with a comprehensive suite for asset management, NFT creation, and community engagement.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recL4qatBTjJgJh85
   total_paid_usd: 18700
+funding: []
 parts: []
 relations: []

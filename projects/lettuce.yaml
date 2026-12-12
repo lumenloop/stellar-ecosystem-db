@@ -1,5 +1,7 @@
 title: Lettuce
 type: project
+status: unknown
+page: lumenloop.com/projects/lettuce
 other_names: null
 parent: null
 description: Stellar-based point of sale (POS) Application.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recVosDQk5KM5Vj7Y
   total_paid_usd: 48714.05
+funding: []
 parts: []
 relations: []

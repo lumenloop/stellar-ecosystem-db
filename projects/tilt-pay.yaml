@@ -1,5 +1,7 @@
 title: Tilt Pay
 type: project
+status: operating
+page: lumenloop.com/projects/tilt-pay
 other_names: null
 parent: null
 description: Tilt Pay is a mobile payments app with NFC Tap-to-Pay that needs no card or terminal, plus instant transfers and USD/EUR accounts for freelancers, travelers and merchants.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTMTs7sqkQJZdgc
   total_paid_usd: 74400
+funding: []
 parts: []
 relations: []

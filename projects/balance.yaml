@@ -1,5 +1,7 @@
 title: Balance
 type: institution
+status: operating
+page: lumenloop.com/projects/balance
 other_names: null
 parent: null
 description: Balance is a Canadian insured digital asset custodian providing institutional custody, settlement, and fiat payment rails. It supports Stellar custody for XLM and USDC alongside Anchor Platform and Stellar Disbursement Platform integrations.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoDLXLmW1loZ0w4
   total_paid_usd: 37500
+funding: []
 parts: []
 relations: []

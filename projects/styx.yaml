@@ -1,5 +1,7 @@
 title: Styx
 type: project
+status: unknown
+page: lumenloop.com/projects/styx
 other_names:
   - 'Styx: A Soroban-Cosmos Bridge'
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reci8OPZVGDgt0ojE
   total_paid_usd: 43000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Allbridge
 type: project
+status: operating
+page: lumenloop.com/projects/allbridge
 other_names:
   - Allbridge Core
 parent: null
@@ -72,5 +74,6 @@ scf:
     - communityfund.stellar.org/submissions/recKNLK0K1U0wTGlU
     - communityfund.stellar.org/submissions/recK3ZLkeSHztasTM
   total_paid_usd: 184000
+funding: []
 parts: []
 relations: []

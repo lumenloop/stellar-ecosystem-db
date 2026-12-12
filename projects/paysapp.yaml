@@ -1,5 +1,7 @@
 title: Paysapp
 type: project
+status: unknown
+page: lumenloop.com/projects/paysapp
 other_names: null
 parent: null
 description: Paysapp is a platform that enables users to send Stellar assets via popular messaging apps like WhatsApp, Telegram, and others, using simple text commands for seamless transactions.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4C0qVstIHsPgm0
   total_paid_usd: 28236.8
+funding: []
 parts: []
 relations: []

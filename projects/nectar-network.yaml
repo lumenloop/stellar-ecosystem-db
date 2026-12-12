@@ -1,5 +1,7 @@
 title: Nectar Network
 type: project
+status: operating
+page: lumenloop.com/projects/nectar-network
 other_names: null
 parent: null
 description: Nectar Network is a keeper network for Soroban DeFi. Depositors pool USDC that keeper operators use to fill liquidation auctions on lending protocols, and the profit returns to depositors as yield.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwkEB0Fv7b0cGv2
   total_paid_usd: 45000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: OmniLumen
 type: project
+status: unknown
+page: lumenloop.com/projects/omnilumen
 other_names: null
 parent: null
 description: Comprehensive development environment for Stellar and Soroban, providing tools for building, testing, and deploying smart contracts.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recowXcSbEYnfaD1C
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

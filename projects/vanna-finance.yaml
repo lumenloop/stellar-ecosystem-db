@@ -1,5 +1,7 @@
 title: Vanna Finance
 type: project
+status: operating
+page: lumenloop.com/projects/vanna-finance
 other_names:
   - Vanna Protocol
   - Vanna
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZvgmTQXLR9c52P
   total_paid_usd: 96666.67
+funding: []
 parts: []
 relations: []

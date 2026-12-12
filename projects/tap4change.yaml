@@ -1,5 +1,7 @@
 title: TAP4Change
 type: project
+status: unknown
+page: lumenloop.com/projects/tap4change
 other_names: null
 parent: null
 description: The social micro-funding platform that makes the Donation Experience (DX) attractive to the younger generations.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recX2xrCk7WLPVew0
   total_paid_usd: 80608
+funding: []
 parts: []
 relations: []

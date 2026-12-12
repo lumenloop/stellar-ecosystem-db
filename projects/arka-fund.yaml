@@ -1,5 +1,7 @@
 title: Arka Fund
 type: project
+status: operating
+page: lumenloop.com/projects/arka-fund
 other_names:
   - Arka.fund
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recMgukRGFCVZRdyJ
   total_paid_usd: 144000
+funding: []
 parts: []
 relations: []

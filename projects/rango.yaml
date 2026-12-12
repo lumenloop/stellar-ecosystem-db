@@ -1,5 +1,7 @@
 title: Rango
 type: project
+status: operating
+page: lumenloop.com/projects/rango
 other_names: null
 parent: null
 description: Multi-chain interoperability platform integrating Stellar's DEXs and bridges, enabling seamless token swaps across chains with smart routing for optimal rates and fees.
@@ -56,5 +58,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recg8QhGImWoK3n1g
   total_paid_usd: 20000
+funding: []
 parts: []
 relations: []

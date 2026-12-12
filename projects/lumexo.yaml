@@ -1,5 +1,7 @@
 title: Lumexo
 type: project
+status: unknown
+page: lumenloop.com/projects/lumexo
 other_names:
   - Lumexo Android & iOS App
 parent: null
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recEHSCEKUrvHarUu
   total_paid_usd: 140000
+funding: []
 parts: []
 relations: []

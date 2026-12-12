@@ -1,5 +1,7 @@
 title: Teken
 type: project
+status: unknown
+page: lumenloop.com/projects/teken
 other_names:
   - Teken - Easy Multi-Signatures
 parent: null
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recL7dgmOKB1HHEOo
   total_paid_usd: 29500
+funding: []
 parts: []
 relations: []

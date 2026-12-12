@@ -1,5 +1,7 @@
 title: Stellar Expert
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-expert
 other_names: null
 parent: null
 description: StellarExpert is a comprehensive block explorer and analytics platform for the Stellar Network, providing detailed statistics, price history, and analytic reports for all assets on the network. Users can explore account histories, search transactions and payments, and analyze network performance metrics.
@@ -38,6 +40,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: Hana
 type: project
+status: operating
+page: lumenloop.com/projects/hana
 other_names:
   - Hana Wallet
 parent: null
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/recQxCaMDVhJL85AO
     - communityfund.stellar.org/submissions/recryJTSYRWHf1GqJ
   total_paid_usd: 132000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: zkCross
 type: project
+status: unknown
+page: lumenloop.com/projects/zkcross
 other_names:
   - Stellar zkCrossDEX
   - zkCrossDEX
@@ -63,5 +65,6 @@ scf:
     - communityfund.stellar.org/submissions/recYuJFv6edLrh6Bk
     - communityfund.stellar.org/submissions/recxuRkvnvXjiF5Zw
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

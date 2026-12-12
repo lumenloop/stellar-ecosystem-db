@@ -1,5 +1,7 @@
 title: human.tech
 type: project
+status: unknown
+page: lumenloop.com/projects/human-tech
 other_names: null
 parent: null
 description: Human.tech provides keys, wallets, and identity infrastructure for personhood, self-custody, and privacy on Stellar.
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwlRoLYHglvvfbU
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

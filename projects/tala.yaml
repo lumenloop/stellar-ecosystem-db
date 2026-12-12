@@ -1,5 +1,7 @@
 title: Tala
 type: project
+status: operating
+page: lumenloop.com/projects/tala
 other_names: null
 parent: null
 description: Tala is a digital financial services provider in emerging markets, offering credit, payments, savings, and other financial tools to underserved populations.
@@ -48,5 +50,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-833b-7056-98e7-b26343a09410
+    program: enterprise_fund
+    recipient: Tala
+    title: Series E
+    track: core
+    instrument: equity
+    amount_usd: 40000000
+    undisclosed: false
+    announced_on: 2021-10
+    standing: active
+    acquirer: null
+    note: SDF's part of a $145M Series E.
+    sources:
+      - lumenloop.com/news/tala-joins-stellar-ecosystem-build-digital-banking
+      - lumenloop.com/media/stellar-development-foundation-q3-2021-review?t=83
 parts: []
 relations: []

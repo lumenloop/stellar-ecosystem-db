@@ -1,5 +1,7 @@
 title: xlm.sh
 type: project
+status: unknown
+page: lumenloop.com/projects/xlm-sh
 other_names: null
 parent: Lightsail
 description: xlm.sh is a gateway that enables access to decentralized websites hosted on Stellar and IPFS by appending ".sh" to their ".xlm" domain names.
@@ -44,6 +46,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recu6fJQwuDeFeXlv
   total_paid_usd: 36000
+funding: []
 parts: []
 relations:
   -

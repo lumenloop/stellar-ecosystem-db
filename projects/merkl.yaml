@@ -1,5 +1,7 @@
 title: Merkl
 type: project
+status: operating
+page: lumenloop.com/projects/merkl
 other_names: null
 parent: null
 description: Onchain distribution infrastructure used by 250+ companies including Circle, PayPal, and Coinbase to send yield, dividends, and rewards onchain.
@@ -38,5 +40,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Remi
 type: project
+status: operating
+page: lumenloop.com/projects/remi
 other_names: null
 parent: null
 description: Borderless settlement infrastructure connecting network operators and participants for instant, transparent and compliant global money movement.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recCJsvZpqeNpRztT
   total_paid_usd: 80220
+funding: []
 parts: []
 relations: []

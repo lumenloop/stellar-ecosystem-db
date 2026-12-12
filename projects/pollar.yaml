@@ -1,5 +1,7 @@
 title: Pollar
 type: project
+status: operating
+page: lumenloop.com/projects/pollar
 other_names: null
 parent: null
 description: Pollar is an embedded wallet and payments SDK for Latin American applications. It provides email and Google sign-in, gas and reserve sponsorship, automatic USDC trustlines, and local bank QR and Pix ramps.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recckTHeXmCZhugyM
   total_paid_usd: 8950
+funding: []
 parts: []
 relations: []

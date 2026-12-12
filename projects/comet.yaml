@@ -1,5 +1,7 @@
 title: Comet
 type: project
+status: unknown
+page: lumenloop.com/projects/comet
 other_names: null
 parent: null
 description: Comet is a weighted AMM protocol that offers soroban projects a flexible solution set when picking liquidity venues.
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recG7Kj7ouwAFP2XY
     - communityfund.stellar.org/submissions/recIRbsKDA1ayFXCF
   total_paid_usd: 291000
+funding: []
 parts: []
 relations: []

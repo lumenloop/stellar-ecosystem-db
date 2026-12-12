@@ -1,5 +1,7 @@
 title: Stellar Rust SDK
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-rust-sdk
 other_names: null
 parent: null
 description: The Stellar Rust SD is designed to let developers leverage Rust's performance and safety guarantees when building applications on Stellar.
@@ -46,5 +48,6 @@ scf:
     - communityfund.stellar.org/submissions/recO97yX78hdHD9WX
     - communityfund.stellar.org/submissions/recnNmjVZlXtzzEwc
   total_paid_usd: 80000
+funding: []
 parts: []
 relations: []

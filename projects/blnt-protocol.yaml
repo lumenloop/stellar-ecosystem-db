@@ -1,5 +1,7 @@
 title: BLNT Protocol
 type: project
+status: operating
+page: lumenloop.com/projects/blnt-protocol
 other_names:
   - BLNT Trade
   - BLNT V3
@@ -43,6 +45,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

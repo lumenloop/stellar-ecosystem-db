@@ -1,5 +1,7 @@
 title: Mercury
 type: project
+status: unknown
+page: lumenloop.com/projects/mercury
 other_names: null
 parent: Xycloo Labs
 description: Mercury is a cost-effective and efficient indexing service that specialized both on Soroban and Stellar "Classic/Vanilla" indexing. Mercury also offers a cloud service for deploying advanced network-synced programs that need to work with the Network's data.
@@ -48,6 +50,7 @@ scf:
     - communityfund.stellar.org/submissions/recwq69g0TVuylMjO
     - communityfund.stellar.org/submissions/reckeu03BF6X1OFq7
   total_paid_usd: 172000
+funding: []
 parts: []
 relations:
   -

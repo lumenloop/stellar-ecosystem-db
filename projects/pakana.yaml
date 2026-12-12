@@ -1,5 +1,7 @@
 title: Pakana
 type: project
+status: unknown
+page: lumenloop.com/projects/pakana
 other_names:
   - Pakana.Net
 parent: null
@@ -62,6 +64,7 @@ scf:
     - communityfund.stellar.org/submissions/rec72NpAO8hHB3zap
     - communityfund.stellar.org/submissions/reczkZYQwOf7sZnJG
   total_paid_usd: 195200
+funding: []
 parts:
   -
     slug: razor-and-blazor-suite

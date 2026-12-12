@@ -1,5 +1,7 @@
 title: soropg
 type: project
+status: shut_down
+page: lumenloop.com/projects/soropg
 other_names: null
 parent: null
 description: SoroPG (Soroban Playground) is a browser-based web IDE for writing, testing, and deploying Soroban smart contracts on Stellar — no local CLI required. Features include a Monaco code editor, WASM compilation, wallet generation, contract deployment, function invocation, multi-file workspaces, GitHub URL loading, and local testnet support.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recRG18ipsAV2NRNk
   total_paid_usd: 17500
+funding: []
 parts: []
 relations: []

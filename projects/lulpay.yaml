@@ -1,5 +1,7 @@
 title: LulPay
 type: project
+status: unknown
+page: lumenloop.com/projects/lulpay
 other_names:
   - Lul
 parent: null
@@ -52,5 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/rectWILIUqnvfGvTK
     - communityfund.stellar.org/submissions/recipdnRhBLUufZ52
   total_paid_usd: 58000
+funding: []
 parts: []
 relations: []

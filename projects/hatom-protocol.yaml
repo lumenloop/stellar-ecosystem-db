@@ -1,5 +1,7 @@
 title: Hatom Protocol
 type: project
+status: unknown
+page: lumenloop.com/projects/hatom-protocol
 other_names: null
 parent: null
 description: Hatom is a lending and liquid staking protocol. Users supply and borrow assets in over-collateralized markets, and liquid staking keeps staked assets usable while they earn rewards.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4gKisx5fu7t8nO
   total_paid_usd: 81000
+funding: []
 parts: []
 relations: []

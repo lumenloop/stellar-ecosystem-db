@@ -1,5 +1,7 @@
 title: ZettaBlock
 type: project
+status: unknown
+page: lumenloop.com/projects/zettablock
 other_names: null
 parent: null
 description: ZettaBlock offers APIs for querying and analyzing Stellar on-chain data, enabling developers to build data-driven applications on the Stellar network. It simplifies access to transaction insights, account activity, and network analytics without requiring extensive infrastructure setup.
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

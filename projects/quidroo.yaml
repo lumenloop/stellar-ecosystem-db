@@ -1,5 +1,7 @@
 title: Quidroo
 type: project
+status: unknown
+page: lumenloop.com/projects/quidroo
 other_names: null
 parent: null
 description: Quidroo is an online invoice factoring platform for Nigerian SMEs, enabling small businesses to sell unpaid invoices to investors for short-term working capital.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reclXx6KR4ToWTPsG
   total_paid_usd: 55879.97
+funding: []
 parts: []
 relations: []

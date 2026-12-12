@@ -1,5 +1,7 @@
 title: Uniblock
 type: project
+status: unknown
+page: lumenloop.com/projects/uniblock
 other_names: null
 parent: null
 description: Developer platform providing unified APIs, webhooks, and indexing tools across multiple blockchains including Stellar, simplifying Web3 backend development.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recgIFXmScwgYJreX
   total_paid_usd: 142740
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Soroban Optimistic Oracle
 type: project
+status: unknown
+page: lumenloop.com/projects/soroban-optimistic-oracle
 other_names: null
 parent: null
 description: SOO is a decentralized arbitration system for resolving on-chain disputes. It serves as an oracle for projects like prediction markets, insurance protocols, derivatives, and cross-chain bridges, providing data ranging from cryptocurrency prices to sports and political events.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recP2KIZz7r2yBrkG
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: QuillTip
 type: project
+status: unknown
+page: lumenloop.com/projects/quilltip
 other_names: null
 parent: null
 description: Publishing platform where readers can tip a highlighted passage or a whole article, with tips going to the writer's own crypto wallet.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckPFhE8GyZuqJHo
   total_paid_usd: 24800
+funding: []
 parts: []
 relations: []

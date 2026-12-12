@@ -1,5 +1,7 @@
 title: Joona Pay
 type: project
+status: operating
+page: lumenloop.com/projects/joona-pay
 other_names:
   - JoonaPay
 parent: null
@@ -48,5 +50,6 @@ scf:
     - communityfund.stellar.org/submissions/recwPNpZYSpmNEEMY
     - communityfund.stellar.org/submissions/recsDkvCaBJAzmbi8
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

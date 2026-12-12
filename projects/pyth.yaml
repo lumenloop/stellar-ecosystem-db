@@ -1,5 +1,7 @@
 title: Pyth
 type: project
+status: operating
+page: lumenloop.com/projects/pyth
 other_names: null
 parent: null
 description: Pyth Network is a decentralized oracle that delivers real-time price feeds for financial assets across multiple blockchains, including Stellar.
@@ -42,5 +44,6 @@ mainnet:
       auditor: Zellic
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

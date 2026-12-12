@@ -1,5 +1,7 @@
 title: Stellarscam.report
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarscam-report
 other_names: null
 parent: null
 description: Collect scam reports and assist with taking site down and spreading info.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGmQ4CAX2gjf7qz
   total_paid_usd: 5445
+funding: []
 parts: []
 relations: []

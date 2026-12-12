@@ -1,5 +1,7 @@
 title: Zarf
 type: project
+status: unknown
+page: lumenloop.com/projects/zarf
 other_names:
   - Zarf Protocol
   - Zarf Protocol (zarf.to)
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec81hKwglu2sUT1N
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

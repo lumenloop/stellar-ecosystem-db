@@ -1,5 +1,7 @@
 title: CashAbroad
 type: project
+status: unknown
+page: lumenloop.com/projects/cashabroad
 other_names: null
 parent: null
 description: CashAbroad is a payments platform for importers and exporters trading between Mexico, the US and China. It uses stablecoins to pay suppliers abroad, with transparent conversion and local bank payouts.
@@ -54,5 +56,22 @@ scf:
     - communityfund.stellar.org/submissions/recr6JGgzX8IHBgA5
     - communityfund.stellar.org/submissions/recB335vaGPt0v4xY
   total_paid_usd: 255025
+funding:
+  -
+    id: 01a26beb-bf93-7f15-a759-821628e11d7d
+    program: enterprise_fund
+    recipient: CashAbroad
+    title: Investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: An Enterprise Fund portfolio company on the Meridian 2024 panel.
+    sources:
+      - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024
+      - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024?t=0
 parts: []
 relations: []

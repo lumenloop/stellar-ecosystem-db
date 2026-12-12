@@ -1,5 +1,7 @@
 title: Dig
 type: project
+status: operating
+page: lumenloop.com/projects/dig
 other_names: null
 parent: null
 description: Dig is an AI-assisted on-chain analytics and trading terminal. Its DeFi dashboard tracks protocol metrics, aggregates multi-wallet portfolios and alerts, and lets users swap and deposit directly from the interface.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJYN4fvS3EaRjp7
   total_paid_usd: 75750
+funding: []
 parts: []
 relations: []

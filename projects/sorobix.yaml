@@ -1,5 +1,7 @@
 title: Sorobix
 type: project
+status: unknown
+page: lumenloop.com/projects/sorobix
 other_names: null
 parent: null
 description: An online IDE to compile, deploy, invoke and debug Soroban Smart Contracts on-the-fly using a browser without any local setup!.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recgHtdnSOVB0qjp0
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

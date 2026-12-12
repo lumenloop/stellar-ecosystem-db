@@ -1,5 +1,7 @@
 title: Noir
 type: project
+status: unknown
+page: lumenloop.com/projects/noir
 other_names: null
 parent: null
 description: A domain-specific language for writing zero-knowledge circuits, developed by Aztec Labs. Used by Stellar/Soroban developers for privacy-preserving smart contract verification.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

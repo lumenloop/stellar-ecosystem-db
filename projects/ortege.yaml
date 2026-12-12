@@ -1,5 +1,7 @@
 title: Ortege
 type: project
+status: unknown
+page: lumenloop.com/projects/ortege
 other_names:
   - Ortege AI
 parent: null
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recJwxwdJWnSRqsDR
     - communityfund.stellar.org/submissions/recc4FsstdaSNXXvm
   total_paid_usd: 151200
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Normal Finance
 type: project
+status: operating
+page: lumenloop.com/projects/normal-finance
 other_names:
   - Normal
 parent: null
@@ -61,5 +63,21 @@ scf:
     - communityfund.stellar.org/submissions/rec0UnKSTGMPPkCYJ
     - communityfund.stellar.org/submissions/recmkinSEoCU712Jo
   total_paid_usd: 200000
+funding:
+  -
+    id: 01a26beb-cc1b-7536-bfc4-911454326271
+    program: enterprise_fund
+    recipient: Normal Finance
+    title: Strategic investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2026-04
+    standing: active
+    acquirer: null
+    note: SDF co-led a strategic round at a $4M valuation.
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-leads-strategic-investment
 parts: []
 relations: []

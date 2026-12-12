@@ -1,5 +1,7 @@
 title: Rumble Fish
 type: service-provider
+status: operating
+page: lumenloop.com/projects/rumble-fish
 other_names:
   - Rumble Fish Software Development
 parent: null
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recg0iOCkwSN0RSPw
     - communityfund.stellar.org/submissions/recRWD2HBCGZW2gnU
   total_paid_usd: 212900
+funding: []
 parts: []
 relations: []

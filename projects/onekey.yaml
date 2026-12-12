@@ -1,5 +1,7 @@
 title: OneKey
 type: project
+status: operating
+page: lumenloop.com/projects/onekey
 other_names: null
 parent: null
 description: Open-source hardware wallets and a wallet app for mobile, desktop and browser, used to hold, send and swap assets across many networks with keys kept on the user's device.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recdwJZxxNHCgXbfp
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

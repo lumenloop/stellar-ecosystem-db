@@ -1,5 +1,7 @@
 title: SorobanMath
 type: project
+status: unknown
+page: lumenloop.com/projects/sorobanmath
 other_names: null
 parent: null
 description: Fixed-Point Math Library for soroban smart contracts with advanced math and high precision.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recLrZzcvzjqBngsh
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

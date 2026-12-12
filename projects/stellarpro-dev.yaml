@@ -1,5 +1,7 @@
 title: stellarpro.dev
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarpro-dev
 other_names: null
 parent: null
 description: Stellar-focused education platform for post-beginnerdevelopers wanting to grow their skills to intermediate and advanced levels.
@@ -43,5 +45,6 @@ scf:
     - communityfund.stellar.org/submissions/recpomNZXKFtufheP
     - communityfund.stellar.org/submissions/recEafxknk0CPdmB7
   total_paid_usd: 65880
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Arcane
 type: project
+status: operating
+page: lumenloop.com/projects/arcane
 other_names: null
 parent: null
 description: Arcane delivers a compliance-ready privacy infrastructure that enables institutions and developers to run confidential financial operations on Stellar.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reccH830ZyGpt6aR1
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

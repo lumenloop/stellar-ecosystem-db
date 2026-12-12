@@ -1,5 +1,7 @@
 title: Stellar Passport
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-passport
 other_names: null
 parent: null
 description: Event check-in and onboarding app that gives people a passkey wallet and records the events they attend and the challenges they complete as non-transferable stamps.
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recNtjEdsDndBoRBD
   total_paid_usd: 150000
+funding: []
 parts: []
 relations:
   -

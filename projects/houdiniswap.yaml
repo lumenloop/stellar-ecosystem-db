@@ -1,5 +1,7 @@
 title: Houdini
 type: project
+status: operating
+page: lumenloop.com/projects/houdiniswap
 other_names:
   - Houdini Swap
   - Houdiniswap
@@ -50,6 +52,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/receuKn9NfRQgjMNY
   total_paid_usd: 115000
+funding: []
 parts: []
 relations:
   -

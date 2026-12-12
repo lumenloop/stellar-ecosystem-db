@@ -1,5 +1,7 @@
 title: Tracee
 type: service-provider
+status: operating
+page: lumenloop.com/projects/tracee
 other_names: null
 parent: null
 description: A consulting firm advising banks, multilateral funds, and digital asset platforms on stablecoins, tokenized products, and settlement rails. It also provides regulatory strategy, payment partner introductions, and applied AI advisory.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recMi36KGHYwtBcZl
   total_paid_usd: 128925
+funding: []
 parts: []
 relations: []

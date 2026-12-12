@@ -1,5 +1,7 @@
 title: Gateway.fm
 type: project
+status: unknown
+page: lumenloop.com/projects/gateway-fm
 other_names: null
 parent: null
 description: Gateway.fm offers a free public RPC endpoint for Stellar's Soroban smart contract platform.
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recw85qJRueeg4l6d
     - communityfund.stellar.org/submissions/recTFz7yIm9fWFHSx
   total_paid_usd: 208800
+funding: []
 parts: []
 relations: []

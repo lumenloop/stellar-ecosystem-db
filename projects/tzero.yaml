@@ -1,5 +1,7 @@
 title: tZERO
 type: project
+status: operating
+page: lumenloop.com/projects/tzero
 other_names:
   - tZERO Group
   - tZERO Digital Asset Securities
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

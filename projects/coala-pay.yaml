@@ -1,5 +1,7 @@
 title: Coala Pay
 type: project
+status: operating
+page: lumenloop.com/projects/coala-pay
 other_names:
   - Coala Pay Billy Wallet
 parent: null
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recVeAOrdY2HNMbY3
     - communityfund.stellar.org/submissions/recGwDCJwC2pPUGKh
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

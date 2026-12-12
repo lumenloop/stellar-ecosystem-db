@@ -1,5 +1,7 @@
 title: KindFi
 type: project
+status: operating
+page: lumenloop.com/projects/kindfi
 other_names: null
 parent: null
 description: A crowdfunding platform born in Central America that connects donors with real-world causes, leveraging the best of blockchain technology to ensure transparency, security, promote the adoption of the Stellar ecosystem, and improve the lives of people across Latin America who are in great need of support.
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec1SX1s3uhc2bLah
   total_paid_usd: 79998
+funding: []
 parts: []
 relations: []

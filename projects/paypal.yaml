@@ -1,5 +1,7 @@
 title: PayPal
 type: institution
+status: operating
+page: lumenloop.com/projects/paypal
 other_names: null
 parent: null
 description: PayPal is a global digital payments company serving consumers and merchants worldwide. Its U.S. dollar stablecoin, PayPal USD (PYUSD), is issued by Paxos Trust Company for cross-border payments and settlements.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: BAF
 type: service-provider
+status: operating
+page: lumenloop.com/projects/baf
 other_names:
   - 'BAF: Summer of Stellar'
 parent: null
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recMMWmxb6Qfg3Lbx
   total_paid_usd: 37500
+funding: []
 parts: []
 relations: []

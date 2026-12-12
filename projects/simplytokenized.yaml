@@ -1,5 +1,7 @@
 title: SimplyTokenized
 type: project
+status: operating
+page: lumenloop.com/projects/simplytokenized
 other_names: null
 parent: null
 description: SimplyTokenized is a tokenization platform for asset managers, family offices, real estate sponsors and financial institutions. It covers security token issuance, investor onboarding with KYC, payments and distributions, and secondary trading.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6HHSW9dPVlldBf
   total_paid_usd: 27000
+funding: []
 parts: []
 relations: []

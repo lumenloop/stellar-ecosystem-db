@@ -1,5 +1,7 @@
 title: uils
 type: project
+status: unknown
+page: lumenloop.com/projects/uils
 other_names: null
 parent: null
 description: Uils is a wallet and lending app designed to underwrite loans based on a user's driving record.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recb7lLAeoG5poknB
   total_paid_usd: 141027.5
+funding: []
 parts: []
 relations: []

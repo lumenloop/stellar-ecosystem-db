@@ -1,5 +1,7 @@
 title: Kulipa
 type: project
+status: shut_down
+page: lumenloop.com/projects/kulipa
 other_names:
   - Kulipa Debit Card
 parent: null
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recon7Vnw25iu3Faw
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

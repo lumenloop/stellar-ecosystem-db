@@ -1,5 +1,7 @@
 title: DTCC
 type: institution
+status: operating
+page: lumenloop.com/projects/dtcc
 other_names: null
 parent: null
 description: The Depository Trust & Clearing Corporation (DTCC) provides post-trade financial market infrastructure for clearing, settlement, and asset servicing. Through its DTC subsidiary, it is enabling tokenization of custodied assets such as equities, ETFs, and US Treasuries.
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

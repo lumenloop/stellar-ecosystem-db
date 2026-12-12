@@ -1,5 +1,7 @@
 title: Fordefi
 type: service-provider
+status: operating
+page: lumenloop.com/projects/fordefi
 other_names: null
 parent: Paxos
 description: Institutional MPC wallet and DeFi security platform owned by Paxos, supporting Stellar mainnet, XLM, classic assets, Soroban tokens, and policy-governed dApp transactions.
@@ -42,6 +44,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

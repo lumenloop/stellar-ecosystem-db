@@ -1,5 +1,7 @@
 title: Greeppay
 type: project
+status: unknown
+page: lumenloop.com/projects/greeppay
 other_names:
   - Greep POS/ Greep pay
 parent: null
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHSIA8l5XvAiTxw
   total_paid_usd: 70000
+funding: []
 parts: []
 relations: []

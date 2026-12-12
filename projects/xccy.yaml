@@ -1,5 +1,7 @@
 title: XCCY
 type: project
+status: operating
+page: lumenloop.com/projects/xccy
 other_names:
   - 'XCCY: Fixed-Rate Layer on Stellar'
 parent: null
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYG4H2aBA5lJSnG
   total_paid_usd: 141125
+funding: []
 parts: []
 relations: []

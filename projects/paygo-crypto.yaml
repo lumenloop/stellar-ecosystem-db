@@ -1,5 +1,7 @@
 title: PAYGO Crypto
 type: project
+status: unknown
+page: lumenloop.com/projects/paygo-crypto
 other_names: null
 parent: null
 description: Empowering PAYGO distributors, the platform removes barriers for the unbanked. Aids both small and large-scale businesses.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckZmrJK4MDVG3lE
   total_paid_usd: 16700
+funding: []
 parts: []
 relations: []

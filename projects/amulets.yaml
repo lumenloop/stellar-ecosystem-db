@@ -1,5 +1,7 @@
 title: Amulets
 type: project
+status: unknown
+page: lumenloop.com/projects/amulets
 other_names: null
 parent: null
 description: Amulets is a stablecoin banking app for Latin American crypto users. It offers a dollar account to hold, send and swap stablecoins, plus a Visa card for everyday and travel spending, with cashback and referral rewards.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recL4xKNl5sGo9F7A
   total_paid_usd: 33000
+funding: []
 parts: []
 relations: []

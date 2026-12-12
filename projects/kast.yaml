@@ -1,5 +1,7 @@
 title: Kast
 type: project
+status: unknown
+page: lumenloop.com/projects/kast
 other_names: null
 parent: null
 description: KAST is a stablecoin money app for holding digital dollars, receiving transfers via US and EU bank account details, and spending globally with a payment card. Users can also earn yield on idle balances and send local currency or crypto across borders.
@@ -37,5 +39,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

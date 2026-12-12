@@ -1,5 +1,7 @@
 title: Stellar Development Foundation
 type: foundation
+status: operating
+page: lumenloop.com/projects/stellar-development-foundation
 other_names:
   - SDF
 parent: null
@@ -64,6 +66,7 @@ mainnet:
       auditor: Oak Security
 is_scf: false
 scf: null
+funding: []
 parts:
   -
     slug: anchor-platform

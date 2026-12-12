@@ -1,5 +1,7 @@
 title: P'aid
 type: project
+status: shut_down
+page: lumenloop.com/projects/paid
 other_names:
   - P'aid Payrolling
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec85TDjqVvWzY6oR
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

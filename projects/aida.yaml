@@ -1,5 +1,7 @@
 title: AIDA
 type: project
+status: unknown
+page: lumenloop.com/projects/aida
 other_names: null
 parent: null
 description: AI-assisted trading terminal across many networks, with campaigns that reward KOLs and communities for promoting tokens and a no-code tool for launching new tokens.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZ4RRwXoNRDIa8B
   total_paid_usd: 47000
+funding: []
 parts: []
 relations: []

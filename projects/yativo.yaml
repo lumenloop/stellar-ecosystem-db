@@ -1,5 +1,7 @@
 title: Yativo
 type: project
+status: unknown
+page: lumenloop.com/projects/yativo
 other_names: null
 parent: null
 description: Yativo is a financial infrastructure platform that enables companies to build, launch, and scale financial products in emerging markets like Latin America and Asia. Their services include virtual accounts, payouts, wallets, identity verification, and foreign exchange liquidity, all accessible through a single API.
@@ -48,5 +50,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Cosmos Pay
 type: project
+status: operating
+page: lumenloop.com/projects/cosmos-pay
 other_names: null
 parent: null
 description: Cosmos Pay is a stablecoin payments API, hosted checkout, and non-custodial wallet built for Latin America. Businesses accept USDC and other stablecoins through REST APIs, SDKs, payment links, and webhooks, while users hold and swap tokens across browser, web, and mobile wallets.
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

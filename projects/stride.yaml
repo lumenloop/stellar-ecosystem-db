@@ -1,5 +1,7 @@
 title: Stride
 type: project
+status: unknown
+page: lumenloop.com/projects/stride
 other_names: null
 parent: null
 description: Stride is a multi-platform fitness ecosystem that combines health tracking with tokenized incentives, allowing users to earn rewards as they achieve their fitness goals. Available on mobile and messaging apps, Stride bridges traditional and Web3 fitness experiences for a sustainable, engaging, and accessible approach to health.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQTvLPkW5iXhuCO
   total_paid_usd: 120000
+funding: []
 parts: []
 relations: []

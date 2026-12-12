@@ -1,5 +1,7 @@
 title: OnBoarding Club
 type: project
+status: shut_down
+page: lumenloop.com/projects/onboarding-club
 other_names: null
 parent: null
 description: Onboarding builders across emerging ecosystems with a unified platform for resources, bounties, hackathons, jobs, grants and more.
@@ -44,5 +46,6 @@ scf:
     - communityfund.stellar.org/submissions/reclZen7CJQgQeWDH
     - communityfund.stellar.org/submissions/recxmriAgwEaO7GwF
   total_paid_usd: 121000
+funding: []
 parts: []
 relations: []

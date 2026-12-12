@@ -1,5 +1,7 @@
 title: Vottun
 type: project
+status: unknown
+page: lumenloop.com/projects/vottun
 other_names: null
 parent: null
 description: Vottun builds AI and blockchain software for businesses. Its developer platform offers APIs for building blockchain applications, and with Wirex it is developing a modular SDK for payment apps covering accounts, transactions and smart contract calls.
@@ -55,6 +57,7 @@ scf:
     - communityfund.stellar.org/submissions/recWOr4dRl7ZqEThk
     - communityfund.stellar.org/submissions/recuIM14quqUWtM2W
   total_paid_usd: 179600
+funding: []
 parts: []
 relations:
   -

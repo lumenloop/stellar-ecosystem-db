@@ -1,5 +1,7 @@
 title: Cyphras
 type: project
+status: operating
+page: lumenloop.com/projects/cyphras
 other_names:
   - Cyphras Wallet
 parent: null
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

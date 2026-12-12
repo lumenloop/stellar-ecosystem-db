@@ -1,5 +1,7 @@
 title: Account Demolisher
 type: project
+status: operating
+page: lumenloop.com/projects/account-demolisher
 other_names: null
 parent: null
 description: Account Demolisher is an open-source, non-custodial tool for closing accounts and reclaiming locked XLM reserves. It unwinds classic subentries and Soroban DeFi positions, converts remaining balances to XLM, and merges the account to a chosen wallet or exchange.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqvIs2iRu34ESGo
   total_paid_usd: 72000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: SocketFi
 type: project
+status: operating
+page: lumenloop.com/projects/socketfi
 other_names:
   - 'SocketFi: Soroban Smart Wallet Mobile App'
 parent: null
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recs9qGnchF6Ealxu
   total_paid_usd: 88200
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: DevAsign
 type: project
+status: operating
+page: lumenloop.com/projects/devasign
 other_names: null
 parent: null
 description: AI code reviewer that checks pull requests against the ticket, issue thread and linked material rather than the diff alone, with optional bounties on open-source issues paid in USDC from an escrow contract once the fix is merged.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recPtIJ6s4UFHTEWs
   total_paid_usd: 160000
+funding: []
 parts: []
 relations: []

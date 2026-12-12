@@ -1,5 +1,7 @@
 title: Mobula Labs
 type: project
+status: unknown
+page: lumenloop.com/projects/mobula-labs
 other_names: null
 parent: null
 description: Mobula provides real-time blockchain data APIs, analytics, and data warehousing tools for decentralized applications, wallets, and ecosystem foundations.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recKIDLDn06q3NtDt
   total_paid_usd: 203333.33
+funding: []
 parts: []
 relations: []

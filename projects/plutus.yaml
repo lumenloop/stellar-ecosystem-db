@@ -1,5 +1,7 @@
 title: Plutus
 type: project
+status: shut_down
+page: lumenloop.com/projects/plutus
 other_names: null
 parent: null
 description: Build infrastructure and sample application for conditional NFT ownership to enable use cases like rental, mortgage, and lending.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUIdWohR9eqJIg8
   total_paid_usd: 98600
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Prophe
 type: project
+status: unknown
+page: lumenloop.com/projects/prophe
 other_names: null
 parent: null
 description: Prophe is a blockchain-focused toolset that makes project management a breeze.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reczynrU3JHEYcAEw
   total_paid_usd: 42000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Solang
 type: project
+status: operating
+page: lumenloop.com/projects/solang
 other_names:
   - Hyperledger Solang
 parent: null
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/recigihdEnvmaJ0MJ
     - communityfund.stellar.org/submissions/recYfObxvssFrTL1b
   total_paid_usd: 217666.67
+funding: []
 parts: []
 relations: []

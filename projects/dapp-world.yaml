@@ -1,5 +1,7 @@
 title: Dapp World
 type: project
+status: unknown
+page: lumenloop.com/projects/dapp-world
 other_names: null
 parent: null
 description: Comprehensive learning track on Stellar to help developers onboard and build cutting-edge dapps on Stellar.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5XtNfCR7Fg86mE
   total_paid_usd: 14000
+funding: []
 parts: []
 relations: []

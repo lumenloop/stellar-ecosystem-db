@@ -1,5 +1,7 @@
 title: Stellar Kenya
 type: chapter
+status: unknown
+page: lumenloop.com/projects/stellar-kenya
 other_names: null
 parent: null
 description: The Stellar Ambassador Program's chapter in Kenya.
@@ -34,6 +36,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

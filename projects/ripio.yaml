@@ -1,5 +1,7 @@
 title: Ripio
 type: project
+status: unknown
+page: lumenloop.com/projects/ripio
 other_names: null
 parent: null
 description: Ripio is a cryptocurrency platform in Latin America, offering services such as buying, selling, and managing digital assets through its app and web platform.
@@ -44,5 +46,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Stake Capital
 type: service-provider
+status: operating
+page: lumenloop.com/projects/stake-capital
 other_names:
   - Stake Capital Group
 parent: null
@@ -42,6 +44,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

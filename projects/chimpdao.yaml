@@ -1,5 +1,7 @@
 title: ChimpDAO
 type: project
+status: operating
+page: lumenloop.com/projects/chimpdao
 other_names:
   - Chimp
 parent: null
@@ -52,5 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/rece7XluClIM1t7EL
     - communityfund.stellar.org/submissions/recXeMtBHrhDbdtm7
   total_paid_usd: 172050
+funding: []
 parts: []
 relations: []

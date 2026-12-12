@@ -1,5 +1,7 @@
 title: Bousol
 type: project
+status: operating
+page: lumenloop.com/projects/bousol
 other_names:
   - Bousol Wallet
 parent: null
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recm9ZUkSwbmmjm9I
   total_paid_usd: 149215
+funding: []
 parts: []
 relations: []

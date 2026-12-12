@@ -1,5 +1,7 @@
 title: GrantFox
 type: project
+status: operating
+page: lumenloop.com/projects/grantfox
 other_names: null
 parent: null
 description: Platform that connects open-source projects with contributors through campaigns and issue bounties, paying rewards from escrow contracts once work is approved.
@@ -49,6 +51,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rechsG6zSfsxxGqxw
   total_paid_usd: 60000
+funding: []
 parts: []
 relations:
   -

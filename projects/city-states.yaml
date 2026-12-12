@@ -1,5 +1,7 @@
 title: City States
 type: project
+status: unknown
+page: lumenloop.com/projects/city-states
 other_names:
   - 'City States: Medieval'
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec91ZpPLUGNsfPSw
   total_paid_usd: 22284.91
+funding: []
 parts: []
 relations: []

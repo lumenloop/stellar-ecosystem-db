@@ -17,7 +17,7 @@ dropped_wire_keys: 0
 | description | 965/965 | 100.0% |
 | website | 841/965 | 87.2% |
 | x | 704/965 | 73.0% |
-| github | 653/965 | 67.7% |
+| github | 652/965 | 67.6% |
 | discord | 214/965 | 22.2% |
 | telegram | 165/965 | 17.1% |
 | reddit | 15/965 | 1.6% |
@@ -25,7 +25,7 @@ dropped_wire_keys: 0
 | youtube | 176/965 | 18.2% |
 | linkedin | 453/965 | 46.9% |
 | farcaster | 0/965 | 0.0% |
-| docs | 132/965 | 13.7% |
+| docs | 134/965 | 13.9% |
 | blog | 282/965 | 29.2% |
 | other | 18/965 | 1.9% |
 | instagram | 109/965 | 11.3% |
@@ -33,7 +33,7 @@ dropped_wire_keys: 0
 | linktree | 5/965 | 0.5% |
 | category | 965/965 | 100.0% |
 | tags | 965/965 | 100.0% |
-| operating_region | 836/965 | 86.6% |
+| operating_region | 847/965 | 87.8% |
 | based_in | 854/965 | 88.5% |
 
 ## Enrichment vs SCF Airtable
@@ -44,7 +44,7 @@ Per-project comparison of our **965** projects (incl. **231** community projects
 |-------|------:|------:|
 | description | +292 | 673 |
 | website | +259 | 582 |
-| github | +294 | 359 |
+| github | +294 | 358 |
 | x | +414 | 290 |
 | linkedin | +247 | 206 |
 | discord | +116 | 98 |
@@ -54,7 +54,7 @@ Per-project comparison of our **965** projects (incl. **231** community projects
 | medium | +2 | 0 |
 | youtube | +176 | 0 |
 | farcaster | +0 | 0 |
-| docs | +132 | 0 |
+| docs | +134 | 0 |
 | blog | +282 | 0 |
 | other | +18 | 0 |
 | instagram | +109 | 0 |
@@ -73,7 +73,7 @@ Of **730** SCF-funded projects:
 | total_paid_usd | 720/730 | 98.6% |
 | awarded_round | 730/730 | 100.0% |
 | website | 632/730 | 86.6% |
-| github | 542/730 | 74.2% |
+| github | 541/730 | 74.1% |
 
 ## Ecosystem Activity
 
@@ -82,8 +82,8 @@ Of **730** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 564 | 513 |
-| Active last week | 182 | 176 |
-| Active last month | 263 | 225 |
+| Active last week | 181 | 176 |
+| Active last month | 262 | 225 |
 | Active last 3 months | 345 | 315 |
 | Active last year | 442 | 405 |
 
@@ -110,4 +110,15 @@ Of **730** SCF-funded projects:
 | Hacken | 1 |
 | Hashlock | 1 |
 | Сoinspect | 1 |
+
+## Funding Beyond SCF
+
+**62** records, **42** of them linked to an exported project.
+
+| Program | Records | Linked | Disclosed (USD) | Undisclosed |
+|---------|------:|------:|------:|------:|
+| Stellar Enterprise Fund | 58 | 39 | 125,265,000 | 28 |
+| SDF grant | 1 | 0 | 0 | 1 |
+| SDF operational treasury | 1 | 1 | 0 | 1 |
+| SDF Assets and Liquidity | 2 | 2 | 10,000,000 | 1 |
 

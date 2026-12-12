@@ -1,5 +1,7 @@
 title: Minah
 type: project
+status: unknown
+page: lumenloop.com/projects/minah
 other_names: null
 parent: null
 description: Investment platform offering structured private-debt strategies in Africa, combining senior secured loans, real-asset-backed financing and guaranteed SME credit for international investors.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec3jePV7YCbYbFB0
   total_paid_usd: 98475
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Lobster
 type: project
+status: unknown
+page: lumenloop.com/projects/lobster
 other_names: null
 parent: null
 description: Lobster is an automated liquidity management platform that runs strategies on exchange liquidity pools, rebalancing positions to earn fees and manage impermanent loss.
@@ -54,5 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/recJ8JRD0fUAuiZn6
     - communityfund.stellar.org/submissions/recO8Z0J0DohwPyBm
   total_paid_usd: 225150
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Stellars Finance
 type: project
+status: unknown
+page: lumenloop.com/projects/stellars-finance
 other_names: null
 parent: null
 description: Perpetual futures exchange for leveraged trading on synthetic markets, with a shared liquidity pool and prices drawn from several oracles.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reczPDg8Pju5sFGLB
   total_paid_usd: 79533.33
+funding: []
 parts: []
 relations: []

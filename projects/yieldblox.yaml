@@ -1,5 +1,7 @@
 title: Yieldblox
 type: project
+status: unknown
+page: lumenloop.com/projects/yieldblox
 other_names:
   - OptionBlox & YieldBlox
 parent: null
@@ -50,6 +52,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5uH1bD72BKoRPI
   total_paid_usd: 320972
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: Gami Labs
 type: service-provider
+status: operating
+page: lumenloop.com/projects/gami-labs
 other_names:
   - Gami Capital
   - Gami Investment Labs
@@ -41,6 +43,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

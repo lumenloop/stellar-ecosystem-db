@@ -1,5 +1,7 @@
 title: Aquarius
 type: project
+status: operating
+page: lumenloop.com/projects/aquarius
 other_names: null
 parent: null
 description: Aquarius is a liquidity layer designed to incentivize market-making and liquidity provision on the Stellar network's native decentralized exchange (DEX) and automated market makers (AMMs). It utilizes AQUA tokens to reward liquidity providers, with the community voting on which markets to incentivize.
@@ -69,5 +71,6 @@ scf:
     - communityfund.stellar.org/submissions/recmDHN0X0EQoxVWw
     - communityfund.stellar.org/submissions/recn8gHxphN9KtVXj
   total_paid_usd: 291000
+funding: []
 parts: []
 relations: []

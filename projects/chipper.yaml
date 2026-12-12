@@ -1,5 +1,7 @@
 title: Chipper
 type: project
+status: operating
+page: lumenloop.com/projects/chipper
 other_names:
   - Chipper Cash
 parent: null
@@ -45,5 +47,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-ab5d-74cb-9332-5e0eb684b257
+    program: enterprise_fund
+    recipient: Chipper
+    title: Investment
+    track: core
+    instrument: null
+    amount_usd: 5000000
+    undisclosed: false
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: Named on the Q4 2024 quarterly review.
+    sources:
+      - stellar.org/enterprise-fund/portfolio
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Decaf
 type: project
+status: operating
+page: lumenloop.com/projects/decaf
 other_names:
   - Decaf Pay
 parent: null
@@ -57,5 +59,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recp4q5jA9dXq7to6
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

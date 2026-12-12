@@ -1,5 +1,7 @@
 title: Verseprop
 type: project
+status: operating
+page: lumenloop.com/projects/verseprop
 other_names:
   - A real estate tokenization platform
 parent: null
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recXjdDQL2sk7HNKx
   total_paid_usd: 112020
+funding: []
 parts: []
 relations: []

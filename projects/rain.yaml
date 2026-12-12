@@ -1,5 +1,7 @@
 title: Rain
 type: project
+status: operating
+page: lumenloop.com/projects/rain
 other_names: null
 parent: null
 description: Stablecoin-linked Visa card provider. Enables companies on Stellar, Solana, and Tron to launch branded cards for real-world stablecoin spending.
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: SODAX
 type: project
+status: operating
+page: lumenloop.com/projects/sodax
 other_names:
   - Balanced
 parent: null
@@ -61,5 +63,6 @@ scf:
     - communityfund.stellar.org/submissions/recQKKkneN4Bw49s9
     - communityfund.stellar.org/submissions/recsdvsPQ2rnhYmtS
   total_paid_usd: 122000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: SNNAC
 type: project
+status: unknown
+page: lumenloop.com/projects/snnac
 other_names: null
 parent: null
 description: SNNAC users engage in seamless transactions using Stellar Lumens, Non-Fungible Tokens (NFTs) & Near Field Communications (NFC).
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7rqjVZKmExp44A
   total_paid_usd: 7500
+funding: []
 parts: []
 relations: []

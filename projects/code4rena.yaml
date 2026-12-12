@@ -1,5 +1,7 @@
 title: Code4rena
 type: service-provider
+status: shut_down
+page: lumenloop.com/projects/code4rena
 other_names: null
 parent: null
 description: Top auditors compete to keep high severity bugs out of production. Start a public or private audit within 48 hours.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

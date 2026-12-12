@@ -1,5 +1,7 @@
 title: PG Atlas
 type: project
+status: operating
+page: lumenloop.com/projects/pg-atlas
 other_names: null
 parent: null
 description: PG Atlas is a public metrics dashboard for open-source public goods in the ecosystem. It tracks projects, repositories and their dependencies to inform Stellar Community Fund public goods funding rounds.
@@ -47,5 +49,6 @@ scf:
     - communityfund.stellar.org/submissions/recC2cGO6rZSYudtq
     - communityfund.stellar.org/submissions/recnmJqpcbWlvO2nR
   total_paid_usd: 168500
+funding: []
 parts: []
 relations: []

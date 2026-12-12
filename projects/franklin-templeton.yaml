@@ -1,5 +1,7 @@
 title: Franklin Templeton
 type: institution
+status: operating
+page: lumenloop.com/projects/franklin-templeton
 other_names: null
 parent: null
 description: Franklin Templeton is a global asset manager offering tokenized investment products through its Digital Assets division and Benji Investments platform, including the Franklin OnChain U.S. Government Money Fund (FOBXX).
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

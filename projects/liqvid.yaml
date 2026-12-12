@@ -1,5 +1,7 @@
 title: Liqvid
 type: project
+status: operating
+page: lumenloop.com/projects/liqvid
 other_names:
   - Liqvid.xyz
 parent: null
@@ -52,5 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/rec2aZKPZ8SmvFoGS
     - communityfund.stellar.org/submissions/recLauVL3boo779AG
   total_paid_usd: 166750
+funding: []
 parts: []
 relations: []

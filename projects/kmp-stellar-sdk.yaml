@@ -1,5 +1,7 @@
 title: KMP Stellar SDK
 type: project
+status: operating
+page: lumenloop.com/projects/kmp-stellar-sdk
 other_names: null
 parent: Soneso
 description: The KMP Stellar SDK is a Kotlin Multiplatform library for writing a Stellar integration once in Kotlin and running it on Android, JVM servers, iOS, macOS and the web. It covers transaction building, Horizon, Soroban RPC, contract calls, several SEPs and smart accounts.
@@ -44,6 +46,7 @@ scf:
     - communityfund.stellar.org/submissions/rec0MbJIuuvMSMAQf
     - communityfund.stellar.org/submissions/recOG6b4532iQG8cO
   total_paid_usd: 36500
+funding: []
 parts: []
 relations:
   -

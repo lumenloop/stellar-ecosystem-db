@@ -1,5 +1,7 @@
 title: Helix
 type: project
+status: unknown
+page: lumenloop.com/projects/helix
 other_names: null
 parent: null
 description: Helix Labs builds staking and liquidity infrastructure for institutions. It lets holders of staked or locked token positions access liquidity against them without giving up those positions, through products such as Helix Vault.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reczM8DEDDWaze01q
   total_paid_usd: 59999.6
+funding: []
 parts: []
 relations: []

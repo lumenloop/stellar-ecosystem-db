@@ -1,5 +1,7 @@
 title: Fermah Pay
 type: project
+status: operating
+page: lumenloop.com/projects/fermah-pay
 other_names: null
 parent: null
 description: Fermah Pay is a seller-side prepaid USDC billing ledger and settlement engine for metered APIs and agentic services. Buyers deposit once with fee-sponsored authorization, while operators batch charges and reconcile balances through a single contract.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recW7l3MCyCtFjS03
   total_paid_usd: 39000
+funding: []
 parts: []
 relations: []

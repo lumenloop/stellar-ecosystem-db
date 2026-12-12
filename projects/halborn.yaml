@@ -1,5 +1,7 @@
 title: Halborn
 type: service-provider
+status: operating
+page: lumenloop.com/projects/halborn
 other_names: null
 parent: null
 description: Blockchain security firm offering smart contract audits, penetration testing, and advisory services for digital assets.
@@ -37,5 +39,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

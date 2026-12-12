@@ -1,5 +1,7 @@
 title: Spectra Finance
 type: project
+status: operating
+page: lumenloop.com/projects/spectra-finance
 other_names:
   - Spectra
   - Perspective SAS
@@ -50,5 +52,6 @@ mainnet:
       auditor: certora
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Soroban Copilot
 type: project
+status: unknown
+page: lumenloop.com/projects/soroban-copilot
 other_names: null
 parent: null
 description: Collection of no_std Rust packages focused on making Soroban development easier.
@@ -34,5 +36,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

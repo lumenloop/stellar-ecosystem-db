@@ -1,5 +1,7 @@
 title: D'CENT
 type: project
+status: operating
+page: lumenloop.com/projects/dcent
 other_names: null
 parent: null
 description: D'CENT makes fingerprint-secured hardware wallets and a companion mobile app for storing, sending and managing crypto assets, with a built-in dApp browser.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recRuSzuSuhDUrG8c
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

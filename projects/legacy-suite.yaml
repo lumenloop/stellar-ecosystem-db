@@ -1,5 +1,7 @@
 title: Legacy Suite
 type: project
+status: unknown
+page: lumenloop.com/projects/legacy-suite
 other_names:
   - Legacy Suite on Stellar
 parent: null
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recfvb645h7vv8HYG
   total_paid_usd: 49998
+funding: []
 parts: []
 relations: []

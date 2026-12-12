@@ -1,5 +1,7 @@
 title: Keizai
 type: project
+status: unknown
+page: lumenloop.com/projects/keizai
 other_names: null
 parent: null
 description: Keizai is a postman-like Soroban contract testing platform.
@@ -46,5 +48,6 @@ scf:
     - communityfund.stellar.org/submissions/recFhanAqcbR56Bv8
     - communityfund.stellar.org/submissions/recn2qqdZGTIcTm0n
   total_paid_usd: 88300
+funding: []
 parts: []
 relations: []

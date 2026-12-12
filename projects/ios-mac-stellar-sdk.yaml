@@ -1,5 +1,7 @@
 title: iOS Mac Stellar SDK
 type: project
+status: operating
+page: lumenloop.com/projects/ios-mac-stellar-sdk
 other_names: null
 parent: Soneso
 description: A native Swift SDK for building Stellar apps on iOS and macOS. It lets developers manage accounts, build and submit transactions, connect to Horizon and RPC servers, use SEP standards and call Soroban smart contracts.
@@ -50,6 +52,7 @@ scf:
     - communityfund.stellar.org/submissions/recVv0DCRIfJSoeaO
     - communityfund.stellar.org/submissions/recvVJeIiqsSZJuL9
   total_paid_usd: 85500
+funding: []
 parts: []
 relations:
   -

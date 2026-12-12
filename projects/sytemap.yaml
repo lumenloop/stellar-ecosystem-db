@@ -1,5 +1,7 @@
 title: Sytemap
 type: project
+status: unknown
+page: lumenloop.com/projects/sytemap
 other_names: null
 parent: null
 description: Sytemap uses map and NFT technology to make land buying in Africa simple, fast and scam-free. With Sytemap, land buyers can virtually inspect lands from any where, resever a plot and get their land documents in 20 minutes or less.
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recW5iwiFOUUejYvP
   total_paid_usd: 35000
+funding: []
 parts: []
 relations: []

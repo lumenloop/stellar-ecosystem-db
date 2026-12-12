@@ -1,5 +1,7 @@
 title: Fonbnk
 type: project
+status: operating
+page: lumenloop.com/projects/fonbnk
 other_names: null
 parent: null
 description: Fonbnk is a global marketplace that enables users to convert local currencies, including prepaid mobile airtime, into digital assets like stablecoins, facilitating fast and secure dollar-based settlements across Africa.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

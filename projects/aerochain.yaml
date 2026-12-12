@@ -1,5 +1,7 @@
 title: Aerochain
 type: project
+status: unknown
+page: lumenloop.com/projects/aerochain
 other_names: null
 parent: null
 description: Traceability system for aircraft parts that gives each component a digital identity and records its lifecycle events, from manufacturing and maintenance to recycling, through an API for airlines and maintenance centers.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoPlhQ5fvz3OggB
   total_paid_usd: 128000
+funding: []
 parts: []
 relations: []

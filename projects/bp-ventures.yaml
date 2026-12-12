@@ -1,5 +1,7 @@
 title: BP Ventures
 type: service-provider
+status: operating
+page: lumenloop.com/projects/bp-ventures
 other_names:
   - BPV StellarMesh Anchor
 parent: null
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/rec1UP0te2eVEQ6o0
     - communityfund.stellar.org/submissions/rec1oC3f0yk8fuDkl
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

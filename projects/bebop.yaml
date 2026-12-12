@@ -1,5 +1,7 @@
 title: Bebop
 type: project
+status: shut_down
+page: lumenloop.com/projects/bebop
 other_names: null
 parent: null
 description: Bebop is an app focused on expanding Africa's access to the global economy by providing free, instant money transfers built on blockchain technology.
@@ -47,5 +49,6 @@ scf:
     - communityfund.stellar.org/submissions/recisU9Kvy1ORE0BX
     - communityfund.stellar.org/submissions/rec4Ae95oRI0kTbVL
   total_paid_usd: 148970
+funding: []
 parts: []
 relations: []

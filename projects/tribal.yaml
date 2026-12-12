@@ -1,5 +1,7 @@
 title: Tribal
 type: project
+status: acquired
+page: lumenloop.com/projects/tribal
 other_names:
   - Tribal Credit
 parent: null
@@ -39,5 +41,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-a416-7bd5-a22b-a34bf8c570fa
+    program: enterprise_fund
+    recipient: Tribal
+    title: Investment
+    track: core
+    instrument: equity
+    amount_usd: 3000000
+    undisclosed: false
+    announced_on: 2021-04
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-invests-3-million-tribal
+      - lumenloop.com/media/stellar-development-foundation-q2-2021-review?t=77
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Kasi Money
 type: project
+status: operating
+page: lumenloop.com/projects/kasi-money
 other_names: null
 parent: null
 description: Mobile banking app for gig workers, freelancers and small businesses in South Africa, with an account and debit card for getting paid, spending and cash withdrawals, plus savings and investing.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckmHC3jhm3U074S
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

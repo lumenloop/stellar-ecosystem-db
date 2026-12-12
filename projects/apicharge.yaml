@@ -1,5 +1,7 @@
 title: ApiCharge
 type: project
+status: unknown
+page: lumenloop.com/projects/apicharge
 other_names: null
 parent: null
 description: Desktop app and server software that turn an API or machine-learning model into a paid endpoint, with customers paying per call in stablecoins straight to the owner's wallet.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recaRJgrsYwJUGSxZ
   total_paid_usd: 79000
+funding: []
 parts: []
 relations: []

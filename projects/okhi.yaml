@@ -1,5 +1,7 @@
 title: OkHi
 type: project
+status: operating
+page: lumenloop.com/projects/okhi
 other_names: null
 parent: null
 description: Smart addressing and AI-powered address verification platform enabling banks and fintechs in emerging markets to collect and verify physical addresses for KYC and compliance. Backed by the Stellar Enterprise Fund alongside CVVC.
@@ -40,5 +42,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-c4b0-7ee2-ae8d-1aa92ed3180e
+    program: enterprise_fund
+    recipient: OkHi
+    title: Co-investment with CV VC
+    track: null
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: null
+    standing: active
+    acquirer: null
+    note: Co-invested with CV VC.
+    sources:
+      - lumenloop.com/media/stellar-x-cv-labs-founders-funds
+      - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: HandlPay
 type: project
+status: unknown
+page: lumenloop.com/projects/handlpay
 other_names:
   - TransferMole
   - HANDL
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFc20CibJqREDyr
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

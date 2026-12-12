@@ -1,5 +1,7 @@
 title: Felix Pago
 type: project
+status: operating
+page: lumenloop.com/projects/felix-pago
 other_names: null
 parent: null
 description: Félix Pago enables users in the United States to send money to Mexico, Guatemala, and Honduras instantly through WhatsApp, eliminating the need for additional apps or in-person visits.
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

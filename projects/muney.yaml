@@ -1,5 +1,7 @@
 title: Muney
 type: project
+status: operating
+page: lumenloop.com/projects/muney
 other_names: null
 parent: null
 description: Muney is a stablecoin settlement network that turns stablecoins into local currency across the Americas. Businesses fund one stablecoin balance and pay out through local rails like PIX, SPEI and Pago Móvil via an API, while a network of local cash partners swaps stablecoins and cash for people in person.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recnd9hYmEgcp2vB2
   total_paid_usd: 28500
+funding: []
 parts: []
 relations: []

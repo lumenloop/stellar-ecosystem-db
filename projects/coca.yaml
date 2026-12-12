@@ -1,5 +1,7 @@
 title: Coca
 type: project
+status: operating
+page: lumenloop.com/projects/coca
 other_names:
   - COCA.XYZ
 parent: null
@@ -54,5 +56,23 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec2VJOCKxuBhs62G
   total_paid_usd: 50000
+funding:
+  -
+    id: 01a26beb-c71b-75b7-9176-b719b1d9b2f4
+    program: enterprise_fund
+    recipient: Coca
+    title: Strategic investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-03
+    standing: active
+    acquirer: null
+    note: SDF led the round; COCA was approved for an Enterprise Fund investment by 2024 after SCF funding.
+    sources:
+      - lumenloop.com/news/coca-secures-strategic-investment-stellar-development-3
+      - lumenloop.com/news/2025-review-celebrating-coca-innovation-wins-growth
+      - lumenloop.com/media/getting-funded-stellar-ecosystem?t=10
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Shift Markets
 type: project
+status: operating
+page: lumenloop.com/projects/shift-markets
 other_names: null
 parent: null
 description: Financial technology company providing white-label foreign exchange, crypto exchange, and liquidity infrastructure for brokers and financial institutions. A Stellar Enterprise Fund portfolio company that integrated Stellar USDC, partnered with TD Markets to launch ZARC Coin on Stellar, and built Cables on Stellar.
@@ -40,5 +42,23 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-a67d-7d10-b8c5-af2fe4a2b4b6
+    program: enterprise_fund
+    recipient: Shift Markets
+    title: Investment
+    track: core
+    instrument: null
+    amount_usd: 4000000
+    undisclosed: false
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: SDF led the round; named on the Q3 2024 quarterly review.
+    sources:
+      - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
+      - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024?t=1110
 parts: []
 relations: []

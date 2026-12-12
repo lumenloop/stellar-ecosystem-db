@@ -1,5 +1,7 @@
 title: Bullring Finance
 type: project
+status: operating
+page: lumenloop.com/projects/bullring-finance
 other_names:
   - Teso Pay
 parent: null
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recCRSS17oJ9cjIiF
   total_paid_usd: 0
+funding: []
 parts: []
 relations: []

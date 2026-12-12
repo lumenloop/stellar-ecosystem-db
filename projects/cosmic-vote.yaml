@@ -1,5 +1,7 @@
 title: Cosmic.vote
 type: project
+status: unknown
+page: lumenloop.com/projects/cosmic-vote
 other_names: null
 parent: null
 description: CosmicVote is a platform aimed at enabling decentralized decision-making for organizations, leveraging Stellar to facilitate secure, transparent, and efficient voting processes.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFHsO8eBVbiOIAg
   total_paid_usd: 17947.28
+funding: []
 parts: []
 relations: []

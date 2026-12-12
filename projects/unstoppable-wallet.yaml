@@ -1,5 +1,7 @@
 title: Unstoppable Wallet
 type: project
+status: operating
+page: lumenloop.com/projects/unstoppable-wallet
 other_names:
   - Unstoppable Money
 parent: null
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recGPKPvcFrv1MYwW
     - communityfund.stellar.org/submissions/recr9Xro5FCtZngRX
   total_paid_usd: 269836.67
+funding: []
 parts: []
 relations: []

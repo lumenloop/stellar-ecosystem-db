@@ -1,5 +1,7 @@
 title: Orion
 type: project
+status: operating
+page: lumenloop.com/projects/orion
 other_names: null
 parent: null
 description: Orion is an API that returns a wallet's DeFi positions across Soroban protocols such as Blend, Aquarius and Soroswap in a single response. It includes a developer console and a free plan.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recPt6cTMzx8XmiNj
   total_paid_usd: 73332.6
+funding: []
 parts: []
 relations: []

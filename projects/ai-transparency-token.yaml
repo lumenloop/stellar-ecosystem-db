@@ -1,5 +1,7 @@
 title: AI Transparency Token
 type: project
+status: unknown
+page: lumenloop.com/projects/ai-transparency-token
 other_names: null
 parent: null
 description: Open-source platform on Soroban that certifies AI system compliance (AI Act, GDPR) using blockchain-based immutable audit records and non-transferable NFT certificates.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rectpab261uDczQnx
   total_paid_usd: 49333.33
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: BlockScience
 type: service-provider
+status: operating
+page: lumenloop.com/projects/blockscience
 other_names:
   - Block Science
   - Dynamical Systems Group
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

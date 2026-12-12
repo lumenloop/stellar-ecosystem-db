@@ -1,5 +1,7 @@
 title: Drips
 type: project
+status: operating
+page: lumenloop.com/projects/drips
 other_names: null
 parent: null
 description: Drips is an open-source funding protocol offering continuous payment streams, dependency funding, Drip Lists, and RetroPGF distribution for software projects. On Stellar, Drips powers Drips Wave — a recurring monthly bounty cycle where developers compete to contribute to open-source Stellar ecosystem projects and earn on-chain rewards, while maintainers run transparent, time-bound funding rounds.
@@ -41,6 +43,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts:
   -
     slug: drips-wave

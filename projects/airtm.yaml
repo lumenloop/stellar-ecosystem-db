@@ -1,5 +1,7 @@
 title: Airtm
 type: project
+status: operating
+page: lumenloop.com/projects/airtm
 other_names: null
 parent: null
 description: Digital wallet and peer-to-peer exchange platform for sending, receiving, and managing money globally. Its Enterprise Platform helps businesses run cross-border mass payouts and collections via 500+ payment methods across emerging markets.
@@ -45,5 +47,37 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-8829-724d-9b87-df3e8542848f
+    program: enterprise_fund
+    recipient: Airtm
+    title: Follow-on investment
+    track: core
+    instrument: null
+    amount_usd: 1250000
+    undisclosed: false
+    announced_on: '2023'
+    standing: active
+    acquirer: null
+    note: Reinvestment named on the Q2 2023 quarterly review.
+    sources:
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2023?t=941
+  -
+    id: 01a26beb-85bc-7266-abea-a5bec2dd1aa5
+    program: enterprise_fund
+    recipient: Airtm
+    title: Investment
+    track: core
+    instrument: null
+    amount_usd: 15000000
+    undisclosed: false
+    announced_on: 2021-05
+    standing: active
+    acquirer: null
+    note: SDF's largest ecosystem investment at the time.
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-15
+      - lumenloop.com/media/stellar-development-foundation-q2-2021-review?t=77
 parts: []
 relations: []

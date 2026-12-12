@@ -1,5 +1,7 @@
 title: PayQin
 type: project
+status: unknown
+page: lumenloop.com/projects/payqin
 other_names:
   - 'PayQin: Blockchain made simple'
 parent: null
@@ -57,5 +59,6 @@ scf:
     - communityfund.stellar.org/submissions/recb1pvaETRZUJFAz
     - communityfund.stellar.org/submissions/recQjC4JOmJ9hfjD9
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

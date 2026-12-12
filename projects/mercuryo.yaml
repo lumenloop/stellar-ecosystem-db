@@ -1,5 +1,7 @@
 title: Mercuryo
 type: service-provider
+status: operating
+page: lumenloop.com/projects/mercuryo
 other_names: null
 parent: null
 description: Mercuryo is a global payment platform bridging crypto and fiat, offering services like on-ramps, virtual cards, and multi-currency transactions in over 135 countries.
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recNQZK29Ly63kIP2
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

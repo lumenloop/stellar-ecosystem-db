@@ -1,5 +1,7 @@
 title: SollPay
 type: project
+status: operating
+page: lumenloop.com/projects/sollpay
 other_names: null
 parent: null
 description: Self-custody mobile wallet where people sign in and send crypto with a phone number or email instead of a seed phrase, using zero-knowledge login and smart-contract accounts, with swaps and staking.
@@ -55,5 +57,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4UmgGhnkyFyr2q
   total_paid_usd: 119180
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Sava
 type: project
+status: operating
+page: lumenloop.com/projects/sava
 other_names: null
 parent: null
 description: Sava is a mobile savings app for Turkey that converts lira paid by card into USDC in a self-custody wallet, with an optional lending vault that earns a variable yield.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recRqHHGFPpC9Q3vE
   total_paid_usd: 75000
+funding: []
 parts: []
 relations: []

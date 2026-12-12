@@ -1,5 +1,7 @@
 title: Token Terminal
 type: project
+status: operating
+page: lumenloop.com/projects/token-terminal
 other_names: null
 parent: null
 description: Data platform that turns raw blockchain data into standardized financial and usage metrics, such as fees, revenue and active users, for blockchains, applications and tokenized assets, offered through dashboards, SQL queries, an API and spreadsheet plug-ins.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recE6ApmBpVd2e1H8
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

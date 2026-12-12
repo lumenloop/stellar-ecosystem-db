@@ -1,5 +1,7 @@
 title: Runtime Verification
 type: service-provider
+status: operating
+page: lumenloop.com/projects/runtime-verification
 other_names: null
 parent: null
 description: Runtime Verification is a formal verification and smart contract security audit firm. In the Stellar ecosystem, it audits Soroban smart contracts (including through SDF's Soroban Audit Bank) and builds open-source developer tools including Simbolik (Stellar Debugger) and Komet.
@@ -53,6 +55,7 @@ scf:
     - communityfund.stellar.org/submissions/reciIW33y5UCN7CLd
     - communityfund.stellar.org/submissions/recX2wXDG0aIJ4z4I
   total_paid_usd: 150000
+funding: []
 parts:
   -
     slug: komet

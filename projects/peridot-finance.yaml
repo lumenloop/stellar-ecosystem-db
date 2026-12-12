@@ -1,5 +1,7 @@
 title: Peridot Finance
 type: project
+status: operating
+page: lumenloop.com/projects/peridot-finance
 other_names: null
 parent: null
 description: Lending and borrowing app across several networks, where people supply crypto to earn interest and borrow against it from one account, with margin trading and an open toolkit for AI agents.
@@ -58,5 +60,6 @@ scf:
     - communityfund.stellar.org/submissions/recAvz5NtVxVvLcMo
     - communityfund.stellar.org/submissions/rec4zDv11iL69Rb4Z
   total_paid_usd: 141750
+funding: []
 parts: []
 relations: []

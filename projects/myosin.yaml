@@ -1,5 +1,7 @@
 title: Myosin
 type: service-provider
+status: operating
+page: lumenloop.com/projects/myosin
 other_names: null
 parent: null
 description: Myosin is a go-to-market and growth agency serving web3 ecosystems and technology companies. It embeds growth engineers and marketing teams to run ecosystem campaigns, events, and revenue systems.
@@ -38,5 +40,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Kura
 type: project
+status: operating
+page: lumenloop.com/projects/kura
 other_names:
   - 'Kura: X-border solutions for Caribbean'
 parent: null
@@ -55,5 +57,6 @@ scf:
     - communityfund.stellar.org/submissions/recZgZOpwThqNmkmm
     - communityfund.stellar.org/submissions/recDvnkHMNhQh0F0t
   total_paid_usd: 147300
+funding: []
 parts: []
 relations: []

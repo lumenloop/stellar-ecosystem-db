@@ -1,5 +1,7 @@
 title: JetPad
 type: project
+status: operating
+page: lumenloop.com/projects/jetpad
 other_names: null
 parent: null
 description: JetPad is a non-custodial smart wallet for everyday payments in Africa. Users sign up with email, send money across borders without gas fees, swap tokens, pay bills, and move between crypto and local currency.
@@ -55,5 +57,6 @@ scf:
     - communityfund.stellar.org/submissions/rec1HT2fQd1EoPeee
     - communityfund.stellar.org/submissions/recnXH5b2IUdtETa8
   total_paid_usd: 120955
+funding: []
 parts: []
 relations: []

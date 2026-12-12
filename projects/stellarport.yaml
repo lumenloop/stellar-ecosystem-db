@@ -1,5 +1,7 @@
 title: Stellarport
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarport
 other_names: null
 parent: null
 description: Stellarport is a non-custodial wallet, decentralized exchange (DEX), and anchor for the Stellar network, enabling secure storage, trading, and fiat-to-crypto integration for digital assets.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpMYd0rjGNLniyz
   total_paid_usd: 19747.51
+funding: []
 parts: []
 relations: []

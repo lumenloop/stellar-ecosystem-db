@@ -1,5 +1,7 @@
 title: NOWNodes
 type: project
+status: unknown
+page: lumenloop.com/projects/nownodes
 other_names: null
 parent: null
 description: Soroban Project Soroban x NOWNodes project is an extensive set of tools developed for builders and crypto enterprises to work with smart contracts on Soroban.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recd8vP3BvCKs2zqY
   total_paid_usd: 28090
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Venerez
 type: project
+status: unknown
+page: lumenloop.com/projects/venerez
 other_names: null
 parent: null
 description: Programmable spend platform on Stellar enabling businesses to issue branded payment cards with built-in spending rules, rewards, and compliance controls.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGS03TJ8IugLHDq
   total_paid_usd: 99675
+funding: []
 parts: []
 relations: []

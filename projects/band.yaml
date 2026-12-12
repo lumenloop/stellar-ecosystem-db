@@ -1,5 +1,7 @@
 title: Band
 type: project
+status: unknown
+page: lumenloop.com/projects/band
 other_names:
   - Band Protocol
 parent: null
@@ -58,5 +60,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recItGzRXb0jGGtzx
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Stellar Unity Developer Kit
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-unity-developer-kit
 other_names: null
 parent: null
 description: Unity package that lets game developers call smart contracts, read account data and sign transactions with the Freighter wallet from C# projects.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recS4iqXRRu3eFJM1
   total_paid_usd: 47000
+funding: []
 parts: []
 relations: []

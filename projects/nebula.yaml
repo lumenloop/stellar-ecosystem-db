@@ -1,5 +1,7 @@
 title: Nebula
 type: project
+status: shut_down
+page: lumenloop.com/projects/nebula
 other_names: null
 parent: null
 description: A Soroban smart contract library and no-code wizard UI built by Eiger, providing reusable modules and templates for auctions, payment splitters, and governance on Stellar.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYkjDsD5FKqcfy0
   total_paid_usd: 149458
+funding: []
 parts: []
 relations: []

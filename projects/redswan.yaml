@@ -1,5 +1,7 @@
 title: RedSwan
 type: project
+status: unknown
+page: lumenloop.com/projects/redswan
 other_names: null
 parent: null
 description: RedSwan is a FINRA-regulated digital securities marketplace that tokenizes commercial real estate on the Stellar network, enabling fractional ownership of institutional-grade assets—including multifamily and hospitality properties—with lower investment minimums, 24/7 secondary market liquidity, and global distribution in 170+ countries via MoneyGram.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

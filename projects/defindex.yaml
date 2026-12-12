@@ -1,5 +1,7 @@
 title: DeFindex
 type: project
+status: operating
+page: lumenloop.com/projects/defindex
 other_names: null
 parent: PaltaLabs
 description: DeFindex is yield infrastructure for wallets, neobanks and fintech apps. Through an API and SDK, apps can offer users stablecoin savings in non-custodial vaults that route deposits into curated DeFi strategies.
@@ -66,6 +68,7 @@ scf:
     - communityfund.stellar.org/submissions/reci3pJoBT0YYPpSF
     - communityfund.stellar.org/submissions/reckfq6k2nbFdORy0
   total_paid_usd: 195000
+funding: []
 parts: []
 relations:
   -

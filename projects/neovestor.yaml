@@ -1,5 +1,7 @@
 title: Neovestor
 type: project
+status: unknown
+page: lumenloop.com/projects/neovestor
 other_names:
   - Neovestor - An RWA launchpad
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUcnDR8rtlntavE
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

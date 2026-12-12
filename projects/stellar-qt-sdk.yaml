@@ -1,5 +1,7 @@
 title: Stellar Qt SDK
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-qt-sdk
 other_names:
   - SDK for Stellar Qt
 parent: null
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recXb0s7x1Lm8XyXY
   total_paid_usd: 25798.8
+funding: []
 parts: []
 relations: []

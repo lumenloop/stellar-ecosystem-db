@@ -1,5 +1,7 @@
 title: AnChain.AI
 type: project
+status: unknown
+page: lumenloop.com/projects/anchain-ai
 other_names: null
 parent: null
 description: The AnChain.AI Catalog is an open-source catalog of audited smart contracts designed to help companies build web3 projects faster.
@@ -55,5 +57,6 @@ scf:
     - communityfund.stellar.org/submissions/rec0XJ3vYm5B0cls9
     - communityfund.stellar.org/submissions/recJS3CwdA4WWlQZx
   total_paid_usd: 435000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Stallion
 type: project
+status: unknown
+page: lumenloop.com/projects/stallion
 other_names: null
 parent: null
 description: Platform where projects post bounties, tasks and hackathons, and contributors build profiles, submit work and are paid in USDC or other tokens from escrow once it is approved.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTbELtUrnGpn7GH
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

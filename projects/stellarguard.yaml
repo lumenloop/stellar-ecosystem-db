@@ -1,5 +1,7 @@
 title: StellarGuard
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarguard
 other_names: null
 parent: null
 description: Multisig security service protecting Stellar accounts with two-factor authentication, requiring transaction authorization before signing and submitting to the network.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recCm1a3tDKd0Whro
   total_paid_usd: 53824.92
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: StellarStrides
 type: service-provider
+status: unknown
+page: lumenloop.com/projects/stellarstrides
 other_names: null
 parent: null
 description: Simplifying the complexities of branding and marketing in the blockchain realm to empower projects within the Stellar ecosystem.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recSjtVmMF6aLUoTp
   total_paid_usd: 14500
+funding: []
 parts: []
 relations: []

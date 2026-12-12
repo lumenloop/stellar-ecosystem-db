@@ -1,5 +1,7 @@
 title: Soneso
 type: studio
+status: operating
+page: lumenloop.com/projects/soneso
 other_names: null
 parent: null
 description: Open-source developer SDK suite providing native libraries for iOS, macOS, Flutter, PHP, and Kotlin Multiplatform applications, with full smart contract support.
@@ -38,5 +40,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

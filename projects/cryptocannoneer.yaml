@@ -1,5 +1,7 @@
 title: CryptoCannoneer
 type: project
+status: unknown
+page: lumenloop.com/projects/cryptocannoneer
 other_names: null
 parent: null
 description: CryptoCannoneer is an interactive game that allows players to control real-world turrets via messaging platforms like Telegram, utilizing cryptocurrency transactions for in-game actions.
@@ -45,5 +47,6 @@ scf:
     - communityfund.stellar.org/submissions/recgqIwRqnhPG0BD7
     - communityfund.stellar.org/submissions/recldMd7LbhGVEOB5
   total_paid_usd: 20000
+funding: []
 parts: []
 relations: []

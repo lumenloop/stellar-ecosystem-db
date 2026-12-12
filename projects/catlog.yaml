@@ -1,5 +1,7 @@
 title: Catlog
 type: project
+status: unknown
+page: lumenloop.com/projects/catlog
 other_names: null
 parent: null
 description: Catlog is a business app for small businesses in Africa. Sellers set up an online store, take orders, keep records and inventory, collect payments locally and internationally, and arrange deliveries.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recsiz2GRs1xJ12HU
   total_paid_usd: 58200
+funding: []
 parts: []
 relations: []

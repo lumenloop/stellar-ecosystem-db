@@ -1,5 +1,7 @@
 title: Micro BE
 type: project
+status: operating
+page: lumenloop.com/projects/micro-be
 other_names: null
 parent: null
 description: Micro BE is a French industrial RFID engineering company operating connected water and electricity bollards across marinas. It integrates Stellar tokenization to replace clonable prepaid RFID cards with on-chain utility credits.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reciNfqYMFLRQwCuQ
   total_paid_usd: 11500
+funding: []
 parts: []
 relations: []

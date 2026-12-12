@@ -1,5 +1,7 @@
 title: Providencia Onchain
 type: project
+status: unknown
+page: lumenloop.com/projects/providencia-onchain
 other_names: null
 parent: null
 description: Providencia Onchain is a public transparency dashboard for sponsor-funded conservation work on Providencia Island, Colombia, built by VIIO and Climate Future. Payments go out through the Stellar Disbursement Platform, and each line item is linked to its transaction so sponsors, auditors and residents can check where the money went.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5Ik60UdtpHvLfE
   total_paid_usd: 37500
+funding: []
 parts: []
 relations: []

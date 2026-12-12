@@ -1,5 +1,7 @@
 title: Glo Dollar
 type: project
+status: operating
+page: lumenloop.com/projects/glo-dollar
 other_names:
   - Glo Dollar (USDGLO) on Stellar
 parent: null
@@ -58,5 +60,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYngYa4zx3MwZa9
   total_paid_usd: 13000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Fuul
 type: project
+status: operating
+page: lumenloop.com/projects/fuul
 other_names: null
 parent: null
 description: Fuul is an incentives platform for crypto and fintech apps. Teams use it to run affiliate, referral, points, liquidity and trading-competition programs, with an SDK and APIs for tracking events and leaderboards.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTKSLmfcHgAn3X2
   total_paid_usd: 105000
+funding: []
 parts: []
 relations: []

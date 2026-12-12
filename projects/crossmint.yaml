@@ -1,5 +1,7 @@
 title: Crossmint
 type: project
+status: operating
+page: lumenloop.com/projects/crossmint
 other_names: null
 parent: null
 description: Infrastructure platform enabling companies and AI agents to integrate stablecoin wallets, payments, and tokenization tools.
@@ -48,5 +50,6 @@ mainnet:
       auditor: Halborn
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

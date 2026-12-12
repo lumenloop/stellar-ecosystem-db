@@ -1,5 +1,7 @@
 title: Bondhive
 type: project
+status: unknown
+page: lumenloop.com/projects/bondhive
 other_names:
   - BondHive:OnChain Fixed Deposit
 parent: null
@@ -57,5 +59,6 @@ scf:
     - communityfund.stellar.org/submissions/rec1ukEnQRTCfaoHw
     - communityfund.stellar.org/submissions/recFFYDdyYhSVQ9np
   total_paid_usd: 140000
+funding: []
 parts: []
 relations: []

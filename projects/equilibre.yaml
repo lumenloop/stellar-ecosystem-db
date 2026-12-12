@@ -1,5 +1,7 @@
 title: Equilibre
 type: project
+status: unknown
+page: lumenloop.com/projects/equilibre
 other_names:
   - Equilibre.io
 parent: null
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recOfX9DBePHbRry1
   total_paid_usd: 31377.49
+funding: []
 parts: []
 relations: []

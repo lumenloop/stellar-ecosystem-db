@@ -1,5 +1,7 @@
 title: Cara7
 type: project
+status: operating
+page: lumenloop.com/projects/cara7
 other_names: null
 parent: null
 description: Cara7 is an institutional tokenization platform for auto asset-backed securities (ABS). It tokenizes underlying vehicle loan data and ABS note tranches and automates payment waterfalls and EURC distributions through Soroban smart contracts.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recyeCux7F0jhEdfQ
   total_paid_usd: 38370
+funding: []
 parts: []
 relations: []

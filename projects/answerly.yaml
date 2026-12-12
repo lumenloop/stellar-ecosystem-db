@@ -1,5 +1,7 @@
 title: Answerly
 type: project
+status: unknown
+page: lumenloop.com/projects/answerly
 other_names: null
 parent: null
 description: Answerly is a blockchain-based Q&A platform that gives contributors content ownership, optional anonymity, and crypto rewards for high-quality answers.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recP1Xp2YnSfxoXHE
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Lucent
 type: project
+status: operating
+page: lumenloop.com/projects/lucent
 other_names: null
 parent: null
 description: Lucent is a borrowing protocol where users deposit XLM to mint starUSD, an overcollateralized USD stablecoin, at a fixed interest rate they choose and can change at any time. starUSD holders can earn yield by depositing into a Stability Pool that absorbs liquidations.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZeITw6WJDXb0u8
   total_paid_usd: 81000
+funding: []
 parts: []
 relations: []

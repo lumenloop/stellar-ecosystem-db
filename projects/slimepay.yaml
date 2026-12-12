@@ -1,5 +1,7 @@
 title: Slimepay
 type: project
+status: operating
+page: lumenloop.com/projects/slimepay
 other_names:
   - Slimepay Finance
 parent: null
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recTBPJz9WSvB1Gmc
   total_paid_usd: 10500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: SendIN
 type: project
+status: unknown
+page: lumenloop.com/projects/sendin
 other_names: null
 parent: null
 description: SendIN is a cross-border remittance application designed for sending money transfers from the United States to India.
@@ -47,5 +49,6 @@ scf:
     - communityfund.stellar.org/submissions/reclOpHi3CxBBYPaO
     - communityfund.stellar.org/submissions/recq1zC8lgr536sS6
   total_paid_usd: 82166.67
+funding: []
 parts: []
 relations: []

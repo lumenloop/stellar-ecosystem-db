@@ -1,5 +1,7 @@
 title: Stellar-Nest
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-nest
 other_names: null
 parent: null
 description: Easy way to kickstart a project in Stellar with Nest.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recPokqT9ma4wpqQE
   total_paid_usd: 14800
+funding: []
 parts: []
 relations: []

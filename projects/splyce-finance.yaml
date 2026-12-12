@@ -1,5 +1,7 @@
 title: Splyce Finance
 type: project
+status: unknown
+page: lumenloop.com/projects/splyce-finance
 other_names: null
 parent: null
 description: Splyce converts RWA and crypto-native yield strategies into composable, permissionless tokens. Through our sRWA standard and on-chain wrappers, asset managers can distribute institutional-grade products directly into DeFi.
@@ -61,5 +63,21 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4mRJOzPnutvKtX
   total_paid_usd: 150000
+funding:
+  -
+    id: 01a26beb-cea7-709e-9d7f-e15904bd15b8
+    program: enterprise_fund
+    recipient: Splyce Finance
+    title: Strategic investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2026-04
+    standing: active
+    acquirer: null
+    note: A strategic round backed by the Stellar, Sui and Solana foundations.
+    sources:
+      - lumenloop.com/news/splyce-closed-strategic-round-we-building
 parts: []
 relations: []

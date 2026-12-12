@@ -1,5 +1,7 @@
 title: LiquidsFi
 type: project
+status: unknown
+page: lumenloop.com/projects/liquidsfi
 other_names:
   - ZKLiquid
 parent: null
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/rec97jRXGlg930CDY
     - communityfund.stellar.org/submissions/rech0Pycwpd2EeWg4
   total_paid_usd: 149525
+funding: []
 parts: []
 relations: []

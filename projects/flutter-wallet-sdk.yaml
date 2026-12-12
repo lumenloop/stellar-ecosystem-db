@@ -1,5 +1,7 @@
 title: Flutter Wallet SDK
 type: project
+status: operating
+page: lumenloop.com/projects/flutter-wallet-sdk
 other_names: null
 parent: Soneso
 description: With the Flutter Wallet SDK, building a Stellar-enabled wallet or application is faster and easier than ever.
@@ -54,6 +56,7 @@ scf:
     - communityfund.stellar.org/submissions/recuSWipoOPnUWtcx
     - communityfund.stellar.org/submissions/recCrgE5dvQ9M7EUd
   total_paid_usd: 135500
+funding: []
 parts: []
 relations:
   -

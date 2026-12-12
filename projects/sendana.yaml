@@ -1,5 +1,7 @@
 title: Sendana
 type: project
+status: operating
+page: lumenloop.com/projects/sendana
 other_names: null
 parent: null
 description: Sendana is a global account for freelancers, remote workers and content creators, starting with the Caribbean. Users get a virtual USD account to receive payments from clients and platforms, hold the funds as digital dollars, cash out to a local bank or at MoneyGram, and spend with a Sendana card.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recCdCU3fL28whRZW
   total_paid_usd: 10000
+funding: []
 parts: []
 relations: []

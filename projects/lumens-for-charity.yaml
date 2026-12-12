@@ -1,5 +1,7 @@
 title: Lumens for Charity
 type: project
+status: unknown
+page: lumenloop.com/projects/lumens-for-charity
 other_names: null
 parent: null
 description: Platform for donating to global charities and non-profit organizations using Stellar Lumens.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec3aAt6DPzGOh5bO
   total_paid_usd: 18594.92
+funding: []
 parts: []
 relations: []

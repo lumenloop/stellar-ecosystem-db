@@ -1,5 +1,7 @@
 title: Planet Pay
 type: project
+status: unknown
+page: lumenloop.com/projects/planet-pay
 other_names:
   - Stellar Flow
 parent: null
@@ -48,5 +50,6 @@ scf:
     - communityfund.stellar.org/submissions/rec6OemBgG8xOkFk1
     - communityfund.stellar.org/submissions/reckrr0bqgDyL0AX8
   total_paid_usd: 144773.28
+funding: []
 parts: []
 relations: []

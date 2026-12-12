@@ -1,5 +1,7 @@
 title: Stellar Token Launchpad
 type: project
+status: shut_down
+page: lumenloop.com/projects/stellar-token-launchpad
 other_names:
   - Cryptix
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recyhIl215OlC9aTI
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

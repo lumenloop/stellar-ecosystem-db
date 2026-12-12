@@ -1,5 +1,7 @@
 title: DevTrak
 type: project
+status: unknown
+page: lumenloop.com/projects/devtrak
 other_names:
   - DevTrak - Developer Onboarding
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reczkFN5xjflJPlb8
   total_paid_usd: 14000
+funding: []
 parts: []
 relations: []

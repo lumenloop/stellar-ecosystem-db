@@ -1,5 +1,7 @@
 title: Cypher
 type: project
+status: acquired
+page: lumenloop.com/projects/cypher
 other_names: null
 parent: null
 description: Cypher is a crypto card and non-custodial wallet that lets users spend their crypto like cash anywhere in the world, with zero-fee USDC loading, global acceptance, and rewards on every transaction.
@@ -38,5 +40,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

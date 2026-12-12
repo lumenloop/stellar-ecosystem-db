@@ -1,5 +1,7 @@
 title: Rahat
 type: project
+status: unknown
+page: lumenloop.com/projects/rahat
 other_names: null
 parent: null
 description: Financial access platform on Stellar for humanitarian agencies, enabling efficient and transparent aid delivery with automated climate disaster early-warning triggers.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec1ZJuYde6wkjlWJ
   total_paid_usd: 149962
+funding: []
 parts: []
 relations: []

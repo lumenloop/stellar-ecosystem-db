@@ -1,5 +1,7 @@
 title: Paychant
 type: project
+status: operating
+page: lumenloop.com/projects/paychant
 other_names: null
 parent: null
 description: Paychant is a payment gateway that helps Africans on-ramp and off-ramp right inside any self-custodial wallets, DEX, or dApps using Africa's localized payment methods.
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recu3dRuCQUZY1U4Y
     - communityfund.stellar.org/submissions/rec0PwqUKV2KdEvpm
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: OptiSwap
 type: project
+status: operating
+page: lumenloop.com/projects/optiswap
 other_names: null
 parent: null
 description: OptiSwap is a non-custodial decentralized exchange aggregator that routes token swaps across multiple liquidity pools and order books for the best output. It can split a single swap across venues and settle atomically in one wallet signature.
@@ -36,5 +38,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

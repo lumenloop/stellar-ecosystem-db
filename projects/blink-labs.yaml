@@ -1,5 +1,7 @@
 title: Blink Labs
 type: project
+status: operating
+page: lumenloop.com/projects/blink-labs
 other_names:
   - Blink
 parent: null
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recrSz2Ayxwr5axdC
   total_paid_usd: 75750
+funding: []
 parts: []
 relations: []

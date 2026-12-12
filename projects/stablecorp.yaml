@@ -1,5 +1,7 @@
 title: Stablecorp
 type: project
+status: operating
+page: lumenloop.com/projects/stablecorp
 other_names: null
 parent: null
 description: Stablecorp is a Canadian fintech firm specializing in digital asset infrastructure, known for developing QCAD, a fully fiat-reserved Canadian digital dollar used for on-chain foreign exchange, local and global payments, and other capital markets use cases. In collaboration with VersaBank, Stablecorp issued VCAD, a Canadian stablecoin launched on the Stellar network, marking the first bank-issued Canadian dollar stablecoin on Stellar.
@@ -28,7 +30,8 @@ attributes:
   category: Financial Protocols
   tags:
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - North America
   based_in: Canada
 images:
   icon: https://media.lumenloop.com/projects/stablecorp/apple_touch.png
@@ -39,5 +42,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-9c78-7571-8b4d-17253c6be884
+    program: enterprise_fund
+    recipient: Stablecorp
+    title: Matching Fund investment
+    track: matching_fund
+    instrument: equity
+    amount_usd: 300000
+    undisclosed: false
+    announced_on: 2022-07
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-q2-2022-review
+      - lumenloop.com/media/stellar-development-foundation-quarter-review-q2-2022?t=1025
 parts: []
 relations: []

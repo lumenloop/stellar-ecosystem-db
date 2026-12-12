@@ -1,5 +1,7 @@
 title: Sorscan
 type: project
+status: shut_down
+page: lumenloop.com/projects/sorscan
 other_names: null
 parent: null
 description: Empowering Soroban Network Exploration and Analytics.
@@ -39,5 +41,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7zAshryot9zFyx
   total_paid_usd: 33500
+funding: []
 parts: []
 relations: []

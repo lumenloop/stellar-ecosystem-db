@@ -1,5 +1,7 @@
 title: Blux
 type: project
+status: operating
+page: lumenloop.com/projects/blux
 other_names: null
 parent: null
 description: Connect kit for Stellar dApps supporting wallet, email, phone, and OAuth authentication, with customizable modals for seamless user onboarding.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recrRO2RkVL70eG92
   total_paid_usd: 81000
+funding: []
 parts: []
 relations: []

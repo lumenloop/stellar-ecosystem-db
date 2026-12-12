@@ -1,5 +1,7 @@
 title: Meru
 type: project
+status: operating
+page: lumenloop.com/projects/meru
 other_names: null
 parent: null
 description: Financial services app for Freelancers and remote workers in Latin America.
@@ -61,5 +63,6 @@ scf:
     - communityfund.stellar.org/submissions/recdQqHy4AR9ZBWyO
     - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
   total_paid_usd: 225360
+funding: []
 parts: []
 relations: []

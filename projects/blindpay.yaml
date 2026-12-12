@@ -1,5 +1,7 @@
 title: BlindPay
 type: project
+status: operating
+page: lumenloop.com/projects/blindpay
 other_names: null
 parent: null
 description: BlindPay is a stablecoin payments API connecting stablecoins, local fiat payment rails, business accounts, and regulatory compliance through a single integration.
@@ -55,5 +57,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9omQfwyAe5KiKD
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: AirGap
 type: project
+status: operating
+page: lumenloop.com/projects/airgap
 other_names: null
 parent: null
 description: AirGap is a two-device self-custody wallet that turns a spare smartphone into an offline cold wallet. AirGap Vault handles key generation and signing offline, while AirGap Wallet creates and broadcasts transactions via QR codes.
@@ -21,7 +23,8 @@ links:
   linkedin:
     - linkedin.com/company/airgap
   farcaster: []
-  docs: []
+  docs:
+    - support.airgap.it/currencies/stellar/introduction/
   blog:
     - medium.com/airgap-it
   other: []
@@ -55,5 +58,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5o6NIP7y7AosOQ
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

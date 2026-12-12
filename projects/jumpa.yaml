@@ -1,5 +1,7 @@
 title: Jumpa
 type: project
+status: unknown
+page: lumenloop.com/projects/jumpa
 other_names: null
 parent: null
 description: Jumpa is a chat-based money app for everyday users in Nigeria and other emerging markets. People type or say what they want to do to send and receive money, buy and sell crypto, and save on their own or with friends.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recbAXB0DwzTWo81d
   total_paid_usd: 53820
+funding: []
 parts: []
 relations: []

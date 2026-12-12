@@ -1,0 +1,16 @@
+-
+  id: 01a26c95-8601-7607-8d90-a2da5ddc7e41
+  program: sdf_grant
+  recipient: SatoshiPay
+  title: Research and development grant
+  track: rnd
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2021-06
+  standing: active
+  acquirer: null
+  note: To start work on the Pendulum network.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-q2-2021-review?t=77
+  projects: []

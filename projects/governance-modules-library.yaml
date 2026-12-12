@@ -1,5 +1,7 @@
 title: Governance Modules Library
 type: project
+status: unknown
+page: lumenloop.com/projects/governance-modules-library
 other_names: null
 parent: BlockScience
 description: The Governance Modules Library is a curation of new and classic modules for governance in dApps and DAOs, ready for Soroban.
@@ -50,6 +52,7 @@ scf:
     - communityfund.stellar.org/submissions/recX7oB3F68rVpdY1
     - communityfund.stellar.org/submissions/reczJIM2hVxOvI44M
   total_paid_usd: 101000
+funding: []
 parts: []
 relations:
   -

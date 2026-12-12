@@ -1,5 +1,7 @@
 title: Rubic
 type: project
+status: operating
+page: lumenloop.com/projects/rubic
 other_names: null
 parent: null
 description: Swap aggregator that compares routes across bridges, exchanges and intent protocols on many networks so people can swap tokens within or between networks in one flow, with a private swap mode and an API and SDK for apps.
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoEyekFDr3XmX54
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

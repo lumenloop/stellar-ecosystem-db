@@ -1,5 +1,7 @@
 title: DFNS
 type: project
+status: operating
+page: lumenloop.com/projects/dfns
 other_names:
   - Dfns Stellar Support
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reciEIStd1IvAErh8
   total_paid_usd: 25000
+funding: []
 parts: []
 relations: []

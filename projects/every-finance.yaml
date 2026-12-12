@@ -1,5 +1,7 @@
 title: Every Finance
 type: project
+status: unknown
+page: lumenloop.com/projects/every-finance
 other_names:
   - Every.finance
   - Elyx Finance
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reck82uQhTmQhx8Yr
   total_paid_usd: 140000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: VNX
 type: project
+status: operating
+page: lumenloop.com/projects/vnx
 other_names:
   - VNX Commodities
 parent: null
@@ -44,5 +46,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-bcf9-793b-b834-6edd25000285
+    program: enterprise_fund
+    recipient: VNX
+    title: Investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2025'
+    standing: active
+    acquirer: null
+    note: On the Enterprise Fund portfolio page (#38).
+    sources:
+      - stellar.org/enterprise-fund/portfolio
 parts: []
 relations: []

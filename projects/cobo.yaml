@@ -1,5 +1,7 @@
 title: Cobo
 type: project
+status: unknown
+page: lumenloop.com/projects/cobo
 other_names:
   - Cobo Custody Integration for Institution
 parent: null
@@ -56,5 +58,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recDbAjVQndiN5ReW
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

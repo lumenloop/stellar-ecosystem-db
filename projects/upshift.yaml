@@ -1,5 +1,7 @@
 title: Upshift
 type: project
+status: operating
+page: lumenloop.com/projects/upshift
 other_names: null
 parent: null
 description: Upshift is a multi-chain, institutional-grade vault infrastructure platform enabling wallets, exchanges, and neobanks to launch custom vaults spanning DeFi yield, RWAs, and PayFi. With TradFi-grade risk controls on 30+ chains, it reached $550M TVL at peak and is now expanding its vault standard to Stellar.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

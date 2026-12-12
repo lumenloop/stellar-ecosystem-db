@@ -1,5 +1,7 @@
 title: Clixpesa
 type: project
+status: unknown
+page: lumenloop.com/projects/clixpesa
 other_names: null
 parent: null
 description: Clixpesa is a financial technology platform designed to simplify money management and cryptocurrency for users, particularly in Sub-Saharan Africa. It offers services such as low-fee money and crypto transfers, interest-bearing deposits, rewards and discounts, and peer-to-peer loans.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recVDX0W60gkrJKWP
   total_paid_usd: 35050
+funding: []
 parts: []
 relations: []

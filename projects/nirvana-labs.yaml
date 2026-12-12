@@ -1,5 +1,7 @@
 title: Nirvana Labs
 type: project
+status: unknown
+page: lumenloop.com/projects/nirvana-labs
 other_names: null
 parent: null
 description: Nirvana will build a public RPC endpoint supporting Stellar's Soroban upgrade on a proprietary web3 cloud off AWS & GCP.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqThJyLtDUGD1x2
   total_paid_usd: 36000
+funding: []
 parts: []
 relations: []

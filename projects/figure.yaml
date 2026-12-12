@@ -1,5 +1,7 @@
 title: Figure
 type: institution
+status: operating
+page: lumenloop.com/projects/figure
 other_names: null
 parent: null
 description: Figure is a US lending and capital markets company. It runs a marketplace that originates, funds and sells home equity, auto and small business loans, issues YLDS, an SEC-registered yield-bearing dollar security, and operates Figure Markets, an exchange for trading and borrowing.
@@ -48,5 +50,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

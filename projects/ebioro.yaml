@@ -1,5 +1,7 @@
 title: Ebioro
 type: project
+status: unknown
+page: lumenloop.com/projects/ebioro
 other_names: null
 parent: null
 description: Ebioro is a mobile payments and remittance app for Cuba and the Cuban diaspora. Users can send money home, hold digital dollars, buy mobile top-ups, and pay for goods and services from their phone.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recsWgGMe0r36Gza0
   total_paid_usd: 239164.32
+funding: []
 parts: []
 relations: []

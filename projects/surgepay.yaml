@@ -1,5 +1,7 @@
 title: SurgePay
 type: project
+status: operating
+page: lumenloop.com/projects/surgepay
 other_names: null
 parent: null
 description: SurgePay is a pan-African money app. Users can send money across African countries, hold USD balances, use virtual dollar cards, save and buy tokenized stocks, and keep USDC in a built-in wallet.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recIyCITPca3Hacl2
   total_paid_usd: 116150
+funding: []
 parts: []
 relations: []

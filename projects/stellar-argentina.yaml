@@ -1,5 +1,7 @@
 title: Stellar Argentina
 type: chapter
+status: operating
+page: lumenloop.com/projects/stellar-argentina
 other_names: null
 parent: null
 description: The Stellar Ambassador Program's chapter in Argentina.
@@ -33,6 +35,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

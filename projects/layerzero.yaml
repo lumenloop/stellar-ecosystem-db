@@ -1,5 +1,7 @@
 title: LayerZero
 type: project
+status: operating
+page: lumenloop.com/projects/layerzero
 other_names:
   - LayerZero Labs
   - Layer Zero
@@ -62,5 +64,6 @@ mainnet:
       auditor: Halborn
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

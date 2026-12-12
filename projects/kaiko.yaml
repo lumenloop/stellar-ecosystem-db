@@ -1,5 +1,7 @@
 title: Kaiko
 type: project
+status: operating
+page: lumenloop.com/projects/kaiko
 other_names: null
 parent: null
 description: Kaiko is an institutional cryptocurrency market data, analytics, indices, and regulated benchmark provider offering onchain Soroban oracle price feeds on Stellar.
@@ -41,5 +43,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-d625-768d-9226-6f68832cbaa7
+    program: enterprise_fund
+    recipient: Kaiko
+    title: Series B extension
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2026-09
+    standing: active
+    acquirer: null
+    note: Stellar took part in a $110M Series B extension.
+    sources:
+      - lumenloop.com/media/kaiko-110m-raise-nation-onchain-stablecoins-190-countries
 parts: []
 relations: []

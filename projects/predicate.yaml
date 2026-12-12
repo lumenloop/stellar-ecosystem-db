@@ -1,5 +1,7 @@
 title: Predicate
 type: project
+status: operating
+page: lumenloop.com/projects/predicate
 other_names: null
 parent: null
 description: Predicate is a programmable on-chain compliance and control platform for digital assets. Issuers and protocols configure transaction policies, address controls, and cryptographic attestations across primary and secondary markets.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

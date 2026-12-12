@@ -1,5 +1,7 @@
 title: Kata.Games
 type: project
+status: unknown
+page: lumenloop.com/projects/kata-games
 other_names: null
 parent: null
 description: Empowering indie developers with tools to create and share innovative online games using Web3 and Stellar technologies.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHtbbed2g2fGLlZ
   total_paid_usd: 25000
+funding: []
 parts: []
 relations: []

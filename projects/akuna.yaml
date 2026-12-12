@@ -1,5 +1,7 @@
 title: Akuna
 type: project
+status: operating
+page: lumenloop.com/projects/akuna
 other_names: null
 parent: null
 description: Akuna Wallet is built for creators. Receive payments globally, withdraw locally, and grow your craft without borders.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

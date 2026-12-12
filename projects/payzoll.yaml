@@ -1,5 +1,7 @@
 title: PayZoll
 type: project
+status: operating
+page: lumenloop.com/projects/payzoll
 other_names: null
 parent: null
 description: Crypto-native payroll infrastructure on Stellar, enabling businesses to process salary payments in stablecoins with automated tax compliance.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9NAmWoC4nMcQnC
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

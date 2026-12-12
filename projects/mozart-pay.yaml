@@ -1,5 +1,7 @@
 title: Mozart Pay
 type: project
+status: unknown
+page: lumenloop.com/projects/mozart-pay
 other_names: null
 parent: null
 description: MozartPay is a digital payment platform that offers online businesses, e-commerce stores, and marketplaces a suite of tools for seamless transactions.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

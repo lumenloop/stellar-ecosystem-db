@@ -1,5 +1,7 @@
 title: Dex Tools
 type: project
+status: unknown
+page: lumenloop.com/projects/dex-tools
 other_names:
   - DEXTools Soroban Integration
 parent: null
@@ -46,5 +48,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

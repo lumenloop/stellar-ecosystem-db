@@ -1,5 +1,7 @@
 title: Automated Finance
 type: project
+status: unknown
+page: lumenloop.com/projects/automated-finance
 other_names:
   - AutoFi
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reck8KJ9pPNtUVKLa
   total_paid_usd: 71100
+funding: []
 parts: []
 relations: []

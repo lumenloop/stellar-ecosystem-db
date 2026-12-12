@@ -1,5 +1,7 @@
 title: DCM
 type: project
+status: operating
+page: lumenloop.com/projects/dcm
 other_names: null
 parent: null
 description: DCM Systems is a technology provider focusing on digital currency solutions, enabling real-time payment and disbursement on blockchain. They are collaborating with the Stellar network in Ukraine on the Transparent Network to modernize payments and cross-banking settlements.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

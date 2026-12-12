@@ -1,5 +1,7 @@
 title: Cashlink
 type: institution
+status: operating
+page: lumenloop.com/projects/cashlink
 other_names: null
 parent: null
 description: Cashlink Technologies is a regulated European provider of token-based capital market infrastructure. It offers end-to-end issuance and settlement services for token-based securities, operating as a licensed crypto securities registrar and custodian. The company serves major financial institutions including Deutsche Bank, KfW, DZ Bank, and Helaba, with over €850 million in transaction volume and 300+ live issuances.
@@ -39,5 +41,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-d114-731f-afe2-024a5d427894
+    program: enterprise_fund
+    recipient: Cashlink
+    title: Strategic stake
+    track: null
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2026-04
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-acquires-strategic-stake
 parts: []
 relations: []

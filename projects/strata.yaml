@@ -1,5 +1,7 @@
 title: Strata
 type: project
+status: operating
+page: lumenloop.com/projects/strata
 other_names: null
 parent: null
 description: Strata is an open-source, white-label Soroban vault kit for real-world assets built by BootNode. It provides compliance-gated vault contracts, role-based multisig governance, and an investor frontend for assets with off-chain attested valuations.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recjET3bFTLREmGE4
   total_paid_usd: 41400
+funding: []
 parts: []
 relations: []

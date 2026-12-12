@@ -1,5 +1,7 @@
 title: Securrency
 type: project
+status: acquired
+page: lumenloop.com/projects/securrency
 other_names: null
 parent: DTCC
 description: Fintech and regtech platform for automated compliance, digital securities issuance, and tokenized real-world asset management for financial institutions.
@@ -37,6 +39,23 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-8d2d-778d-a990-f8633bba636d
+    program: enterprise_fund
+    recipient: Securrency
+    title: Investment
+    track: core
+    instrument: null
+    amount_usd: 5000000
+    undisclosed: false
+    announced_on: '2022'
+    standing: exited
+    acquirer: DTCC
+    note: Named on the Q3 2022 quarterly review; Securrency was acquired by DTCC in 2023.
+    sources:
+      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022
+      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
 parts: []
 relations:
   -

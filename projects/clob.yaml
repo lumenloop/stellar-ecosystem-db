@@ -1,5 +1,7 @@
 title: CLOB
 type: project
+status: unknown
+page: lumenloop.com/projects/clob
 other_names: null
 parent: null
 description: 'Revolutionizing DEXs: Stellar''s CLOB combines decentralized assets with a centralized orderbook, redefining trading efficiency.'
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recybx0H21Mma9nmz
     - communityfund.stellar.org/submissions/recyjcPV4GrExiwhR
   total_paid_usd: 86811.1
+funding: []
 parts: []
 relations: []

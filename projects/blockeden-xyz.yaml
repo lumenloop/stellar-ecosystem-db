@@ -1,5 +1,7 @@
 title: BlockEden.xyz
 type: project
+status: unknown
+page: lumenloop.com/projects/blockeden-xyz
 other_names: null
 parent: null
 description: BlockEden.xyz is a Web3 infrastructure provider offering blockchain RPC endpoints, Soroban indexing and GraphQL APIs, and merchant crypto payment tools.
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recR2IbUJQTFDHKpA
   total_paid_usd: 139999
+funding: []
 parts: []
 relations: []

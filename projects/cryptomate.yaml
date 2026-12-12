@@ -1,5 +1,7 @@
 title: CryptoMate
 type: project
+status: operating
+page: lumenloop.com/projects/cryptomate
 other_names: null
 parent: null
 description: CryptoMate is a financial infrastructure platform whose APIs let fintechs, community leaders and businesses launch their own financial services, such as accounts, cards and payments. It is building a service that turns cash deposited at MoneyGram locations into a virtual card.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJgYmuvZ17ZL4kx
   total_paid_usd: 84000
+funding: []
 parts: []
 relations: []

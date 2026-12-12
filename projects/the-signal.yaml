@@ -1,5 +1,7 @@
 title: The Signal
 type: project
+status: unknown
+page: lumenloop.com/projects/the-signal
 other_names:
   - B2B Marketplace Payments on Stellar
 parent: null
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rectX3fTREh9Zt2zX
   total_paid_usd: 121001
+funding: []
 parts: []
 relations: []

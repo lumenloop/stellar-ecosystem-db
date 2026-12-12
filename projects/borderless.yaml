@@ -1,5 +1,7 @@
 title: Borderless Payments
 type: project
+status: unknown
+page: lumenloop.com/projects/borderless
 other_names: null
 parent: null
 description: Borderless empowers migrant workers and financial institutions by using Stellar's blockchain and stablecoins to enable instant, low-cost, real-time remittances through an API that seamlessly connects local payment rails globally.
@@ -49,5 +51,6 @@ scf:
     - communityfund.stellar.org/submissions/rec32utFP3jR18fr7
     - communityfund.stellar.org/submissions/recWsJsebcTT9zF3Q
   total_paid_usd: 125500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Creit Tech
 type: studio
+status: operating
+page: lumenloop.com/projects/creit-tech
 other_names: null
 parent: null
 description: Software development studio building open-source SDKs, domain infrastructure, and indexing tools for developers and applications.
@@ -39,6 +41,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts:
   -
     slug: stellar-indexer

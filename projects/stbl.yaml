@@ -1,5 +1,7 @@
 title: STBL
 type: project
+status: operating
+page: lumenloop.com/projects/stbl
 other_names: null
 parent: null
 description: Empowering ecosystems globally to issue their own money & manage yield. Every ecosystem is unique, its currency should be too. With Stablecoin 2.0, this becomes reality.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

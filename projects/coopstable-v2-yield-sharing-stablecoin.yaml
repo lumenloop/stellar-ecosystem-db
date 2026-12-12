@@ -1,5 +1,7 @@
 title: CoopStable v2 - Yield sharing stablecoin
 type: project
+status: unknown
+page: lumenloop.com/projects/coopstable-v2-yield-sharing-stablecoin
 other_names: null
 parent: null
 description: Yield-sharing stablecoin protocol on Stellar that distributes DeFi returns to holders through a cooperative model, funding solidarity-based community initiatives.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

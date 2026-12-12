@@ -1,5 +1,7 @@
 title: Webacy
 type: project
+status: operating
+page: lumenloop.com/projects/webacy
 other_names:
   - DD
   - DD.xyz
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpuas3WNh58u0RB
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

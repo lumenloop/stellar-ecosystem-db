@@ -1,5 +1,7 @@
 title: LumAgg
 type: project
+status: operating
+page: lumenloop.com/projects/lumagg
 other_names: null
 parent: null
 description: LumAgg is an open-source DEX aggregator. It compares prices across Soroban AMMs and the classic order book, splits orders across venues when that gives a better price, and returns a transaction for the user to sign in their own wallet. Developers can use its API or self-host the full stack.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFRG56TbGtuXbMt
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

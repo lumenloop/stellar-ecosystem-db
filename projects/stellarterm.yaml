@@ -1,5 +1,7 @@
 title: StellarTerm
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarterm
 other_names: null
 parent: Ultra Stellar
 description: StellarTerm is an open-source trading client for interacting with the Stellar DEX, enabling users to trade, send, and manage assets. It supports self-hosting for enhanced control and privacy while offering tools for trustlines, multisignatures, and wallet integration like Ledger.
@@ -45,6 +47,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGp2bg7OQlVFllx
   total_paid_usd: 17640.89
+funding: []
 parts: []
 relations:
   -

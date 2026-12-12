@@ -1,5 +1,7 @@
 title: Blink
 type: project
+status: operating
+page: lumenloop.com/projects/blink
 other_names: null
 parent: Bingtellar
 description: Blink is a payment escrow protocol from Bingtellar for businesses sending payouts, payroll and remittances. The sender locks USDC in a smart contract that earns yield until the recipient claims it through a link, and the recipient can take the funds to a wallet, bank account or mobile money.
@@ -30,7 +32,9 @@ attributes:
     - Payouts
     - Remittances
     - Yield
-  operating_region: []
+  operating_region:
+    - Africa
+    - Global
   based_in: Nigeria
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-08b5-7127-95bb-6cfdd776ab9a/logo/c039f106259ecbc8/2026-12-10T03-44-23-735Z-07934ea4d98eb62b.jpg
@@ -45,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recs6IBzjkzTgjtQQ
   total_paid_usd: 67689
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: Peer
 type: project
+status: unknown
+page: lumenloop.com/projects/peer
 other_names:
   - usepeer
 parent: Honeycoin
@@ -59,6 +61,7 @@ scf:
     - communityfund.stellar.org/submissions/recUT585587cLfVlX
     - communityfund.stellar.org/submissions/recQmFbAAi5u83EE5
   total_paid_usd: 145000
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: Reyts
 type: project
+status: unknown
+page: lumenloop.com/projects/reyts
 other_names:
   - Reyts - Stablecoin-Powered P2P Fiat DEX
 parent: null
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rect6wxO8IMP2fPLa
   total_paid_usd: 75000
+funding: []
 parts: []
 relations: []

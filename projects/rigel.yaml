@@ -1,5 +1,7 @@
 title: Rigel
 type: project
+status: unknown
+page: lumenloop.com/projects/rigel
 other_names: null
 parent: null
 description: Rigel enables users to monetize links with a content locker for payments and donations.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHn7buQXsekeDpI
   total_paid_usd: 14101.43
+funding: []
 parts: []
 relations: []

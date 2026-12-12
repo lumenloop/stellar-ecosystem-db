@@ -1,5 +1,7 @@
 title: Cubist
 type: project
+status: unknown
+page: lumenloop.com/projects/cubist
 other_names: null
 parent: null
 description: Cubist is a developer toolkit for building cross-chain and multi-chain Web3 applications, automating bridge code generation for seamless blockchain interactions. It supports popular blockchains like Ethereum and offers secure transaction signing with CubeSigner.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

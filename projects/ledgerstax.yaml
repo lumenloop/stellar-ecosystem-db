@@ -1,5 +1,7 @@
 title: LedgersTax
 type: project
+status: unknown
+page: lumenloop.com/projects/ledgerstax
 other_names: null
 parent: null
 description: LedgersTax exports your Stellar transactions history for tax reporting. Comprehensive taxable events data in a few clicks – saving time, alleviating headache. Even on the moon, you still have to file taxes.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recaRnPsBR2ZZIVpU
   total_paid_usd: 96000
+funding: []
 parts: []
 relations: []

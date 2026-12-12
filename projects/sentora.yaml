@@ -1,5 +1,7 @@
 title: Sentora
 type: project
+status: operating
+page: lumenloop.com/projects/sentora
 other_names: null
 parent: null
 description: Institutional DeFi platform providing curated yield vaults, risk management, and real-time analytics for professional allocators.
@@ -38,6 +40,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-ba5d-70d4-8df2-ece0add71b48
+    program: enterprise_fund
+    recipient: Sentora
+    title: Investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2025'
+    standing: active
+    acquirer: null
+    note: On the Enterprise Fund portfolio page (#37).
+    sources:
+      - stellar.org/enterprise-fund/portfolio
 parts: []
 relations:
   -

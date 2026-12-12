@@ -1,5 +1,7 @@
 title: M1X Global
 type: project
+status: operating
+page: lumenloop.com/projects/m1x-global
 other_names:
   - M1X
 parent: null
@@ -40,6 +42,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: ACTA
 type: project
+status: operating
+page: lumenloop.com/projects/acta
 other_names: null
 parent: null
 description: ACTA is a decentralized identity and verifiable credentials platform built on Stellar. It enables organizations and individuals to issue, share, and verify W3C-compliant credentials on-chain via Soroban smart contracts — no programming knowledge required. ACTA also implements the did:stellar DID method standard for portable, resolvable identity across the Stellar ecosystem.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUBbVLf5Vj8oEW0
   total_paid_usd: 75750
+funding: []
 parts: []
 relations: []

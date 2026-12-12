@@ -1,5 +1,7 @@
 title: Dropzey
 type: project
+status: unknown
+page: lumenloop.com/projects/dropzey
 other_names: null
 parent: null
 description: Decentralized Airdrop Hub on Stellar Network. Create, manage, and participate in airdrops, with transparency and efficiency.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recERxnKE8etaSrMs
   total_paid_usd: 38500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: SoroBuild
 type: project
+status: operating
+page: lumenloop.com/projects/soro-build
 other_names:
   - SoroStarter
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHIlOHhT0rMNGUN
   total_paid_usd: 47175
+funding: []
 parts: []
 relations: []

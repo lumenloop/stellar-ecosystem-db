@@ -1,5 +1,7 @@
 title: Ballast Re
 type: project
+status: unknown
+page: lumenloop.com/projects/ballast-re
 other_names: null
 parent: null
 description: Ballast Re is a reinsurance-backed yield vault for investors. Depositors put in USDC and receive baUSD, a token whose value grows with premiums earned on US reinsurance contracts.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reccpljqDQH7Miz7r
   total_paid_usd: 51000
+funding: []
 parts: []
 relations: []

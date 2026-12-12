@@ -1,5 +1,7 @@
 title: Hypernative
 type: project
+status: unknown
+page: lumenloop.com/projects/hypernative
 other_names: null
 parent: null
 description: Market leader in hack prevention and real time monitoring detecting and preventing attacks on smart contracts before they happen.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwaqts19fQ3ZIU3
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

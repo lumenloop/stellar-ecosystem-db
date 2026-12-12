@@ -1,5 +1,7 @@
 title: Nuvanté Technologies
 type: project
+status: operating
+page: lumenloop.com/projects/nuvante-technologies
 other_names:
   - Nuvanté
   - Nuvante
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

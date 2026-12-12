@@ -1,5 +1,7 @@
 title: VANK
 type: project
+status: unknown
+page: lumenloop.com/projects/vank
 other_names:
   - Vankcomex
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZv0mHzFOod8c4t
   total_paid_usd: 96800
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: BIM
 type: project
+status: operating
+page: lumenloop.com/projects/bim
 other_names:
   - BIM Exchange
   - BIM Finance
@@ -55,6 +57,7 @@ scf:
     - communityfund.stellar.org/submissions/recgzZFtZCFOEqJEi
     - communityfund.stellar.org/submissions/recMWcSVJ3u1AoGy2
   total_paid_usd: 147300
+funding: []
 parts: []
 relations:
   -

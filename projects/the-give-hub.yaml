@@ -1,5 +1,7 @@
 title: The Give Hub
 type: project
+status: unknown
+page: lumenloop.com/projects/the-give-hub
 other_names: null
 parent: null
 description: A crowdfunding and microloan platform for social causes focusing on remote regions of Latin America and Africa.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recrpQc2euTFMrS72
   total_paid_usd: 30000
+funding: []
 parts: []
 relations: []

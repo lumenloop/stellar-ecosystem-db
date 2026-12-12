@@ -1,5 +1,7 @@
 title: Puntored
 type: project
+status: operating
+page: lumenloop.com/projects/puntored
 other_names:
   - Punto Red
 parent: null
@@ -43,5 +45,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26c95-b609-7566-ac20-1fa6b6311a67
+    program: enterprise_fund
+    recipient: Puntored
+    title: Investment
+    track: core
+    instrument: null
+    amount_usd: 3750000
+    undisclosed: false
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: SDF's Q2 2024 review gives $3.75M, matching that quarter's $7.8M total; press reported $2M.
+    sources:
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
+      - lumenloop.com/news/puntored-raises-2m-stellar-development-foundation
 parts: []
 relations: []

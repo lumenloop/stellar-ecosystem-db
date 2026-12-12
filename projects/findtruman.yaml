@@ -1,5 +1,7 @@
 title: FindTruman
 type: project
+status: unknown
+page: lumenloop.com/projects/findtruman
 other_names: null
 parent: null
 description: FindTruman — Create a story-gameplay co-creation platform based on Web3 and AIGC.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recSLvwi5PteSRWO9
   total_paid_usd: 21998
+funding: []
 parts: []
 relations: []

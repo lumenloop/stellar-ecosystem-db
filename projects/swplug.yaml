@@ -1,5 +1,7 @@
 title: SWPLUG
 type: project
+status: unknown
+page: lumenloop.com/projects/swplug
 other_names: null
 parent: null
 description: A WooCommerce plugin designed to integrate the Stellar blockchain into WordPress websites, enabling seamless cryptocurrency payments and transactions.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec8qIbuHeFZl2XVL
   total_paid_usd: 35717.93
+funding: []
 parts: []
 relations: []

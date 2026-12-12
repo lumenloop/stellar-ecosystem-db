@@ -1,5 +1,7 @@
 title: AllUnity
 type: institution
+status: operating
+page: lumenloop.com/projects/allunity
 other_names: null
 parent: null
 description: AllUnity is a BaFin-regulated e-money institution and joint venture of DWS, Flow Traders, and Galaxy based in Frankfurt. It issues MiCAR-compliant fiat-backed stablecoins including EURAU for institutional payments, liquidity, and settlement.
@@ -40,6 +42,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts:
   -
     slug: eurau

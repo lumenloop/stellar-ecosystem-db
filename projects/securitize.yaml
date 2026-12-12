@@ -1,5 +1,7 @@
 title: Securitize
 type: institution
+status: operating
+page: lumenloop.com/projects/securitize
 other_names: null
 parent: null
 description: Securitize is the world's largest tokenization platform, unlocking broader access to alternative investments by enabling private businesses to raise capital from investors while providing liquidity. With $4B+ in assets across products including BUIDL, USDtb, and VBILL, it is backed by BlackRock and Morgan Stanley.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

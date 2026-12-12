@@ -1,5 +1,7 @@
 title: Raven
 type: project
+status: operating
+page: lumenloop.com/projects/raven
 other_names: null
 parent: Stellar Development Foundation
 description: Stellar Raven is a remote MCP server that gives AI agents Stellar developer docs, ecosystem project data, news and community context, and step-by-step playbooks through one connection. Builders add it to tools like Claude Code, Codex, Cursor or VS Code with a single browser sign-in and no API keys.
@@ -38,6 +40,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

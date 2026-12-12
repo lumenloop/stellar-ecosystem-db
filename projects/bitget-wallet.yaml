@@ -1,5 +1,7 @@
 title: Bitget Wallet
 type: project
+status: operating
+page: lumenloop.com/projects/bitget-wallet
 other_names:
   - BitKeep
 parent: null
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

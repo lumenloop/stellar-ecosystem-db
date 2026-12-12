@@ -1,5 +1,7 @@
 title: Bitwave
 type: project
+status: unknown
+page: lumenloop.com/projects/bitwave
 other_names: null
 parent: null
 description: Bitwave is a digital asset finance platform designed to manage the intersection of digital asset accounting, tax, and compliance.
@@ -56,5 +58,21 @@ scf:
     - communityfund.stellar.org/submissions/recuqcat2t0W9ya9o
     - communityfund.stellar.org/submissions/recTq3wV5OuPXU0mp
   total_paid_usd: 150000
+funding:
+  -
+    id: 01a26beb-adc9-7572-9cc7-447b0551ccb4
+    program: enterprise_fund
+    recipient: Bitwave
+    title: Investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: null
+    standing: active
+    acquirer: null
+    note: On the Enterprise Fund portfolio page (#32).
+    sources:
+      - stellar.org/enterprise-fund/portfolio
 parts: []
 relations: []

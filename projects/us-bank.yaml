@@ -1,5 +1,7 @@
 title: U.S. Bank
 type: institution
+status: operating
+page: lumenloop.com/projects/us-bank
 other_names:
   - US Bank
   - U.S. Bancorp
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

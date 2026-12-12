@@ -1,5 +1,7 @@
 title: ChainsAtlas
 type: project
+status: unknown
+page: lumenloop.com/projects/chainsatlas
 other_names: null
 parent: null
 description: Integrates ChainsAtlas' Virtualization Unit with Soroban, enabling devs to run Solidity on Soroban natively with no adjustments.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6i1x0pe4BSySPD
   total_paid_usd: 49240
+funding: []
 parts: []
 relations: []

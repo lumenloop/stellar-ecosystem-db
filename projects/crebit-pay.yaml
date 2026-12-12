@@ -1,5 +1,7 @@
 title: Crebit Pay
 type: project
+status: operating
+page: lumenloop.com/projects/crebit-pay
 other_names: null
 parent: null
 description: Stablecoin-powered FX infrastructure on Stellar, offering rate locks that protect businesses and users from foreign exchange volatility in cross-border payments. Backed by a16z speedrun.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec11acDNjhqKRI82
   total_paid_usd: 10000
+funding: []
 parts: []
 relations: []

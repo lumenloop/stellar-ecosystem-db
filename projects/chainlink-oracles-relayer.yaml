@@ -1,5 +1,7 @@
 title: Chainlink Oracles Relayer
 type: project
+status: unknown
+page: lumenloop.com/projects/chainlink-oracles-relayer
 other_names: null
 parent: null
 description: Provable, Manipulation Resistant Random Numbers From Chainlink Oracles on Soroban.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHahmCLtNhZaCUg
   total_paid_usd: 38400
+funding: []
 parts: []
 relations: []

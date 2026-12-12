@@ -1,5 +1,7 @@
 title: Canary Protocol
 type: project
+status: operating
+page: lumenloop.com/projects/canary-protocol
 other_names: null
 parent: null
 description: Canary Protocol is a hardware-enclave verification layer and LayerZero Decentralized Verifier Network (DVN) for cross-chain messaging and tokenized asset transfers. It verifies mints, cross-chain transfers, and redemptions before settlement.
@@ -17,7 +19,8 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - canary-1.gitbook.io/canary
   blog: []
   other: []
   instagram: []
@@ -46,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recWpaGxjOgPEE3Qt
   total_paid_usd: 12000
+funding: []
 parts: []
 relations: []

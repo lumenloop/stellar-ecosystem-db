@@ -1,5 +1,7 @@
 title: Beans
 type: project
+status: operating
+page: lumenloop.com/projects/beans
 other_names:
   - Beans app
 parent: null
@@ -62,5 +64,6 @@ scf:
     - communityfund.stellar.org/submissions/recCm6EsKKmPbx6ow
     - communityfund.stellar.org/submissions/recl9kp1khhJSoxKF
   total_paid_usd: 490160
+funding: []
 parts: []
 relations: []

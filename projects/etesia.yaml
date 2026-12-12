@@ -1,5 +1,7 @@
 title: Etesia
 type: project
+status: unknown
+page: lumenloop.com/projects/etesia
 other_names: null
 parent: null
 description: Non-custodial systematic asset management platform on Stellar. Etesia builds risk parity vaults and trend-following (CTA) strategies integrated with Soroswap, Blend v2, Reflector, and DeFindex, plus a Portfolio Builder tool for constructing diversified, risk-balanced portfolios across Stellar assets.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recuUVlYWqrAk5t9Z
   total_paid_usd: 67800
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Sentit
 type: project
+status: unknown
+page: lumenloop.com/projects/sentit
 other_names: null
 parent: null
 description: Sentit is a non-custodial blockchain wallet emphasizing cross-border payments, offering a straightforward solution for transferring money via email through the Stellar blockchain.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec54XD3QmAUoMA1r
   total_paid_usd: 55000
+funding: []
 parts: []
 relations: []

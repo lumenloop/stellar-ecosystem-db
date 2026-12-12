@@ -1,5 +1,7 @@
 title: Outbounder
 type: project
+status: unknown
+page: lumenloop.com/projects/outbounder
 other_names: null
 parent: null
 description: Outbounder is a platform for business and humanitarian organizations to access the Stellar anchor network. Outbounder also allows organizations to create automated payment schedules, including on-ramping, cross border payments, currency exchanging, and off-ramping.
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

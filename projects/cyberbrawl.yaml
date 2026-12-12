@@ -1,5 +1,7 @@
 title: Cyberbrawl
 type: project
+status: operating
+page: lumenloop.com/projects/cyberbrawl
 other_names: null
 parent: Litemint
 description: Cyberbrawl is a fast-paced blockchain TCG on Stellar by Litemint. Players battle in real-time duels and tournaments using on-chain heroes, cards, and badges. Features an Auction House for peer-to-peer trading in USDC or KALE, daily quests, and leaderboards. Available on web and Android.
@@ -38,6 +40,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

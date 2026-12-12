@@ -1,5 +1,7 @@
 title: Fiatsend
 type: project
+status: operating
+page: lumenloop.com/projects/fiatsend
 other_names: null
 parent: null
 description: Fiatsend is a B2B and consumer payment platform for Africa. Businesses collect local currency or USDC, create payment links and QR codes, and run bulk payouts to mobile money and local bank accounts.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recZ23IC37puouoSd
   total_paid_usd: 92000
+funding: []
 parts: []
 relations: []

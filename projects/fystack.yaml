@@ -1,5 +1,7 @@
 title: Fystack
 type: project
+status: operating
+page: lumenloop.com/projects/fystack
 other_names: null
 parent: null
 description: Fystack is an open platform for stablecoin wallets, payments and payouts built on MPC key management. Its open-source Stellar MPC wallet splits signing across three mpcium nodes with a 2-of-3 threshold, and the published build runs on Stellar testnet.
@@ -42,6 +44,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts:
   -
     slug: stellar-mpc-wallet

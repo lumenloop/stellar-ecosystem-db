@@ -1,5 +1,7 @@
 title: Steexp
 type: project
+status: unknown
+page: lumenloop.com/projects/steexp
 other_names:
   - Steexp Stellar Explorer
 parent: null
@@ -45,5 +47,6 @@ scf:
     - communityfund.stellar.org/submissions/recZKQqHZYKuHG5Ib
     - communityfund.stellar.org/submissions/reccUoeNl7hFKThtM
   total_paid_usd: 31100
+funding: []
 parts: []
 relations: []

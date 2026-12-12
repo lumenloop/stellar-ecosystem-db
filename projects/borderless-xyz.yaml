@@ -1,5 +1,7 @@
 title: Borderless.xyz
 type: project
+status: operating
+page: lumenloop.com/projects/borderless-xyz
 other_names:
   - Borderless.xyz
 parent: null
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

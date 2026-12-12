@@ -1,5 +1,7 @@
 title: REAPP
 type: project
+status: unknown
+page: lumenloop.com/projects/reapp
 other_names: null
 parent: null
 description: REAPP (Real Agentic Payment Protocol) is the authorization layer for agentic commerce on Stellar. It composes x402 HTTP settlement, Soroban policy enforcement, and AP2 mandate authorization into a single TypeScript SDK, enabling AI agents to make user-authorized payments on-chain.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recrWPt0QGLHnbv5Z
   total_paid_usd: 70000
+funding: []
 parts: []
 relations: []

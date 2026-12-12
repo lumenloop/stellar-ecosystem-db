@@ -1,5 +1,7 @@
 title: Wadzzo
 type: project
+status: unknown
+page: lumenloop.com/projects/wadzzo
 other_names:
   - Wadzzo - Explore
   - ' Collect'
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9df0gMcvT7weQ2
   total_paid_usd: 5000
+funding: []
 parts: []
 relations: []

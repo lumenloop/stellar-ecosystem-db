@@ -1,5 +1,7 @@
 title: Cartwey
 type: project
+status: unknown
+page: lumenloop.com/projects/cartwey
 other_names: null
 parent: null
 description: Grocery delivery app for ordering groceries and everyday essentials from nearby supermarkets and malls, with real-time order tracking, delivery or pickup, and a dashboard for stores to sell online.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recn3EljVL01RnFJ9
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

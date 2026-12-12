@@ -1,5 +1,7 @@
 title: HiYield
 type: project
+status: unknown
+page: lumenloop.com/projects/hiyield
 other_names: null
 parent: null
 description: HiYield is an on-chain capital markets platform for tokenized real-world assets and fixed-income collateral. Users can buy curated RWAs, borrow against them, and lend USDC.
@@ -56,5 +58,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recjwQ8Ebg6OIV4BT
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

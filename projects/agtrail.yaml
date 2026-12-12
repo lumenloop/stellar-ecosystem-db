@@ -1,5 +1,7 @@
 title: AgTrail
 type: project
+status: unknown
+page: lumenloop.com/projects/agtrail
 other_names: null
 parent: null
 description: Food traceability platform for African agriculture where farmers, processors and exporters record crop and product histories for certification and export, and anyone can check a product record or document against fingerprints anchored on a blockchain, including deforestation-risk checks.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recvFr3Uq68lHb8Br
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

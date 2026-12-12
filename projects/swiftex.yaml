@@ -1,5 +1,7 @@
 title: SwiftEx
 type: project
+status: operating
+page: lumenloop.com/projects/swiftex
 other_names: null
 parent: null
 description: SwiftEx is a non-custodial multi-chain wallet and trading app for web, iOS and Android. Users trade on decentralized order books and AMM pools, set limit orders, bridge assets between networks, track profit and loss, and deposit or withdraw local currency through anchors.
@@ -55,5 +57,6 @@ scf:
     - communityfund.stellar.org/submissions/recS2MHb4MAcMjZNj
     - communityfund.stellar.org/submissions/recB5uX6fVjfC52ye
   total_paid_usd: 81350
+funding: []
 parts: []
 relations: []

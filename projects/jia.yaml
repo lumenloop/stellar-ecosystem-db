@@ -1,5 +1,7 @@
 title: Jia
 type: project
+status: operating
+page: lumenloop.com/projects/jia
 other_names: null
 parent: null
 description: Blockchain-powered working capital and invoice financing platform for small and medium-sized businesses in emerging markets including the Philippines and Kenya. Backed by the Stellar Development Foundation alongside Coinbase Ventures and A100x in a May 2026 funding round.
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

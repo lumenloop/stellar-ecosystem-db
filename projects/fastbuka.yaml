@@ -1,5 +1,7 @@
 title: Choppaddi
 type: project
+status: operating
+page: lumenloop.com/projects/fastbuka
 other_names:
   - Fastbuka
 parent: null
@@ -52,5 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/recXUXrowPzwvX8EZ
     - communityfund.stellar.org/submissions/recgP37fNORj33Hlt
   total_paid_usd: 118700
+funding: []
 parts: []
 relations: []

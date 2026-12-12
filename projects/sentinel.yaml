@@ -1,5 +1,7 @@
 title: Sentinel
 type: project
+status: unknown
+page: lumenloop.com/projects/sentinel
 other_names:
   - Sentinel Protocol
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recvmpd1gNE6KIGt6
   total_paid_usd: 85333.33
+funding: []
 parts: []
 relations: []

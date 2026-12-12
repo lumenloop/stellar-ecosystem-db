@@ -1,5 +1,7 @@
 title: Bingtellar
 type: project
+status: unknown
+page: lumenloop.com/projects/bingtellar
 other_names: null
 parent: null
 description: Bingtellar offers cross-border payments for individuals and business in Africa using Stellar-native stablecoins for low fees.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recG1A804BXcOc2ej
   total_paid_usd: 30000
+funding: []
 parts: []
 relations: []

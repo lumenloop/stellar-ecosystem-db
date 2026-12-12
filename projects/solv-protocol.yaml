@@ -1,5 +1,7 @@
 title: Solv Protocol
 type: project
+status: operating
+page: lumenloop.com/projects/solv-protocol
 other_names:
   - Solv
 parent: null
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

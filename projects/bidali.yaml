@@ -1,5 +1,7 @@
 title: Bidali
 type: project
+status: unknown
+page: lumenloop.com/projects/bidali
 other_names: null
 parent: null
 description: Bidali is a platform for purchasing digital gift cards with cryptocurrency, bridging crypto usability in everyday transactions, supporting global brands, and ensuring fast, secure payments. XLM and Stellar USDC are supported.
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

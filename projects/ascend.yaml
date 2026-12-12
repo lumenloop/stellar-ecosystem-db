@@ -1,5 +1,7 @@
 title: Ascend
 type: project
+status: operating
+page: lumenloop.com/projects/ascend
 other_names:
   - Ascend Markets
   - Ascend Protocol
@@ -40,5 +42,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-d379-7918-bbe0-fd6f9a1ea9d3
+    program: enterprise_fund
+    recipient: Ascend
+    title: Strategic investment
+    track: null
+    instrument: null
+    amount_usd: 1000000
+    undisclosed: false
+    announced_on: 2026-05
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-makes-strategic-investment
 parts: []
 relations: []

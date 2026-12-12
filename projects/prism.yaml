@@ -1,5 +1,7 @@
 title: Prism
 type: project
+status: operating
+page: lumenloop.com/projects/prism
 other_names: null
 parent: null
 description: Prism is a multichain DeFi app that puts token swaps, liquidity pools, perpetual futures trading, yield vaults and portfolio tracking in one interface.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpWygA3kmg3NsZx
   total_paid_usd: 125846
+funding: []
 parts: []
 relations: []

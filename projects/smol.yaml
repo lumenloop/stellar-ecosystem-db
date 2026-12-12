@@ -1,5 +1,7 @@
 title: SMOL
 type: project
+status: operating
+page: lumenloop.com/projects/smol
 other_names:
   - smol.xyz
   - Smol
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: FxDAO
 type: project
+status: shut_down
+page: lumenloop.com/projects/fxdao
 other_names: null
 parent: null
 description: Debt issuance protocol for the issuance of decentralized stablecoins backed by XLMs.
@@ -68,6 +70,7 @@ scf:
     - communityfund.stellar.org/submissions/recAC4HtF0qVZ5yww
     - communityfund.stellar.org/submissions/rec95qhUPvuRiCCFQ
   total_paid_usd: 124800
+funding: []
 parts: []
 relations:
   -

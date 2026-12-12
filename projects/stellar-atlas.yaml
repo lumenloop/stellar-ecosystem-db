@@ -1,5 +1,7 @@
 title: Stellar Atlas
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-atlas
 other_names: null
 parent: null
 description: Network intelligence and observability platform for monitoring validators, quorum sets, history archive verification, and ledger data, with REST, GraphQL, and streaming APIs.
@@ -43,6 +45,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recgp6hiUOzY3DfUG
   total_paid_usd: 19000
+funding: []
 parts: []
 relations:
   -

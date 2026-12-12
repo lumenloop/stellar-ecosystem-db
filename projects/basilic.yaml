@@ -1,5 +1,7 @@
 title: Basilic
 type: project
+status: operating
+page: lumenloop.com/projects/basilic
 other_names: null
 parent: null
 description: Basilic is a payments platform for businesses and people moving money between the US and Latin America. It handles collecting payments from abroad, paying suppliers and freelancers, and converting between local currency and stablecoins.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recBuXZtPYjOQNSWn
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

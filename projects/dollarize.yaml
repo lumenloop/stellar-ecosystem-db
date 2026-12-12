@@ -1,5 +1,7 @@
 title: Dollarize
 type: project
+status: unknown
+page: lumenloop.com/projects/dollarize
 other_names: null
 parent: null
 description: Dollarize is a global financial services platform that allows you to open a dollar account from anywhere in the world.
@@ -29,7 +31,9 @@ attributes:
   tags:
     - Payments
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Global
+    - Latin America
   based_in: Mexico
 images:
   icon: https://media.lumenloop.com/projects/dollarize/favicon.png
@@ -39,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

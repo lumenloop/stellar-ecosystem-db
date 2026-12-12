@@ -1,5 +1,7 @@
 title: RemittEase
 type: project
+status: unknown
+page: lumenloop.com/projects/remittease
 other_names: null
 parent: null
 description: RemittEase is a cross-border remittance platform designed for fast, low-cost money transfers across Africa.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQVYargXZqij693
   total_paid_usd: 36033.33
+funding: []
 parts: []
 relations: []

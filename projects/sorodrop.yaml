@@ -1,5 +1,7 @@
 title: Sorodrop
 type: project
+status: unknown
+page: lumenloop.com/projects/sorodrop
 other_names:
   - Merkle Tree Airdrop Tooling
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recf8bn219NPAb7rX
   total_paid_usd: 48000
+funding: []
 parts: []
 relations: []

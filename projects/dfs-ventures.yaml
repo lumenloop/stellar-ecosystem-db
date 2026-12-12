@@ -1,5 +1,7 @@
 title: DFS Ventures
 type: project
+status: unknown
+page: lumenloop.com/projects/dfs-ventures
 other_names:
   - DFS
   - DFS Lab
@@ -50,5 +52,22 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recc3FaUY1QXUGaEx
   total_paid_usd: 50000
+funding:
+  -
+    id: 01a26beb-8fb6-7039-b946-00b3f084ac60
+    program: enterprise_fund
+    recipient: DFS Ventures
+    title: Accelerator fund commitment
+    track: null
+    instrument: fund_lp
+    amount_usd: 2000000
+    undisclosed: false
+    announced_on: '2022'
+    standing: active
+    acquirer: null
+    note: Into an accelerator fund through DFS Labs, named on the Q3 2022 quarterly review.
+    sources:
+      - stellar.org/enterprise-fund/portfolio
+      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
 parts: []
 relations: []

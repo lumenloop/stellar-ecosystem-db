@@ -1,5 +1,7 @@
 title: NearX
 type: service-provider
+status: operating
+page: lumenloop.com/projects/nearx
 other_names:
   - NearX - Dev Educational Program
 parent: null
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/rec0XaDF02evmi06n
     - communityfund.stellar.org/submissions/recgSPiti9D1KPRG3
   total_paid_usd: 79990
+funding: []
 parts: []
 relations: []

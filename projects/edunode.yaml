@@ -1,5 +1,7 @@
 title: EduNode
 type: project
+status: operating
+page: lumenloop.com/projects/edunode
 other_names: null
 parent: null
 description: EduNode is an e-learning platform dedicated to bridging the knowledge gap in blockchain and Web3 technologies, empowering the Stellar and Soroban community with essential skills to excel in this rapidly evolving field.
@@ -48,5 +50,6 @@ scf:
     - communityfund.stellar.org/submissions/recTuXIwr6ihJov7c
     - communityfund.stellar.org/submissions/recxNxDjV3irG2b3s
   total_paid_usd: 80323
+funding: []
 parts: []
 relations: []

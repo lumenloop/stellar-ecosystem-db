@@ -1,5 +1,7 @@
 title: Rarible
 type: project
+status: unknown
+page: lumenloop.com/projects/rarible
 other_names:
   - Rarible.com & Stellar
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recRfE25wZkOThcrq
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

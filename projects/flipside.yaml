@@ -1,5 +1,7 @@
 title: Flipside
 type: project
+status: unknown
+page: lumenloop.com/projects/flipside
 other_names: null
 parent: null
 description: Flipside orchestrates blockchain growth through a powerful mix of data science, community activation, and measurable strategies that drive market cap.
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

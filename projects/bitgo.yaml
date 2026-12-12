@@ -1,5 +1,7 @@
 title: BitGo
 type: institution
+status: operating
+page: lumenloop.com/projects/bitgo
 other_names: null
 parent: null
 description: Regulated digital asset trust company and institutional custody platform providing qualified custody, multi-signature wallets, and settlement infrastructure for XLM and Stellar-issued assets.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Palremit
 type: project
+status: operating
+page: lumenloop.com/projects/palremit
 other_names: null
 parent: null
 description: Palremit is a digital wallet and remittance app for Africa. Users can send money to countries such as Nigeria, Ghana, and Kenya, swap stablecoins and local currencies, hold dollars, and spend with a card.
@@ -55,5 +57,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recBocurhXA9SC6Xu
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

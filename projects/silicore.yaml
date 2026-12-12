@@ -1,5 +1,7 @@
 title: Silicore
 type: project
+status: unknown
+page: lumenloop.com/projects/silicore
 other_names: null
 parent: null
 description: A platform designed to efficiently select and rank Stellar Anchors, secure the best rates, and trade with ease.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recyN1rWGOVPFszvZ
   total_paid_usd: 31000
+funding: []
 parts: []
 relations: []

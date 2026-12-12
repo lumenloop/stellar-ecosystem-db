@@ -1,5 +1,7 @@
 title: TYPIQO
 type: project
+status: shut_down
+page: lumenloop.com/projects/typiqo
 other_names: null
 parent: null
 description: TYPIQO connects high-quality local food producers with local high-end Chefs and Restaurants.
@@ -43,5 +45,6 @@ scf:
     - communityfund.stellar.org/submissions/recTIvCjTMsBlJOkP
     - communityfund.stellar.org/submissions/rech7PySqXaETT3Rl
   total_paid_usd: 92880
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Ziriz
 type: project
+status: unknown
+page: lumenloop.com/projects/ziriz
 other_names: null
 parent: null
 description: ZiRiZ is a digital collectibles platform for collaborative communities, enabling creators and fans to mint and share open-edition collectibles with ongoing creator rewards.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recjUkhIRe4D2YrhY
   total_paid_usd: 48000
+funding: []
 parts: []
 relations: []

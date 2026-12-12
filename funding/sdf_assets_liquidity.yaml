@@ -1,0 +1,35 @@
+-
+  id: 01a26beb-e03f-7bad-b2a4-27c2246887b5
+  program: sdf_assets_liquidity
+  recipient: Matrixdock
+  title: XAUm allocation
+  track: null
+  instrument: asset_allocation
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-06
+  standing: active
+  acquirer: null
+  note: Treasury diversification into tokenized gold (XAUm).
+  sources:
+    - lumenloop.com/news/stellar-development-foundation-allocates-xaum-as-matrixdock
+    - lumenloop.com/media/stellar-monthly-ecosystem-update?t=1468
+  projects:
+    - matrixdock
+-
+  id: 01a26beb-b313-7aeb-8686-8cf2ba6385d3
+  program: sdf_assets_liquidity
+  recipient: Huma
+  title: Arf RWA tranche
+  track: null
+  instrument: asset_allocation
+  amount_usd: 10000000
+  undisclosed: false
+  announced_on: 2024-09
+  standing: active
+  acquirer: null
+  note: $10M into the Arf real-world-asset yield tranche on Huma.
+  sources:
+    - lumenloop.com/news/tokenized-rwa-platform-huma-finance-gets-38m-investment
+  projects:
+    - huma

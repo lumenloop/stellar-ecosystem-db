@@ -1,5 +1,7 @@
 title: sTeX
 type: project
+status: unknown
+page: lumenloop.com/projects/stex
 other_names: null
 parent: Xycloo Labs
 description: sTeX is a cloud environment to write, compile, share, and tokenize LaTeX documents.
@@ -49,6 +51,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYsvymcjyhXY4XV
   total_paid_usd: 17000
+funding: []
 parts: []
 relations:
   -

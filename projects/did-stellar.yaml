@@ -1,5 +1,7 @@
 title: DID:STELLAR
 type: project
+status: unknown
+page: lumenloop.com/projects/did-stellar
 other_names: null
 parent: null
 description: Decentralized Identity using W3C DIDs.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recxXHFIFQhxfnIVp
   total_paid_usd: 117100
+funding: []
 parts: []
 relations: []

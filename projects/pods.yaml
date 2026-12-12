@@ -1,5 +1,7 @@
 title: Pods
 type: project
+status: operating
+page: lumenloop.com/projects/pods
 other_names: null
 parent: null
 description: Pods provides an API toolkit for neobanks and fintechs offering fiat on-ramps, swaps, stablecoin yield, and request-for-quote (RFQ) settlement infrastructure for tokenized real-world assets.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recjnNWQjZZSPyvJl
   total_paid_usd: 12500
+funding: []
 parts: []
 relations: []

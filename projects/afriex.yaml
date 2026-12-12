@@ -1,5 +1,7 @@
 title: Afriex
 type: project
+status: operating
+page: lumenloop.com/projects/afriex
 other_names: null
 parent: null
 description: Afriex is a money transfer app enabling fast, low-cost transactions between the USA, UK, Canada, Europe, and African countries like Nigeria and Ghana. It offers competitive exchange rates and seamless international remittances.
@@ -43,5 +45,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-9a01-7978-9037-0f3a4fe6e4db
+    program: enterprise_fund
+    recipient: Afriex
+    title: Matching Fund investment
+    track: matching_fund
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2022-03
+    standing: active
+    acquirer: null
+    note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
 parts: []
 relations: []

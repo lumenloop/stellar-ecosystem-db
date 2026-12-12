@@ -1,5 +1,7 @@
 title: InstantDAO
 type: project
+status: unknown
+page: lumenloop.com/projects/instantdao
 other_names: null
 parent: null
 description: Enables Stellar asset issuers to quickly turn their asset into a governance token with built-in DAO voting and proposal management.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recxPZW5xXAdnBNSq
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

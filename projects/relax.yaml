@@ -1,5 +1,7 @@
 title: Relax
 type: project
+status: unknown
+page: lumenloop.com/projects/relax
 other_names: null
 parent: null
 description: Track human resource assets (vacation days, salary, etc) on Stellar.
@@ -38,5 +40,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recdDizcOwENDizno
   total_paid_usd: 4514.95
+funding: []
 parts: []
 relations: []

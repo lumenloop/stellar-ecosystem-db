@@ -1,5 +1,7 @@
 title: Meria
 type: project
+status: unknown
+page: lumenloop.com/projects/meria
 other_names:
   - Meria DeFi
 parent: null
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recU8GVo27XhuIi9R
   total_paid_usd: 45000
+funding: []
 parts: []
 relations: []

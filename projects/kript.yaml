@@ -1,5 +1,7 @@
 title: Kript
 type: project
+status: unknown
+page: lumenloop.com/projects/kript
 other_names: null
 parent: null
 description: Kript is a financial technology platform that provides API infrastructure for businesses to integrate cryptocurrency and fiat payment solutions into their operations.
@@ -48,5 +50,6 @@ scf:
     - communityfund.stellar.org/submissions/recBZAaKA8fjdstQa
     - communityfund.stellar.org/submissions/recaBi8lclJ5h3YgH
   total_paid_usd: 86333.34
+funding: []
 parts: []
 relations: []

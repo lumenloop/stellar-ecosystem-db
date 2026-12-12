@@ -1,5 +1,7 @@
 title: Tansu
 type: project
+status: operating
+page: lumenloop.com/projects/tansu
 other_names:
   - Tansu - Soroban Versioning
 parent: null
@@ -55,6 +57,7 @@ scf:
     - communityfund.stellar.org/submissions/rec68zLMMEAY5wUcX
     - communityfund.stellar.org/submissions/recQg6inHI2eiqvzT
   total_paid_usd: 321720
+funding: []
 parts: []
 relations:
   -

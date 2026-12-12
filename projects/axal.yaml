@@ -1,5 +1,7 @@
 title: Axal
 type: project
+status: unknown
+page: lumenloop.com/projects/axal
 other_names: null
 parent: null
 description: AI-powered automation platform expanding into Stellar with Autopilot support, custom ecosystem indices, and agent-powered onboarding.
@@ -55,5 +57,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recNrEDwY9wYbK6fl
   total_paid_usd: 20266.67
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Simbolik
 type: project
+status: operating
+page: lumenloop.com/projects/simbolik
 other_names: null
 parent: Runtime Verification
 description: Simbolik is a smart contract debugger from Runtime Verification that runs inside VS Code and Cursor. Developers can step through contract execution, set breakpoints and inspect state.
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recDYQJ63TqlNBacf
   total_paid_usd: 150000
+funding: []
 parts: []
 relations:
   -

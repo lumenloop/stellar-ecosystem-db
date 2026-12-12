@@ -1,5 +1,7 @@
 title: Ichi
 type: project
+status: unknown
+page: lumenloop.com/projects/ichi
 other_names:
   - Solo Labs
 parent: null
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9s1IHbpcWxvlX6
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

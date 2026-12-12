@@ -1,5 +1,7 @@
 title: Swift Wallet SDK
 type: project
+status: operating
+page: lumenloop.com/projects/swift-wallet-sdk
 other_names: null
 parent: Soneso
 description: With the Swift Wallet SDK, building an iOS Stellar-enabled wallet or application is faster and easier than ever.
@@ -42,6 +44,7 @@ scf:
     - communityfund.stellar.org/submissions/rec5wu2mm18ZnTHqP
     - communityfund.stellar.org/submissions/recSl2VYW0zBHgqrv
   total_paid_usd: 111800
+funding: []
 parts: []
 relations:
   -

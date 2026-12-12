@@ -1,5 +1,7 @@
 title: Seevcash
 type: project
+status: operating
+page: lumenloop.com/projects/seevcash
 other_names: null
 parent: null
 description: Seevcash is a cross-border payments app for Africans abroad and freelancers. Users hold USD, GBP and EUR accounts, send money to Ghana, deposit USDC, save and spend with a virtual card, and businesses get checkout, payment links and team cards.
@@ -54,5 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/recdkrQ2CVdze8GWp
     - communityfund.stellar.org/submissions/rec2GNk4v48jmexrS
   total_paid_usd: 291659
+funding: []
 parts: []
 relations: []

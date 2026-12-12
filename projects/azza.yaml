@@ -1,5 +1,7 @@
 title: Azza
 type: project
+status: unknown
+page: lumenloop.com/projects/azza
 other_names: null
 parent: null
 description: Azza is a stablecoin-powered payments platform built on WhatsApp. It enables users and businesses to move between stablecoins and local fiat, make cross-border and local payouts, and access practical financial tools through simple interfaces like WhatsApp. By combining blockchain infrastructure with localized payment rails, Azza makes stablecoins usable for real-world money movement, savings, and settlement across African markets.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec2zu1jNgJIoO9K0
   total_paid_usd: 89000
+funding: []
 parts: []
 relations: []

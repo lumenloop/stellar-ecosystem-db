@@ -1,5 +1,7 @@
 title: EnerDAO
 type: project
+status: unknown
+page: lumenloop.com/projects/enerdao
 other_names: null
 parent: null
 description: 'EnerDAO: Fuelling the Global Green Transition through Decentralized Finance and tokenization of renewable power projects debt.'
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recxI1WH8tFYnAwag
   total_paid_usd: 47700
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Etherfuse
 type: project
+status: operating
+page: lumenloop.com/projects/etherfuse
 other_names: null
 parent: null
 description: Etherfuse offers Stablebonds, tokenized government bonds that provide retail investors with secure and transparent yield bearing investment opportunities.
@@ -51,5 +53,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-a8f3-74e1-80e9-bea067f6fe1e
+    program: enterprise_fund
+    recipient: Etherfuse
+    title: Seed investment
+    track: core
+    instrument: null
+    amount_usd: 200000
+    undisclosed: false
+    announced_on: 2024-07
+    standing: active
+    acquirer: null
+    note: Part of a $3M seed round.
+    sources:
+      - lumenloop.com/news/etherfuse-raises-3m-bring-emerging-market-debt-chain
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
 parts: []
 relations: []

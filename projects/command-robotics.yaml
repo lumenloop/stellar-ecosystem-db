@@ -1,5 +1,7 @@
 title: Command Robotics
 type: project
+status: unknown
+page: lumenloop.com/projects/command-robotics
 other_names: null
 parent: null
 description: Command Robotics integrates the Stellar blockchain into its platform to enhance secure and transparent coordination of robotic fleets.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recyGPuk4TiBasCLl
   total_paid_usd: 4656.48
+funding: []
 parts: []
 relations: []

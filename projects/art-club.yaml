@@ -1,5 +1,7 @@
 title: ART Club
 type: project
+status: shut_down
+page: lumenloop.com/projects/art-club
 other_names: null
 parent: null
 description: ART Club, sponsored by the Swedish Arts Committee, connects creators with funders and brings discounts to daily shopping.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec9eqtn0a4eB7iGq
   total_paid_usd: 40000
+funding: []
 parts: []
 relations: []

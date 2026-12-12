@@ -1,5 +1,7 @@
 title: Lobstr
 type: project
+status: operating
+page: lumenloop.com/projects/lobstr
 other_names:
   - Ultra Stellar + Lobstr
 parent: Ultra Stellar
@@ -54,6 +56,7 @@ scf:
     - communityfund.stellar.org/submissions/recWR4fbwZYJ72i34
     - communityfund.stellar.org/submissions/recLPGmYh7sNVjRz7
   total_paid_usd: 267462.64
+funding: []
 parts: []
 relations:
   -

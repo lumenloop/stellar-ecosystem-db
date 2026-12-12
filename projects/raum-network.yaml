@@ -1,5 +1,7 @@
 title: Raum Network
 type: project
+status: unknown
+page: lumenloop.com/projects/raum-network
 other_names:
   - RaumFi
   - Chrysalis
@@ -55,6 +57,7 @@ scf:
     - communityfund.stellar.org/submissions/recE9g5g3dHHxuMjq
     - communityfund.stellar.org/submissions/reclPkvuD4iqLs6E5
   total_paid_usd: 99040
+funding: []
 parts:
   -
     slug: raum-clmm-dex

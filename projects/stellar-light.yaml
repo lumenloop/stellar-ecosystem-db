@@ -1,5 +1,7 @@
 title: Stellar Light
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-light
 other_names: null
 parent: null
 description: "Explore and Navigate dApps, Tools, Stablecoins, DAOs, Wallets, NFTs \u2028& more built on Soroban."
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/recVMcWETwt1S4y8s
     - communityfund.stellar.org/submissions/reclofAv9jDSFcAvV
   total_paid_usd: 213000
+funding: []
 parts: []
 relations: []

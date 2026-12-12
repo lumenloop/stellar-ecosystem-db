@@ -1,5 +1,7 @@
 title: RWA Foundation
 type: foundation
+status: operating
+page: lumenloop.com/projects/rwa-foundation
 other_names:
   - RWAF
 parent: null
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

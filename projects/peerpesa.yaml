@@ -1,5 +1,7 @@
 title: PeerPesa
 type: project
+status: unknown
+page: lumenloop.com/projects/peerpesa
 other_names: null
 parent: null
 description: PeerPesa is a P2P blockchain-based remittance platform that enables fast, affordable cross-border payments using Stellar's XLM, with direct integration to mobile money and bank accounts across East Africa.
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recj3q75Rnnn3ahfb
   total_paid_usd: 45000
+funding: []
 parts: []
 relations: []

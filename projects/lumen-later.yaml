@@ -1,5 +1,7 @@
 title: Lumen Later
 type: project
+status: unknown
+page: lumenloop.com/projects/lumen-later
 other_names: null
 parent: null
 description: Buy-now-pay-later protocol where shoppers borrow against deposited collateral, merchants are paid in USDC from a liquidity pool, and liquidity providers earn interest from repayments.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recBgGBddXapJNL0S
   total_paid_usd: 87700
+funding: []
 parts: []
 relations: []

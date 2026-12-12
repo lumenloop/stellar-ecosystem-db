@@ -1,5 +1,7 @@
 title: CTX
 type: project
+status: operating
+page: lumenloop.com/projects/ctx
 other_names:
   - CTX.com
 parent: null
@@ -49,5 +51,6 @@ scf:
     - communityfund.stellar.org/submissions/recs3a3kKPgwjWT1Y
     - communityfund.stellar.org/submissions/recaJkqF1MOWhu3Z5
   total_paid_usd: 171000
+funding: []
 parts: []
 relations: []

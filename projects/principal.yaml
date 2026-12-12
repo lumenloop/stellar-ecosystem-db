@@ -1,5 +1,7 @@
 title: Principal
 type: project
+status: operating
+page: lumenloop.com/projects/principal
 other_names: null
 parent: null
 description: Principal Protocol is a Soroban-native yield tokenization protocol for real-world assets. It splits yield-bearing assets into fixed-income Principal Tokens (PTs) and Yield Tokens (YTs) while preserving underlying RWA compliance rules.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recr8RXE0a8RU4nGu
   total_paid_usd: 116000
+funding: []
 parts: []
 relations: []

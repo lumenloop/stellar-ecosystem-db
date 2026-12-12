@@ -1,5 +1,7 @@
 title: Flashback
 type: project
+status: unknown
+page: lumenloop.com/projects/flashback
 other_names: null
 parent: null
 description: Flashback is the world's first multi-cloud storage platform that enables companies to diversify and orchestrate their data storage with Agentic AI recommendations and smart contracts across both centralized (AWS, Google Cloud, etc.) and DePIN cloud (Filecoin, Siacoin, etc.) providers.
@@ -52,5 +54,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recLymXBt11HiJMI5
   total_paid_usd: 122350
+funding: []
 parts: []
 relations: []

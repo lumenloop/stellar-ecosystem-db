@@ -1,5 +1,7 @@
 title: Blue Orion
 type: project
+status: unknown
+page: lumenloop.com/projects/blue-orion
 other_names: null
 parent: null
 description: Providing workshops on token creation and smart contracts based on Stellar.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/receayD2QsCLZdyXP
   total_paid_usd: 26170.7
+funding: []
 parts: []
 relations: []

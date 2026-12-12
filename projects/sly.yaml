@@ -1,5 +1,7 @@
 title: Sly
 type: project
+status: operating
+page: lumenloop.com/projects/sly
 other_names: null
 parent: null
 description: Sly is a governance, identity, and settlement platform for autonomous AI agents transacting across financial rails. It provides agent wallets, policy controls, receipts, and x402 stablecoin micropayment settlement via SDK and API.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

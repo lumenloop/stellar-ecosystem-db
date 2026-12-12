@@ -1,5 +1,7 @@
 title: Untangled
 type: project
+status: operating
+page: lumenloop.com/projects/untangled
 other_names:
   - Untangled Finance
 parent: null
@@ -75,6 +77,7 @@ scf:
     - communityfund.stellar.org/submissions/recUpUVSNstKqoxlm
     - communityfund.stellar.org/submissions/recd6Nbe9evnD4bAY
   total_paid_usd: 445000
+funding: []
 parts:
   -
     slug: octolend

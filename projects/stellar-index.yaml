@@ -1,5 +1,7 @@
 title: Stellar Index
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-index
 other_names: null
 parent: null
 description: Stellar Index is an open-source protocol explorer, indexer, and pricing API for classic and Soroban activity. It tracks per-protocol contracts, events, trades, asset supply, and real-time VWAP prices across on-chain DEXes and major exchanges.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

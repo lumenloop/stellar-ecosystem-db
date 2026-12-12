@@ -1,5 +1,7 @@
 title: Chainlink
 type: project
+status: operating
+page: lumenloop.com/projects/chainlink
 other_names:
   - Chainlink Labs
 parent: null
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

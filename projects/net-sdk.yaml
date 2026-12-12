@@ -1,5 +1,7 @@
 title: .NET SDK
 type: project
+status: operating
+page: lumenloop.com/projects/net-sdk
 other_names: null
 parent: Beans
 description: A .NET and C# SDK for building Stellar apps. It lets .NET developers manage accounts, build and submit transactions, work with assets, and connect to Horizon and RPC servers, including calls to Soroban smart contracts.
@@ -49,6 +51,7 @@ scf:
     - communityfund.stellar.org/submissions/recXyi1ASnO1brLZp
     - communityfund.stellar.org/submissions/rec9qqW7vNgAuRrZl
   total_paid_usd: 57989
+funding: []
 parts: []
 relations:
   -

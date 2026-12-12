@@ -1,5 +1,7 @@
 title: Astrolabe
 type: project
+status: operating
+page: lumenloop.com/projects/astrolabe
 other_names: null
 parent: null
 description: Astrolabe is a human-readable block explorer and analytics indexer for Stellar and Soroban. It decodes transactions, contract invocations, and events, with DeFi and holder analytics, alerts, and contract verification.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recpFH1IEMTWdBC4B
   total_paid_usd: 70740
+funding: []
 parts: []
 relations: []

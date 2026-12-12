@@ -1,5 +1,7 @@
 title: MetaMask
 type: project
+status: operating
+page: lumenloop.com/projects/metamask
 other_names: null
 parent: null
 description: Self-custodial multi-chain crypto wallet for mobile and browser that natively supports Stellar (XLM, trustline assets, and Soroban tokens) alongside Ethereum and other networks.
@@ -39,5 +41,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

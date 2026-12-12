@@ -1,5 +1,7 @@
 title: Cables
 type: project
+status: unknown
+page: lumenloop.com/projects/cables
 other_names: null
 parent: null
 description: Cables Finance is a hybrid decentralized exchange on the Stellar network, combining centralized liquidity with on-chain settlement to bring FX markets to the blockchain.
@@ -47,5 +49,6 @@ mainnet:
       auditor: certora
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

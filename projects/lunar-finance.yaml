@@ -1,5 +1,7 @@
 title: Lunar Finance
 type: project
+status: operating
+page: lumenloop.com/projects/lunar-finance
 other_names: null
 parent: null
 description: Lunar Finance is a cross-chain trading and liquidity aggregator that routes swaps, bridges, limit orders, gas refuels and DCA across chains for the best price and lowest slippage.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recbbnNKmVzGS3rn6
   total_paid_usd: 118000
+funding: []
 parts: []
 relations: []

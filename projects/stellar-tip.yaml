@@ -1,5 +1,7 @@
 title: Stellar Tip
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-tip
 other_names: null
 parent: null
 description: Tipping for content creators and developers.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recLG9qWeD5OX4xTP
   total_paid_usd: 14257.23
+funding: []
 parts: []
 relations: []

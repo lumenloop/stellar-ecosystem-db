@@ -1,5 +1,7 @@
 title: Aku Fintech
 type: project
+status: operating
+page: lumenloop.com/projects/aku-fintech
 other_names:
   - Aku
   - Aku Fintech Services
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

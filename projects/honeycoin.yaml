@@ -1,5 +1,7 @@
 title: Honeycoin
 type: project
+status: operating
+page: lumenloop.com/projects/honeycoin
 other_names:
   - 'Peer: Flights on Stellar'
   - Peer (by Honeycoin)
@@ -51,5 +53,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-c9c2-7926-994c-8c408a6e77f1
+    program: enterprise_fund
+    recipient: Honeycoin
+    title: Seed investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-08
+    standing: active
+    acquirer: null
+    note: Part of a $4.9M seed round.
+    sources:
+      - lumenloop.com/news/honeycoin-raises-4-9m-transform-stablecoin-powered-payments
 parts: []
 relations: []

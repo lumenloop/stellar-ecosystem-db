@@ -1,5 +1,7 @@
 title: Paycashless
 type: project
+status: operating
+page: lumenloop.com/projects/paycashless
 other_names: null
 parent: null
 description: 'Paycashless is a payments and money-management platform for Nigerian small businesses: a dedicated business account, a virtual POS for in-store bank-transfer payments, online checkout with API access, e-invoicing and vendor payouts with approval workflows. It also maintains QPI, an open-source library for QR payment intent data.'
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recnS4XjkADmGtmDb
   total_paid_usd: 46800
+funding: []
 parts: []
 relations: []

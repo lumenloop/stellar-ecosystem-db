@@ -1,5 +1,7 @@
 title: Société Générale
 type: institution
+status: operating
+page: lumenloop.com/projects/societe-generale
 other_names:
   - Societe Generale
   - SocGen
@@ -39,6 +41,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts:
   -
     slug: eurcv

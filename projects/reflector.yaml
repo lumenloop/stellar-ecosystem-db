@@ -1,5 +1,7 @@
 title: Reflector
 type: project
+status: operating
+page: lumenloop.com/projects/reflector
 other_names: null
 parent: null
 description: Decentralized price feed oracle for Stellar DeFi smart contracts to support derivatives, lending, and asset management.
@@ -72,5 +74,6 @@ scf:
     - communityfund.stellar.org/submissions/rec6KwJXq7HNQpjAb
     - communityfund.stellar.org/submissions/receZeLlUlVSruadg
   total_paid_usd: 444840
+funding: []
 parts: []
 relations: []

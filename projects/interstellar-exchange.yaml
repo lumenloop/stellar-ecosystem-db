@@ -1,5 +1,7 @@
 title: Interstellar Exchange
 type: project
+status: unknown
+page: lumenloop.com/projects/interstellar-exchange
 other_names:
   - Interstellar
   - The Interstellar Platform
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recxPA89AEpKyJpcP
   total_paid_usd: 44868.2
+funding: []
 parts: []
 relations: []

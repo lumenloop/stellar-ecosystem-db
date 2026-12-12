@@ -1,5 +1,7 @@
 title: VIA Labs
 type: project
+status: operating
+page: lumenloop.com/projects/via-labs
 other_names: null
 parent: null
 description: Omni-chain infrastructure enabling developers to create cross-chain products on Stellar, with messaging, token bridging, and multi-chain deployment tools.
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recyt2rmej0PJKJkL
   total_paid_usd: 95000
+funding: []
 parts: []
 relations: []

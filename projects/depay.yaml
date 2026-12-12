@@ -1,5 +1,7 @@
 title: Depay
 type: project
+status: unknown
+page: lumenloop.com/projects/depay
 other_names: null
 parent: null
 description: Enabling crypto payments in inflation-hit economies, connecting consumers and merchants via Stellar, hassle-free.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recQhWya5YInPvM1U
   total_paid_usd: 42500
+funding: []
 parts: []
 relations: []

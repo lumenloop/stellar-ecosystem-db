@@ -1,5 +1,7 @@
 title: Mastercard
 type: institution
+status: unknown
+page: lumenloop.com/projects/mastercard
 other_names: null
 parent: null
 description: Mastercard is a global payments technology network connecting consumers, financial institutions, and merchants worldwide. It partners with ecosystem wallets and exchanges on Mastercard Crypto Credential for verified cross-border transfers.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

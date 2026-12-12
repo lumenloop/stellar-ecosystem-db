@@ -1,5 +1,7 @@
 title: Para
 type: project
+status: operating
+page: lumenloop.com/projects/para
 other_names:
   - Capsule
 parent: null
@@ -42,5 +44,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: SorobanHub
 type: project
+status: unknown
+page: lumenloop.com/projects/sorobanhub
 other_names: null
 parent: Creit Tech
 description: Manage, monitor and interact with your deployed contracts from a single and free to use desktop app.
@@ -47,6 +49,7 @@ scf:
     - communityfund.stellar.org/submissions/recxRNH1fR2fkoj4w
     - communityfund.stellar.org/submissions/rec8xDnSJsXhggxFP
   total_paid_usd: 78500
+funding: []
 parts: []
 relations:
   -

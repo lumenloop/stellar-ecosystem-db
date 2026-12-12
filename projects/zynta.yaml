@@ -1,5 +1,7 @@
 title: Zynta
 type: project
+status: unknown
+page: lumenloop.com/projects/zynta
 other_names:
   - Globachain
   - Globachain Payment Ecosystem
@@ -39,7 +41,9 @@ attributes:
     - Ramps
     - Remittances
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Africa
+    - Europe
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/globachain/apple_touch.png
@@ -57,5 +61,6 @@ scf:
     - communityfund.stellar.org/submissions/recuYdA4IXkFUtuLI
     - communityfund.stellar.org/submissions/recFXRB2XM6kLXBFU
   total_paid_usd: 138500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Elroy
 type: project
+status: shut_down
+page: lumenloop.com/projects/elroy
 other_names: null
 parent: null
 description: Banking services without credit checks, offering free debit cards, no hidden fees, and compatibility with Apple Pay and Google Pay.
@@ -38,6 +40,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: Arculus
 type: project
+status: operating
+page: lumenloop.com/projects/arculus
 other_names:
   - 'Arculus x Stellar: Payments With Soroban'
 parent: null
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGwkWWrGuZAuC3b
   total_paid_usd: 148400
+funding: []
 parts: []
 relations: []

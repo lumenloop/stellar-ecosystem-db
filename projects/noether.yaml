@@ -1,5 +1,7 @@
 title: Noether
 type: project
+status: operating
+page: lumenloop.com/projects/noether
 other_names: null
 parent: null
 description: Noether is a decentralized perpetual futures exchange built on Soroban. Traders can open leveraged positions on crypto assets with limit, stop-loss and take-profit orders, and liquidity providers deposit into vaults that back the markets.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckl3eLzAYMQuhTA
   total_paid_usd: 86200
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: StellarFolio
 type: project
+status: unknown
+page: lumenloop.com/projects/stellarfolio
 other_names: null
 parent: null
 description: StellarFolio is a web application designed to help users manage their Stellar accounts and assets. It provides features such as portfolio tracking, transaction history, and real-time balance updates, enabling users to efficiently monitor and manage their holdings on the Stellar network.
@@ -36,5 +38,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

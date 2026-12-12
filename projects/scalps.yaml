@@ -1,5 +1,7 @@
 title: Scalps
 type: project
+status: unknown
+page: lumenloop.com/projects/scalps
 other_names: null
 parent: null
 description: Scalps is a social payments network offering merchant discovery, payments, social interactions, and an on-chain loyalty system.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFle2Dv0grIDayf
   total_paid_usd: 30600
+funding: []
 parts: []
 relations: []

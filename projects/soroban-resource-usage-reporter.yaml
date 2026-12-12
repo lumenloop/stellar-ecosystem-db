@@ -1,5 +1,7 @@
 title: Soroban Resource Usage Reporter
 type: project
+status: unknown
+page: lumenloop.com/projects/soroban-resource-usage-reporter
 other_names: null
 parent: 57Blocks
 description: Developer tool for tracking resource usage and key metrics during Soroban smart contract development and testing, enabling efficient and cost-effective builds.
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqvm203drzGVJ0t
   total_paid_usd: 18240
+funding: []
 parts: []
 relations:
   -

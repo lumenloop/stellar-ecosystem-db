@@ -1,5 +1,7 @@
 title: Soroban Domains
 type: project
+status: operating
+page: lumenloop.com/projects/soroban-domains
 other_names: null
 parent: Creit Tech
 description: Soroban Domains is a protocol on the Soroban network that allows users to register human-readable usernames, simplifying interactions by replacing long public keys with memorable names like "satoshi.xlm.".
@@ -41,6 +43,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

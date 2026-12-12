@@ -1,5 +1,7 @@
 title: Stellar Scaffold
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-scaffold
 other_names:
   - Scaffold Stellar
 parent: The Aha Company
@@ -52,6 +54,7 @@ scf:
     - communityfund.stellar.org/submissions/recCDcJB0d1DlC2ZI
     - communityfund.stellar.org/submissions/recoPSddZG4jpFObe
   total_paid_usd: 172000
+funding: []
 parts: []
 relations:
   -

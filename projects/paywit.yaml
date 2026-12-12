@@ -1,5 +1,7 @@
 title: Paywit
 type: project
+status: unknown
+page: lumenloop.com/projects/paywit
 other_names: null
 parent: null
 description: Paywit lets merchants accept stablecoin payments from any compatible wallet through one integration. It offers hosted checkout, payment links, webhooks, a merchant dashboard and JavaScript and Flutter SDKs, with funds settling directly to the merchant's own wallet.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwi8VbpSqDG1nvR
   total_paid_usd: 42000
+funding: []
 parts: []
 relations: []

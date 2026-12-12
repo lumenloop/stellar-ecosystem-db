@@ -1,5 +1,7 @@
 title: Latch
 type: project
+status: operating
+page: lumenloop.com/projects/latch
 other_names: null
 parent: null
 description: Latch is a smart account wallet and developer toolkit that uses passkeys instead of seed phrases. It includes a reference wallet, a funding bridge that routes deposits to C-addresses, and SDKs for adding smart account support to apps.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUrEbIUnLVTIbra
   total_paid_usd: 72000
+funding: []
 parts: []
 relations: []

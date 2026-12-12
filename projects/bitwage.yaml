@@ -1,5 +1,7 @@
 title: Bitwage
 type: project
+status: unknown
+page: lumenloop.com/projects/bitwage
 other_names: null
 parent: null
 description: Allows employees and freelancers to receive payment in a variety of currencies, including Bitcoin, Ethereum, stablecoins (including Stellar USDC), and local currencies.
@@ -44,5 +46,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-950c-75b8-b278-36407fba9a50
+    program: enterprise_fund
+    recipient: Bitwage
+    title: Matching Fund investment
+    track: matching_fund
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2022-03
+    standing: active
+    acquirer: null
+    note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
 parts: []
 relations: []

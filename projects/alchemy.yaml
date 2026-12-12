@@ -1,5 +1,7 @@
 title: Alchemy
 type: project
+status: operating
+page: lumenloop.com/projects/alchemy
 other_names: null
 parent: null
 description: Alchemy is a web3 developer platform providing enterprise-grade RPC infrastructure, enhanced APIs, and developer tooling across 10+ blockchains including Stellar.
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

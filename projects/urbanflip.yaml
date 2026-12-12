@@ -1,5 +1,7 @@
 title: Urbanflip
 type: project
+status: operating
+page: lumenloop.com/projects/urbanflip
 other_names: null
 parent: null
 description: Urbanflip is a Madrid-based real estate co-investment platform that structures residential property deals through Spanish SPVs and integrates compliant on-chain investor onboarding and USDC distributions.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoH6oUW1TIa9562
   total_paid_usd: 12000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Accelar
 type: project
+status: unknown
+page: lumenloop.com/projects/accelar
 other_names: null
 parent: null
 description: Accelar is a unified product development infrastructure that streamlines the creation, collaboration, launch, and management of both Web2 and Web3 applications.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recCMqF6lhiTo4ZeO
   total_paid_usd: 33000
+funding: []
 parts: []
 relations: []

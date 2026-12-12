@@ -1,5 +1,7 @@
 title: Wave
 type: project
+status: unknown
+page: lumenloop.com/projects/wave
 other_names: null
 parent: null
 description: Wave is a mobile money service operating in Africa, allowing users to deposit, withdraw, pay bills, and send money with minimal fees.
@@ -38,5 +40,22 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-a18c-7270-ba64-a6ee42aef957
+    program: enterprise_fund
+    recipient: Wave
+    title: Investment
+    track: core
+    instrument: null
+    amount_usd: 5000000
+    undisclosed: false
+    announced_on: 2022-10
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-5
+      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
 parts: []
 relations: []

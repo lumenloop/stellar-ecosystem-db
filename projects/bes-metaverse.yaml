@@ -1,5 +1,7 @@
 title: BES Metaverse
 type: project
+status: unknown
+page: lumenloop.com/projects/bes-metaverse
 other_names:
   - Azores Metaverse
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recfi8EB1253ZsHjO
   total_paid_usd: 7500
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Emigro
 type: project
+status: unknown
+page: lumenloop.com/projects/emigro
 other_names: null
 parent: null
 description: Emigro is the traveler's digital wallet. A fiat stablecoin-based, card-less digital payments wallet for digital nomads, long-term travelers and expats in LatAm.
@@ -54,5 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/rec3V2931dtXFcoML
     - communityfund.stellar.org/submissions/recrEOmS40AmR6y25
   total_paid_usd: 176320
+funding: []
 parts: []
 relations: []

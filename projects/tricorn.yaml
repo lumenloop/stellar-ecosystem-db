@@ -1,5 +1,7 @@
 title: Tricorn
 type: project
+status: shut_down
+page: lumenloop.com/projects/tricorn
 other_names:
   - Cross-Chain Stellar Bridging
 parent: null
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7xEbpvjIbAMnxo
   total_paid_usd: 44700
+funding: []
 parts: []
 relations: []

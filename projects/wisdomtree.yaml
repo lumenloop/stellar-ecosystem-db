@@ -1,5 +1,7 @@
 title: WisdomTree
 type: institution
+status: operating
+page: lumenloop.com/projects/wisdomtree
 other_names:
   - WisdomTree Prime
 parent: null
@@ -45,5 +47,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

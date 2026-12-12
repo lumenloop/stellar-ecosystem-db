@@ -1,5 +1,7 @@
 title: Stellar Brazil
 type: chapter
+status: operating
+page: lumenloop.com/projects/stellar-brazil
 other_names: null
 parent: null
 description: The Stellar Ambassador Program's chapter in Brazil.
@@ -36,6 +38,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

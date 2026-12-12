@@ -1,5 +1,7 @@
 title: reBlue
 type: project
+status: unknown
+page: lumenloop.com/projects/reblue
 other_names:
   - 'reBlue: Securing Austere Supply Chains'
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recOh6YWp05fsz94f
   total_paid_usd: 66666.67
+funding: []
 parts: []
 relations: []

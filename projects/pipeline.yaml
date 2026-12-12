@@ -1,5 +1,7 @@
 title: Pipeline
 type: project
+status: unknown
+page: lumenloop.com/projects/pipeline
 other_names:
   - Commodity Trade Finance Protocol
 parent: null
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recBY9t2rdEv609rl
   total_paid_usd: 140000
+funding: []
 parts: []
 relations: []

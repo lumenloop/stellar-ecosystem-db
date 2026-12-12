@@ -1,5 +1,7 @@
 title: Arf
 type: project
+status: operating
+page: lumenloop.com/projects/arf
 other_names: null
 parent: null
 description: Global Liquidity and Settlement Platform for Financial Institutions in Global Payments
@@ -42,5 +44,36 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26c95-b89f-74b6-af68-fce675ebb73b
+    program: enterprise_fund
+    recipient: Arf
+    title: Equity investment
+    track: core
+    instrument: equity
+    amount_usd: 1000000
+    undisclosed: false
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: Q1 2024, before Arf merged with Huma.
+    sources:
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2024?t=775
+  -
+    id: 01a26beb-b592-79f7-b2d0-3c521d98ecfb
+    program: enterprise_fund
+    recipient: Arf
+    title: Seed investment
+    track: core
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2022-10
+    standing: active
+    acquirer: null
+    note: Part of a $13M seed round; Arf later merged with Huma.
+    sources:
+      - lumenloop.com/news/arf-raises-13m-investors-including-circle-ventures-hard
 parts: []
 relations: []

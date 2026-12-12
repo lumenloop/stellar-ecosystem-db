@@ -1,5 +1,7 @@
 title: Arrel
 type: project
+status: operating
+page: lumenloop.com/projects/arrel
 other_names: null
 parent: null
 description: Digital asset infrastructure for African financial institutions, with one API that connects custody providers, exchanges, stablecoin settlement and compliance tools for payments, trading, treasury and tokenization.
@@ -51,5 +53,6 @@ scf:
     - communityfund.stellar.org/submissions/recb03CISF3JCSdeW
     - communityfund.stellar.org/submissions/recL7TgbOTRyALF2W
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Janus Henderson
 type: institution
+status: operating
+page: lumenloop.com/projects/janus-henderson
 other_names:
   - Janus Henderson Investors
   - Janus Henderson Group
@@ -41,6 +43,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

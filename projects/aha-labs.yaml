@@ -1,5 +1,7 @@
 title: The Aha Company
 type: studio
+status: operating
+page: lumenloop.com/projects/aha-labs
 other_names:
   - Aha
   - Aha Labs
@@ -56,5 +58,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoFPcf15Bm06ynq
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

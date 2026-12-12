@@ -1,5 +1,7 @@
 title: Nodies
 type: project
+status: unknown
+page: lumenloop.com/projects/nodies
 other_names: null
 parent: null
 description: Nodies is a Web3 infrastructure platform offering high-performance RPC and Horizon services for the Stellar network on both mainnet and testnet.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recwxiAUvdOz3nlNh
   total_paid_usd: 62000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: BitGifty
 type: project
+status: unknown
+page: lumenloop.com/projects/bitgifty
 other_names: null
 parent: null
 description: BitGifty is a crypto utility and payments app for Africa. Users can send crypto gift cards by email and pay for airtime, mobile data, electricity, and TV bills, while businesses can accept crypto payments.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recUleqROhGvokHEf
   total_paid_usd: 35200
+funding: []
 parts: []
 relations: []

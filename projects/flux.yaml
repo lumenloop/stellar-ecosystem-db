@@ -1,5 +1,7 @@
 title: Flux
 type: project
+status: unknown
+page: lumenloop.com/projects/flux
 other_names: null
 parent: null
 description: Crypto and fiat app built for everyday local and international payments.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recKRR940Gb200ZlO
   total_paid_usd: 38000
+funding: []
 parts: []
 relations: []

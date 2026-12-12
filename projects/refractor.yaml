@@ -1,5 +1,7 @@
 title: Refractor
 type: project
+status: operating
+page: lumenloop.com/projects/refractor
 other_names: null
 parent: Stellar Expert
 description: Refractor stores pending transactions and collects signatures for multisig accounts. It works out the required signers and thresholds, shares a link where anyone can sign with any wallet, merges the signatures, and can submit the transaction automatically or send it to a callback URL. Developers can also use it through an API.
@@ -48,6 +50,7 @@ scf:
     - communityfund.stellar.org/submissions/reccH7QkvUnTR1ORM
     - communityfund.stellar.org/submissions/recAytL4b1qKp2Exl
   total_paid_usd: 47750
+funding: []
 parts: []
 relations:
   -

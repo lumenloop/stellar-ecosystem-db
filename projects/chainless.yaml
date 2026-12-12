@@ -1,5 +1,7 @@
 title: Chainless
 type: project
+status: unknown
+page: lumenloop.com/projects/chainless
 other_names: null
 parent: null
 description: Chainless is a self-custody investment app in Brazil. Users sign in with Google or Apple, move money in and out with Pix, and invest in crypto, tokenized assets, US stocks and ETFs, and dollar savings, with account recovery built in.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYAr3psNC1kUQnY
   total_paid_usd: 75054
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: StellarGPT
 type: project
+status: unknown
+page: lumenloop.com/projects/stellargpt
 other_names: null
 parent: null
 description: Semantic and Index-Based Search Integration across the entire Stellar Ecosystem digital footprint of docs, APIs, dApps etc.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec3J9EW3GQO3lgXR
   total_paid_usd: 25000
+funding: []
 parts: []
 relations: []

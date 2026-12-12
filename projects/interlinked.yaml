@@ -1,5 +1,7 @@
 title: Interlinked
 type: project
+status: unknown
+page: lumenloop.com/projects/interlinked
 other_names: null
 parent: null
 description: Decentralized link-shortening service built on Soroban.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recVdZUIgFeG6Sl8f
   total_paid_usd: 20000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: LendWise
 type: project
+status: operating
+page: lumenloop.com/projects/lendwise
 other_names: null
 parent: null
 description: LendWise is a lending market aggregator that tracks and compares supply and borrow rates across lending protocols, with a portfolio view and an API for developers.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recmK8tdxCKvSU3GS
   total_paid_usd: 67336.7
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: EquitX
 type: project
+status: unknown
+page: lumenloop.com/projects/equitx
 other_names: null
 parent: null
 description: A decentralized finance platform that enables users to mint, trade, and stake "xAssets," which are synthetic assets mirroring the value of real-world stocks
@@ -54,5 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/recgGcVWMy7qp8CAd
     - communityfund.stellar.org/submissions/recVpLJSgXgMroJVF
   total_paid_usd: 150300
+funding: []
 parts: []
 relations: []

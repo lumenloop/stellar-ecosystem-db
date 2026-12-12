@@ -1,5 +1,7 @@
 title: Elsa
 type: project
+status: unknown
+page: lumenloop.com/projects/elsa
 other_names:
   - 'Elsa Wallet: Banking Filipinos'
 parent: null
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec98Nb2sLU0GFRvp
   total_paid_usd: 95000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Chronospay
 type: project
+status: unknown
+page: lumenloop.com/projects/chronospay
 other_names: null
 parent: null
 description: Chronospay is a multi-currency fiat and crypto payment processing platform for businesses in South America, providing a web POS, payment links, and e-wallet tools for online and in-person payments.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqUH2wcPLJ4Yy7j
   total_paid_usd: 65000
+funding: []
 parts: []
 relations: []

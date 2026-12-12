@@ -1,5 +1,7 @@
 title: Boundless (Bounties)
 type: project
+status: operating
+page: lumenloop.com/projects/boundless
 other_names: null
 parent: null
 description: Platform where organisations run hackathons, bounties, grants and crowdfunding campaigns, with rewards held in escrow until milestones are met.
@@ -49,6 +51,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recfC78Xt0enJyMa3
   total_paid_usd: 110000
+funding: []
 parts: []
 relations:
   -

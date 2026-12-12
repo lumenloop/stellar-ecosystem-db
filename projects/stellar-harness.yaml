@@ -1,5 +1,7 @@
 title: Stellar Harness
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-harness
 other_names: null
 parent: null
 description: Stellar Harness is an operations agent for teams running payouts, treasuries, assets, or smart contracts on Stellar. It monitors accounts and contracts, detects failures or expiring state, simulates fixes, and executes them under onchain spending rules enforced by an OpenZeppelin smart account with passkey approvals, an SDK, CLI, and MCP server.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec3xqoJHZ9ttHWtE
   total_paid_usd: 0
+funding: []
 parts: []
 relations: []

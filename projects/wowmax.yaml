@@ -1,5 +1,7 @@
 title: WOWMAX
 type: project
+status: operating
+page: lumenloop.com/projects/wowmax
 other_names: null
 parent: null
 description: WOWMAX is a DEX aggregator that routes swaps across DEXes for best execution, with cross-chain swaps, copy-trading of top wallets, and an API for developers.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recYYnklyzTFFvASl
   total_paid_usd: 98560
+funding: []
 parts: []
 relations: []

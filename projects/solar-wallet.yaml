@@ -1,5 +1,7 @@
 title: Solar Wallet
 type: project
+status: shut_down
+page: lumenloop.com/projects/solar-wallet
 other_names: null
 parent: null
 description: Open-source multi-signature Stellar wallet developed by SatoshiPay for desktop and mobile, supporting XLM, custom assets, and SDEX trading.
@@ -36,5 +38,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

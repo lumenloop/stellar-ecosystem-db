@@ -1,5 +1,7 @@
 title: Tradable
 type: project
+status: operating
+page: lumenloop.com/projects/tradable
 other_names: null
 parent: null
 description: Tradable is a private asset marketplace and tokenization platform focused on private credit. In July 2026 it announced an integration with Stellar to tokenize up to $1 billion of private credit assets. In October 2026, Victory Park Capital and Tradable launched VALTS on Stellar, a tokenized feeder fund that gives qualified U.S. investors access to Victory Park's AltsABF asset-backed credit interval fund.
@@ -37,5 +39,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

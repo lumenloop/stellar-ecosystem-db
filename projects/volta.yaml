@@ -1,5 +1,7 @@
 title: Volta
 type: project
+status: unknown
+page: lumenloop.com/projects/volta
 other_names:
   - Volta Circuit
 parent: null
@@ -59,5 +61,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recXYqqyG4JF1Rrp3
   total_paid_usd: 150000
+funding: []
 parts: []
 relations: []

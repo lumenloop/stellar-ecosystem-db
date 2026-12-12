@@ -1,5 +1,7 @@
 title: Scam Flagging System
 type: project
+status: unknown
+page: lumenloop.com/projects/scam-flagging-system
 other_names: null
 parent: null
 description: Project aiming to report scam assets and domains to explorers to flag and help prevent malicious interactions.
@@ -40,5 +42,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJj84gbiQVNojVa
   total_paid_usd: 10000
+funding: []
 parts: []
 relations: []

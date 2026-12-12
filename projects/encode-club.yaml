@@ -1,5 +1,7 @@
 title: Encode Club
 type: service-provider
+status: unknown
+page: lumenloop.com/projects/encode-club
 other_names:
   - Encode Soroban/Stellar Educate
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckoIk9ZoZ7UbElb
   total_paid_usd: 14999
+funding: []
 parts: []
 relations: []

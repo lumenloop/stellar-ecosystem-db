@@ -1,5 +1,7 @@
 title: WebSoroban IDE
 type: project
+status: operating
+page: lumenloop.com/projects/websoroban-ide
 other_names: null
 parent: null
 description: Browser-based IDE with an AI copilot that writes, compiles and deploys Soroban smart contracts without a local setup, plus SDKs for charging per request over x402 and for non-custodial USDC subscriptions.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7FPAs1C5nLt8K7
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

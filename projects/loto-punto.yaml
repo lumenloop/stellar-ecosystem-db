@@ -1,5 +1,7 @@
 title: Loto Punto
 type: project
+status: unknown
+page: lumenloop.com/projects/loto-punto
 other_names:
   - 'Loto Punto: Automated Remmitance Kiosks'
 parent: null
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recDxUmYAHp872SMJ
   total_paid_usd: 75975
+funding: []
 parts: []
 relations: []

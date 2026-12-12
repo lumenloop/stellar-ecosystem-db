@@ -1,5 +1,7 @@
 title: LumenShade
 type: project
+status: unknown
+page: lumenloop.com/projects/lumenshade
 other_names:
   - 'LumenShade: privacy pools'
 parent: null
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recK30XDY8nKSGFL7
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

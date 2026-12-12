@@ -1,5 +1,7 @@
 title: Java Stellar SDK
 type: project
+status: operating
+page: lumenloop.com/projects/java-stellar-sdk
 other_names: null
 parent: Lightsail
 description: A Java SDK for building Stellar apps, maintained by Lightsail Network. It builds and signs transactions and connects to Horizon and Stellar RPC servers, and it can also be used in Android apps.
@@ -52,6 +54,7 @@ scf:
     - communityfund.stellar.org/submissions/recKM2dREVAfc7FLE
     - communityfund.stellar.org/submissions/rec76EQP7PamVhUVZ
   total_paid_usd: 76500
+funding: []
 parts: []
 relations:
   -

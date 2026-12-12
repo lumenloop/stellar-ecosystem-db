@@ -1,5 +1,7 @@
 title: AXIS
 type: project
+status: operating
+page: lumenloop.com/projects/axis
 other_names:
   - AXIS DEX
 parent: null
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec10o81wqy41cfli
   total_paid_usd: 81600
+funding: []
 parts: []
 relations: []

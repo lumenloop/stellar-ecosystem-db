@@ -1,5 +1,7 @@
 title: xBull
 type: project
+status: operating
+page: lumenloop.com/projects/xbull
 other_names: null
 parent: null
 description: xBull Wallet is an open-source, non-custodial wallet for Stellar assets, available as a web app and browser extension, with sending, receiving and swapping built in. Its Android and iOS apps are no longer listed in the app stores.
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFqkCcGL7ABiF7G
   total_paid_usd: 52340.82
+funding: []
 parts:
   -
     slug: xbull-swap

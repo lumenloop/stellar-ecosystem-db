@@ -1,5 +1,7 @@
 title: Ripe
 type: project
+status: unknown
+page: lumenloop.com/projects/ripe
 other_names: null
 parent: null
 description: Ripe is a crypto payment platform that converts digital assets into local currencies, enabling seamless payments through existing e-wallet systems like GCash and PayNow across Southeast Asia.
@@ -51,5 +53,6 @@ scf:
     - communityfund.stellar.org/submissions/rec52b54tNWXJ3tI3
     - communityfund.stellar.org/submissions/reczm3NWCRztmpQAK
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

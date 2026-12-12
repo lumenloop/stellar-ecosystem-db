@@ -1,5 +1,7 @@
 title: OpenSolar
 type: project
+status: unknown
+page: lumenloop.com/projects/opensolar
 other_names: null
 parent: null
 description: Open-source platform leveraging Stellar to facilitate securitized crowd-investment in community-owned solar energy projects using IoT-driven smart contracts.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recei4RC1NYovsqZi
   total_paid_usd: 24357.02
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Grip
 type: project
+status: shut_down
+page: lumenloop.com/projects/grip
 other_names: null
 parent: null
 description: Grip is a financial platform that consolidates users' bank accounts, fintech wallets, and payment methods into a single application, accessible via a global card and a comprehensive app.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec2D9kaGTaA48vU9
   total_paid_usd: 45285
+funding: []
 parts: []
 relations: []

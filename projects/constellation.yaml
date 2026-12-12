@@ -1,5 +1,7 @@
 title: Constellation
 type: project
+status: unknown
+page: lumenloop.com/projects/constellation
 other_names:
   - Constellation Protocol
 parent: null
@@ -46,5 +48,6 @@ scf:
     - communityfund.stellar.org/submissions/recaIeMYytTyQmjRu
     - communityfund.stellar.org/submissions/recL80NY0OnJCAbHG
   total_paid_usd: 210000
+funding: []
 parts: []
 relations: []

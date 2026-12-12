@@ -1,5 +1,7 @@
 title: DeFarm
 type: project
+status: operating
+page: lumenloop.com/projects/defarm
 other_names: null
 parent: null
 description: DeFarm is an agricultural traceability platform, starting with cattle. Each item gets a permanent identifier, and producers, tag issuers, certifiers, processors and agencies sign events against it. Records are anchored on-chain, and anyone can check an item's history with a public verifier without signing up.
@@ -31,7 +33,8 @@ attributes:
     - SDKs
     - Supply Chain
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Brazil
 images:
   avatar: https://media.lumenloop.com/projects/defarm/github_avatar.png
@@ -49,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6Cbca8XF7JFI2T
   total_paid_usd: 90000
+funding: []
 parts: []
 relations: []

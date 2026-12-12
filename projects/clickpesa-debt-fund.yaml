@@ -1,5 +1,7 @@
 title: ClickPesa Debt Fund
 type: project
+status: shut_down
+page: lumenloop.com/projects/clickpesa-debt-fund
 other_names: null
 parent: null
 description: Provides Web3 end-to-end transparency and accountability promoting access to funding for SMEs and women-owned businesses.
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recLlGrfUZ3BXOFcw
     - communityfund.stellar.org/submissions/recEgzZZ8W6tacMCS
   total_paid_usd: 125000
+funding: []
 parts: []
 relations: []

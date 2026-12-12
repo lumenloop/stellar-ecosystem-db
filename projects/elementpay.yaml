@@ -1,5 +1,7 @@
 title: ElementPay
 type: project
+status: operating
+page: lumenloop.com/projects/elementpay
 other_names: null
 parent: null
 description: ElementPay is a cross-border payments platform for businesses in Africa. Companies use it to collect, pay out, convert and hold money across mobile money, bank accounts and stablecoins.
@@ -52,6 +54,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rech5LZCLUxZCNwaa
   total_paid_usd: 89999
+funding: []
 parts:
   -
     slug: mboka

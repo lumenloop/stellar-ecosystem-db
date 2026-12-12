@@ -1,5 +1,7 @@
 title: Merkle Science
 type: project
+status: operating
+page: lumenloop.com/projects/merkle-science
 other_names: null
 parent: null
 description: Merkle Science provides blockchain risk and intelligence tools for businesses, banks and government agencies. Its products cover wallet screening, transaction monitoring, flow-of-funds investigations and compliance reporting, with coverage of Stellar and Soroban addresses.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recy7vJgdwG37E8zh
   total_paid_usd: 82800
+funding: []
 parts: []
 relations: []

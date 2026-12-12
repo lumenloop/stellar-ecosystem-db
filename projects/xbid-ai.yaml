@@ -1,5 +1,7 @@
 title: XBid AI
 type: project
+status: unknown
+page: lumenloop.com/projects/xbid-ai
 other_names: null
 parent: null
 description: xbid.ai is a multi-LLM AI agent, staked onchain on Stellar. It autonomously executes real strategies across trading, yield loops, AMM hedging, and NFT auctions — using feedback loops and selection pressure to evolve its intelligence in real time.
@@ -41,5 +43,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: LumenWipe
 type: project
+status: operating
+page: lumenloop.com/projects/lumenwipe
 other_names: null
 parent: null
 description: LumenWipe closes an account and returns the XLM locked in its reserves to a wallet of the user's choice. It clears trustlines, offers, data entries and signers, exits DeFi positions, converts leftover tokens to XLM and merges the account, with every transaction signed in the browser. Wallets and platforms can use its API and SDK.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o
   total_paid_usd: 72000
+funding: []
 parts: []
 relations: []

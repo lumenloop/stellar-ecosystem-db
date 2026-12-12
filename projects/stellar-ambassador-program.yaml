@@ -1,5 +1,7 @@
 title: Stellar Ambassador Program
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-ambassador-program
 other_names: null
 parent: Stellar Development Foundation
 description: The Stellar Development Foundation's program of local Stellar community chapters around the world.
@@ -34,6 +36,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: JS Worker SDK
 type: project
+status: unknown
+page: lumenloop.com/projects/js-worker-sdk
 other_names: null
 parent: null
 description: The JS Worker SDK is a modern simple JavaScript SDK with a light <10kB footprint that gives easy access to the Horizon API.
@@ -43,5 +45,6 @@ scf:
     - communityfund.stellar.org/submissions/recaEiyFpgJEc9TN2
     - communityfund.stellar.org/submissions/recCOibVGJQ9sVgan
   total_paid_usd: 47500
+funding: []
 parts: []
 relations: []

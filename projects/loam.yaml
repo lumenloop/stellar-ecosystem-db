@@ -1,5 +1,7 @@
 title: LOAM
 type: project
+status: unknown
+page: lumenloop.com/projects/loam
 other_names: null
 parent: The Aha Company
 description: Loam is a comprehensive platform that streamlines the development, deployment, and maintenance of ambitious smart contracts and dApps on the Soroban platform.
@@ -46,6 +48,7 @@ scf:
     - communityfund.stellar.org/submissions/rec3XoeMveOKOZzQS
     - communityfund.stellar.org/submissions/rect6tCyLANzPdveo
   total_paid_usd: 143900
+funding: []
 parts: []
 relations:
   -

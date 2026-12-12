@@ -1,5 +1,7 @@
 title: InveStar
 type: project
+status: unknown
+page: lumenloop.com/projects/investar
 other_names: null
 parent: null
 description: InveStar is a remittance-to-investment mobile app connecting cross-border USDC transfers with brokerage accounts for the Bangladesh diaspora. Users can send money home and route funds into local or US equities.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recIJ6oxiU1Oy1fxn
   total_paid_usd: 84795
+funding: []
 parts: []
 relations: []

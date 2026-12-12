@@ -1,5 +1,7 @@
 title: MXlet
 type: project
+status: unknown
+page: lumenloop.com/projects/mxlet
 other_names: null
 parent: null
 description: MXlet is an open-source hardware wallet project that turns low-cost, off-the-shelf hardware devices into self-custodial cryptocurrency signing wallets.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec5yVPK5GlSQgpOG
   total_paid_usd: 19229.23
+funding: []
 parts: []
 relations: []

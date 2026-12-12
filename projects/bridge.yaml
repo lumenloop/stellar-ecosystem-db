@@ -1,5 +1,7 @@
 title: Bridge
 type: institution
+status: operating
+page: lumenloop.com/projects/bridge
 other_names: null
 parent: null
 description: Bridge is a stablecoin infrastructure platform providing APIs for developers and businesses to accept, store, convert, issue, and spend stablecoins. It enables cross-border payments, stablecoin card programs, dollar-backed savings accounts, and global money movement.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

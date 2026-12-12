@@ -1,5 +1,7 @@
 title: Nirium
 type: project
+status: operating
+page: lumenloop.com/projects/nirium
 other_names: null
 parent: null
 description: Nirium is a non-custodial verifiable payment receipt and audit trail protocol for applications, fintech backends, and AI agents. It signs, hashes, and anchors the documents and policy records behind ledger transactions so any party can verify which version authorized a payment, escrow release, or x402 transfer.
@@ -44,5 +46,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

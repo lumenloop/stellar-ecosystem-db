@@ -1,5 +1,7 @@
 title: ChainPatrol
 type: service-provider
+status: operating
+page: lumenloop.com/projects/chainpatrol
 other_names: null
 parent: null
 description: ChainPatrol is a brand protection service that finds and takes down phishing sites, fake social accounts and impersonators targeting crypto projects. Confirmed threats are flagged in wallet and browser blocklists while takedowns run, and projects get reporting bots and a public page where users can report suspicious links.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGj2BC55ILI1FNz
   total_paid_usd: 66666.67
+funding: []
 parts: []
 relations: []

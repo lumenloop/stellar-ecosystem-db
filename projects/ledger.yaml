@@ -1,5 +1,7 @@
 title: Ledger
 type: project
+status: operating
+page: lumenloop.com/projects/ledger
 other_names: null
 parent: null
 description: Ledger is a hardware wallet designed to securely store and manage cryptocurrencies offline, protecting assets from online threats. It supports a wide range of cryptocurrencies, including Bitcoin (BTC), Ethereum (ETH), and Stellar (XLM).
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recBeo1XTJKwXxQoe
   total_paid_usd: 15000
+funding: []
 parts: []
 relations: []

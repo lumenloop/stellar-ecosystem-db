@@ -1,5 +1,7 @@
 title: Smart Treasury
 type: project
+status: operating
+page: lumenloop.com/projects/smart-treasury
 other_names:
   - Smart Treasury Account
   - STA
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recmj5cqlrqKyd1Bc
   total_paid_usd: 128775
+funding: []
 parts: []
 relations: []

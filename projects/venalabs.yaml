@@ -1,5 +1,7 @@
 title: Venalabs
 type: project
+status: unknown
+page: lumenloop.com/projects/venalabs
 other_names: null
 parent: null
 description: Web3 education platform with hands-on Stellar and Soroban courses, teaching smart contract development through project-based learning.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recs7c6Hex80909vj
   total_paid_usd: 86860
+funding: []
 parts: []
 relations: []

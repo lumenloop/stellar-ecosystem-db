@@ -1,5 +1,7 @@
 title: Haciendo Stellar
 type: project
+status: unknown
+page: lumenloop.com/projects/haciendo-stellar
 other_names: null
 parent: null
 description: Haciendo Stellar is a Spanish-language media and community platform creating educational content and updates for the Latin American Stellar ecosystem.
@@ -45,5 +47,6 @@ scf:
     - communityfund.stellar.org/submissions/rec9lcpC8qKgb7Tyc
     - communityfund.stellar.org/submissions/recp9KDwOeRFfD6Fx
   total_paid_usd: 56460
+funding: []
 parts: []
 relations: []

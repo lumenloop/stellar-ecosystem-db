@@ -1,5 +1,7 @@
 title: HedgePay
 type: project
+status: operating
+page: lumenloop.com/projects/hedgepay
 other_names: null
 parent: null
 description: Self-custodial app that gives people a dollar and euro account, with US and EU account details for receiving payments and a wallet whose keys only they hold.
@@ -52,6 +54,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recXabRsOF9ZnIkcm
   total_paid_usd: 79066.67
+funding: []
 parts: []
 relations:
   -

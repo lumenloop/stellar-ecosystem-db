@@ -1,5 +1,7 @@
 title: XOXNO
 type: project
+status: operating
+page: lumenloop.com/projects/xoxno
 other_names: null
 parent: null
 description: XOXNO is a DeFi platform with a lending and borrowing market that supports looping strategies, and a swap aggregator that routes trades across DEXes.
@@ -58,6 +60,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recEurBxz99NjcksC
   total_paid_usd: 135000
+funding: []
 parts:
   -
     slug: mihai-eremia

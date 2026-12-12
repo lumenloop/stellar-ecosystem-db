@@ -1,5 +1,7 @@
 title: Smilepay
 type: project
+status: operating
+page: lumenloop.com/projects/smilepay
 other_names:
   - Smilepay Global
 parent: null
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/reccZhjIQWWzQ12PS
     - communityfund.stellar.org/submissions/recmAFrE3xZ8w3I46
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

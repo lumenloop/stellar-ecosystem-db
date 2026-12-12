@@ -1,5 +1,7 @@
 title: Legasi
 type: project
+status: unknown
+page: lumenloop.com/projects/legasi
 other_names: null
 parent: null
 description: Credit platform that gives holders of digital assets fiat credit lines secured by those assets, through partner banks and its own on-chain credit layer.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJjxMzPmFzSS6v3
   total_paid_usd: 93660
+funding: []
 parts: []
 relations: []

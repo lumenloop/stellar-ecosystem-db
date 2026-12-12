@@ -1,5 +1,7 @@
 title: Blend Capital
 type: project
+status: operating
+page: lumenloop.com/projects/blend
 other_names:
   - Blend
 parent: null
@@ -81,6 +83,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recRSgNDEycVg2xG8
   total_paid_usd: 50000
+funding: []
 parts: []
 relations:
   -

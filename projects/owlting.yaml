@@ -1,5 +1,7 @@
 title: OwlTing
 type: project
+status: operating
+page: lumenloop.com/projects/owlting
 other_names:
   - OwlTing Group
   - OwlPay
@@ -47,5 +49,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

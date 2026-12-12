@@ -1,5 +1,7 @@
 title: LocalCoin
 type: project
+status: unknown
+page: lumenloop.com/projects/localcoin
 other_names: null
 parent: null
 description: LocalCoin enables on-chain control of financially incentivized action to help social good orgs with effectiveness and trust.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recBuWuli95RQarWV
   total_paid_usd: 40875
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Vesseo
 type: project
+status: operating
+page: lumenloop.com/projects/vesseo
 other_names:
   - Vibrant
 parent: null
@@ -41,6 +43,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

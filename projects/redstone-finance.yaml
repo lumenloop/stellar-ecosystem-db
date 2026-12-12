@@ -1,5 +1,7 @@
 title: Redstone Finance
 type: project
+status: operating
+page: lumenloop.com/projects/redstone-finance
 other_names:
   - Redstone
   - RedStone
@@ -52,5 +54,6 @@ mainnet:
       auditor: Veridise
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

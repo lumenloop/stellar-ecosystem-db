@@ -1,5 +1,7 @@
 title: PigFi
 type: project
+status: operating
+page: lumenloop.com/projects/pigfi
 other_names: null
 parent: null
 description: PigFi is a mobile savings app for families in Latin America that lets users save in US dollars (USDC) on Stellar, built around a gamified piggy bank experience. Yield is powered by DeFindex infrastructure running quietly in the background.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recRUU7pHhSV0zsxl
   total_paid_usd: 28818
+funding: []
 parts: []
 relations: []

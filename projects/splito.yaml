@@ -1,5 +1,7 @@
 title: Splito
 type: project
+status: operating
+page: lumenloop.com/projects/splito
 other_names: null
 parent: null
 description: Splito lets people request money with a shareable link or QR code and receive USDC or XLM. The payer can pay from assets they already hold without creating an account, and a dashboard shows which requests are open, partly paid or settled, including requests split across a group.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recFc615rakzpRySu
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

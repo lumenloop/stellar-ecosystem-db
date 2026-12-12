@@ -1,5 +1,7 @@
 title: Wellspring
 type: project
+status: unknown
+page: lumenloop.com/projects/wellspring
 other_names: null
 parent: null
 description: Wellspring is a treasury management and payments platform for businesses. From one dashboard, companies can receive fiat and stablecoin payments, hold funds in custody, earn yield on balances and send money globally.
@@ -45,6 +47,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckcG3KUCoXafOFL
   total_paid_usd: 100000
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: tip me
 type: project
+status: unknown
+page: lumenloop.com/projects/tip-me
 other_names: null
 parent: null
 description: Tip Me is a platform that allows consumers to directly tip workers behind their purchased goods, promoting transparency and fair compensation in global supply chains.
@@ -44,5 +46,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recrPNXsnMqfMFRXI
   total_paid_usd: 145000
+funding: []
 parts: []
 relations: []

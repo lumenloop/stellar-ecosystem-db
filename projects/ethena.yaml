@@ -1,5 +1,7 @@
 title: Ethena
 type: project
+status: operating
+page: lumenloop.com/projects/ethena
 other_names:
   - Ethena Labs
   - USDe
@@ -43,5 +45,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

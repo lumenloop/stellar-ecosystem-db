@@ -1,5 +1,7 @@
 title: Archax
 type: institution
+status: operating
+page: lumenloop.com/projects/archax
 other_names: null
 parent: null
 description: UK-regulated digital asset exchange, broker, and custodian targeting professional and institutional investors globally. Founded by traditional capital markets experts, Archax supports all types of digital assets — from cryptocurrencies to regulated tokenised real-world assets (RWAs). Covers the full digital lifecycle from token issuance and fundraising through to trading and custody.
@@ -41,5 +43,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-b7f9-74b5-aee7-93ec4c56b447
+    program: enterprise_fund
+    recipient: Archax
+    title: Strategic investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-08
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/archax-stellar-cement-strategic-collaboration-tokenised-rwas-2
 parts: []
 relations: []

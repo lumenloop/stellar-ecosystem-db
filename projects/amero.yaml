@@ -1,5 +1,7 @@
 title: Amero
 type: project
+status: unknown
+page: lumenloop.com/projects/amero
 other_names:
   - AMERO-DeFi Collective Savings
   - Amero Exchange
@@ -54,5 +56,6 @@ scf:
     - communityfund.stellar.org/submissions/recaF5bsiYHsjouqw
     - communityfund.stellar.org/submissions/recLm7MyA4VW2b4IX
   total_paid_usd: 116000
+funding: []
 parts: []
 relations: []

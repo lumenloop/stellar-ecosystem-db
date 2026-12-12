@@ -1,5 +1,7 @@
 title: Bando
 type: project
+status: unknown
+page: lumenloop.com/projects/bando
 other_names:
   - Tokenized CETES for SMEs in Mexico
 parent: null
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6A8ExCfeeCSeIy
   total_paid_usd: 45000
+funding: []
 parts: []
 relations: []

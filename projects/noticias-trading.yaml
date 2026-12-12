@@ -1,5 +1,7 @@
 title: Noticias Trading
 type: project
+status: unknown
+page: lumenloop.com/projects/noticias-trading
 other_names:
   - Soroban and Stellar Content
 parent: null
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recGYi64cLQpzppJU
   total_paid_usd: 10000
+funding: []
 parts: []
 relations: []

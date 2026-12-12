@@ -1,5 +1,7 @@
 title: Skopa
 type: project
+status: unknown
+page: lumenloop.com/projects/skopa
 other_names: null
 parent: null
 description: Skopa is a financial platform that enables instant cross-border money transfers, digital wallet services, and prepaid Mastercard issuance, facilitating seamless global transactions for both individuals and businesses.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recagcYqPo0lfLMtO
   total_paid_usd: 37840
+funding: []
 parts: []
 relations: []

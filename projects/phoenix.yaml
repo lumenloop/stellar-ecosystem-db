@@ -1,5 +1,7 @@
 title: Phoenix
 type: project
+status: unknown
+page: lumenloop.com/projects/phoenix
 other_names: null
 parent: null
 description: Phoenix's AMM enables decentralized swaps of crypto assets and is the first of a full suite of synergistic DeFi protocols.
@@ -59,5 +61,6 @@ scf:
     - communityfund.stellar.org/submissions/recI6IVWB26SsKBbx
     - communityfund.stellar.org/submissions/recW43Bu8M9c0Mb0p
   total_paid_usd: 394500
+funding: []
 parts: []
 relations: []

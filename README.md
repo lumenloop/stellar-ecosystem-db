@@ -1,116 +1,109 @@
 # Stellar Ecosystem Database
 
-An open, structured dataset of **812 projects** building on the [Stellar](https://stellar.org) network — aggregated from multiple sources into a single, organized repository.
+An open dataset of the projects building on [Stellar](https://stellar.org), as listed on [Lumen Loop](https://lumenloop.com). Lumen Loop generates this repository from its directory, and every export rewrites it.
 
-## What's Inside
+## What's inside
 
-```
-projects/              # One YAML file per project (812 files)
-report.md              # Auto-generated data completeness report
-```
+| Path | What it holds |
+|------|---------------|
+| `projects/<slug>.yaml` | One file per listed project: **965** projects, **730** of them funded by the Stellar Community Fund. |
+| `contracts/<slug>.yaml` | The Soroban contracts of each project that has any. |
+| `funding/<program>.yaml` | Every funding record of each program beyond SCF: **62** records, **42** of them linked to a listed project. |
+| `SCHEMA.md` | Every field, what it means and its vocabulary. |
+| `report.md` | Field coverage, SCF coverage, activity, audits and funding totals. |
 
-Each project file contains:
+## Example
 
-- **Identity** — name, slug, description, aliases
-- **Links** — website, GitHub, X/Twitter, Discord, Telegram, LinkedIn, YouTube, and more
-- **Attributes** — category, tags, operating regions, base location
-- **SCF Data** — awarded rounds, total funding, submission URLs (for SCF-funded projects)
-- **Mainnet** — token codes, contract addresses, audit reports
-
-### Example
+This project is made up; its file has the shape every project file has.
 
 ```yaml
-title: Blend
-slug: blend
-description: Decentralized lending and borrowing protocol built on Stellar/Soroban
+title: Example Wallet
+type: project
+status: operating
+page: lumenloop.com/projects/example-wallet
+other_names: null
+parent: null
+description: A self-custody wallet for payments on Stellar.
 links:
   website:
-    - blend.capital
+    - example.com
+  x: []
   github:
-    - github.com/blend-capital
-  x:
-    - blend_capital
+    - github.com/example-wallet
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
 attributes:
-  category: Financial Protocols
-  based_in: United States
-scf:
-  awarded_total: 575000
-  awarded_round:
-    - 27
-    - 29
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDqJi36pzlCON33
-    - communityfund.stellar.org/submissions/recywmTn9l6tmxqLx
+  category: Wallets
+  tags:
+    - Payments
+  operating_region:
+    - Global
+  based_in: Portugal
+images: null
 mainnet:
-  audits:
-    - name: Blend Protocol Audit
-      url: https://github.com/AuditOne/...
-      date: '2024-06-01'
-      auditor: OtterSec
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 30
+  awarded_total: 50000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recExample00000001
+  total_paid_usd: 50000
+funding:
+  -
+    id: 01a2b3c4-d5e6-7f80-9a1b-2c3d4e5f6a7b
+    program: enterprise_fund
+    recipient: Example Wallet
+    title: Seed investment
+    track: core
+    instrument: equity
+    amount_usd: 500000
+    undisclosed: false
+    announced_on: 2024-05
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - stellar.org/enterprise-fund/portfolio
+parts: []
+relations: []
 ```
 
-## Data Coverage
+## Get listed
 
-See [report.md](report.md) for the full auto-generated report. Key highlights:
+Open an issue on this repository; the Lumen Loop team reviews every issue by hand. [lumenloop.com/get-listed](https://lumenloop.com/get-listed) sets out what Lumen Loop lists and what to include in the issue.
 
-| Field | Coverage |
-|-------|----------|
-| Description | 100% |
-| Website | 98.6% |
-| GitHub | 68.6% |
-| X/Twitter | 69.3% |
-| Category | 100% |
-| Based in | 90.1% |
+**NFT, meme and token projects are listed only when they are funded**, by an SCF award or another recognized Stellar funding source.
 
-**674** projects are SCF-funded, **138** are community-contributed.
+## Corrections
 
-## Data Sources
+Ask for a correction through Lumen Loop: open an issue here naming the project, the fix and a source, or, if you manage the project on Lumen Loop, suggest the change on its page. Please don't open a pull request against these files: the repository is generated, so the next export overwrites a direct edit.
 
-| Source | Description |
-|--------|-------------|
-| [SCF](https://communityfund.stellar.org) | Stellar Community Fund — project metadata, submission records, funding data |
-| [GitHub](https://github.com) | Repository stats, commit activity, contributors |
-| [X/Twitter](https://x.com) | Account metadata, posting activity, location inference |
-| [Soroban Security](https://sorobansecurity.com) | Smart contract audit reports for Soroban projects |
-| Community | Manual contributions and corrections |
+## Using the data
 
-## Ecosystem Activity
-
-Based on the latest tracked data:
-
-| Period | GitHub (active) | Twitter (active) |
-|--------|------:|--------:|
-| Last week | 30 | 137 |
-| Last month | 48 | 202 |
-| Last 3 months | 72 | 254 |
-| Last year | 114 | 317 |
-
-## Usage
-
-Each project is a standalone YAML file — easy to parse in any language:
+Each file is standalone YAML:
 
 ```python
-import yaml, glob
+import glob, yaml
 
-projects = []
-for path in glob.glob("projects/*.yaml"):
-    with open(path) as f:
-        projects.append(yaml.safe_load(f))
-
-# Find active SCF projects with GitHub
-scf_with_github = [p for p in projects if p.get("scf") and p.get("links", {}).get("github")]
-print(f"{len(scf_with_github)} SCF projects with GitHub repos")
+projects = [yaml.safe_load(open(path)) for path in glob.glob("projects/*.yaml")]
+funded = [p for p in projects if p["is_scf"] or p["funding"]]
+print(f"{len(funded)} funded projects")
 ```
-
-## Contributing
-
-This repository is automatically synced from the directory-sync pipeline. To suggest corrections or additions:
-
-1. Open an issue describing the change
-2. Or submit a PR modifying the relevant YAML file in `projects/`
-
-External changes are auto-imported via webhook and merged with the intermediary database.
 
 ## License
 
-This dataset is provided as a public good for the Stellar ecosystem. Data is aggregated from public sources.
+See [LICENSE](LICENSE).

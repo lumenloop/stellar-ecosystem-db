@@ -1,5 +1,7 @@
 title: Nethermind
 type: service-provider
+status: operating
+page: lumenloop.com/projects/nethermind
 other_names: null
 parent: null
 description: Nethermind is a leading blockchain research and software engineering company building core infrastructure for decentralized systems. On Stellar, Nethermind delivers ZK infrastructure including Stellar Private Payments (SPP) — a privacy-preserving payment protocol — a Stellar ↔ Wormhole cross-chain bridge, and a RISC Zero ZK verifier.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

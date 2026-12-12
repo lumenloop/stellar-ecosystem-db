@@ -1,5 +1,7 @@
 title: Paykit
 type: project
+status: operating
+page: lumenloop.com/projects/paykit
 other_names:
   - Payroutes
 parent: null
@@ -54,5 +56,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec7XNe2Q6MQDXkmd
   total_paid_usd: 53450
+funding: []
 parts: []
 relations: []

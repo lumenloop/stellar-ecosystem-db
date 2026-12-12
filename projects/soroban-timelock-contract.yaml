@@ -1,5 +1,7 @@
 title: Soroban Timelock Contract
 type: project
+status: unknown
+page: lumenloop.com/projects/soroban-timelock-contract
 other_names: null
 parent: 57Blocks
 description: A standard timelock contract that can be leveraged by Soroban protocol developers to increase user trust.
@@ -47,6 +49,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reclhILl81OAe3spU
   total_paid_usd: 24000
+funding: []
 parts: []
 relations:
   -

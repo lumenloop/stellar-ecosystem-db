@@ -1,5 +1,7 @@
 title: Polaris Lend
 type: project
+status: unknown
+page: lumenloop.com/projects/polaris-lend
 other_names:
   - Fixed Rate Fixie
   - Fixed Rate "Fixie"
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec1JSgNcanaFgHJ5
   total_paid_usd: 4900
+funding: []
 parts: []
 relations: []

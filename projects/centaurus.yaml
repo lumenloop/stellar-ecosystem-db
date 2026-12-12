@@ -1,5 +1,7 @@
 title: Centaurus
 type: project
+status: unknown
+page: lumenloop.com/projects/centaurus
 other_names: null
 parent: null
 description: Centaurus is a second-layer solution for the Stellar network that enables instant, fee-free token transfers and trades within a decentralized, high-throughput cluster secured by a multisignature vault account.
@@ -43,5 +45,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recg4KmfUXrrNOHbG
   total_paid_usd: 32409.68
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Benkiko
 type: project
+status: shut_down
+page: lumenloop.com/projects/benkiko
 other_names:
   - Benkiko Finance
   - Benkiko REST APIs
@@ -58,5 +60,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recgkswpYe1ft72DP
   total_paid_usd: 38348.96
+funding: []
 parts: []
 relations: []

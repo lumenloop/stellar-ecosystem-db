@@ -1,5 +1,7 @@
 title: LumosCore
 type: project
+status: operating
+page: lumenloop.com/projects/lumoscore
 other_names:
   - LumosDAO
 parent: null
@@ -53,5 +55,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recoH3wbnTFB9AYpG
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: AssetDesk
 type: project
+status: unknown
+page: lumenloop.com/projects/assetdesk
 other_names: null
 parent: null
 description: AssetDesk on Soroban is a decentralized non-custodial liquidity protocol where users can participate as depositors or borrowers and utilise margin and limit position inside the protocol. Depositors provide liquidity to the market to earn a passive income, while borrowers are able to borrow in an overcollateralized (perpetually) or undercollateralized (one-block liquidity) fashion.
@@ -46,5 +48,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec6pAYRxRQmNDwFm
   total_paid_usd: 77000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Koul
 type: project
+status: operating
+page: lumenloop.com/projects/koul
 other_names: null
 parent: null
 description: Koul automates DeFi positions from a user's own wallet on Stellar. Users set rules that are stored in Soroban contracts, a keeper triggers the checks, and the user's smart account executes the allowed actions. It supports lending rules on XOXNO and swaps through XOXNO's aggregator, and is live on Stellar testnet.
@@ -39,6 +41,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

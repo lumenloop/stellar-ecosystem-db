@@ -1,5 +1,7 @@
 title: Artizen
 type: project
+status: shut_down
+page: lumenloop.com/projects/artizen
 other_names: null
 parent: null
 description: Artizen is a match funding platform that helps brands 10x growth for their ecosystems by funding breakthroughs in art, science, and technology.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recbMhw9t64VaUFUP
   total_paid_usd: 43333.33
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Syklo
 type: project
+status: unknown
+page: lumenloop.com/projects/syklo
 other_names: null
 parent: null
 description: Syklo is a non-custodial wallet and WooCommerce payment plugin. Customers pay in local currencies through local payment apps, and businesses receive USDC.
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/recnQwmWOJN7EZPmj
     - communityfund.stellar.org/submissions/recMe9OLvbnt5uXpB
   total_paid_usd: 129600
+funding: []
 parts: []
 relations: []

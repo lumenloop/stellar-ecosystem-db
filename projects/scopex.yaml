@@ -1,5 +1,7 @@
 title: ScopeX
 type: project
+status: unknown
+page: lumenloop.com/projects/scopex
 other_names: null
 parent: null
 description: Simplified fiat remittance app for web2 users without exposing complexity of crypto world.
@@ -52,5 +54,6 @@ scf:
     - communityfund.stellar.org/submissions/recVBPIbN6ojsDcHK
     - communityfund.stellar.org/submissions/recQqSzJ9ggbbyirH
   total_paid_usd: 78000
+funding: []
 parts: []
 relations: []

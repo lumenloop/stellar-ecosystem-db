@@ -1,5 +1,7 @@
 title: Stellar Transaction Visualizer
 type: project
+status: unknown
+page: lumenloop.com/projects/stellar-transaction-visualizer
 other_names: null
 parent: null
 description: Professional-grade tool for visualizing and analyzing Stellar transaction flows, helping developers and auditors understand complex multi-operation transactions.
@@ -42,5 +44,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recsNbuj56ko8dhE6
   total_paid_usd: 50000
+funding: []
 parts: []
 relations: []

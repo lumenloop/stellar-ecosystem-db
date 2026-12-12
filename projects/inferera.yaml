@@ -1,5 +1,7 @@
 title: Inferara
 type: project
+status: operating
+page: lumenloop.com/projects/inferera
 other_names: null
 parent: null
 description: Inferara builds formal verification and security tools for smart contracts. Its work includes the Inference programming language, a Soroban contract reverse-engineering tool and the Stellar Security Portal.
@@ -53,5 +55,6 @@ scf:
     - communityfund.stellar.org/submissions/recNoycw142XsaEvq
     - communityfund.stellar.org/submissions/recxnqTTSyKakLFtu
   total_paid_usd: 259730
+funding: []
 parts: []
 relations: []

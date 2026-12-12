@@ -1,5 +1,7 @@
 title: Rail402
 type: project
+status: operating
+page: lumenloop.com/projects/rail402
 other_names: null
 parent: null
 description: Rail402 is open-source x402 payment infrastructure that lets APIs and MCP tools charge per call. It includes a facilitator that verifies and settles payments and covers network fees, a Bazaar where AI agents search for paid services, and an MCP server, SDK and CLI.
@@ -48,6 +50,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recyHuI44EKGLXgyn
   total_paid_usd: 125000
+funding: []
 parts: []
 relations:
   -

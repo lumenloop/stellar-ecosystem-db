@@ -1,5 +1,7 @@
 title: Expand
 type: project
+status: acquired
+page: lumenloop.com/projects/expand
 other_names:
   - Expand Network
 parent: Blockdaemon
@@ -54,6 +56,7 @@ scf:
     - communityfund.stellar.org/submissions/recuWJCnqLfUFlLke
     - communityfund.stellar.org/submissions/recCaiDDtiKwH9Dah
   total_paid_usd: 137000
+funding: []
 parts: []
 relations:
   -

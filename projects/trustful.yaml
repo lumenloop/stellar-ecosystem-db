@@ -1,5 +1,7 @@
 title: Trustful
 type: project
+status: unknown
+page: lumenloop.com/projects/trustful
 other_names: null
 parent: null
 description: A reputation system using Stellar badges and on-chain data that prioritizes fair cross-community collaboration over wealth.
@@ -44,5 +46,6 @@ scf:
     - communityfund.stellar.org/submissions/recTRjymkbSHuOlXH
     - communityfund.stellar.org/submissions/recnj68U9UZAHjBOi
   total_paid_usd: 142000.01
+funding: []
 parts: []
 relations: []

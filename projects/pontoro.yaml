@@ -1,5 +1,7 @@
 title: Pontoro
 type: project
+status: operating
+page: lumenloop.com/projects/pontoro
 other_names: null
 parent: null
 description: Pontoro builds tokenized liquidity and distribution infrastructure for private market funds. Its Automated Liquidity Pools pair liquid money market assets with private fund interests using rules-based pricing and redemption management.
@@ -39,5 +41,21 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding:
+  -
+    id: 01a26beb-d8bb-7c47-a604-d7a5db18f75b
+    program: enterprise_fund
+    recipient: Pontoro
+    title: Investment
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2026-10
+    standing: active
+    acquirer: null
+    note: null
+    sources:
+      - lumenloop.com/news/tokenization-gave-private-assets-rails-pontoro-building
 parts: []
 relations: []

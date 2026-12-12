@@ -1,5 +1,7 @@
 title: Stellar Battle
 type: project
+status: shut_down
+page: lumenloop.com/projects/stellar-battle
 other_names: null
 parent: null
 description: Stellar Battle is a community-driven platform where participants can win prizes by engaging in competitions focused on content creation, technical development, and brainstorming, all aimed at enhancing the Stellar ecosystem.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec8ayEkTa0W6PBNr
   total_paid_usd: 33746.41
+funding: []
 parts: []
 relations: []

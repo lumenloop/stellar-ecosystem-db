@@ -1,5 +1,7 @@
 title: Rift
 type: project
+status: operating
+page: lumenloop.com/projects/rift
 other_names:
   - Rift Finance
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recxaTXkrsTaA5kOt
   total_paid_usd: 0
+funding: []
 parts: []
 relations: []

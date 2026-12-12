@@ -1,5 +1,7 @@
 title: Agnostic
 type: service-provider
+status: unknown
+page: lumenloop.com/projects/agnostic
 other_names: null
 parent: null
 description: Data and AI engineering firm that builds data platforms, real-time analytics and AI agent systems, and publishes open-source SQL tools, public datasets and a query interface for blockchain data.
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHUylPzwSa61BV8
   total_paid_usd: 121000
+funding: []
 parts: []
 relations: []

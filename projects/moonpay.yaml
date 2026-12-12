@@ -1,5 +1,7 @@
 title: MoonPay
 type: service-provider
+status: operating
+page: lumenloop.com/projects/moonpay
 other_names: null
 parent: null
 description: Global fiat-to-crypto payments and ramp infrastructure provider enabling users and wallets to buy, sell, and convert XLM, Stellar USDC, and other digital assets.
@@ -40,5 +42,6 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations: []

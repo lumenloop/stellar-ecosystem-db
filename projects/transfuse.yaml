@@ -1,5 +1,7 @@
 title: Transfuse
 type: project
+status: unknown
+page: lumenloop.com/projects/transfuse
 other_names:
   - 'Transfuse: Multichain Asset Bridge'
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec1ZAs0f7cw3mGFX
   total_paid_usd: 30000
+funding: []
 parts: []
 relations: []

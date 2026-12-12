@@ -1,5 +1,7 @@
 title: TroqPay
 type: project
+status: operating
+page: lumenloop.com/projects/troqpay
 other_names:
   - Troq
 parent: null
@@ -53,6 +55,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recidiiEnQNycc3LA
   total_paid_usd: 60000
+funding: []
 parts:
   -
     slug: troqpay-api

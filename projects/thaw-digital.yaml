@@ -1,5 +1,7 @@
 title: Thaw Digital
 type: project
+status: unknown
+page: lumenloop.com/projects/thaw-digital
 other_names: null
 parent: null
 description: Thaw Digital builds institutional on-chain vault and stablecoin settlement infrastructure for investment managers, fintechs, and lending venues.
@@ -48,6 +50,7 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recghVchvFzCaKCpO
   total_paid_usd: 80000
+funding: []
 parts:
   -
     slug: indentura-platform

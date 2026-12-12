@@ -1,5 +1,7 @@
 title: Microvault
 type: project
+status: operating
+page: lumenloop.com/projects/microvault
 other_names:
   - Shamba Records
 parent: null
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recvNshb1L59hprMV
   total_paid_usd: 48000
+funding: []
 parts: []
 relations: []

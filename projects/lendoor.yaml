@@ -1,5 +1,7 @@
 title: Lendoor
 type: project
+status: operating
+page: lumenloop.com/projects/lendoor
 other_names: null
 parent: null
 description: Lendoor is uncollateralized credit infrastructure for Latin American wallets and fintechs. Their users get USDC microloans without collateral, and on-time repayment builds a portable on-chain credit score and a higher limit. Lendoor supplies the risk model, vault capital and collections.
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec3TJmAPmo6HOPve
   total_paid_usd: 51000
+funding: []
 parts: []
 relations: []

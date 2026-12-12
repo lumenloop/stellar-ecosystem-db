@@ -1,5 +1,7 @@
 title: TokenOps
 type: project
+status: unknown
+page: lumenloop.com/projects/tokenops
 other_names: null
 parent: null
 description: TokenOps is a platform for managing token cap tables and lifecycles, offering tools for vesting schedules, automated distributions, and detailed analytics. It integrates with popular protocols and accounting tools to simplify token management for companies, investors, and community members.
@@ -59,5 +61,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recq4UtMlUBoNw4TP
   total_paid_usd: 60000
+funding: []
 parts: []
 relations: []

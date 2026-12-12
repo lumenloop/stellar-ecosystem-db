@@ -1,5 +1,7 @@
 title: Fundable
 type: project
+status: operating
+page: lumenloop.com/projects/fundable
 other_names: null
 parent: null
 description: Onchain financial operations platform for global teams, enabling automated payouts, payment streaming, and seamless crypto-to-fiat offramping across emerging markets. Built for Web3 organizations and DAOs, Fundable replaces fragmented treasury workflows with a unified, transparent system for managing contributor payments at scale.
@@ -50,5 +52,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recHZ7GEbLlpy6ZHb
   total_paid_usd: 96499
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: ROSEN
 type: project
+status: unknown
+page: lumenloop.com/projects/rosen
 other_names: null
 parent: null
 description: Rosen is a borderless social earning platform for Gen Z to monetize easily & globally via AI & stablecoins. Live on App Store/Google Play with 30K+ users. Awards winning project and backed by PayPal PYUSD, Circle (USDC), Google Cloud, Draper University.
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recguZ1xyGTZEZhNX
   total_paid_usd: 75000
+funding: []
 parts: []
 relations: []

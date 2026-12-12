@@ -1,5 +1,7 @@
 title: TokenWay
 type: project
+status: operating
+page: lumenloop.com/projects/tokenway
 other_names:
   - Tauvlo
 parent: null
@@ -48,5 +50,6 @@ scf:
     - communityfund.stellar.org/submissions/recfgOVFwu6cukrrT
     - communityfund.stellar.org/submissions/rece6tiLTFxaIp9T8
   total_paid_usd: 145000
+funding: []
 parts: []
 relations: []

@@ -1,5 +1,7 @@
 title: Satellite
 type: project
+status: unknown
+page: lumenloop.com/projects/satellite
 other_names:
   - Satellite + We Work Out
 parent: null
@@ -50,5 +52,6 @@ scf:
     - communityfund.stellar.org/submissions/rec19jhYls3BBJx9H
     - communityfund.stellar.org/submissions/recmo7OFBROky1vev
   total_paid_usd: 100210
+funding: []
 parts: []
 relations: []

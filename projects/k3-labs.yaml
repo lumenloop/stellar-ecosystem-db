@@ -1,5 +1,7 @@
 title: K3 Labs
 type: project
+status: unknown
+page: lumenloop.com/projects/k3-labs
 other_names: null
 parent: null
 description: K3 is brand new tool that transforms how businesses and developers interoperate with Web 3 technologies - allowing for the orchestration of both simple and complex workflows through the use of a simple drag, drop, and configure interface.
@@ -48,5 +50,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recSO1s068FUtkTaJ
   total_paid_usd: 75000
+funding: []
 parts: []
 relations: []

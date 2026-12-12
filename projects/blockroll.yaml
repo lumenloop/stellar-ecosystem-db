@@ -1,5 +1,7 @@
 title: Blockroll
 type: project
+status: unknown
+page: lumenloop.com/projects/blockroll
 other_names: null
 parent: null
 description: Blockroll is Nigeria's first stablecoin wealth platform on Stellar, combining USDC payments, on-chain yield via DeFindex vaults, and a Visa card funded from Stellar USDC balances. Nigerian freelancers can receive international fiat (USD, EUR, GBP) directly into USDC via Bridge virtual accounts, earn yield on idle savings, and off-ramp to NGN via SEP-24 anchors (Linkio). All user wallets are Stellar-native MPC accounts provisioned via DFNS.
@@ -51,5 +53,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reczawpuNBUaBwxSa
   total_paid_usd: 75000
+funding: []
 parts: []
 relations: []

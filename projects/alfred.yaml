@@ -1,5 +1,7 @@
 title: Alfred
 type: project
+status: unknown
+page: lumenloop.com/projects/alfred
 other_names: null
 parent: null
 description: Alfred Pay is a financial technology company offering a payments platform built on stablecoins, simplifying cross-border transactions for businesses.
@@ -55,5 +57,21 @@ scf:
     - communityfund.stellar.org/submissions/recGGvGWEBcaG43xj
     - communityfund.stellar.org/submissions/recJEHkfUrrbLVcg8
   total_paid_usd: 335000
+funding:
+  -
+    id: 01a26beb-e561-7345-9e95-407e432adc54
+    program: enterprise_fund
+    recipient: Alfred
+    title: Matching Fund investment
+    track: matching_fund
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2024'
+    standing: active
+    acquirer: null
+    note: Named on the Q4 2024 quarterly review.
+    sources:
+      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
 parts: []
 relations: []

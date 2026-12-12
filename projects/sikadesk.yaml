@@ -1,5 +1,7 @@
 title: Sikadesk
 type: project
+status: operating
+page: lumenloop.com/projects/sikadesk
 other_names: null
 parent: null
 description: 'Sikadesk is cross-border trading and settlement infrastructure for African businesses: OTC USDT/USDC trading with fiat-to-stablecoin settlement, plus a settlement layer for commodity payments.'
@@ -49,5 +51,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recqGOOjzFp6WU5iX
   total_paid_usd: 67200
+funding: []
 parts: []
 relations: []

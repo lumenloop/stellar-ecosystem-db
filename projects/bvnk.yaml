@@ -1,5 +1,7 @@
 title: BVNK
 type: institution
+status: operating
+page: lumenloop.com/projects/bvnk
 other_names: null
 parent: Mastercard
 description: Enterprise stablecoin payments infrastructure, now part of Mastercard. Build financial products, unlock new markets, and move money across 130+ countries.
@@ -41,6 +43,7 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
+funding: []
 parts: []
 relations:
   -

@@ -1,5 +1,7 @@
 title: Stellar Global
 type: project
+status: operating
+page: lumenloop.com/projects/stellar-global
 other_names: null
 parent: null
 description: Stellar Global is a worldwide discord community dedicated to driving the growth of the Stellar ecosystem and fostering global connections among its members.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/reckCItu7Q79QoTBF
   total_paid_usd: 100000
+funding: []
 parts: []
 relations: []

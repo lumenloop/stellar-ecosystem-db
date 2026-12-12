@@ -1,5 +1,7 @@
 title: Spinach
 type: project
+status: unknown
+page: lumenloop.com/projects/spinach
 other_names: null
 parent: null
 description: DEX liquidity growth platform that runs incentive programs for Stellar protocols, driving trading volume through targeted market-making campaigns.
@@ -45,5 +47,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recPy3uJCrVt0JcoB
   total_paid_usd: 70000
+funding: []
 parts: []
 relations: []

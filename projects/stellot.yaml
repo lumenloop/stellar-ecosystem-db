@@ -1,5 +1,7 @@
 title: Stellot
 type: project
+status: unknown
+page: lumenloop.com/projects/stellot
 other_names: null
 parent: null
 description: Privacy-first voting platform powered by the Stellar blockchain, providing transparent, verifiable, and anonymous online voting solutions.
@@ -41,5 +43,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec4OC7H7Ywe9d5gN
   total_paid_usd: 26477.72
+funding: []
 parts: []
 relations: []

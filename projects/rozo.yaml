@@ -1,5 +1,7 @@
 title: Rozo
 type: project
+status: operating
+page: lumenloop.com/projects/rozo
 other_names: null
 parent: null
 description: ROZO is a crypto payments service that lets people pay for AI services, domains and hosting with the stablecoins and crypto they already hold. It also offers a cross-chain USDC bridge, a checkout SDK and phone POS for merchants, and payment tools for AI agents.
@@ -61,5 +63,6 @@ scf:
     - communityfund.stellar.org/submissions/rec5Y2MKyAzTJ6flK
     - communityfund.stellar.org/submissions/recgILHYysr76AfCt
   total_paid_usd: 248000
+funding: []
 parts: []
 relations: []

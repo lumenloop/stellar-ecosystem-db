@@ -1,5 +1,7 @@
 title: Attest
 type: project
+status: unknown
+page: lumenloop.com/projects/attest
 other_names:
   - Stellar Attestation Service
 parent: null
@@ -56,5 +58,6 @@ scf:
     - communityfund.stellar.org/submissions/recF8AbyncoxdFYvk
     - communityfund.stellar.org/submissions/recIHN98Ja7MMb4DX
   total_paid_usd: 120550
+funding: []
 parts: []
 relations: []

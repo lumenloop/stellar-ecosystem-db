@@ -1,5 +1,7 @@
 title: Digitpay Finance
 type: project
+status: operating
+page: lumenloop.com/projects/digitpay-finance
 other_names:
   - Stellar Rails for African Payments
 parent: null
@@ -47,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recJabIedyseyR3lT
   total_paid_usd: 80000
+funding: []
 parts: []
 relations: []

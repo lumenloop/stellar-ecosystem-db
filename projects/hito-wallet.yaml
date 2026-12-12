@@ -1,5 +1,7 @@
 title: Hito Wallet
 type: project
+status: operating
+page: lumenloop.com/projects/hito-wallet
 other_names: null
 parent: null
 description: Wireless hardware wallet with a full-colour touchscreen that connects to a phone app over NFC, used to approve transactions for many digital assets.
@@ -30,7 +32,8 @@ attributes:
   tags:
     - Security
     - Wallets
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Germany
 images:
   logo: https://media.lumenloop.com/projects/hito-wallet/logo.png
@@ -46,5 +49,6 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/rec2esWtRSdJCJBCO
   total_paid_usd: 33333.33
+funding: []
 parts: []
 relations: []
