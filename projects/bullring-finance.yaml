@@ -1,0 +1,52 @@
+title: Bullring Finance
+type: project
+other_names:
+  - Teso Pay
+parent: null
+description: Bullring Finance is a global trade payment and financing platform operated by Teso Pay Inc. It connects African importers and exporters with suppliers across 11 currencies through licensed sponsor banks and settles corridors outside Nigeria in USDC on Stellar using the Anchor Platform, Circle CCTP, and DFNS policy wallets.
+links:
+  website:
+    - bullring.finance
+  x:
+    - bullringfinance
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Africa
+    - Global
+  based_in: Canada
+images:
+  logo: https://media.lumenloop.com/projects/01a26847-6f15-78f6-af7f-ad357424e0f7/logo/bf3b61ebc44fb756/2026-12-12T03-24-55-091Z-af176bdcefa779a5.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 46
+  awarded_total: 86400
+  submission_urls:
+    - communityfund.stellar.org/submissions/recCRSS17oJ9cjIiF
+  total_paid_usd: 0
+parts: []
+relations: []

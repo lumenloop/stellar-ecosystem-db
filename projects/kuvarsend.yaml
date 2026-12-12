@@ -1,0 +1,52 @@
+title: KuvarSend
+type: project
+other_names: null
+parent: null
+description: KuvarSend is a mobile money transfer app for sending funds across borders into bank accounts and mobile money wallets in Kenya, Rwanda, Uganda, Tanzania, Cameroon, Ghana, and South Africa. It settles corridors in USDC on Stellar using the Anchor Platform, Circle CCTP, KuvarTag federation addresses, payment requests, and claimable balances.
+links:
+  website:
+    - kuvarsend.com
+  x:
+    - kuvarpay
+  github:
+    - github.com/kuvarpay/kuvarsend
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Remittances
+    - Stablecoins
+  operating_region:
+    - Africa
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26847-6fd8-7f4d-b5a7-28bc9cedb4c3/logo/274166b857015e79/2026-12-12T03-24-56-937Z-aaaa1cc14d9d9bcd.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 46
+  awarded_total: 58500
+  submission_urls:
+    - communityfund.stellar.org/submissions/recfnr3wwpF81RpVh
+  total_paid_usd: 0
+parts: []
+relations: []

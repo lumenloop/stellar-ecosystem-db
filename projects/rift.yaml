@@ -1,0 +1,53 @@
+title: Rift
+type: project
+other_names:
+  - Rift Finance
+parent: null
+description: Rift is a stablecoin payments and trade settlement platform for East African businesses and wallets. On Stellar, it combines a daily Soroban netting contract, a USDC liquidity pool, passkey smart accounts with sponsored fees, Kenyan and Tanzanian shilling anchor rails, and Circle CCTP transfers from Base.
+links:
+  website:
+    - riftfi.com
+  x:
+    - tryrift
+  github:
+    - github.com/rift-fi
+  discord: []
+  telegram:
+    - t.me/+b8abu5ejptsymwe8
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Africa
+  based_in: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26847-7179-779e-b563-5f6c86e60b10/logo/5ee6f38eb9b76ab8/2026-12-12T03-25-01-692Z-45e511810a88dced.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: true
+scf:
+  awarded_round:
+    - 46
+  awarded_total: 81000
+  submission_urls:
+    - communityfund.stellar.org/submissions/recxaTXkrsTaA5kOt
+  total_paid_usd: 0
+parts: []
+relations: []
