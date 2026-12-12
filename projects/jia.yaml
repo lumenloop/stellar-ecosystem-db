@@ -1,0 +1,46 @@
+title: Jia
+type: project
+other_names: null
+parent: null
+description: Blockchain-powered working capital and invoice financing platform for small and medium-sized businesses in emerging markets including the Philippines and Kenya. Backed by the Stellar Development Foundation alongside Coinbase Ventures and A100x in a May 2026 funding round.
+links:
+  website:
+    - jia.xyz
+  x:
+    - jia_defi
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Financial Inclusion
+    - Lending
+    - Payments
+    - Real-World Assets
+  operating_region:
+    - Africa
+    - Asia Pacific
+    - Kenya
+    - Philippines
+  based_in: null
+images:
+  icon: https://media.lumenloop.com/projects/01a26be9-9824-71e0-b997-522a57b23338/icon/ee10165de36e5982/2026-12-12T20-20-13-835Z-d8dc54c1854397d6.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -16,7 +16,8 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs.pyth.network
   blog: []
   other: []
   instagram: []

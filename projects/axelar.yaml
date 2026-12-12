@@ -21,7 +21,8 @@ links:
   linkedin:
     - linkedin.com/company/axelarnetwork
   farcaster: []
-  docs: []
+  docs:
+    - docs.axelar.dev
   blog:
     - axelar.network/blog
   other: []

@@ -1,0 +1,45 @@
+title: Aku Fintech
+type: project
+other_names:
+  - Aku
+  - Aku Fintech Services
+parent: null
+description: Nigeria-based digital banking and payments application enabling consumers and businesses to save, spend, and manage money. Listed in the Stellar Enterprise Fund portfolio.
+links:
+  website:
+    - aku.africa
+  x:
+    - akuafrica
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Applications
+  tags:
+    - Financial Inclusion
+    - Payments
+    - Savings
+  operating_region:
+    - Africa
+    - Nigeria
+  based_in: Nigeria
+images:
+  icon: https://media.lumenloop.com/projects/01a26be9-98e4-7a8a-9d7e-9b82fc941488/icon/916f05f951fb9c34/2026-12-12T20-20-19-343Z-ea0b6b8d70680eba.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

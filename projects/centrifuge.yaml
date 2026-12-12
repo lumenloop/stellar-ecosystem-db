@@ -8,7 +8,8 @@ links:
     - centrifuge.io
   x:
     - centrifuge
-  github: []
+  github:
+    - github.com/centrifuge
   discord: []
   telegram: []
   reddit: []
@@ -16,7 +17,8 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs.centrifuge.io
   blog: []
   other: []
   instagram: []

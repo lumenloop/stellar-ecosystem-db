@@ -21,7 +21,8 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs-core.allbridge.io
   blog:
     - allbridge.medium.com
   other: []
