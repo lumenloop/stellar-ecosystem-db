@@ -1,0 +1,44 @@
+title: OkHi
+type: project
+other_names: null
+parent: null
+description: Smart addressing and AI-powered address verification platform enabling banks and fintechs in emerging markets to collect and verify physical addresses for KYC and compliance. Backed by the Stellar Enterprise Fund alongside CVVC.
+links:
+  website:
+    - okhi.com
+  x:
+    - letsokhi
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Compliance
+    - Financial Inclusion
+    - Identity
+  operating_region:
+    - Africa
+    - Kenya
+    - Nigeria
+  based_in: Kenya
+images:
+  icon: https://media.lumenloop.com/projects/01a26b62-c1a7-7fa3-a7b5-27bb0ced9a6a/icon/e8cf420a0f482f2d/2026-12-12T17-54-07-265Z-2e1541a217133bd7.webp
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

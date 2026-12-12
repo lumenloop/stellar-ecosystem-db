@@ -1,0 +1,44 @@
+title: Shift Markets
+type: project
+other_names: null
+parent: null
+description: Financial technology company providing white-label foreign exchange, crypto exchange, and liquidity infrastructure for brokers and financial institutions. A Stellar Enterprise Fund portfolio company that integrated Stellar USDC, partnered with TD Markets to launch ZARC Coin on Stellar, and built Cables on Stellar.
+links:
+  website:
+    - shiftmarkets.com
+  x:
+    - shiftmarkets
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Cross-Border Payments
+    - Institutions
+    - Stablecoins
+    - Trading
+  operating_region:
+    - Global
+    - United States
+  based_in: United States
+images:
+  icon: https://media.lumenloop.com/projects/01a26b62-bf76-7098-b3e4-4ed9714b8c97/icon/2f7e0aa15512c30d/2026-12-12T17-53-50-376Z-69169972bf72fbc5.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

@@ -1,0 +1,51 @@
+title: OwlTing
+type: project
+other_names:
+  - OwlTing Group
+  - OwlPay
+  - OBOOK Holdings
+parent: null
+description: 'Taiwan-based blockchain technology and cross-border payments company (Nasdaq: OWLS) operating OwlPay Wallet Pro and OwlPay Harbor. Backed by the Stellar Enterprise Fund, OwlTing supports USDC settlement on Stellar for enterprise cross-border payments and U.S. dollar accounts.'
+links:
+  website:
+    - owlting.com
+  x:
+    - owlting
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Compliance
+    - Cross-Border Payments
+    - Payments
+    - Ramps
+    - Stablecoins
+    - Wallets
+  operating_region:
+    - Asia Pacific
+    - Global
+    - Taiwan
+    - United States
+  based_in: Taiwan
+images:
+  icon: https://media.lumenloop.com/projects/01a26b62-bedf-7cee-b4f7-a47ee19e159d/icon/afe08f7953795108/2026-12-12T17-53-49-142Z-79f38eaceb1d90b6.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

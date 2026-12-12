@@ -1,0 +1,47 @@
+title: Puntored
+type: project
+other_names:
+  - Punto Red
+parent: null
+description: Colombian fintech and payment network providing digital financial services, bulk payouts, and banking correspondent infrastructure across Latin America. Backed by a $2 million Stellar Enterprise Fund investment in September 2024 to integrate Stellar for cross-border remittances and credit services.
+links:
+  website:
+    - puntored.co
+  x:
+    - puntored_co
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Infrastructure & Services
+  tags:
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Payments
+    - Remittances
+  operating_region:
+    - Colombia
+    - Latin America
+    - Mexico
+    - Puerto Rico
+  based_in: Colombia
+images:
+  icon: https://media.lumenloop.com/projects/01a26b62-be28-701a-b668-ab80b65e3934/icon/f190b684a9277ab8/2026-12-12T17-53-45-321Z-8e34e595ef33e6b2.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []

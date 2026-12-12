@@ -1,0 +1,46 @@
+title: VNX
+type: project
+other_names:
+  - VNX Commodities
+parent: null
+description: Liechtenstein-registered digital asset issuer bringing regulated non-USD stablecoins (including VEUR, VCHF, and VGBP) and physical gold-backed tokens (VNXAU) onchain. Listed in the Stellar Enterprise Fund portfolio.
+links:
+  website:
+    - vnx.io
+  x:
+    - vnx_global
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: Financial Protocols
+  tags:
+    - Compliance
+    - Real-World Assets
+    - Stablecoins
+    - Tokenization
+  operating_region:
+    - Europe
+    - Global
+    - Liechtenstein
+  based_in: Liechtenstein
+images:
+  icon: https://media.lumenloop.com/projects/01a26b62-c041-7c1b-a29f-77e3e3f3880f/icon/32d2ca6b865d88f6/2026-12-12T17-53-52-047Z-927ce30cc3a7d94a.png
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+parts: []
+relations: []
