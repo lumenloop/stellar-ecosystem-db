@@ -1,6 +1,9 @@
 title: Rise In
 type: service-provider
-other_names: null
+other_names:
+  - RiseIn
+  - Rise In Web3
+  - RiseInWeb3
 parent: null
 description: Rise In specialize in curating and delivering high impact developer education courses, blending online learning with IRL workshops.
 links:

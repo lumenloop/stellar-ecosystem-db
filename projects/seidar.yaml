@@ -6,8 +6,10 @@ description: Seidar is a non-custodial DeFi portfolio dashboard and execution wo
 links:
   website:
     - seidar.xyz
-  x: []
-  github: []
+  x:
+    - seidarhq
+  github:
+    - github.com/seidar-hq/seidar
   discord: []
   telegram: []
   reddit: []

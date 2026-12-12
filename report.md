@@ -16,8 +16,8 @@ dropped_wire_keys: 0
 |-------|------:|---------:|
 | description | 957/957 | 100.0% |
 | website | 833/957 | 87.0% |
-| x | 695/957 | 72.6% |
-| github | 650/957 | 67.9% |
+| x | 696/957 | 72.7% |
+| github | 651/957 | 68.0% |
 | discord | 213/957 | 22.3% |
 | telegram | 164/957 | 17.1% |
 | reddit | 15/957 | 1.6% |
@@ -44,8 +44,8 @@ Per-project comparison of our **957** projects (incl. **223** community projects
 |-------|------:|------:|
 | description | +284 | 673 |
 | website | +251 | 582 |
-| github | +291 | 359 |
-| x | +405 | 290 |
+| github | +292 | 359 |
+| x | +406 | 290 |
 | linkedin | +247 | 206 |
 | discord | +115 | 98 |
 | based_in | +369 | 478 |
@@ -82,8 +82,8 @@ Of **730** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 563 | 513 |
-| Active last week | 175 | 174 |
-| Active last month | 262 | 226 |
+| Active last week | 176 | 176 |
+| Active last month | 261 | 225 |
 | Active last 3 months | 344 | 315 |
 | Active last year | 441 | 405 |
 
