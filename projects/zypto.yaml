@@ -1,0 +1,30 @@
+slug: zypto
+name: Zypto
+type: project
+category: Applications
+tags:
+  - Payments
+  - Ramps
+  - Stablecoins
+  - Wallets
+status: operating
+based_in: Poland
+regions:
+  - Global
+description: Zypto is a self-custodial crypto wallet app with payment cards. It holds XLM and USDC on Stellar, with cash in and out through MoneyGram.
+tagline: Self-custodial wallet with crypto cards
+page: https://lumenloop.com/projects/zypto
+logo: https://lumenloop.com/projects/zypto/logo
+links:
+  website:
+    - https://zypto.com
+  x:
+    - https://x.com/zyptoapp
+  telegram:
+    - https://t.me/zyptoglobal
+  reddit:
+    - https://reddit.com/r/zyptoapp
+  youtube:
+    - https://youtube.com/@zypto
+  linkedin:
+    - https://linkedin.com/company/zyptopay

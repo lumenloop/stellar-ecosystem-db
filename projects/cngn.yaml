@@ -1,0 +1,29 @@
+slug: cngn
+name: cNGN
+also_known_as:
+  - WrappedCBDC
+type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Cross-Border Payments
+  - Payments
+  - Stablecoins
+status: operating
+based_in: Nigeria
+regions:
+  - Africa
+  - Nigeria
+description: cNGN is a stablecoin backed one to one by Nigerian naira held in reserve, issued by WrappedCBDC under the Nigerian SEC's Regulatory Incubation Program. It runs on Stellar among other networks.
+tagline: Nigerian naira stablecoin
+page: https://lumenloop.com/projects/cngn
+logo: https://lumenloop.com/projects/cngn/logo
+links:
+  website:
+    - https://cngn.co
+  x:
+    - https://x.com/cngn_co
+  github:
+    - https://github.com/wrappedcbdc
+  docs:
+    - https://docs.cngn.co

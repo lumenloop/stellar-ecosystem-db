@@ -10,7 +10,7 @@ tags:
   - Lending
   - Trading
   - Wallets
-status: unknown
+status: operating
 based_in: Romania
 regions:
   - Global
@@ -25,6 +25,8 @@ links:
     - https://x.com/lumexodapp
   discord:
     - https://discord.gg/lumexodapp
+  docs:
+    - https://docs.lumexo.io
 funding:
   -
     program: SCF
