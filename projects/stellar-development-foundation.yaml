@@ -83,11 +83,39 @@ parts:
     one_liner: Stellar RPC archive service for querying full historical Stellar ledger data through the standard JSON-RPC API.
     parent_part: null
   -
+    slug: enterprise-fund
+    name: Stellar Enterprise Fund
+    kind: program
+    status: active
+    one_liner: SDF's venture-style investment fund backing startups and companies building on the Stellar network.
+    parent_part: null
+  -
+    slug: frontier-lab
+    name: Frontier Lab
+    kind: team
+    status: active
+    one_liner: SDF's R&D team turning new Stellar capabilities into developer tools, open-source code, and testnet experiments.
+    parent_part: null
+  -
+    slug: galexie
+    name: Galexie
+    kind: product
+    status: active
+    one_liner: Open-source Stellar ledger data extractor for exporting and storing raw ledger metadata to object storage for indexers.
+    parent_part: null
+  -
     slug: horizon
     name: Horizon
     kind: service
     status: active
     one_liner: Client-facing RESTful HTTP API server for querying Stellar accounts, transactions, and ledger history, and submitting transactions.
+    parent_part: null
+  -
+    slug: hubble
+    name: Hubble
+    kind: service
+    status: active
+    one_liner: SDF's open-source BigQuery data warehouse providing historical and near-real-time Stellar ledger analytics.
     parent_part: null
   -
     slug: laboratory
@@ -125,6 +153,13 @@ parts:
     one_liner: Humanitarian cash-assistance disbursement system built for aid organizations to deliver digital dollars directly to recipients.
     parent_part: null
   -
+    slug: stellar-cli
+    name: Stellar CLI
+    kind: product
+    status: active
+    one_liner: Command-line interface for building, testing, deploying, and invoking Soroban smart contracts and interacting with Stellar.
+    parent_part: null
+  -
     slug: stellar-disbursement-platform
     name: Stellar Disbursement Platform
     kind: product
@@ -137,6 +172,20 @@ parts:
     kind: program
     status: active
     one_liner: Gamified developer education program offering hands-on challenges and badges to learn Stellar and Soroban development.
+    parent_part: null
+  -
+    slug: stellar-rpc
+    name: Stellar RPC
+    kind: service
+    status: active
+    one_liner: Core JSON-RPC server for querying Soroban smart contract state, simulating transactions, and submitting transactions to Stellar.
+    parent_part: null
+  -
+    slug: wallet-backend
+    name: Wallet Backend
+    kind: product
+    status: active
+    one_liner: Open-source backend service maintained by SDF for wallet ingestion, account tracking, and Stellar transaction workflows.
     parent_part: null
 relations:
   -

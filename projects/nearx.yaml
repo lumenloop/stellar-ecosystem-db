@@ -5,13 +5,14 @@ page: lumenloop.com/projects/nearx
 other_names:
   - NearX - Dev Educational Program
 parent: null
-description: Comprehensive educational program for web2 developers to master Stellar & Soroban coding.
+description: NearX (NearxLabs) is a Brazilian blockchain and AI product engineering studio, MEC-recognized technology education platform, and Stellar ecosystem builder hub operating out of Sao Paulo. It builds open-source Soroban developer tools, offers Web3 and AI training and postgraduate programs, and co-organizes Stellar accelerators, hackathons, and builder summits across Latin America.
 links:
   website:
     - nearx.com.br
   x:
     - nearxschool
   github:
+    - github.com/nearx-labs
     - github.com/nrxschool
   discord:
     - discord.gg/nearx
