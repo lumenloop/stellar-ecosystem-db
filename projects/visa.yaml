@@ -35,7 +35,8 @@ attributes:
   operating_region:
     - Global
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a252b8-345c-76cd-bc5a-b9109cbe8ff2/logo/5946308f457455c6/2026-12-13T18-58-49-593Z-129161500c8e5056.jpg
 mainnet:
   tokens: []
   audits: []

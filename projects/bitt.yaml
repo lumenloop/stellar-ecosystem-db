@@ -35,7 +35,8 @@ attributes:
     - Global
     - Latin America
   based_in: Barbados
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-27b3-7122-b2cb-cc23385c8d2e/logo/f95b8b0ba40605b8/2026-12-13T18-58-32-664Z-8ed56b89e7da356f.png
 mainnet:
   tokens: []
   audits: []

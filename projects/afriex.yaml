@@ -40,7 +40,8 @@ attributes:
     - Europe
     - North America
   based_in: Spain
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-1c6d-7864-8273-a2c0a7ef8f9b/logo/591deee575d67690/2026-12-13T18-58-27-102Z-ec1defe5f4774327.jpg
 mainnet:
   tokens: []
   audits: []

@@ -35,7 +35,8 @@ attributes:
     - Latin America
     - North America
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a1da4c-a84b-7de3-95fa-b1c2170b50da/logo/90b4cad1dbeb5918/2026-12-13T18-58-25-673Z-088917c2fd0ea57c.jpg
 mainnet:
   tokens: []
   audits: []
