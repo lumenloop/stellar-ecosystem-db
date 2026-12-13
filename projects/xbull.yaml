@@ -29,6 +29,7 @@ links:
 attributes:
   category: Applications
   tags:
+    - Privacy
     - Trading
     - Wallets
   operating_region:
@@ -51,6 +52,13 @@ scf:
   total_paid_usd: 52340.82
 funding: []
 parts:
+  -
+    slug: xbull-mixer
+    name: xBull Mixer
+    kind: product
+    status: active
+    one_liner: Compliant fixed-denomination privacy pools on Stellar testnet using Protocol 25 Poseidon2 and UltraHonk proofs with operator KYT tracing.
+    parent_part: null
   -
     slug: xbull-swap
     name: xBull Swap

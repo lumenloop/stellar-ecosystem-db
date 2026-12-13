@@ -88,5 +88,12 @@ mainnet:
 is_scf: false
 scf: null
 funding: []
-parts: []
+parts:
+  -
+    slug: confidential-tokens
+    name: Confidential Tokens
+    kind: product
+    status: active
+    one_liner: Audited Soroban confidential token suite (stellar-confidential) adapting ERC-7984 with Grumpkin Pedersen commitments, Noir UltraHonk verification, and issuer compliance hooks.
+    parent_part: null
 relations: []

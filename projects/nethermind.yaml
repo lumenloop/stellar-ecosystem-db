@@ -43,5 +43,12 @@ mainnet:
 is_scf: false
 scf: null
 funding: []
-parts: []
+parts:
+  -
+    slug: stellar-private-payments
+    name: Stellar Private Payments
+    kind: product
+    status: active
+    one_liner: Open-source Circom and BN254 Groth16 shielded UTXO pool reference implementation for Stellar with Association Set Providers, Global View Keys, and post-quantum X-Wing memo encryption.
+    parent_part: null
 relations: []

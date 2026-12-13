@@ -51,5 +51,12 @@ scf:
     - communityfund.stellar.org/submissions/recCJsvZpqeNpRztT
   total_paid_usd: 80220
 funding: []
-parts: []
+parts:
+  -
+    slug: remura
+    name: Remura
+    kind: product
+    status: active
+    one_liner: Institutional confidential payments platform on Stellar mainnet built on confidential token contracts with REST APIs, batch settlement, and revocable Audit Passes.
+    parent_part: null
 relations: []

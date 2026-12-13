@@ -132,6 +132,13 @@ parts:
     one_liner: TypeScript SDK for creating and managing WebAuthn passkey smart-wallet contracts on Stellar.
     parent_part: null
   -
+    slug: project-thruput
+    name: Project Thruput
+    kind: initiative
+    status: active
+    one_liner: Experimental open-source blockchain execution model by SDF using unordered block transactions, commutative storage, and zero per-transaction fees.
+    parent_part: null
+  -
     slug: scf
     name: Stellar Community Fund
     kind: program
