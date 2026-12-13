@@ -1,6 +1,6 @@
 title: Metafyed
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/metafyed
 other_names: null
 parent: null
@@ -20,7 +20,8 @@ links:
   linkedin:
     - linkedin.com/company/metafyed
   farcaster: []
-  docs: []
+  docs:
+    - docs.metafyed.com
   blog:
     - metafyed.com/blog
   other: []

@@ -25,7 +25,7 @@ dropped_wire_keys: 0
 | youtube | 176/967 | 18.2% |
 | linkedin | 455/967 | 47.1% |
 | farcaster | 0/967 | 0.0% |
-| docs | 140/967 | 14.5% |
+| docs | 141/967 | 14.6% |
 | blog | 283/967 | 29.3% |
 | other | 18/967 | 1.9% |
 | instagram | 109/967 | 11.3% |
@@ -54,7 +54,7 @@ Per-project comparison of our **967** projects (incl. **233** community projects
 | medium | +2 | 0 |
 | youtube | +176 | 0 |
 | farcaster | +0 | 0 |
-| docs | +140 | 0 |
+| docs | +141 | 0 |
 | blog | +283 | 0 |
 | other | +18 | 0 |
 | instagram | +109 | 0 |
