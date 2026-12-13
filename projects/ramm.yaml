@@ -35,7 +35,8 @@ attributes:
     - DeFi
     - Merchant Payments
     - Trading
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/ramm/apple_touch.png

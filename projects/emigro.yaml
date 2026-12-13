@@ -34,7 +34,8 @@ attributes:
     - Payments
     - Stablecoins
     - Wallets
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Brazil
 images:
   avatar: https://media.lumenloop.com/projects/emigro/github_avatar.jpg

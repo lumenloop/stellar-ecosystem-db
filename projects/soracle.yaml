@@ -31,7 +31,8 @@ attributes:
   category: Infrastructure & Services
   tags:
     - Oracles
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images: null
 mainnet:

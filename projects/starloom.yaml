@@ -27,7 +27,8 @@ attributes:
   category: Developer Tooling
   tags:
     - Token Launches
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Spain
 images:
   logo: https://media.lumenloop.com/projects/01a1da4c-9477-7f9d-b7c4-13cd86bc6912/logo/31ae67b640c1ddeb/2026-12-06T09-19-35-997Z-c97612277695718a.webp

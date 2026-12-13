@@ -32,7 +32,8 @@ attributes:
   category: Education & Community
   tags:
     - Education
-  operating_region: []
+  operating_region:
+    - Global
   based_in: India
 images:
   icon: https://media.lumenloop.com/projects/dapp-world/favicon.ico

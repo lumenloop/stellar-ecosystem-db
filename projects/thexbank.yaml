@@ -38,7 +38,8 @@ attributes:
     - Payouts
     - Ramps
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Czechia
 images:
   icon: https://media.lumenloop.com/projects/thexbank/favicon.ico

@@ -32,7 +32,8 @@ attributes:
     - Freelance
     - Payments
     - Payouts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/stallion/favicon.png

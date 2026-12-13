@@ -32,7 +32,8 @@ attributes:
     - Ramps
     - Remittances
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Asia Pacific
   based_in: Fiji
 images: null
 mainnet:

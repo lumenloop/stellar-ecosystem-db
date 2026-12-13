@@ -28,7 +28,8 @@ attributes:
   tags:
     - Payments
     - Ramps
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Argentina
 images: null
 mainnet:

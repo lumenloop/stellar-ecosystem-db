@@ -34,7 +34,8 @@ attributes:
   tags:
     - Merchant Payments
     - Payments
-  operating_region: []
+  operating_region:
+    - Europe
   based_in: Spain
 images: null
 mainnet:

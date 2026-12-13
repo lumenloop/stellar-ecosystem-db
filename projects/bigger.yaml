@@ -34,7 +34,8 @@ attributes:
   tags:
     - Community
     - Education
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Australia
 images:
   avatar: https://media.lumenloop.com/projects/bigger/github_avatar.png

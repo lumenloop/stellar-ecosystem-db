@@ -38,7 +38,8 @@ attributes:
     - Stablecoins
     - Wallets
     - Yield
-  operating_region: []
+  operating_region:
+    - Africa
   based_in: Nigeria
 images:
   avatar: https://media.lumenloop.com/projects/jetpad/github_avatar.png

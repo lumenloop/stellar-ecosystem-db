@@ -31,7 +31,8 @@ attributes:
   category: Applications
   tags:
     - Token Launches
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Pakistan
 images: null
 mainnet:

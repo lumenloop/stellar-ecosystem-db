@@ -37,7 +37,8 @@ attributes:
     - Payouts
     - Security
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Netherlands
 images: null
 mainnet:

@@ -33,7 +33,8 @@ attributes:
     - Institutions
     - Lending
     - Real-World Assets
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images:
   logo: https://media.lumenloop.com/projects/01a23096-ed14-703e-86ea-9db8f81b0ad4/logo/c8441bfe183bca8b/2026-12-06T07-45-00-870Z-f1d446d9573b057b.png

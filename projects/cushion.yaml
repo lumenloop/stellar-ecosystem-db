@@ -30,7 +30,8 @@ attributes:
   tags:
     - DeFi
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/01a1da4c-ff55-7a80-bd3c-6320febc2912/icon/6cb67339655795c1/2026-12-10T03-17-56-857Z-ef6379c10eb8aec2.png

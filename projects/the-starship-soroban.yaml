@@ -26,7 +26,8 @@ attributes:
   category: Education & Community
   tags:
     - Education
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Türkiye
 images: null
 mainnet:

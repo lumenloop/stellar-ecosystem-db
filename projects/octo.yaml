@@ -35,7 +35,8 @@ attributes:
     - Community
     - NFTs
     - Payments
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Vietnam
 images:
   avatar: https://media.lumenloop.com/projects/octo/github_avatar.jpg

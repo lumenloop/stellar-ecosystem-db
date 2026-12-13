@@ -31,7 +31,8 @@ attributes:
     - Automation
     - Payments
     - Wallet Infrastructure
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Bahamas
 images:
   logo: https://media.lumenloop.com/projects/01a1da4c-db23-720a-a48e-446f9d54d0d1/logo/e833393cda14cee1/2026-12-10T03-07-10-569Z-88c2392ac78ab3c5.png

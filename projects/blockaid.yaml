@@ -20,8 +20,10 @@ links:
   linkedin:
     - linkedin.com/company/blockaid
   farcaster: []
-  docs: []
-  blog: []
+  docs:
+    - docs.blockaid.io
+  blog:
+    - blockaid.io/blog
   other: []
   instagram: []
   tiktok: []

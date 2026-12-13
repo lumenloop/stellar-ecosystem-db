@@ -30,7 +30,8 @@ attributes:
     - Education
     - Freelance
     - NFTs
-  operating_region: []
+  operating_region:
+    - Africa
   based_in: Tanzania
 images: null
 mainnet:

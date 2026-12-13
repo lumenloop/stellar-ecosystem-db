@@ -38,7 +38,8 @@ attributes:
     - Freelance
     - Payments
     - Payouts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Germany
 images:
   logo: https://media.lumenloop.com/projects/01a1da4c-a936-704a-9f24-a15e6f36802d/logo/2dfaff0d89e7a1df/2026-12-09T23-47-49-238Z-b0d4fe9bc7d7a4a2.png

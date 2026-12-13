@@ -4,7 +4,7 @@ status: operating
 page: lumenloop.com/projects/backyard
 other_names: null
 parent: null
-description: Backyard is a stablecoin yield platform on Stellar where users build their own strategies by allocating across yield vaults.
+description: Backyard is a stablecoin yield platform on Stellar that lets users allocate USDC across multiple yield vaults through dedicated Soroban strategy contracts. Its Stellar app integrates USDC vaults from Blend, DeFindex, Templar, and Upshift, with optional automated rebalancing.
 links:
   website:
     - backyard.finance

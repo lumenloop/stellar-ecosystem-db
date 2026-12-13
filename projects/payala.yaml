@@ -30,7 +30,8 @@ attributes:
   tags:
     - Financial Inclusion
     - Payments
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Germany
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-036f-736e-8655-1e766652fa1e/logo/d983275cf06727fd/2026-12-10T03-07-04-276Z-8a842fdd2b383676.png

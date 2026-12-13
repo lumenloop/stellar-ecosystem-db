@@ -29,7 +29,8 @@ attributes:
   tags:
     - Financial Inclusion
     - Payments
-  operating_region: []
+  operating_region:
+    - Africa
   based_in: Nigeria
 images: null
 mainnet:

@@ -27,7 +27,8 @@ attributes:
   category: Infrastructure & Services
   tags:
     - Automation
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Georgia
 images: null
 mainnet:

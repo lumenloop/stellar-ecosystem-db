@@ -33,7 +33,8 @@ attributes:
   tags:
     - Bridges
     - DeFi
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Ukraine
 images:
   icon: https://media.lumenloop.com/projects/tricorn/favicon.svg

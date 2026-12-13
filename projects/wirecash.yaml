@@ -31,7 +31,8 @@ attributes:
     - Merchant Payments
     - Payments
     - Ramps
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Germany
 images:
   avatar: https://media.lumenloop.com/projects/wirecash/github_avatar.png

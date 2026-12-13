@@ -31,7 +31,8 @@ attributes:
   tags:
     - Analytics
     - Developer Tools
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Nigeria
 images:
   icon: https://media.lumenloop.com/projects/prophe/favicon.ico

@@ -30,7 +30,8 @@ attributes:
   tags:
     - Identity
     - Real-World Assets
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images: null
 mainnet:

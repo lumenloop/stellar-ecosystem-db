@@ -31,7 +31,8 @@ attributes:
     - APIs
     - Smart Contracts
     - Wallet Infrastructure
-  operating_region: []
+  operating_region:
+    - Global
   based_in: null
 images:
   avatar: https://media.lumenloop.com/projects/walletban/github_avatar.png

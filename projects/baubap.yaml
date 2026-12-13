@@ -1,20 +1,24 @@
 title: Baubap
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/baubap
 other_names: null
 parent: null
-description: Baubap is a Mexican microlending app serving more than two million customers; it holds customer rewards as tokenized Mexican CETES on Etherfuse, settled on Stellar.
+description: Baubap is a Mexican mobile microlending platform operated by Baubap, S.A.P.I. de C.V., SOFOM E.N.R. that offers personal loans to underbanked borrowers without requiring traditional credit bureau histories. It uses alternative data and proprietary risk models to underwrite loans, and holds customer reward balances in tokenized Mexican CETES through Etherfuse's Stellar-supported USD and MXN corridor.
 links:
-  website: []
-  x: []
-  github: []
+  website:
+    - baubap.com
+  x:
+    - baubapmx
+  github:
+    - github.com/baubap
   discord: []
   telegram: []
   reddit: []
   medium: []
   youtube: []
-  linkedin: []
+  linkedin:
+    - linkedin.com/company/baubap
   farcaster: []
   docs: []
   blog: []
@@ -23,11 +27,18 @@ links:
   tiktok: []
   linktree: []
 attributes:
-  category: null
-  tags: []
-  operating_region: []
+  category: Applications
+  tags:
+    - Financial Inclusion
+    - Lending
+    - Payments
+    - Real-World Assets
+    - Yield
+  operating_region:
+    - Mexico
   based_in: Mexico
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26f52-efdf-79cc-bc5a-de5484fee957/logo/a8b5c57656c6ecec/2026-12-13T17-42-17-198Z-8695eb4cb681e33e.png
 mainnet:
   tokens: []
   audits: []

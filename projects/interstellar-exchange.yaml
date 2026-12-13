@@ -35,7 +35,8 @@ attributes:
     - Tokenization
     - Trading
     - Wallets
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Nigeria
 images:
   avatar: https://media.lumenloop.com/projects/interstellar/github_avatar.png

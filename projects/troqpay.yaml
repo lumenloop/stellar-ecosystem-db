@@ -5,7 +5,7 @@ page: lumenloop.com/projects/troqpay
 other_names:
   - Troq
 parent: null
-description: TroqPay is a self-custodial global account on Stellar for individuals and businesses. It lets people and companies get paid in dollars and euros, hold their money in USDC and pay others worldwide.
+description: TroqPay provides self-custodial global USDC accounts on Stellar for individuals and businesses. Account holders can receive US dollars and euros, fund balances via Pix or SPEI, send local payouts worldwide, and enable optional liquid USDC earnings. Business accounts also include team roles and a payout API with owner approval controls.
 links:
   website:
     - troqpay.com

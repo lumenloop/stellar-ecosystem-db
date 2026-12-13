@@ -29,7 +29,8 @@ attributes:
   tags:
     - Community
     - Gaming
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Netherlands
 images: null
 mainnet:

@@ -34,7 +34,8 @@ attributes:
   tags:
     - DeFi
     - Lending
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images: null
 mainnet:

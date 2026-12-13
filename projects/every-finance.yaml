@@ -37,7 +37,8 @@ attributes:
     - Asset Management
     - DeFi
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/01a1da4c-477f-759b-8e6a-5d1fcd00ea2c/icon/ab18558ce8c5d9be/2026-12-10T03-17-59-460Z-0d827d3aaf5f96e1.jpg

@@ -33,7 +33,8 @@ attributes:
     - Institutions
     - Real-World Assets
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Bermuda
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-0e3f-7f9c-b56a-a0cefcd40161/logo/5185b19dd57e7e54/2026-12-10T03-44-09-621Z-cbb2fd96f1e2cad4.jpg

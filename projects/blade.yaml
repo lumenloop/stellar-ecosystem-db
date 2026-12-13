@@ -35,7 +35,8 @@ attributes:
     - DeFi
     - Real-World Assets
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Argentina
 images:
   avatar: https://media.lumenloop.com/projects/blade/github_avatar.png

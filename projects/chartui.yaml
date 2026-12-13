@@ -30,7 +30,8 @@ attributes:
   category: Financial Protocols
   tags:
     - Trading
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Finland
 images:
   icon: https://media.lumenloop.com/projects/chartui/favicon.svg

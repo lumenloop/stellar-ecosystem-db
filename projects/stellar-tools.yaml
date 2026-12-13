@@ -32,7 +32,8 @@ attributes:
     - Asset Management
     - Developer Tools
     - NFTs
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Chile
 images:
   icon: https://media.lumenloop.com/projects/stellar-tools/favicon.ico

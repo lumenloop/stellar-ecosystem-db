@@ -25,7 +25,8 @@ links:
   docs:
     - docs.near-intents.org
   blog: []
-  other: []
+  other:
+    - explorer.near-intents.org
   instagram: []
   tiktok: []
   linktree: []
@@ -39,7 +40,8 @@ attributes:
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26622-4c57-7907-88dc-5d40dd94b999/logo/c0f259937466fafa/2026-12-11T17-24-25-680Z-b24d5f79f5e3208d.png
 mainnet:
   tokens: []
   audits: []

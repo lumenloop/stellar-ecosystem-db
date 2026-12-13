@@ -32,7 +32,8 @@ attributes:
     - Lending
     - Wallet Infrastructure
     - Wallets
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Argentina
 images: null
 mainnet:

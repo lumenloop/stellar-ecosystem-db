@@ -15,8 +15,10 @@ links:
     - ethena_labs
   github:
     - github.com/ethena-labs
-  discord: []
-  telegram: []
+  discord:
+    - discord.gg/cepXWnXHaa
+  telegram:
+    - t.me/ethena_labs
   reddit: []
   medium: []
   youtube: []
@@ -24,15 +26,20 @@ links:
   farcaster: []
   docs:
     - docs.ethena.fi
-  blog: []
-  other: []
+  blog:
+    - ethena.fi/blog
+  other:
+    - gov.ethenafoundation.com
   instagram: []
   tiktok: []
   linktree: []
 attributes:
   category: Financial Protocols
   tags:
+    - Bridges
+    - Custody
     - DeFi
+    - Governance
     - Stablecoins
     - Yield
   operating_region:

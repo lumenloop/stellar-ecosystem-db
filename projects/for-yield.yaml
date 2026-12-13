@@ -33,7 +33,8 @@ attributes:
     - Institutions
     - Smart Contracts
     - Yield
-  operating_region: []
+  operating_region:
+    - Europe
   based_in: France
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-1118-73a6-a118-5dcafaf6f4a9/logo/71e9d9b08647cf0b/2026-12-06T09-10-39-247Z-4748016f4707a244.png

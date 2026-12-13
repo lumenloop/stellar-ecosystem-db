@@ -36,7 +36,8 @@ attributes:
     - Real-World Assets
     - Stablecoins
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/01a1da4d-1250-7a33-bd4d-c8dfb1ee0ec2/icon/646f43883b50e0c3/2026-12-10T03-08-35-972Z-f453d191b785310b.png

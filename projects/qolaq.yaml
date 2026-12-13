@@ -35,7 +35,8 @@ attributes:
   tags:
     - Community
     - Humanitarian Aid
-  operating_region: []
+  operating_region:
+    - Asia Pacific
   based_in: Indonesia
 images:
   avatar: https://media.lumenloop.com/projects/qolaq/github_avatar.jpg

@@ -28,7 +28,8 @@ attributes:
   tags:
     - Humanitarian Aid
     - Payments
-  operating_region: []
+  operating_region:
+    - Global
   based_in: null
 images: null
 mainnet:

@@ -28,7 +28,8 @@ attributes:
   tags:
     - APIs
     - RPC
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Georgia
 images: null
 mainnet:

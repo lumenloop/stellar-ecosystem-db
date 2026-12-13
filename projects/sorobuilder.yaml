@@ -30,7 +30,8 @@ attributes:
   tags:
     - AI
     - Smart Contracts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Spain
 images: null
 mainnet:

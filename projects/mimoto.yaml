@@ -29,7 +29,8 @@ attributes:
     - Identity
     - Privacy
     - Security
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United Kingdom
 images: null
 mainnet:

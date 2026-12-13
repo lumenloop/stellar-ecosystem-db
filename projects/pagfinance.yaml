@@ -1,6 +1,6 @@
 title: PagFinance
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/pagfinance
 other_names:
   - Regulated BRL Settlement for FX and Institutional Payments on Stellar
@@ -15,16 +15,22 @@ links:
     - pagfinance
   github:
     - github.com/pagcrypto
-  discord: []
-  telegram: []
+  discord:
+    - discord.gg/vhvXnKuARg
+  telegram:
+    - t.me/pagcrypto_finance
   reddit: []
   medium: []
   youtube: []
-  linkedin: []
+  linkedin:
+    - linkedin.com/company/pagfinance
   farcaster: []
-  docs: []
-  blog: []
-  other: []
+  docs:
+    - docs.pag.finance
+  blog:
+    - blog.pag.finance
+  other:
+    - brlp.money
   instagram: []
   tiktok: []
   linktree: []

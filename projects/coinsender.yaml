@@ -36,7 +36,8 @@ attributes:
   tags:
     - Payments
     - Payouts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Spain
 images:
   icon: https://media.lumenloop.com/projects/coinsender/apple_touch.png

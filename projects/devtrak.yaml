@@ -33,7 +33,8 @@ attributes:
   category: Applications
   tags:
     - Education
-  operating_region: []
+  operating_region:
+    - Africa
   based_in: Ghana
 images:
   icon: https://media.lumenloop.com/projects/devtrak/favicon.ico

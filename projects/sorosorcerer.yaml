@@ -32,7 +32,8 @@ attributes:
   tags:
     - Developer Tools
     - Smart Contracts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Netherlands
 images: null
 mainnet:

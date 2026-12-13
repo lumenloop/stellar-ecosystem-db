@@ -29,7 +29,8 @@ attributes:
   category: Financial Protocols
   tags:
     - DeFi
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Australia
 images:
   icon: https://media.lumenloop.com/projects/fx-swap/favicon.webp

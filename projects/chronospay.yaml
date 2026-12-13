@@ -30,7 +30,8 @@ attributes:
   tags:
     - Merchant Payments
     - Payments
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: United States
 images: null
 mainnet:

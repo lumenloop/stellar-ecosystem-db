@@ -30,7 +30,8 @@ attributes:
   tags:
     - Payments
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Brazil
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-0bc7-7071-aeee-4df37e4ad00c/logo/d2f0b1e75df4572b/2026-12-06T09-07-29-241Z-716e0771d11b6a6c.jpg

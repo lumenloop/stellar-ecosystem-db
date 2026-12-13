@@ -29,7 +29,8 @@ attributes:
   tags:
     - AI
     - Developer Tools
-  operating_region: []
+  operating_region:
+    - Global
   based_in: null
 images: null
 mainnet:

@@ -32,7 +32,8 @@ attributes:
     - AI
     - Climate
     - NFTs
-  operating_region: []
+  operating_region:
+    - North America
   based_in: United States
 images:
   logo: https://media.lumenloop.com/projects/givecredit/logo.png

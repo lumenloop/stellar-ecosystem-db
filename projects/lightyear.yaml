@@ -29,7 +29,8 @@ attributes:
   category: Infrastructure & Services
   tags:
     - Institutions
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images: null
 mainnet:

@@ -30,7 +30,8 @@ attributes:
   operating_region:
     - Global
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a24881-c3e5-7890-ac9b-0768a1059835/logo/c22d4172061f9417/2026-12-13T17-39-43-954Z-16c5b755f1a93b34.png
 mainnet:
   tokens: []
   audits: []

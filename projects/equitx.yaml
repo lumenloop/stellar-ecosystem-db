@@ -33,7 +33,8 @@ attributes:
   tags:
     - DeFi
     - Trading
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/equitx/favicon.png

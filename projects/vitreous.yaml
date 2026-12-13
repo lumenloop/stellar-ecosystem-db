@@ -31,7 +31,8 @@ attributes:
     - Financial Inclusion
     - Funding
     - Humanitarian Aid
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images: null
 mainnet:

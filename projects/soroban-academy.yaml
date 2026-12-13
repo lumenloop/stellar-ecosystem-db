@@ -29,7 +29,8 @@ attributes:
   tags:
     - Education
     - Smart Contracts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Chile
 images: null
 mainnet:

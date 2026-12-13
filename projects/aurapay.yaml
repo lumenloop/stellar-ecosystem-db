@@ -30,7 +30,9 @@ attributes:
     - Payments
     - Remittances
     - Wallet Infrastructure
-  operating_region: []
+  operating_region:
+    - Europe
+    - Latin America
   based_in: Spain
 images: null
 mainnet:

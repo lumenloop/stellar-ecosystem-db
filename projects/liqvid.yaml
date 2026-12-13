@@ -36,7 +36,8 @@ attributes:
     - Real Estate
     - Real-World Assets
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Serbia
 images:
   icon: https://media.lumenloop.com/projects/liqvid-xyz/favicon.png

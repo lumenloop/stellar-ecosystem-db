@@ -21,7 +21,8 @@ links:
     - youtube.com/givethio
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs.giveth.io
   blog:
     - blog.giveth.io
   other: []

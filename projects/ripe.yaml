@@ -35,7 +35,8 @@ attributes:
     - Payments
     - Ramps
     - Remittances
-  operating_region: []
+  operating_region:
+    - Asia Pacific
   based_in: Philippines
 images:
   avatar: https://media.lumenloop.com/projects/ripe/github_avatar.png

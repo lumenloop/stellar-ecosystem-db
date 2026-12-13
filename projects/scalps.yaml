@@ -36,7 +36,8 @@ attributes:
   tags:
     - Merchant Payments
     - Payments
-  operating_region: []
+  operating_region:
+    - Global
   based_in: South Africa
 images: null
 mainnet:

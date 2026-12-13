@@ -15,25 +15,25 @@ dropped_wire_keys: 0
 | Field | Count | Coverage |
 |-------|------:|---------:|
 | description | 970/970 | 100.0% |
-| website | 842/970 | 86.8% |
-| x | 703/970 | 72.5% |
-| github | 654/970 | 67.4% |
-| discord | 214/970 | 22.1% |
-| telegram | 165/970 | 17.0% |
+| website | 846/970 | 87.2% |
+| x | 706/970 | 72.8% |
+| github | 655/970 | 67.5% |
+| discord | 217/970 | 22.4% |
+| telegram | 168/970 | 17.3% |
 | reddit | 15/970 | 1.5% |
 | medium | 2/970 | 0.2% |
-| youtube | 176/970 | 18.1% |
-| linkedin | 455/970 | 46.9% |
+| youtube | 177/970 | 18.2% |
+| linkedin | 461/970 | 47.5% |
 | farcaster | 0/970 | 0.0% |
-| docs | 147/970 | 15.2% |
-| blog | 285/970 | 29.4% |
-| other | 19/970 | 2.0% |
+| docs | 153/970 | 15.8% |
+| blog | 293/970 | 30.2% |
+| other | 22/970 | 2.3% |
 | instagram | 109/970 | 11.2% |
 | tiktok | 23/970 | 2.4% |
 | linktree | 5/970 | 0.5% |
-| category | 966/970 | 99.6% |
-| tags | 966/970 | 99.6% |
-| operating_region | 850/970 | 87.6% |
+| category | 970/970 | 100.0% |
+| tags | 970/970 | 100.0% |
+| operating_region | 969/970 | 99.9% |
 | based_in | 857/970 | 88.4% |
 
 ## Enrichment vs SCF Airtable
@@ -43,20 +43,20 @@ Per-project comparison of our **970** projects (incl. **236** community projects
 | Field | We Added | We Modified |
 |-------|------:|------:|
 | description | +297 | 673 |
-| website | +260 | 582 |
-| github | +296 | 358 |
-| x | +413 | 290 |
-| linkedin | +249 | 206 |
-| discord | +116 | 98 |
+| website | +264 | 582 |
+| github | +297 | 358 |
+| x | +416 | 290 |
+| linkedin | +255 | 206 |
+| discord | +119 | 98 |
 | based_in | +379 | 478 |
-| telegram | +165 | 0 |
+| telegram | +168 | 0 |
 | reddit | +15 | 0 |
 | medium | +2 | 0 |
-| youtube | +176 | 0 |
+| youtube | +177 | 0 |
 | farcaster | +0 | 0 |
-| docs | +147 | 0 |
-| blog | +285 | 0 |
-| other | +19 | 0 |
+| docs | +153 | 0 |
+| blog | +293 | 0 |
+| other | +22 | 0 |
 | instagram | +109 | 0 |
 | tiktok | +23 | 0 |
 | linktree | +5 | 0 |
@@ -82,8 +82,8 @@ Of **730** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 565 | 513 |
-| Active last week | 182 | 177 |
-| Active last month | 264 | 220 |
+| Active last week | 183 | 177 |
+| Active last month | 265 | 220 |
 | Active last 3 months | 346 | 311 |
 | Active last year | 443 | 405 |
 

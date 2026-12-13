@@ -29,7 +29,8 @@ attributes:
   tags:
     - Developer Tools
     - Education
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Venezuela
 images: null
 mainnet:

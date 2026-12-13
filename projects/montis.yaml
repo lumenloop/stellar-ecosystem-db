@@ -1,33 +1,48 @@
 title: Montis
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/montis
 other_names: null
 parent: null
-description: Montis builds regulated securities settlement and depository rails for conventional and tokenized securities, with digital representations on Stellar.
+description: Montis is a digital financial market infrastructure subsidiary of Archax that develops regulated post-trade settlement and Central Securities Depository rails for conventional and tokenized securities. Its platform uses distributed ledger technology to support issuance, custody, and settlement finality for financial institutions, including digital representations of securities on Stellar.
 links:
-  website: []
-  x: []
+  website:
+    - montis.digital
+  x:
+    - montisdigital
   github: []
   discord: []
-  telegram: []
+  telegram:
+    - t.me/montisdigital
   reddit: []
   medium: []
   youtube: []
-  linkedin: []
+  linkedin:
+    - linkedin.com/company/montis-group
   farcaster: []
   docs: []
-  blog: []
+  blog:
+    - blog.montis.digital/news_and_insights
   other: []
   instagram: []
   tiktok: []
   linktree: []
 attributes:
-  category: null
-  tags: []
-  operating_region: []
+  category: Infrastructure & Services
+  tags:
+    - Compliance
+    - Custody
+    - Institutions
+    - Real-World Assets
+    - Regulation
+    - Tokenization
+  operating_region:
+    - Europe
+    - Luxembourg
+    - United Kingdom
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26f52-eb70-796a-bf1e-ca80a6667c03/logo/8d1c8089f38b1464/2026-12-13T17-42-12-580Z-578dde82155154ef.png
 mainnet:
   tokens: []
   audits: []

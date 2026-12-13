@@ -1,12 +1,13 @@
 title: Kira
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/kira
 other_names: null
 parent: null
-description: Kira helps companies launch embedded AI fintech products, using Stellar for fast, low-cost payments.
+description: Kira is an embedded financial infrastructure platform that combines enterprise APIs, virtual U.S. dollar accounts, stablecoin rails, and AI operations agents for businesses moving money on behalf of their customers. Companies use Kira to embed cross-border payments, stablecoin conversions, compliance verification, and global supplier payouts across emerging markets and international corridors.
 links:
-  website: []
+  website:
+    - kirafin.ai
   x: []
   github: []
   discord: []
@@ -14,20 +15,34 @@ links:
   reddit: []
   medium: []
   youtube: []
-  linkedin: []
+  linkedin:
+    - linkedin.com/company/kirafinai
   farcaster: []
-  docs: []
+  docs:
+    - docs.kirafin.ai
   blog: []
   other: []
   instagram: []
   tiktok: []
   linktree: []
 attributes:
-  category: null
-  tags: []
-  operating_region: []
+  category: Infrastructure & Services
+  tags:
+    - AI
+    - APIs
+    - Compliance
+    - Cross-Border Payments
+    - Payments
+    - Payouts
+    - Ramps
+    - Stablecoins
+  operating_region:
+    - Asia Pacific
+    - Latin America
+    - United States
   based_in: United States
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26f52-ed98-7b5e-8a03-3b16e2e2cc39/logo/41e8984b1225aa0f/2026-12-13T17-42-21-998Z-bb9fcff5837a2b84.png
 mainnet:
   tokens: []
   audits: []

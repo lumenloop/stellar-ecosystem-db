@@ -31,7 +31,8 @@ attributes:
   category: Education & Community
   tags:
     - Education
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Spain
 images:
   icon: https://media.lumenloop.com/projects/noticias-trading/apple_touch.png

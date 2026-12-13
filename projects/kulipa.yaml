@@ -31,7 +31,10 @@ attributes:
   tags:
     - Payments
     - Stablecoins
-  operating_region: []
+  operating_region:
+    - Africa
+    - Europe
+    - Latin America
   based_in: France
 images:
   icon: https://media.lumenloop.com/projects/kulipa/apple_touch.jpg

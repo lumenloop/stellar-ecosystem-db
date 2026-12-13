@@ -29,7 +29,8 @@ attributes:
   tags:
     - Real-World Assets
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-03c8-7594-b835-badfde83fe7b/logo/6a8d5ef8a5dd847f/2026-12-06T09-20-32-466Z-4f4176a3f1b8766f.png

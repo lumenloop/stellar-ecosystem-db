@@ -28,7 +28,8 @@ attributes:
   category: Applications
   tags:
     - Analytics
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Mexico
 images: null
 mainnet:

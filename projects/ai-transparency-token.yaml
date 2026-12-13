@@ -30,7 +30,8 @@ attributes:
     - AI
     - Compliance
     - Regulation
-  operating_region: []
+  operating_region:
+    - Europe
   based_in: France
 images:
   avatar: https://media.lumenloop.com/projects/ai-transparency-token/github_avatar.png

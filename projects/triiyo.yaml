@@ -31,7 +31,8 @@ attributes:
     - Cross-Border Payments
     - Payments
     - Remittances
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Australia
 images: null
 mainnet:

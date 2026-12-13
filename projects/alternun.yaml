@@ -36,7 +36,8 @@ attributes:
     - Climate
     - Real-World Assets
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Colombia
 images:
   avatar: https://media.lumenloop.com/projects/alternun/github_avatar.png

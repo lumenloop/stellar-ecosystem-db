@@ -29,7 +29,8 @@ attributes:
   tags:
     - Privacy
     - Security
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images: null
 mainnet:

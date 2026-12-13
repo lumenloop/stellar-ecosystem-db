@@ -32,7 +32,8 @@ attributes:
     - Ramps
     - Supply Chain
     - Trading
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Singapore
 images: null
 mainnet:

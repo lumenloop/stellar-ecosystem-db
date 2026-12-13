@@ -29,7 +29,8 @@ attributes:
     - AI
     - Security
     - Smart Contracts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images: null
 mainnet:

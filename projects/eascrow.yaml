@@ -32,7 +32,8 @@ attributes:
     - Freelance
     - Payments
     - Security
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images:
   avatar: https://media.lumenloop.com/projects/eascrow/github_avatar.png

@@ -32,7 +32,8 @@ attributes:
     - Governance
     - Tokenization
     - Trading
-  operating_region: []
+  operating_region:
+    - Europe
   based_in: Spain
 images: null
 mainnet:

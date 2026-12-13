@@ -27,7 +27,8 @@ attributes:
   category: Developer Tooling
   tags:
     - AI
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Canada
 images: null
 mainnet:

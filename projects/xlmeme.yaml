@@ -29,7 +29,8 @@ attributes:
   category: Applications
   tags:
     - Token Launches
-  operating_region: []
+  operating_region:
+    - Global
   based_in: null
 images:
   icon: https://media.lumenloop.com/projects/xlmeme/favicon.png

@@ -1,33 +1,50 @@
 title: Kredete
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/kredete
 other_names: null
 parent: null
-description: Kredete builds stablecoin payments and credit for Africans at home and abroad, including a stablecoin-backed credit card launched with Stellar, Visa and Rain across more than 40 African countries.
+description: Kredete is a financial technology platform for African diaspora and emerging-market users that combines stablecoin-powered cross-border transfers, multi-currency accounts, payment cards, and credit-building tools. The platform lets users send remittances internationally, spend stablecoins with a Visa credit card across Africa, and build U.S. credit histories through regular payments.
 links:
-  website: []
-  x: []
+  website:
+    - kredete.io
+  x:
+    - kredete
   github: []
   discord: []
   telegram: []
   reddit: []
   medium: []
   youtube: []
-  linkedin: []
+  linkedin:
+    - linkedin.com/company/kredete
   farcaster: []
   docs: []
-  blog: []
+  blog:
+    - kredete.io/blog
   other: []
   instagram: []
   tiktok: []
   linktree: []
 attributes:
-  category: null
-  tags: []
-  operating_region: []
+  category: Applications
+  tags:
+    - APIs
+    - Cross-Border Payments
+    - Financial Inclusion
+    - Lending
+    - Payments
+    - Remittances
+    - Stablecoins
+  operating_region:
+    - Africa
+    - Canada
+    - Europe
+    - United Kingdom
+    - United States
   based_in: null
-images: null
+images:
+  logo: https://media.lumenloop.com/projects/01a26f52-e929-7cdb-b5c1-836c6b840f90/logo/43277ebe6e0be787/2026-12-13T17-42-09-029Z-27c28342d3718348.png
 mainnet:
   tokens: []
   audits: []

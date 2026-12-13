@@ -28,7 +28,8 @@ attributes:
   tags:
     - Creators
     - Tokenization
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Germany
 images: null
 mainnet:

@@ -28,7 +28,8 @@ attributes:
   tags:
     - Compliance
     - Payments
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Argentina
 images:
   icon: https://media.lumenloop.com/projects/uils/apple_touch.png

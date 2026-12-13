@@ -29,7 +29,8 @@ attributes:
   category: Infrastructure & Services
   tags:
     - Analytics
-  operating_region: []
+  operating_region:
+    - Global
   based_in: France
 images: null
 mainnet:

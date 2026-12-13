@@ -31,7 +31,8 @@ attributes:
   tags:
     - Gaming
     - NFTs
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Portugal
 images:
   avatar: https://media.lumenloop.com/projects/bes-metaverse/github_avatar.jpg

@@ -35,7 +35,8 @@ attributes:
     - Stablecoins
     - Tokenization
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images:
   logo: https://media.lumenloop.com/projects/01a1da4c-c93b-7862-b02c-a1e0b4dcef66/logo/869fbb860900295b/2026-12-06T08-50-00-082Z-fb12d67b8296035b.png

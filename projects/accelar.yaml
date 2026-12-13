@@ -30,7 +30,8 @@ attributes:
   tags:
     - AI
     - Automation
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Brazil
 images:
   logo: https://media.lumenloop.com/projects/01a1da4c-1d28-7dd0-8957-caa598451a3e/logo/b1232b7e52054f36/2026-12-06T09-07-28-471Z-202fb328c0be116a.jpg

@@ -33,7 +33,8 @@ attributes:
     - Smart Contracts
     - Trading
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Canada
 images:
   avatar: https://media.lumenloop.com/projects/yieldback-cash/yieldback-cash-github_avatar-thdfjy.webp

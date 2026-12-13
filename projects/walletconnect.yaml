@@ -13,16 +13,20 @@ links:
     - walletconnect
   github:
     - github.com/walletconnect
-  discord: []
+  discord:
+    - discord.gg/walletconnectnetwork
   telegram: []
   reddit: []
   medium: []
-  youtube: []
-  linkedin: []
+  youtube:
+    - youtube.com/@walletconnectofficial
+  linkedin:
+    - linkedin.com/company/walletconnect
   farcaster: []
   docs:
     - docs.walletconnect.com
-  blog: []
+  blog:
+    - walletconnect.com/blog
   other: []
   instagram: []
   tiktok: []

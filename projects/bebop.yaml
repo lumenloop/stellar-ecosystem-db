@@ -31,7 +31,8 @@ attributes:
   tags:
     - Payments
     - Wallets
-  operating_region: []
+  operating_region:
+    - Africa
   based_in: United Kingdom
 images:
   icon: https://media.lumenloop.com/projects/bebop/apple_touch.png

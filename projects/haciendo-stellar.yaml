@@ -31,7 +31,8 @@ attributes:
   tags:
     - Community
     - Education
-  operating_region: []
+  operating_region:
+    - Latin America
   based_in: Spain
 images: null
 mainnet:

@@ -33,7 +33,8 @@ attributes:
     - Payouts
     - Ramps
     - Smart Contracts
-  operating_region: []
+  operating_region:
+    - Global
   based_in: Dominican Republic
 images:
   logo: https://media.lumenloop.com/projects/01a1da4d-17c0-743e-90bf-1bd15eb635b6/logo/7e0e1aff2fcf4e36/2026-12-06T09-10-34-740Z-fa7353959dffbfc7.png

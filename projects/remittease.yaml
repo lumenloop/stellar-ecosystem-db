@@ -35,7 +35,8 @@ attributes:
     - Financial Inclusion
     - Payments
     - Remittances
-  operating_region: []
+  operating_region:
+    - Africa
   based_in: South Africa
 images:
   logo: https://media.lumenloop.com/projects/remittease/logo.png

@@ -32,7 +32,8 @@ attributes:
     - Compliance
     - Humanitarian Aid
     - Supply Chain
-  operating_region: []
+  operating_region:
+    - Global
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/reblue/apple_touch.png
