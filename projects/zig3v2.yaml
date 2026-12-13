@@ -1,50 +1,27 @@
-title: Zig3v2
+slug: zig3v2
+name: Zig3v2
 type: project
+category: Financial Protocols
+tags:
+  - Wallet Infrastructure
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/zig3v2
-other_names: null
-parent: null
+based_in: Pakistan
+regions:
+  - Global
 description: Fast & Secure Stellar Biometric Account Creation, Storage and Signing.
+tagline: Biometric account creation, key storage, and signing
+page: https://lumenloop.com/projects/zig3v2
+logo: https://lumenloop.com/projects/zig3v2/logo
 links:
   website:
-    - zig3.net
-  x: []
+    - https://zig3.net
   github:
-    - github.com/nathanofzion/zi-playground
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Wallet Infrastructure
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Pakistan
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-b644-76dc-a678-4c9c3bd774f1/logo/510d7f0d2034a139/2026-12-06T09-30-06-065Z-6dfa40d67c8add9b.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 11
-  awarded_total: 2500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZ1SF2QkpUgMr2U
-  total_paid_usd: 2500
-funding: []
-parts: []
-relations: []
+    - https://github.com/nathanofzion/zi-playground
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #11'
+    amount_usd: 2500
+    link: https://lumenloop.com/projects/zig3v2

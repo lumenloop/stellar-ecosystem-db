@@ -1,54 +1,34 @@
-title: Noether
+slug: noether
+name: Noether
 type: project
+category: Financial Protocols
+tags:
+  - Automation
+  - DeFi
+  - Trading
 status: operating
-page: lumenloop.com/projects/noether
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Global
 description: Noether is a decentralized perpetual futures exchange built on Soroban. Traders can open leveraged positions on crypto assets with limit, stop-loss and take-profit orders, and liquidity providers deposit into vaults that back the markets.
+tagline: Decentralized perpetual futures exchange with LP vaults
+page: https://lumenloop.com/projects/noether
+logo: https://lumenloop.com/projects/noether/logo
 links:
   website:
-    - noether.exchange
+    - https://noether.exchange
   x:
-    - noetherdex
+    - https://x.com/noetherdex
   github:
-    - github.com/noetherdex
-  discord: []
+    - https://github.com/noetherdex
   telegram:
-    - t.me/noetherdex
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/noetherdex
   docs:
-    - docs.noether.exchange
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Automation
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f339-75a8-a49c-1c9cb89f8bdc/logo/7dcf6003100d7d20/2026-12-06T07-50-56-323Z-f70be2fcac61808e.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 86200
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckl3eLzAYMQuhTA
-  total_paid_usd: 86200
-funding: []
-parts: []
-relations: []
+    - https://docs.noether.exchange
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 86200
+    link: https://lumenloop.com/projects/noether

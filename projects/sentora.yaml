@@ -1,66 +1,31 @@
-title: Sentora
+slug: sentora
+name: Sentora
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Institutions
+  - Yield
 status: operating
-page: lumenloop.com/projects/sentora
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Institutional DeFi platform providing curated yield vaults, risk management, and real-time analytics for professional allocators.
+tagline: Institutional DeFi yield vaults and risk analytics
+page: https://lumenloop.com/projects/sentora
+logo: https://lumenloop.com/projects/sentora/logo
 links:
   website:
-    - sentora.com
+    - https://sentora.com
   x:
-    - sentorahq
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Institutions
-    - Yield
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0995-7900-a90f-8259ad9f30b5/logo/601c4e7dcc78ac06/2026-12-06T07-45-24-353Z-ac060c5a51886f2f.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/sentorahq
 funding:
   -
-    id: 01a26beb-ba5d-70d4-8df2-ece0add71b48
-    program: enterprise_fund
-    recipient: Sentora
-    title: Enterprise Fund Investment in Sentora
-    summary: The Stellar Development Foundation backed institutional DeFi curator Sentora through the Enterprise Fund in 2025, with disbursement recorded under merger entity Trident Digital in Q3 2025.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2025'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2025'
-    standing: active
-    acquirer: null
-    note: On the Enterprise Fund portfolio page (#37).
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-parts: []
-relations:
+    link: https://stellar.org/enterprise-fund/portfolio
+related:
   -
+    project: upshift
     relation: uses
-    source_part: null
-    target: upshift
-    target_part: null

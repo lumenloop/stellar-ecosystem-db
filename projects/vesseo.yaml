@@ -1,54 +1,31 @@
-title: Vesseo
-type: project
-status: operating
-page: lumenloop.com/projects/vesseo
-other_names:
+slug: vesseo
+name: Vesseo
+also_known_as:
   - Vibrant
-parent: null
+type: project
+category: Applications
+tags:
+  - Stablecoins
+  - Wallets
+status: operating
+based_in: United States
+regions:
+  - Global
+  - Latin America
 description: Vesseo is a non-custodial digital dollar wallet on Stellar operated by Sunship, Inc. Users can hold and send USDC, receive international payments via U.S. virtual bank accounts, and on/off-ramp to local currencies.
+tagline: Non-custodial USDC wallet with U.S. virtual accounts
+page: https://lumenloop.com/projects/vesseo
+logo: https://lumenloop.com/projects/vesseo/logo
 links:
   website:
-    - vesseoapp.com
+    - https://vesseoapp.com
   x:
-    - vesseowallet
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://x.com/vesseowallet
   blog:
-    - vesseoapp.com/blog-ar
-  other: []
+    - https://vesseoapp.com/blog-ar
   instagram:
-    - vesseowallet
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Stablecoins
-    - Wallets
-  operating_region:
-    - Global
-    - Latin America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/vibrant/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/vibrant/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://instagram.com/vesseowallet
+related:
   -
+    project: stellar-development-foundation
     relation: affiliated_with
-    source_part: null
-    target: stellar-development-foundation
-    target_part: null

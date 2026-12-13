@@ -1,56 +1,36 @@
-title: Goldsky
+slug: goldsky
+name: Goldsky
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Indexing
 status: operating
-page: lumenloop.com/projects/goldsky
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: Offering builders access to real-time, high-performance Soroban data indexing and to a CC0-licensed public good dataset.
+tagline: Real-time Soroban data indexer and public dataset
+page: https://lumenloop.com/projects/goldsky
+logo: https://lumenloop.com/projects/goldsky/logo
 links:
   website:
-    - goldsky.com
+    - https://goldsky.com
   x:
-    - goldskyio
+    - https://x.com/goldskyio
   github:
-    - github.com/goldsky-io
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/goldsky-io
   linkedin:
-    - linkedin.com/company/goldsky-io
-  farcaster: []
+    - https://linkedin.com/company/goldsky-io
   docs:
-    - docs.goldsky.com
+    - https://docs.goldsky.com
   blog:
-    - goldsky.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - Indexing
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  icon: https://media.lumenloop.com/projects/goldsky/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/goldsky/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 19
-  awarded_total: 128000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recnHUE6Wv5qJbloO
-  total_paid_usd: 128000
-funding: []
-parts: []
-relations: []
+    - https://goldsky.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #19'
+    amount_usd: 128000
+    link: https://lumenloop.com/projects/goldsky

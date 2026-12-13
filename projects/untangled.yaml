@@ -1,96 +1,73 @@
-title: Untangled
-type: project
-status: operating
-page: lumenloop.com/projects/untangled
-other_names:
+slug: untangled
+name: Untangled
+also_known_as:
   - Untangled Finance
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - APIs
+  - Asset Management
+  - DeFi
+  - Institutions
+  - Lending
+  - Real-World Assets
+  - Yield
+status: operating
+based_in: United Kingdom
+regions:
+  - Global
 description: Untangled Finance builds credit and yield infrastructure for institutions, including permissioned accounts for regulated assets, curated lending markets, strategy vaults, and OctoPos, an API for tracking DeFi positions and risk.
+tagline: Institutional credit, yield vaults, and DeFi risk API
+page: https://lumenloop.com/projects/untangled
+logo: https://lumenloop.com/projects/untangled/logo
 links:
   website:
-    - untangled.finance
+    - https://untangled.finance
   x:
-    - untangledfi
+    - https://x.com/untangledfi
   github:
-    - github.com/untangledfinance
-    - github.com/untangledfinance/soroban-vault-contract
+    - https://github.com/untangledfinance
+    - https://github.com/untangledfinance/soroban-vault-contract
   discord:
-    - discord.gg/neucRJEWHe
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/neucRJEWHe
   linkedin:
-    - linkedin.com/company/untangled-finance
-  farcaster: []
+    - https://linkedin.com/company/untangled-finance
   docs:
-    - docs.untangled.finance
+    - https://docs.untangled.finance
   blog:
-    - medium.com/untangledfin
-    - paragraph.com/@untangledcredio
-    - untangled.finance/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - APIs
-    - Asset Management
-    - DeFi
-    - Institutions
-    - Lending
-    - Real-World Assets
-    - Yield
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/untangled/github_avatar.png
-  icon: https://media.lumenloop.com/projects/untangled/github_avatar.png
-  logo: https://media.lumenloop.com/projects/untangled/logo.svg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Veridise Auditing Report for Untangled Finance
-      url: sorobansecurity.com/report/47
-      date: '2025-05-21'
-      auditor: Veridise
-    -
-      name: OctoLend - Untangled - Security Audit Report
-      url: sorobansecurity.com/report/75
-      date: '2026-03-20'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-    - 41
-    - 44
-    - Liquidity Award - '25 Q3
-  awarded_total: 445000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5hF8af5tfhSlT2
-    - communityfund.stellar.org/submissions/recOh9tgSDRC3elBf
-    - communityfund.stellar.org/submissions/recUpUVSNstKqoxlm
-    - communityfund.stellar.org/submissions/recd6Nbe9evnD4bAY
-  total_paid_usd: 445000
-funding: []
+    - https://medium.com/untangledfin
+    - https://paragraph.com/@untangledcredio
+    - https://untangled.finance/blog
+audits:
+  -
+    auditor: Veridise
+    date: '2025-05-21'
+    url: https://sorobansecurity.com/report/47
+  -
+    auditor: Runtime Verification
+    date: '2026-03-20'
+    url: https://sorobansecurity.com/report/75
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+      - 'SCF #41'
+      - 'SCF #44'
+      - Liquidity Award - '25 Q3
+    amount_usd: 445000
+    link: https://lumenloop.com/projects/untangled
 parts:
   -
     slug: octolend
     name: OctoLend
     kind: product
-    status: active
-    one_liner: Curated lending protocol with an earn vault, isolated single-asset lending markets and delegated collateral.
-    parent_part: null
+    tagline: Curated lending protocol with isolated markets and vaults
   -
     slug: octopos
     name: OctoPos
     kind: product
-    status: active
-    one_liner: DeFi position tracking, risk monitoring, NAV oracle and transaction-building API.
-    parent_part: null
-relations: []
+    tagline: DeFi position tracking, risk, and NAV oracle API
+    links:
+      docs:
+        - https://docs.untangled.finance/docs/octopos

@@ -1,49 +1,27 @@
-title: Lumenscan
+slug: lumenscan
+name: Lumenscan
 type: project
+category: Infrastructure & Services
+tags:
+  - Analytics
 status: shut_down
-page: lumenloop.com/projects/lumenscan
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Lumenscan is a ledger explorer for the Stellar network that allows users to explore and search for ledgers, transactions, operations, accounts, and assets.
+tagline: Ledger, transaction, account, and asset explorer
+page: https://lumenloop.com/projects/lumenscan
 links:
-  website: []
   x:
-    - lumenscan
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/lumenscan
   youtube:
-    - youtube.com/channel/ucbmdxdt34ei9o7rhhfeeb8a
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://youtube.com/channel/ucbmdxdt34ei9o7rhhfeeb8a
   blog:
-    - medium.com/lumenscan
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Analytics
-  operating_region:
-    - Global
-  based_in: France
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 4
-  awarded_total: 16973
-  submission_urls:
-    - communityfund.stellar.org/submissions/recP2TjM2jW0hPBrk
-  total_paid_usd: 16972.9
-funding: []
-parts: []
-relations: []
+    - https://medium.com/lumenscan
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #4'
+    amount_usd: 16973
+    link: https://lumenloop.com/projects/lumenscan

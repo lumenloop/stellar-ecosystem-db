@@ -1,51 +1,29 @@
-title: Ripio
+slug: ripio
+name: Ripio
 type: project
+category: Applications
+tags:
+  - Ramps
 status: operating
-page: lumenloop.com/projects/ripio
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Latin America
 description: Ripio is a cryptocurrency platform in Latin America, offering services such as buying, selling, and managing digital assets through its app and web platform.
+tagline: Latin American cryptocurrency buying and asset platform
+page: https://lumenloop.com/projects/ripio
+logo: https://lumenloop.com/projects/ripio/logo
 links:
   website:
-    - ripio.com
+    - https://ripio.com
   x:
-    - ripioapp
+    - https://x.com/ripioapp
   github:
-    - github.com/ripio
-  discord: []
+    - https://github.com/ripio
   telegram:
-    - t.me/+j7h4qmplnic2ndax
-  reddit: []
-  medium: []
+    - https://t.me/+j7h4qmplnic2ndax
   youtube:
-    - youtube.com/ripiotv
+    - https://youtube.com/ripiotv
   linkedin:
-    - linkedin.com/company/ripio
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/ripio
   blog:
-    - launchpad.ripio.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Ramps
-  operating_region:
-    - Latin America
-  based_in: Argentina
-images:
-  avatar: https://media.lumenloop.com/projects/ripio/github_avatar.png
-  icon: https://media.lumenloop.com/projects/ripio/apple_touch.webp
-  logo: https://media.lumenloop.com/projects/ripio/logo.svg
-  og_image: https://media.lumenloop.com/projects/ripio/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://launchpad.ripio.com/blog

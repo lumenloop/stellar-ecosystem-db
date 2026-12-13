@@ -1,69 +1,52 @@
-title: Raum Network
-type: project
-status: unknown
-page: lumenloop.com/projects/raum-network
-other_names:
+slug: raum-network
+name: Raum Network
+also_known_as:
   - RaumFi
   - Chrysalis
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Analytics
+  - DeFi
+  - Trading
+status: unknown
+based_in: India
+regions:
+  - Global
 description: Raum Network is an AI and blockchain development company building decentralized finance applications including RAUM CLMM DEX.
+tagline: AI and blockchain firm building a CLMM DEX and DeFi apps
+page: https://lumenloop.com/projects/raum-network
+logo: https://lumenloop.com/projects/raum-network/logo
 links:
   website:
-    - raum.network
+    - https://raum.network
   x:
-    - raumnetwork
+    - https://x.com/raumnetwork
   github:
-    - github.com/raum-network
-    - github.com/raum-network/raum-raumfi-core-v1
+    - https://github.com/raum-network
+    - https://github.com/raum-network/raum-raumfi-core-v1
   discord:
-    - discord.gg/3TRy4pzzHn
+    - https://discord.gg/3TRy4pzzHn
   telegram:
-    - t.me/raumnetwork
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/raumnetwork
   linkedin:
-    - linkedin.com/company/raum-network
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/raum-network
   blog:
-    - raumnetwork.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Analytics
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/raum-network/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/raum-network/github_avatar.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-    - 29
-  awarded_total: 99040
-  submission_urls:
-    - communityfund.stellar.org/submissions/recE9g5g3dHHxuMjq
-    - communityfund.stellar.org/submissions/reclPkvuD4iqLs6E5
-  total_paid_usd: 99040
-funding: []
+    - https://raumnetwork.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+      - 'SCF #29'
+    amount_usd: 99040
+    link: https://lumenloop.com/projects/raum-network
 parts:
   -
     slug: raum-clmm-dex
     name: RAUM CLMM DEX
     kind: product
-    status: active
-    one_liner: Concentrated-liquidity decentralized exchange interface built by Raum Network.
-    parent_part: null
-relations: []
+    tagline: Concentrated-liquidity decentralized exchange interface
+    links:
+      website:
+        - https://dex.raum.network

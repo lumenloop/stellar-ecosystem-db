@@ -1,62 +1,27 @@
-title: Wave
+slug: wave
+name: Wave
 type: project
+category: Applications
+tags:
+  - Payments
 status: unknown
-page: lumenloop.com/projects/wave
-other_names: null
-parent: null
+based_in: Uganda
+regions:
+  - Africa
 description: Wave is a mobile money service operating in Africa, allowing users to deposit, withdraw, pay bills, and send money with minimal fees.
+tagline: Low-fee mobile money and bill-pay service in Africa
+page: https://lumenloop.com/projects/wave
+logo: https://lumenloop.com/projects/wave/logo
 links:
   website:
-    - wave.com
+    - https://wave.com
   x:
-    - wave_ug
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://x.com/wave_ug
   blog:
-    - wave.com/en/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-  operating_region:
-    - Africa
-  based_in: Uganda
-images:
-  icon: https://media.lumenloop.com/projects/wave/favicon.png
-  logo: https://media.lumenloop.com/projects/wave/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://wave.com/en/blog
 funding:
   -
-    id: 01a26beb-a18c-7270-ba64-a6ee42aef957
-    program: enterprise_fund
-    recipient: Wave
-    title: $5M Enterprise Fund investment
-    summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in African mobile money platform Wave in October 2022 to expand low-cost digital financial services.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2022-10-24'
     amount_usd: 5000000
-    undisclosed: false
-    announced_on: '2022-10-24'
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-5
-      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-5

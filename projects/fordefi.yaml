@@ -1,54 +1,34 @@
-title: Fordefi
+slug: fordefi
+name: Fordefi
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Custody
+  - DeFi
+  - Institutions
+  - Security
+  - Wallets
 status: operating
-page: lumenloop.com/projects/fordefi
-other_names: null
-parent: Paxos
+based_in: United States
+regions:
+  - Global
 description: Institutional MPC wallet and DeFi security platform owned by Paxos, supporting Stellar mainnet, XLM, classic assets, Soroban tokens, and policy-governed dApp transactions.
+tagline: Institutional MPC wallet and DeFi security platform
+page: https://lumenloop.com/projects/fordefi
+logo: https://lumenloop.com/projects/fordefi/logo
 links:
   website:
-    - fordefi.com
+    - https://www.fordefi.com
   x:
-    - fordefihq
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/fordefihq
   linkedin:
-    - linkedin.com/company/fordefi
-  farcaster: []
+    - https://linkedin.com/company/fordefi
   docs:
-    - docs.fordefi.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Custody
-    - DeFi
-    - Institutions
-    - Security
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a25ceb-f4e8-712e-8a39-b5ff81ee4532/logo/750753b443c45ccb/2026-12-09T22-28-58-978Z-f8186889272bb6dd.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://docs.fordefi.com
+related:
   -
+    project: gami-labs
+    relation: used_by
+  -
+    project: paxos
     relation: part_of
-    source_part: null
-    target: paxos
-    target_part: null

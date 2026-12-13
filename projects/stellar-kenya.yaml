@@ -1,46 +1,20 @@
-title: Stellar Kenya
+slug: stellar-kenya
+name: Stellar Kenya
 type: chapter
+category: Education & Community
+tags:
+  - Community
 status: unknown
-page: lumenloop.com/projects/stellar-kenya
-other_names: null
-parent: null
+based_in: Kenya
+regions:
+  - Africa
 description: The Stellar Ambassador Program's chapter in Kenya.
+tagline: Ambassador Program chapter in Kenya
+page: https://lumenloop.com/projects/stellar-kenya
 links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
   other:
-    - luma.com/user/stellareastafri
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Africa
-  based_in: Kenya
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://luma.com/user/stellareastafri
+related:
   -
+    project: stellar-ambassador-program
     relation: affiliated_with
-    source_part: null
-    target: stellar-ambassador-program
-    target_part: null

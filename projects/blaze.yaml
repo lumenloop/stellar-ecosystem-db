@@ -1,77 +1,44 @@
-title: Blaze
+slug: blaze
+name: Blaze
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/blaze
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Europe
+  - Latin America
+  - North America
 description: Blaze is a financial technology company offering a global payments app designed for modern nomads, enabling users to send and receive funds across multiple currencies instantly and with minimal fees.
+tagline: Global multi-currency payments app for digital nomads
+page: https://lumenloop.com/projects/blaze
+logo: https://lumenloop.com/projects/blaze/logo
 links:
   website:
-    - blaze.money
+    - https://blaze.money
   x:
-    - blaze_payments
+    - https://x.com/blaze_payments
   github:
-    - github.com/blaze-xyz
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/blaze-xyz
   linkedin:
-    - linkedin.com/company/useblazeapp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/useblazeapp
   blog:
-    - blaze.money/blog
-  other: []
+    - https://blaze.money/blog
   instagram:
-    - blaze.payments
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Wallets
-  operating_region:
-    - Europe
-    - Latin America
-    - North America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/blaze/github_avatar.png
-  icon: https://media.lumenloop.com/projects/blaze/favicon.ico
-  og_image: https://media.lumenloop.com/projects/blaze/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-    - 24
-  awarded_total: 180000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recQVkzclAdYosQ1y
-    - communityfund.stellar.org/submissions/recxcytdsU9FsAjTA
-  total_paid_usd: 180000
+    - https://instagram.com/blaze.payments
 funding:
   -
-    id: 01a26beb-e2e2-7204-96b8-7a5a28091a2f
-    program: enterprise_fund
-    recipient: Blaze
-    title: $250K Matching Fund investment
-    summary: The Stellar Development Foundation invested $250,000 from its Matching Fund in Blaze during Q3 2024 to support USDC-based global payments on Stellar.
-    track: matching_fund
-    instrument: equity
+    program: SCF
+    rounds:
+      - 'SCF #18'
+      - 'SCF #24'
+    amount_usd: 180000
+    link: https://lumenloop.com/projects/blaze
+  -
+    program: Stellar Enterprise Fund
+    date: '2024-11-07'
     amount_usd: 250000
-    undisclosed: false
-    announced_on: '2024-11-07'
-    standing: active
-    acquirer: null
-    note: Named on the Q3 2024 quarterly review.
-    sources:
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
-parts: []
-relations: []
+    link: https://lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904

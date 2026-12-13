@@ -1,50 +1,27 @@
-title: TERWA
+slug: terwa
+name: TERWA
 type: project
+category: Financial Protocols
+tags:
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/terwa
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: TERWA is an en primeur platform for buying fine wine allocations reserved directly from estates, run by the Bordeaux wine merchant BTC-WINE. Buyers pay with stablecoins and receive a certificate of ownership in their wallet for a set of bottles across several vintages, which they can have delivered at each release, keep or resell.
+tagline: Tokenized en primeur fine wine allocation platform
+page: https://lumenloop.com/projects/terwa
+logo: https://lumenloop.com/projects/terwa/logo
 links:
   website:
-    - terwa.io
-  x: []
+    - https://terwa.io
   github:
-    - github.com/btc-wine/terwa-rwa-vault
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-03c8-7594-b835-badfde83fe7b/logo/6a8d5ef8a5dd847f/2026-12-06T09-20-32-466Z-4f4176a3f1b8766f.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 97240
-  submission_urls:
-    - communityfund.stellar.org/submissions/recub0G7qf25j381y
-  total_paid_usd: 97240
-funding: []
-parts: []
-relations: []
+    - https://github.com/btc-wine/terwa-rwa-vault
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 97240
+    link: https://lumenloop.com/projects/terwa

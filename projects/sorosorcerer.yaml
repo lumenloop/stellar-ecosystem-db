@@ -1,52 +1,32 @@
-title: Sorosorcerer
-type: project
-status: unknown
-page: lumenloop.com/projects/sorosorcerer
-other_names:
+slug: sorosorcerer
+name: Sorosorcerer
+also_known_as:
   - Sorosorcerer.com
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Smart Contracts
+status: unknown
+based_in: Netherlands
+regions:
+  - Global
 description: An easy to use tool to develop smart contracts on soroban for use-case builders with secure and vetted code.
+tagline: Vetted smart contract development tool for Soroban
+page: https://lumenloop.com/projects/sorosorcerer
 links:
   website:
-    - sorosorcerer.com
+    - https://sorosorcerer.com
   x:
-    - efikodlt
+    - https://x.com/efikodlt
   github:
-    - github.com/nossicasystems/soroban_extend
+    - https://github.com/nossicasystems/soroban_extend
   discord:
-    - discord.gg/5mxkqwax7f
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Netherlands
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 40000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recMrJRtoPBpXYIMY
-  total_paid_usd: 40000
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/5mxkqwax7f
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 40000
+    link: https://lumenloop.com/projects/sorosorcerer

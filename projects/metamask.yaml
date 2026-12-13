@@ -1,46 +1,24 @@
-title: MetaMask
+slug: metamask
+name: MetaMask
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Wallets
 status: operating
-page: lumenloop.com/projects/metamask
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Self-custodial multi-chain crypto wallet for mobile and browser that natively supports Stellar (XLM, trustline assets, and Soroban tokens) alongside Ethereum and other networks.
+tagline: Self-custodial multi-chain mobile and browser wallet
+page: https://lumenloop.com/projects/metamask
+logo: https://lumenloop.com/projects/metamask/logo
 links:
   website:
-    - metamask.io
+    - https://metamask.io
   x:
-    - metamask
+    - https://x.com/metamask
   github:
-    - github.com/metamask
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/metamask
   docs:
-    - docs.metamask.io
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a25ce3-1b73-7129-a87a-07c520c32615/logo/cb7f933b7f1794d4/2026-12-09T22-19-30-903Z-b5b6c401aecde68e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.metamask.io

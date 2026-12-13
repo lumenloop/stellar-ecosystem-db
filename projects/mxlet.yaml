@@ -1,49 +1,25 @@
-title: MXlet
+slug: mxlet
+name: MXlet
 type: project
+category: Applications
+tags:
+  - Custody
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/mxlet
-other_names: null
-parent: null
+regions:
+  - Global
 description: MXlet is an open-source hardware wallet project that turns low-cost, off-the-shelf hardware devices into self-custodial cryptocurrency signing wallets.
+tagline: Open-source self-custodial hardware signing wallet
+page: https://lumenloop.com/projects/mxlet
 links:
   website:
-    - xlet.io
-  x: []
+    - https://xlet.io
   github:
-    - github.com/mattpearce/xlet
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Custody
-    - Wallets
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 5
-  awarded_total: 19229
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5yVPK5GlSQgpOG
-  total_paid_usd: 19229.23
-funding: []
-parts: []
-relations: []
+    - https://github.com/mattpearce/xlet
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #5'
+    amount_usd: 19229
+    link: https://lumenloop.com/projects/mxlet

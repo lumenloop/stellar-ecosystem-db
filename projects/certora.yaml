@@ -1,48 +1,24 @@
-title: Certora
+slug: certora
+name: Certora
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/certora
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Formal verification tools and smart contract audits that identify vulnerabilities with mathematical certainty.
+tagline: Formal verification tools and smart contract audits
+page: https://lumenloop.com/projects/certora
+logo: https://lumenloop.com/projects/certora/logo
 links:
   website:
-    - certora.com
+    - https://certora.com
   x:
-    - certora
-  github: []
+    - https://x.com/certora
   discord:
-    - discord.gg/certora
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/certora
   youtube:
-    - youtube.com/@certora/videos
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/certora/favicon.ico
-  logo: https://media.lumenloop.com/projects/certora/logo.png
-  og_image: https://media.lumenloop.com/projects/certora/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://youtube.com/@certora/videos

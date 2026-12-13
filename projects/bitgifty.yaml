@@ -1,55 +1,33 @@
-title: BitGifty
+slug: bitgifty
+name: BitGifty
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
 status: unknown
-page: lumenloop.com/projects/bitgifty
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: BitGifty is a crypto utility and payments app for Africa. Users can send crypto gift cards by email and pay for airtime, mobile data, electricity, and TV bills, while businesses can accept crypto payments.
+tagline: Crypto gift cards and utility bill payments for Africa
+page: https://lumenloop.com/projects/bitgifty
+logo: https://lumenloop.com/projects/bitgifty/logo
 links:
   website:
-    - bitgifty.com
+    - https://bitgifty.com
   x:
-    - bitgifty
+    - https://x.com/bitgifty
   github:
-    - github.com/damzylance/bigiftyxsoroban
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/damzylance/bigiftyxsoroban
   linkedin:
-    - linkedin.com/company/bitgifty
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/bitgifty
   instagram:
-    - bitgifty
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/bitgifty/favicon.ico
-  logo: https://media.lumenloop.com/projects/bitgifty/logo.png
-  og_image: https://media.lumenloop.com/projects/bitgifty/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 35200
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUleqROhGvokHEf
-  total_paid_usd: 35200
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/bitgifty
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 35200
+    link: https://lumenloop.com/projects/bitgifty

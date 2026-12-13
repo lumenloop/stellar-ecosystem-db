@@ -1,55 +1,33 @@
-title: Astrograph
+slug: astrograph
+name: Astrograph
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Indexing
 status: shut_down
-page: lumenloop.com/projects/astrograph
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Astrograph is a GraphQL server for the Stellar network that simplifies the development of Stellar-based applications by providing a single interface to access both current and historical ledger data, including real-time updates.
+tagline: GraphQL server for live and historical ledger data
+page: https://lumenloop.com/projects/astrograph
+logo: https://lumenloop.com/projects/astrograph/logo
 links:
   website:
-    - astrograph.io
+    - https://astrograph.io
   x:
-    - evilmartians
+    - https://x.com/evilmartians
   github:
-    - github.com/astroband/astrograph
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/astroband/astrograph
   youtube:
-    - youtube.com/@evil.martians
+    - https://youtube.com/@evil.martians
   linkedin:
-    - linkedin.com/company/evil-martians
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Indexing
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/astrograph/github_avatar.png
-  icon: https://media.lumenloop.com/projects/astrograph/github_avatar.png
-  og_image: https://media.lumenloop.com/projects/astrograph/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 1
-  awarded_total: 10051
-  submission_urls:
-    - communityfund.stellar.org/submissions/recpR7pkCjncJOfT3
-  total_paid_usd: 10050.82
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/evil-martians
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #1'
+    amount_usd: 10051
+    link: https://lumenloop.com/projects/astrograph

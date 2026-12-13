@@ -1,67 +1,28 @@
-title: Securrency
+slug: securrency
+name: Securrency
 type: project
+category: Infrastructure & Services
+tags:
+  - Asset Management
+  - Compliance
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: acquired
-page: lumenloop.com/projects/securrency
-other_names: null
-parent: DTCC
+based_in: United States
+regions:
+  - Global
 description: Fintech and regtech platform for automated compliance, digital securities issuance, and tokenized real-world asset management for financial institutions.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Asset Management
-    - Compliance
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-eb5d-754d-8f52-2dc5510aa03c/logo/1d342b7083b6e783/2026-12-13T18-58-48-292Z-49c6537941a0d2ed.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+tagline: Automated compliance and digital securities platform
+page: https://lumenloop.com/projects/securrency
+logo: https://lumenloop.com/projects/securrency/logo
 funding:
   -
-    id: 01a26beb-8d2d-778d-a990-f8633bba636d
-    program: enterprise_fund
-    recipient: Securrency
-    title: Enterprise Fund investment in Securrency
-    summary: The Stellar Development Foundation invested in institutional tokenization platform Securrency in Q3 2022 through its Enterprise Fund; DTCC later acquired Securrency in December 2023 and rebranded it as DTCC Digital Assets.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2022-10-31'
     amount_usd: 5000000
-    undisclosed: false
-    announced_on: '2022-10-31'
-    standing: exited
-    acquirer: DTCC
-    note: Named on the Q3 2022 quarterly review; Securrency was acquired by DTCC in 2023.
-    sources:
-      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022
-      - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
-parts: []
-relations:
+    link: https://lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022
+related:
   -
+    project: dtcc
     relation: part_of
-    source_part: null
-    target: dtcc
-    target_part: null

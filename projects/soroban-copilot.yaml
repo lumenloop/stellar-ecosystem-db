@@ -1,41 +1,16 @@
-title: Soroban Copilot
+slug: soroban-copilot
+name: Soroban Copilot
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/soroban-copilot
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Collection of no_std Rust packages focused on making Soroban development easier.
+tagline: Collection of no_std Rust packages for Soroban
+page: https://lumenloop.com/projects/soroban-copilot
 links:
-  website: []
-  x: []
   github:
-    - github.com/mootz12/soroban-copilot
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/mootz12/soroban-copilot

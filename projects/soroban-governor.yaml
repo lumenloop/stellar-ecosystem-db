@@ -1,73 +1,50 @@
-title: Soroban Governor
-type: project
-status: unknown
-page: lumenloop.com/projects/soroban-governor
-other_names:
+slug: soroban-governor
+name: Soroban Governor
+also_known_as:
   - Soroban Governor DAO
-parent: Script3
+type: project
+category: Developer Tooling
+tags:
+  - Governance
+  - SDKs
+  - Smart Contracts
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: Open source, flexible, fully functional DAO smart contract framework inspired by the OpenZeppelin Governor.
+tagline: Open-source DAO governance smart contract framework
+page: https://lumenloop.com/projects/soroban-governor
+logo: https://lumenloop.com/projects/soroban-governor/logo
 links:
   website:
-    - governance.script3.io
+    - https://governance.script3.io
   x:
-    - script3official
+    - https://x.com/script3official
   github:
-    - github.com/script3/soroban-governor
+    - https://github.com/script3/soroban-governor
   discord:
-    - discord.gg/mjaDazYJGq
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://discord.gg/mjaDazYJGq
   blog:
-    - script3.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Governance
-    - SDKs
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/soroban-governor/github_avatar.png
-  icon: https://media.lumenloop.com/projects/soroban-governor/apple_touch.png
-  logo: https://media.lumenloop.com/projects/soroban-governor/logo.svg
-mainnet:
-  tokens:
-    -
-      code: YBX
-      issuer: GBUYYBXWCLT2MOSSHRFCKMEDFOVSCAXNIEW424GLN666OEXHAAWBDYMX
-      decimals: 7
-  audits:
-    -
-      name: Soroban Governor Security Assessment
-      url: sorobansecurity.com/report/25
-      date: '2024-07-03'
-      auditor: OtterSec
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-    - 24
-  awarded_total: 111300
-  submission_urls:
-    - communityfund.stellar.org/submissions/recB4ormy61AOrN5I
-    - communityfund.stellar.org/submissions/recsEVEThwFT4tSNI
-  total_paid_usd: 111300
-funding: []
-parts: []
-relations:
+    - https://script3.medium.com
+tokens:
   -
+    code: YBX
+    issuer: GBUYYBXWCLT2MOSSHRFCKMEDFOVSCAXNIEW424GLN666OEXHAAWBDYMX
+audits:
+  -
+    auditor: OtterSec
+    date: '2024-07-03'
+    url: https://sorobansecurity.com/report/25
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+      - 'SCF #24'
+    amount_usd: 111300
+    link: https://lumenloop.com/projects/soroban-governor
+related:
+  -
+    project: script3
     relation: part_of
-    source_part: null
-    target: script3
-    target_part: null

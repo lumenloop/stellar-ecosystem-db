@@ -1,59 +1,39 @@
-title: IRL
-type: project
-status: unknown
-page: lumenloop.com/projects/irl
-other_names:
+slug: irl
+name: IRL
+also_known_as:
   - Refraction
-parent: null
+type: project
+category: Applications
+tags:
+  - Community
+  - Creators
+  - Merchant Payments
+  - NFTs
+status: unknown
+based_in: Canada
+regions:
+  - Global
 description: Membership and rewards program for music, art and nightlife, where members check in at partner venues and events to earn points and redeem perks such as guest-list spots, drinks and hotel discounts, alongside city guides and an events calendar.
+tagline: Music, art, and nightlife membership and rewards app
+page: https://lumenloop.com/projects/irl
+logo: https://lumenloop.com/projects/irl/logo
 links:
   website:
-    - irl.energy
+    - https://irl.energy
   x:
-    - refraction_irl
+    - https://x.com/refraction_irl
   github:
-    - github.com/hurley87/refraction
-  discord: []
+    - https://github.com/hurley87/refraction
   telegram:
-    - t.me/irlnetwork
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/irlnetwork
   linkedin:
-    - linkedin.com/company/irl-energy
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/irl-energy
   blog:
-    - substack.com/@refractiondao
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Community
-    - Creators
-    - Merchant Payments
-    - NFTs
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  icon: https://media.lumenloop.com/projects/irl/favicon.ico
-  logo: https://media.lumenloop.com/projects/irl/logo.png
-  og_image: https://media.lumenloop.com/projects/irl/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 137000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recL4aQ2cvJ6cIOW5
-  total_paid_usd: 137000
-funding: []
-parts: []
-relations: []
+    - https://substack.com/@refractiondao
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 137000
+    link: https://lumenloop.com/projects/irl

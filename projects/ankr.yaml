@@ -1,47 +1,25 @@
-title: Ankr
+slug: ankr
+name: Ankr
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Developer Tools
+  - RPC
 status: operating
-page: lumenloop.com/projects/ankr
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Decentralized Web3 infrastructure provider offering public, premium, and archive Stellar Soroban RPC and Horizon API endpoints.
+tagline: Decentralized Soroban RPC and Horizon API provider
+page: https://lumenloop.com/projects/ankr
+logo: https://lumenloop.com/projects/ankr/logo
 links:
   website:
-    - ankr.com
+    - https://www.ankr.com
   x:
-    - ankr
+    - https://x.com/ankr
   github:
-    - github.com/ankr-network
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/ankr-network
   docs:
-    - ankr.com/docs/rpc-service/chains/chains-api/stellar/
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Developer Tools
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a25cff-2b71-7852-af48-2889029aead0/logo/c6b55456df5bf940/2026-12-09T22-50-19-813Z-f94d2a1e888406a0.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://www.ankr.com/docs/rpc-service/chains/chains-api/stellar/

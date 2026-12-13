@@ -1,55 +1,32 @@
-title: Ziriz
+slug: ziriz
+name: Ziriz
 type: project
+category: Applications
+tags:
+  - Creators
 status: unknown
-page: lumenloop.com/projects/ziriz
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: ZiRiZ is a digital collectibles platform for collaborative communities, enabling creators and fans to mint and share open-edition collectibles with ongoing creator rewards.
+tagline: Open-edition digital collectibles with creator rewards
+page: https://lumenloop.com/projects/ziriz
+logo: https://lumenloop.com/projects/ziriz/logo
 links:
   website:
-    - ziriz.app
+    - https://ziriz.app
   x:
-    - ziriz_app
+    - https://x.com/ziriz_app
   github:
-    - github.com/zirizapp
-  discord: []
+    - https://github.com/zirizapp
   telegram:
-    - t.me/zirizapp
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
+    - https://t.me/zirizapp
   linktree:
-    - ziriz
-attributes:
-  category: Applications
-  tags:
-    - Creators
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/ziriz/github_avatar.png
-  icon: https://media.lumenloop.com/projects/ziriz/github_avatar.png
-  logo: https://media.lumenloop.com/projects/ziriz/logo.jpg
-  og_image: https://media.lumenloop.com/projects/ziriz/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-  awarded_total: 48000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recjUkhIRe4D2YrhY
-  total_paid_usd: 48000
-funding: []
-parts: []
-relations: []
+    - https://linktr.ee/ziriz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+    amount_usd: 48000
+    link: https://lumenloop.com/projects/ziriz

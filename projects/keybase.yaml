@@ -1,47 +1,23 @@
-title: Keybase
+slug: keybase
+name: Keybase
 type: project
+category: Applications
+tags:
+  - Creators
+  - Identity
+  - Security
 status: acquired
-page: lumenloop.com/projects/keybase
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Encrypted messaging, file storage, and identity platform using public key cryptography for individuals, teams, and communities.
+tagline: Encrypted messaging, file storage, and identity platform
+page: https://lumenloop.com/projects/keybase
+logo: https://lumenloop.com/projects/keybase/logo
 links:
   website:
-    - keybase.io
-  x: []
+    - https://keybase.io
   github:
-    - github.com/keybase/client
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://github.com/keybase/client
   blog:
-    - keybase.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Creators
-    - Identity
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/keybase/keybase-github_avatar-tgb1is.webp
-  icon: https://media.lumenloop.com/projects/keybase/keybase-github_avatar-tgb1is.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://keybase.io/blog

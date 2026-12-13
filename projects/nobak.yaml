@@ -1,52 +1,30 @@
-title: Nobak
+slug: nobak
+name: Nobak
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Lending
+  - Wallet Infrastructure
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/nobak
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Global
 description: Non-custodial wallet signer for the Stellar network with DeFi lending capabilities powered by Soroban.
+tagline: Non-custodial wallet signer with Soroban DeFi lending
+page: https://lumenloop.com/projects/nobak
 links:
   website:
-    - nobak.net
-  x: []
+    - https://nobak.net
   github:
-    - github.com/nobak-net
+    - https://github.com/nobak-net
   discord:
-    - discord.gg/gr5cb3y2
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Lending
-    - Wallet Infrastructure
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Argentina
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-  awarded_total: 34500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recsBO1vLdYFZMucB
-  total_paid_usd: 34500
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/gr5cb3y2
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+    amount_usd: 34500
+    link: https://lumenloop.com/projects/nobak

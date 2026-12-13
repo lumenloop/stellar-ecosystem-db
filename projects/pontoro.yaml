@@ -1,62 +1,28 @@
-title: Pontoro
+slug: pontoro
+name: Pontoro
 type: project
+category: Financial Protocols
+tags:
+  - Asset Management
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/pontoro
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Pontoro builds tokenized liquidity and distribution infrastructure for private market funds. Its Automated Liquidity Pools pair liquid money market assets with private fund interests using rules-based pricing and redemption management.
+tagline: Tokenized liquidity infrastructure for private funds
+page: https://lumenloop.com/projects/pontoro
+logo: https://lumenloop.com/projects/pontoro/logo
 links:
   website:
-    - pontoro.com
-  x: []
+    - https://pontoro.com
   github:
-    - github.com/pontoro
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Asset Management
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a259d3-ffb9-774d-af17-f23e9e8b7192/logo/807f7a250565777c/2026-12-09T08-04-37-898Z-eaaf7acd0797b4e7.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://github.com/pontoro
 funding:
   -
-    id: 01a26beb-d8bb-7c47-a604-d7a5db18f75b
-    program: enterprise_fund
-    recipient: Pontoro
-    title: Enterprise Fund Investment in Pontoro
-    summary: The Stellar Development Foundation invested an undisclosed amount in Pontoro through the Enterprise Fund to support tokenized liquidity infrastructure for private market funds on Stellar.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2026-10
     amount_usd: null
-    undisclosed: true
-    announced_on: 2026-10
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - lumenloop.com/news/tokenization-gave-private-assets-rails-pontoro-building
-parts: []
-relations: []
+    link: https://lumenloop.com/news/tokenization-gave-private-assets-rails-pontoro-building

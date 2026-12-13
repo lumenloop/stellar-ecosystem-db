@@ -1,55 +1,33 @@
-title: Tilt Pay
+slug: tilt-pay
+name: Tilt Pay
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Freelance
+  - Merchant Payments
+  - Payments
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/tilt-pay
-other_names: null
-parent: null
+regions:
+  - Global
 description: Tilt Pay is a mobile payments app with NFC Tap-to-Pay that needs no card or terminal, plus instant transfers and USD/EUR accounts for freelancers, travelers and merchants.
+tagline: Mobile NFC Tap-to-Pay app with USD and EUR accounts
+page: https://lumenloop.com/projects/tilt-pay
+logo: https://lumenloop.com/projects/tilt-pay/logo
 links:
   website:
-    - tilt-pay.com
+    - https://tilt-pay.com
   x:
-    - tiltpay
+    - https://x.com/tiltpay
   github:
-    - github.com/e2liotp/tiltpayappstellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/e2liotp/tiltpayappstellar
   linkedin:
-    - linkedin.com/company/tilt-pay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Freelance
-    - Merchant Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-141d-7a08-8df0-1f0112467dc7/logo/0726cc619d91bb90/2026-12-06T09-20-22-376Z-f47f1ee61566df93.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 124000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTMTs7sqkQJZdgc
-  total_paid_usd: 74400
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/tilt-pay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 124000
+    link: https://lumenloop.com/projects/tilt-pay

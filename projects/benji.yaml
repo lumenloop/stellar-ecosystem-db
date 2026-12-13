@@ -1,70 +1,31 @@
-title: Benji
+slug: benji
+name: Benji
 type: project
+category: Financial Protocols
+tags:
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/benji
-other_names: null
-parent: Franklin Templeton
+based_in: United States
+regions:
+  - North America
 description: Benji Investments is a platform developed by Franklin Templeton that allows investors to access tokenized securities and cryptocurrencies, including the Franklin OnChain U.S. Government Money Fund (FOBXX). This fund is natively issued on the Stellar blockchain, making it the first U.S.-registered mutual fund to process transactions and record share ownership on a public blockchain.
+tagline: Franklin Templeton platform for tokenized money funds
+page: https://lumenloop.com/projects/benji
+logo: https://lumenloop.com/projects/benji/logo
 links:
   website:
-    - digitalassets.franklintempleton.com
+    - https://digitalassets.franklintempleton.com
   x:
-    - fti_da
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/benji/apple_touch.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/fti_da
 funding:
   -
-    id: 01a26f4b-a55c-70df-ac53-a6078dc18214
-    program: sdf_treasury
-    recipient: Franklin Templeton
-    title: $20M treasury allocation to Franklin OnChain U.S. Government Money Fund (FOBXX)
-    summary: The Stellar Development Foundation allocated $20 million from its treasury into Franklin Templeton's Franklin OnChain U.S. Government Money Fund (FOBXX), a tokenized U.S. Treasury money market fund natively recorded on Stellar.
-    track: null
-    instrument: asset_allocation
+    program: SDF operational treasury
+    date: '2023-04-24'
     amount_usd: 20000000
-    undisclosed: false
-    announced_on: '2023-04-24'
-    standing: active
-    acquirer: null
-    note: SDF operational treasury cash allocation into Franklin Templeton's FOBXX (BENJI) tokenized money market fund on Stellar.
-    sources:
-      - wealthmanagement.com/crypto/franklin-templeton-says-its-money-market-fund-is-attracting-crypto-assets
-      - lumenloop.com/news/stellar-foundation-head-still-bullish-us-stablecoin-law-2023
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/21209bc9698339b6cf1febd5ea5d2f5abecf2100.pdf
-      - lumenloop.com/news/franklin-templeton-stellar-development-foundation-mark-five
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
-parts: []
-relations:
+    link: https://www.wealthmanagement.com/crypto/franklin-templeton-says-its-money-market-fund-is-attracting-crypto-assets
+related:
   -
+    project: franklin-templeton
     relation: part_of
-    source_part: null
-    target: franklin-templeton
-    target_part: null

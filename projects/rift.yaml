@@ -1,56 +1,35 @@
-title: Rift
-type: project
-status: operating
-page: lumenloop.com/projects/rift
-other_names:
+slug: rift
+name: Rift
+also_known_as:
   - Rift Finance
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Stablecoins
+status: operating
+regions:
+  - Africa
 description: Rift is a stablecoin payments and trade settlement platform for East African businesses and wallets. On Stellar, it combines a daily Soroban netting contract, a USDC liquidity pool, passkey smart accounts with sponsored fees, Kenyan and Tanzanian shilling anchor rails, and Circle CCTP transfers from Base.
+tagline: Stablecoin payments and settlement for East Africa
+page: https://lumenloop.com/projects/rift
+logo: https://lumenloop.com/projects/rift/logo
 links:
   website:
-    - riftfi.com
+    - https://riftfi.com
   x:
-    - tryrift
+    - https://x.com/tryrift
   github:
-    - github.com/rift-fi
-  discord: []
+    - https://github.com/rift-fi
   telegram:
-    - t.me/+b8abu5ejptsymwe8
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a26847-7179-779e-b563-5f6c86e60b10/logo/5ee6f38eb9b76ab8/2026-12-12T03-25-01-692Z-45e511810a88dced.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 46
-  awarded_total: 81000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recxaTXkrsTaA5kOt
-  total_paid_usd: 0
-funding: []
-parts: []
-relations: []
+    - https://t.me/+b8abu5ejptsymwe8
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 81000
+    link: https://lumenloop.com/projects/rift

@@ -1,51 +1,27 @@
-title: Digicus
+slug: digicus
+name: Digicus
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Smart Contracts
 status: shut_down
-page: lumenloop.com/projects/digicus
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Digicus, Scratch for smart contracts, simplifies contract creation and modification via an intuitive, Lego-like graphical interface.
+tagline: Visual block-based builder for smart contracts
+page: https://lumenloop.com/projects/digicus
 links:
-  website: []
-  x: []
   github:
-    - github.com/spaced-out-thoughts-dev-foundation
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://github.com/spaced-out-thoughts-dev-foundation
   blog:
-    - spaced-out-thoughts-dev-foundation.github.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-    - 29
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recF2pa0KGpGBfFBP
-    - communityfund.stellar.org/submissions/recoFbY3txQwrt3p2
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://spaced-out-thoughts-dev-foundation.github.io/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+      - 'SCF #29'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/digicus

@@ -1,52 +1,30 @@
-title: ZettaBlock
+slug: zettablock
+name: ZettaBlock
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
 status: unknown
-page: lumenloop.com/projects/zettablock
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: ZettaBlock offers APIs for querying and analyzing Stellar on-chain data, enabling developers to build data-driven applications on the Stellar network. It simplifies access to transaction insights, account activity, and network analytics without requiring extensive infrastructure setup.
+tagline: APIs for querying and analyzing on-chain ledger data
+page: https://lumenloop.com/projects/zettablock
+logo: https://lumenloop.com/projects/zettablock/logo
 links:
   website:
-    - zettablock.com
+    - https://zettablock.com
   x:
-    - zettablockhq
+    - https://x.com/zettablockhq
   github:
-    - github.com/zettablock
+    - https://github.com/zettablock
   discord:
-    - discord.gg/zettablock
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/zettablock
   youtube:
-    - youtube.com/channel/UCZ7OYTGcXA93faGcmnyjTzw
+    - https://youtube.com/channel/UCZ7OYTGcXA93faGcmnyjTzw
   linkedin:
-    - linkedin.com/company/zettablockhq
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/zettablockhq
   blog:
-    - blog.zettablock.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/zettablock/github_avatar.png
-  icon: https://media.lumenloop.com/projects/zettablock/favicon.svg
-  logo: https://media.lumenloop.com/projects/zettablock/logo.svg
-  og_image: https://media.lumenloop.com/projects/zettablock/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.zettablock.com

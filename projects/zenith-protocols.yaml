@@ -1,46 +1,31 @@
-title: Zenith Protocols
+slug: zenith-protocols
+name: Zenith Protocols
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Smart Contracts
+  - Trading
 status: operating
-page: lumenloop.com/projects/zenith-protocols
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Zenith Protocols is a DeFi engineering team building financial protocols on Stellar (Soroban), including the Zenex perpetual futures exchange and OrbitCDP, and maintaining the Blend lending protocol.
+tagline: DeFi studio building Soroban perps, CDPs, and lending
+page: https://lumenloop.com/projects/zenith-protocols
+logo: https://lumenloop.com/projects/zenith-protocols/logo
 links:
-  website: []
   x:
-    - zenithprotocols
+    - https://x.com/zenithprotocols
   github:
-    - github.com/zenith-protocols
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Smart Contracts
-    - Trading
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/01a2572e-b6d2-7f74-8d9f-c209fb6b8d2e/icon/a762d07fcd5c06ac/2026-12-08T19-44-17-559Z-c07f29be01b8c9ab.png
-  logo: https://media.lumenloop.com/projects/01a2572e-b6d2-7f74-8d9f-c209fb6b8d2e/logo/222212b34b3fe124/2026-12-08T19-44-17-861Z-e6c4f81f5569d9ff.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/zenith-protocols
+related:
+  -
+    project: blend
+    relation: affiliated_with
+  -
+    project: orbitcdp
+    relation: has_part
+  -
+    project: zenex
+    relation: has_part

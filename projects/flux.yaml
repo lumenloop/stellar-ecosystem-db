@@ -1,54 +1,33 @@
-title: Flux
+slug: flux
+name: Flux
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Remittances
 status: unknown
-page: lumenloop.com/projects/flux
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Crypto and fiat app built for everyday local and international payments.
+tagline: Crypto and fiat app for local and global payments
+page: https://lumenloop.com/projects/flux
+logo: https://lumenloop.com/projects/flux/logo
 links:
   website:
-    - iflux.app
+    - https://iflux.app
   x:
-    - ifluxdotapp
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/ifluxdotapp
   linkedin:
-    - linkedin.com/company/iflux-pay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/iflux-pay
   instagram:
-    - ifluxdotapp
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Remittances
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/flux/apple_touch.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-  awarded_total: 38000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recKRR940Gb200ZlO
-  total_paid_usd: 38000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/ifluxdotapp
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+    amount_usd: 38000
+    link: https://lumenloop.com/projects/flux

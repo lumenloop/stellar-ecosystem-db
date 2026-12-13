@@ -1,52 +1,31 @@
-title: STOCKen CAPITAL
-type: project
-status: shut_down
-page: lumenloop.com/projects/stocken-capital
-other_names:
+slug: stocken-capital
+name: STOCKen CAPITAL
+also_known_as:
   - STOCKen CAPITAL Legaltech
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Governance
+  - Tokenization
+  - Trading
+status: shut_down
+based_in: Spain
+regions:
+  - Europe
 description: Legal platform for the digitization of governance and financing of disruptive companies.
+tagline: Legal platform for digitized governance and financing
+page: https://lumenloop.com/projects/stocken-capital
 links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
   youtube:
-    - youtube.com/channel/ucfykvd09rpnchfzb0kgntgg
+    - https://youtube.com/channel/ucfykvd09rpnchfzb0kgntgg
   linkedin:
-    - linkedin.com/company/stockencapital
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/stockencapital
   blog:
-    - stockencapital.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Governance
-    - Tokenization
-    - Trading
-  operating_region:
-    - Europe
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-  awarded_total: 32579
-  submission_urls:
-    - communityfund.stellar.org/submissions/recMbwLXxfYgBJXQy
-  total_paid_usd: 32579
-funding: []
-parts: []
-relations: []
+    - https://stockencapital.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+    amount_usd: 32579
+    link: https://lumenloop.com/projects/stocken-capital

@@ -1,59 +1,36 @@
-title: Decentrio
+slug: decentrio
+name: Decentrio
 type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Indexing
+  - RPC
 status: unknown
-page: lumenloop.com/projects/decentrio
-other_names: null
-parent: null
+based_in: Vietnam
+regions:
+  - Global
 description: Decentrio provides infrastructure services including RPC and high-performance transaction/event indexing for Soroban decentralized applications.
+tagline: RPC nodes and event indexing for Soroban dApps
+page: https://lumenloop.com/projects/decentrio
+logo: https://lumenloop.com/projects/decentrio/logo
 links:
   website:
-    - decentrio.ventures
+    - https://decentrio.ventures
   x:
-    - decentriolabs
+    - https://x.com/decentriolabs
   github:
-    - github.com/decentrio
-    - github.com/decentrio/sorobook
+    - https://github.com/decentrio
+    - https://github.com/decentrio/sorobook
   discord:
-    - decentrio.ventures
+    - https://decentrio.ventures
   telegram:
-    - decentrio.ventures
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Indexing
-    - RPC
-  operating_region:
-    - Global
-  based_in: Vietnam
-images:
-  avatar: https://media.lumenloop.com/projects/decentrio/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/decentrio/favicon.svg
-  logo: https://media.lumenloop.com/projects/decentrio/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-    - 29
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec38EACiEgZHpXzk
-    - communityfund.stellar.org/submissions/rec9Hr5X3cViYi8Te
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://decentrio.ventures
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+      - 'SCF #29'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/decentrio

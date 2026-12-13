@@ -1,57 +1,39 @@
-title: Blink Labs
-type: project
-status: operating
-page: lumenloop.com/projects/blink-labs
-other_names:
+slug: blink-labs
+name: Blink Labs
+also_known_as:
   - Blink
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Merchant Payments
+  - Payments
+  - Stablecoins
+status: operating
+based_in: Nigeria
+regions:
+  - Africa
 description: Blink is a mobile app for paying nearby merchants with stablecoins over Bluetooth, without sharing wallet addresses. Merchants receive the payment in local currency in their bank account, and can also take payments through checkout links or an API.
+tagline: Bluetooth stablecoin merchant payments app and API
+page: https://lumenloop.com/projects/blink-labs
+logo: https://lumenloop.com/projects/blink-labs/logo
 links:
   website:
-    - useblinkapp.com
+    - https://useblinkapp.com
   x:
-    - useblinkapp
+    - https://x.com/useblinkapp
   github:
-    - github.com/digitalgoldenera
-  discord: []
+    - https://github.com/digitalgoldenera
   telegram:
-    - t.me/useblinkapp
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/useblinkapp
   linkedin:
-    - linkedin.com/company/blink-wallet
-  farcaster: []
+    - https://linkedin.com/company/blink-wallet
   docs:
-    - useblinkapp.com/doc
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Merchant Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a22dc9-6834-7cdd-b05b-6eb3fd7cf921/logo/f246354afaaea158/2026-12-06T07-51-08-895Z-c3decb30991f2875.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 75000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recrSz2Ayxwr5axdC
-  total_paid_usd: 75750
-funding: []
-parts: []
-relations: []
+    - https://useblinkapp.com/doc
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 75000
+    link: https://lumenloop.com/projects/blink-labs

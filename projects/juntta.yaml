@@ -1,55 +1,32 @@
-title: Juntta
+slug: juntta
+name: Juntta
 type: project
+category: Financial Protocols
+tags:
+  - Creators
+  - Humanitarian Aid
+  - Payments
 status: unknown
-page: lumenloop.com/projects/juntta
-other_names: null
-parent: null
+based_in: Peru
+regions:
+  - Latin America
 description: Crowdfunding platform in Peru where people raise money and donate to personal and community causes, with donations tracked for transparency.
+tagline: Transparent personal and community crowdfunding in Peru
+page: https://lumenloop.com/projects/juntta
+logo: https://lumenloop.com/projects/juntta/logo
 links:
   website:
-    - juntta.org
+    - https://juntta.org
   x:
-    - junttaperu
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/junttaperu
   youtube:
-    - youtube.com/@JunttaPeru
+    - https://youtube.com/@JunttaPeru
   linkedin:
-    - linkedin.com/company/juntta
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Creators
-    - Humanitarian Aid
-    - Payments
-  operating_region:
-    - Latin America
-  based_in: Peru
-images:
-  icon: https://media.lumenloop.com/projects/juntta/favicon.png
-  logo: https://media.lumenloop.com/projects/juntta/logo.png
-  og_image: https://media.lumenloop.com/projects/juntta/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 48000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recR3mRaCM7n6o29o
-  total_paid_usd: 48000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/juntta
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 48000
+    link: https://lumenloop.com/projects/juntta

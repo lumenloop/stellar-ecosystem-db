@@ -1,50 +1,29 @@
-title: LumenShade
-type: project
-status: unknown
-page: lumenloop.com/projects/lumenshade
-other_names:
+slug: lumenshade
+name: LumenShade
+also_known_as:
   - 'LumenShade: privacy pools'
-parent: null
+type: project
+category: Applications
+tags:
+  - Privacy
+status: unknown
+based_in: France
+regions:
+  - Global
 description: Privacy pools protocol on Stellar enabling compliant confidential transactions while maintaining regulatory transparency.
+tagline: Compliant privacy pools for confidential transactions
+page: https://lumenloop.com/projects/lumenshade
 links:
   website:
-    - lumenshade.xyz
+    - https://lumenshade.xyz
   x:
-    - 0xteddav
+    - https://x.com/0xteddav
   github:
-    - github.com/amonprivacy
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Privacy
-  operating_region:
-    - Global
-  based_in: France
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 37
-  awarded_total: 135000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recK30XDY8nKSGFL7
-  total_paid_usd: 90000
-funding: []
-parts: []
-relations: []
+    - https://github.com/amonprivacy
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #37'
+    amount_usd: 135000
+    link: https://lumenloop.com/projects/lumenshade

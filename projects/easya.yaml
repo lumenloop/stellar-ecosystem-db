@@ -1,58 +1,37 @@
-title: EasyA
+slug: easya
+name: EasyA
 type: project
+category: Education & Community
+tags:
+  - Education
 status: unknown
-page: lumenloop.com/projects/easya
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Global
 description: EasyA is an educational platform that offers interactive challenges and resources to help users learn about blockchain and Web3 technologies, including the Stellar network and Soroban smart contracts. EasyA has organized hackathons in partnership with the Stellar Development Foundation.
+tagline: Interactive Web3 learning platform and hackathon host
+page: https://lumenloop.com/projects/easya
+logo: https://lumenloop.com/projects/easya/logo
 links:
   website:
-    - easya.io
+    - https://easya.io
   x:
-    - easya_app
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/easya_app
   youtube:
-    - youtube.com/@easya_app
+    - https://youtube.com/@easya_app
   linkedin:
-    - linkedin.com/company/easya
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/easya
   blog:
-    - easya.io/blog
-  other: []
+    - https://easya.io/blog
   instagram:
-    - easya_app
+    - https://instagram.com/easya_app
   tiktok:
-    - easya_app
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Education
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/easya/apple_touch.png
-  logo: https://media.lumenloop.com/projects/easya/logo.svg
-  og_image: https://media.lumenloop.com/projects/easya/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-    - 23
-  awarded_total: 231800
-  submission_urls:
-    - communityfund.stellar.org/submissions/recOiKOyCVxtjSbaG
-    - communityfund.stellar.org/submissions/recTQdI9l50TRAYin
-  total_paid_usd: 231800
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@easya_app
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+      - 'SCF #23'
+    amount_usd: 231800
+    link: https://lumenloop.com/projects/easya

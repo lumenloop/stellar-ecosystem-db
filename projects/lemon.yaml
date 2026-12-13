@@ -1,51 +1,32 @@
-title: Lemon
+slug: lemon
+name: Lemon
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Wallets
 status: operating
-page: lumenloop.com/projects/lemon
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Latin America
 description: Lemon is an Argentine digital wallet that allows users to buy and sell cryptocurrencies like Bitcoin and Stellar, manage Argentine pesos, and access decentralized finance (DeFi) investments. It offers a free international VISA Lemon Card with up to 2% cashback in Bitcoin for each purchase, and provides features such as daily returns on pesos and payment of services through the app.
+tagline: Argentine crypto and peso wallet with Visa cashback
+page: https://lumenloop.com/projects/lemon
+logo: https://lumenloop.com/projects/lemon/logo
 links:
   website:
-    - lemon.me
+    - https://lemon.me
   x:
-    - lemonapp_ar
-  github: []
+    - https://x.com/lemonapp_ar
   discord:
-    - discord.gg/qeDs4KjTMM
+    - https://discord.gg/qeDs4KjTMM
   telegram:
-    - t.me/lemoncrypto
-  reddit: []
-  medium: []
+    - https://t.me/lemoncrypto
   youtube:
-    - youtube.com/c/LemonCashApp
+    - https://youtube.com/c/LemonCashApp
   linkedin:
-    - linkedin.com/company/lemonlat
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/lemonlat
   instagram:
-    - lemoncash.app
+    - https://instagram.com/lemoncash.app
   tiktok:
-    - lemonapp.ar
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Wallets
-  operating_region:
-    - Latin America
-  based_in: Argentina
-images:
-  icon: https://media.lumenloop.com/projects/lemon/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/lemon/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@lemonapp.ar

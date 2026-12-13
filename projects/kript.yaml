@@ -1,55 +1,30 @@
-title: Kript
+slug: kript
+name: Kript
 type: project
+category: Applications
+tags:
+  - APIs
+  - Analytics
+  - Compliance
+  - Cross-Border Payments
+  - Merchant Payments
+  - Security
 status: unknown
-page: lumenloop.com/projects/kript
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Kript is a financial technology platform that provides API infrastructure for businesses to integrate cryptocurrency and fiat payment solutions into their operations.
+tagline: API infrastructure for business crypto and fiat payments
+page: https://lumenloop.com/projects/kript
+logo: https://lumenloop.com/projects/kript/logo
 links:
   website:
-    - kriptup.io
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Analytics
-    - Compliance
-    - Cross-Border Payments
-    - Merchant Payments
-    - Security
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/kript/favicon.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-    - 32
-  awarded_total: 112000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recBZAaKA8fjdstQa
-    - communityfund.stellar.org/submissions/recaBi8lclJ5h3YgH
-  total_paid_usd: 86333.34
-funding: []
-parts: []
-relations: []
+    - https://kriptup.io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+      - 'SCF #32'
+    amount_usd: 112000
+    link: https://lumenloop.com/projects/kript

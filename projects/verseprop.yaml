@@ -1,61 +1,41 @@
-title: Verseprop
-type: project
-status: operating
-page: lumenloop.com/projects/verseprop
-other_names:
+slug: verseprop
+name: Verseprop
+also_known_as:
   - A real estate tokenization platform
-parent: null
+type: project
+category: Applications
+tags:
+  - Real Estate
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: United Kingdom
+regions:
+  - Europe
+  - Middle East
 description: Verseprop is a commercial real estate tokenization platform, headquartered in London.  It is operational, regulated and revenue producing, having launched in September 2024. It makes real estate debt and equity accessible; faster, more efficiently, and more transparently than traditional Companies.
+tagline: Regulated commercial real estate tokenization platform
+page: https://lumenloop.com/projects/verseprop
+logo: https://lumenloop.com/projects/verseprop/logo
 links:
   website:
-    - verseprop.com
+    - https://verseprop.com
   x:
-    - verseprop
+    - https://x.com/verseprop
   github:
-    - github.com/the-brookes-project
-    - github.com/the-brookes-project/soroban-sc
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/the-brookes-project
+    - https://github.com/the-brookes-project/soroban-sc
   linkedin:
-    - linkedin.com/company/verseprop
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Real Estate
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Europe
-    - Middle East
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/verseprop/logo.svg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Verseprop Audit Report
-      url: sorobansecurity.com/report/72
-      date: '2025-12-05'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 33
-  awarded_total: 112020
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXjdDQL2sk7HNKx
-  total_paid_usd: 112020
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/verseprop
+audits:
+  -
+    auditor: Veridise
+    date: '2025-12-05'
+    url: https://sorobansecurity.com/report/72
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #33'
+    amount_usd: 112020
+    link: https://lumenloop.com/projects/verseprop

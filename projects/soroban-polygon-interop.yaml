@@ -1,47 +1,23 @@
-title: Soroban Polygon - Interop
+slug: soroban-polygon-interop
+name: Soroban Polygon - Interop
 type: project
+category: Financial Protocols
+tags:
+  - Bridges
 status: unknown
-page: lumenloop.com/projects/soroban-polygon-interop
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Global
 description: Crosschain asset transfers between Soroban and Polygon, leveraging the Enterprise Ethereum Alliance DLT Interoperability spec.
+tagline: Cross-chain asset bridge between Soroban and Polygon
+page: https://lumenloop.com/projects/soroban-polygon-interop
 links:
   website:
-    - entethalliance.github.io/crosschain-interoperability/draft_dlt-interop_techspec.html
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 42755
-  submission_urls:
-    - communityfund.stellar.org/submissions/recgndGyFwfROKd6B
-  total_paid_usd: 42755
-funding: []
-parts: []
-relations: []
+    - https://entethalliance.github.io/crosschain-interoperability/draft_dlt-interop_techspec.html
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 42755
+    link: https://lumenloop.com/projects/soroban-polygon-interop

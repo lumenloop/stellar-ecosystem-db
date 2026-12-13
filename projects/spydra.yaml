@@ -1,63 +1,42 @@
-title: Spydra
-type: project
-status: unknown
-page: lumenloop.com/projects/spydra
-other_names:
+slug: spydra
+name: Spydra
+also_known_as:
   - Spydra-Low code RWA Tokenization engine
-parent: null
+type: project
+category: Applications
+tags:
+  - AI
+  - Automation
+  - Compliance
+  - Identity
+  - Real Estate
+  - Tokenization
+status: unknown
+based_in: India
+regions:
+  - Global
 description: Spydra is a low code Tokenization platform to tokenize Real world assets for Asset Owners/Issuers without writing a single line of code.
+tagline: Low-code real-world asset tokenization platform
+page: https://lumenloop.com/projects/spydra
+logo: https://lumenloop.com/projects/spydra/logo
 links:
   website:
-    - spydra.app
+    - https://spydra.app
   x:
-    - spydra_io
+    - https://x.com/spydra_io
   github:
-    - github.com/spydra-tech
-    - github.com/spydra-tech/erc3643
+    - https://github.com/spydra-tech
+    - https://github.com/spydra-tech/erc3643
   discord:
-    - discord.gg/sNEqjP2KBs
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/sNEqjP2KBs
   linkedin:
-    - linkedin.com/company/spydra
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/spydra
   blog:
-    - spydra.hashnode.dev
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - Automation
-    - Compliance
-    - Identity
-    - Real Estate
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/spydra/github_avatar.png
-  icon: https://media.lumenloop.com/projects/spydra/apple_touch.png
-  logo: https://media.lumenloop.com/projects/spydra/logo.png
-  og_image: https://media.lumenloop.com/projects/spydra/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-  awarded_total: 132000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFPqlkdvLeOs6WU
-  total_paid_usd: 88000
-funding: []
-parts: []
-relations: []
+    - https://spydra.hashnode.dev
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+    amount_usd: 132000
+    link: https://lumenloop.com/projects/spydra

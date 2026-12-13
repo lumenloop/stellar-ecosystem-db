@@ -1,72 +1,37 @@
-title: Montis
+slug: montis
+name: Montis
 type: project
+category: Infrastructure & Services
+tags:
+  - Compliance
+  - Custody
+  - Institutions
+  - Real-World Assets
+  - Regulation
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/montis
-other_names: null
-parent: null
+regions:
+  - Europe
+  - Luxembourg
+  - United Kingdom
 description: Montis is a digital financial market infrastructure subsidiary of Archax that develops regulated post-trade settlement and Central Securities Depository rails for conventional and tokenized securities. Its platform uses distributed ledger technology to support issuance, custody, and settlement finality for financial institutions, including digital representations of securities on Stellar.
+tagline: Regulated post-trade CSD rails for tokenized securities
+page: https://lumenloop.com/projects/montis
+logo: https://lumenloop.com/projects/montis/logo
 links:
   website:
-    - montis.digital
+    - https://montis.digital
   x:
-    - montisdigital
-  github: []
-  discord: []
+    - https://x.com/montisdigital
   telegram:
-    - t.me/montisdigital
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/montisdigital
   linkedin:
-    - linkedin.com/company/montis-group
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/montis-group
   blog:
-    - blog.montis.digital/news_and_insights
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Compliance
-    - Custody
-    - Institutions
-    - Real-World Assets
-    - Regulation
-    - Tokenization
-  operating_region:
-    - Europe
-    - Luxembourg
-    - United Kingdom
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a26f52-eb70-796a-bf1e-ca80a6667c03/logo/8d1c8089f38b1464/2026-12-13T17-42-12-580Z-578dde82155154ef.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://blog.montis.digital/news_and_insights
 funding:
   -
-    id: 01a26f4b-9d7a-75d6-b587-decc8da78e8a
-    program: enterprise_fund
-    recipient: Montis
-    title: $1M strategic investment in Montis
-    summary: Montis, the digital post-trade and Central Securities Depository subsidiary of Archax Group, received a $1 million strategic investment from SDF in Q1 2025 to build EU-regulated CSD rails for tokenized securities on Stellar.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2025-05
     amount_usd: 1000000
-    undisclosed: false
-    announced_on: 2025-05
-    standing: active
-    acquirer: null
-    note: Disclosed in Q1 2025 report as a $1M strategic RWA infrastructure investment alongside Archax's separate $4M investment; Montis is Archax Group's dFMI/CSD subsidiary.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
-      - montis.digital/about-us
-      - blog.montis.digital/news_and_insights/montis-group-confirms-bank-of-englands-digital-securities-sandbox-application
-      - blog.montis.digital/news_and_insights/sandbox-approval-notice-for-montis-digital-uk-limited
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf

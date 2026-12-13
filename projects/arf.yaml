@@ -1,81 +1,35 @@
-title: Arf
+slug: arf
+name: Arf
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Institutions
+  - Lending
+  - Remittances
 status: operating
-page: lumenloop.com/projects/arf
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Global
 description: Global Liquidity and Settlement Platform for Financial Institutions in Global Payments
+tagline: Liquidity and settlement for global payment institutions
+page: https://lumenloop.com/projects/arf
+logo: https://lumenloop.com/projects/arf/logo
 links:
   website:
-    - arf.one
+    - https://arf.one
   x:
-    - arf_one
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/arf_one
   linkedin:
-    - linkedin.com/company/arf-one
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Institutions
-    - Lending
-    - Remittances
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  icon: https://media.lumenloop.com/projects/arf/arf-apple_touch-thdfk9.webp
-  logo: https://media.lumenloop.com/projects/arf/arf-logo-thdfk7.svg
-  og_image: https://media.lumenloop.com/projects/arf/arf-og-thdfk8.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://linkedin.com/company/arf-one
 funding:
   -
-    id: 01a26c95-b89f-74b6-af68-fce675ebb73b
-    program: enterprise_fund
-    recipient: Arf
-    title: $1M Enterprise Fund equity investment
-    summary: The Stellar Development Foundation made a $1 million Enterprise Fund equity investment in Arf in Q1 2024, shortly before Arf merged with Huma Finance, to expand Stellar USDC usage in cross-border settlement.
-    track: core
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2024-04-30'
     amount_usd: 1000000
-    undisclosed: false
-    announced_on: '2024-04-30'
-    standing: active
-    acquirer: null
-    note: Q1 2024, before Arf merged with Huma.
-    sources:
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2024?t=775
+    link: https://lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2024?t=775
   -
-    id: 01a26beb-b592-79f7-b2d0-3c521d98ecfb
-    program: enterprise_fund
-    recipient: Arf
-    title: Seed round participation ($13M round)
-    summary: The Stellar Development Foundation participated in Arf's $13 million seed equity and debt round in October 2022 to fund USDC-based working capital credit lines for cross-border payment firms.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2022-10-26'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2022-10-26'
-    standing: active
-    acquirer: null
-    note: Part of a $13M seed round; Arf later merged with Huma.
-    sources:
-      - lumenloop.com/news/arf-raises-13m-investors-including-circle-ventures-hard
-parts: []
-relations: []
+    link: https://lumenloop.com/news/arf-raises-13m-investors-including-circle-ventures-hard

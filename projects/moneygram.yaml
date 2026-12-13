@@ -1,71 +1,40 @@
-title: MoneyGram
+slug: moneygram
+name: MoneyGram
 type: institution
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Remittances
 status: operating
-page: lumenloop.com/projects/moneygram
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: MoneyGram is a global money-transfer company operating in over 200 countries and territories. On Stellar, it runs MoneyGram Access, which lets people convert between cash and USDC at participating MoneyGram locations.
+tagline: Global cash-to-USDC on- and off-ramp network
+page: https://lumenloop.com/projects/moneygram
+logo: https://lumenloop.com/projects/moneygram/logo
 links:
   website:
-    - moneygram.com
+    - https://moneygram.com
   x:
-    - moneygram
+    - https://x.com/moneygram
   github:
-    - github.com/stellar/moneygram-access-wallet-mvp
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/stellar/moneygram-access-wallet-mvp
   youtube:
-    - youtube.com/user/moneygramint
+    - https://youtube.com/user/moneygramint
   linkedin:
-    - linkedin.com/company/moneygram-international
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/moneygram-international
   blog:
-    - blog.moneygram.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Remittances
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-6774-7a3c-a3ce-78ed1015fd36/logo/0b9406a8a305972e/2026-12-06T08-06-37-182Z-182c05c91c5deea9.png
-mainnet:
-  tokens:
-    -
-      code: MGUSD
-      issuer: GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ
-      decimals: 7
-  audits: []
-is_scf: false
-scf: null
+    - https://blog.moneygram.com
+tokens:
+  -
+    code: MGUSD
+    issuer: GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ
 funding:
   -
-    id: 01a26beb-dda7-748c-b6f0-50bd3b51a0c5
-    program: sdf_treasury
-    recipient: MoneyGram
-    title: Minority stake and board seat
-    summary: The Stellar Development Foundation took an undisclosed minority equity stake and board seat in MoneyGram International in August 2023 using its operational cash treasury during Madison Dearborn Partners' buyout.
-    track: null
-    instrument: equity
+    program: SDF operational treasury
+    date: '2023-08-15'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2023-08-15'
-    standing: active
-    acquirer: null
-    note: From SDF's operational treasury during the Madison Dearborn Partners buyout.
-    sources:
-      - lumenloop.com/news/stellar-invests-moneygram-gets-seat-board
-      - stellar.org/blog/foundation-news/sdfs-investment-in-moneygram-international
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-invests-moneygram-gets-seat-board

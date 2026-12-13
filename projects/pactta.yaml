@@ -1,50 +1,24 @@
-title: Pactta
-type: project
-status: unknown
-page: lumenloop.com/projects/pactta
-other_names:
+slug: pactta
+name: Pactta
+also_known_as:
   - Pactta API
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+status: unknown
+regions:
+  - Latin America
 description: Pactta enhances anchor interoperability by providing a single API that enables any fintech in LatAm to offer seamless money transfers.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-  operating_region:
-    - Latin America
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 120700
-  submission_urls:
-    - communityfund.stellar.org/submissions/recwe0UWBi0QuT5SH
-  total_paid_usd: 120700
-funding: []
-parts: []
-relations: []
+tagline: Unified anchor interoperability API for LatAm fintechs
+page: https://lumenloop.com/projects/pactta
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 120700
+    link: https://lumenloop.com/projects/pactta

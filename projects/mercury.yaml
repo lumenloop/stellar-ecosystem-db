@@ -1,60 +1,37 @@
-title: Mercury
+slug: mercury
+name: Mercury
 type: project
+category: Infrastructure & Services
+tags:
+  - Indexing
 status: unknown
-page: lumenloop.com/projects/mercury
-other_names: null
-parent: Xycloo Labs
+based_in: Italy
+regions:
+  - Global
 description: Mercury is a cost-effective and efficient indexing service that specialized both on Soroban and Stellar "Classic/Vanilla" indexing. Mercury also offers a cloud service for deploying advanced network-synced programs that need to work with the Network's data.
+tagline: Soroban and classic ledger data indexing service
+page: https://lumenloop.com/projects/mercury
+logo: https://lumenloop.com/projects/mercury/logo
 links:
   website:
-    - mercurydata.app
+    - https://mercurydata.app
   x:
-    - xycloolabs
+    - https://x.com/xycloolabs
   github:
-    - github.com/xycloo
+    - https://github.com/xycloo
   discord:
-    - discord.gg/caqz3mexcv
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://discord.gg/caqz3mexcv
   blog:
-    - blog.xycloo.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Indexing
-  operating_region:
-    - Global
-  based_in: Italy
-images:
-  avatar: https://media.lumenloop.com/projects/mercury/github_avatar.png
-  icon: https://media.lumenloop.com/projects/mercury/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 19
-    - 25
-  awarded_total: 172000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recwq69g0TVuylMjO
-    - communityfund.stellar.org/submissions/reckeu03BF6X1OFq7
-  total_paid_usd: 172000
-funding: []
-parts: []
-relations:
+    - https://blog.xycloo.com
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #19'
+      - 'SCF #25'
+    amount_usd: 172000
+    link: https://lumenloop.com/projects/mercury
+related:
+  -
+    project: xycloo-labs
     relation: part_of
-    source_part: null
-    target: xycloo-labs
-    target_part: null

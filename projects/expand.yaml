@@ -1,66 +1,44 @@
-title: Expand
-type: project
-status: acquired
-page: lumenloop.com/projects/expand
-other_names:
+slug: expand
+name: Expand
+also_known_as:
   - Expand Network
-parent: Blockdaemon
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - DeFi
+status: acquired
+based_in: United States
+regions:
+  - Global
 description: Expand.network offers a unified API that connects developers to over 100 decentralized finance (DeFi) endpoints across more than 40 blockchains and protocols, including both EVM and non-EVM platforms.
+tagline: Unified DeFi API across 40+ blockchains and protocols
+page: https://lumenloop.com/projects/expand
+logo: https://lumenloop.com/projects/expand/logo
 links:
-  website: []
   x:
-    - expand_network
+    - https://x.com/expand_network
   github:
-    - github.com/expand-network
+    - https://github.com/expand-network
   discord:
-    - discord.gg/UFMK7s5fwC
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/UFMK7s5fwC
   youtube:
-    - youtube.com/@expandnetworkofficial
+    - https://youtube.com/@expandnetworkofficial
   linkedin:
-    - linkedin.com/company/expandnetwork
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/expandnetwork
   blog:
-    - medium.com/@expand.network
-  other: []
+    - https://medium.com/@expand.network
   instagram:
-    - expand.network_official
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - DeFi
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/expand/github_avatar.png
-  icon: https://media.lumenloop.com/projects/expand/favicon.png
-  logo: https://media.lumenloop.com/projects/expand/logo.svg
-  og_image: https://media.lumenloop.com/projects/expand/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-    - 26
-  awarded_total: 137000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recuWJCnqLfUFlLke
-    - communityfund.stellar.org/submissions/recCaiDDtiKwH9Dah
-  total_paid_usd: 137000
-funding: []
-parts: []
-relations:
+    - https://instagram.com/expand.network_official
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+      - 'SCF #26'
+    amount_usd: 137000
+    link: https://lumenloop.com/projects/expand
+related:
+  -
+    project: blockdaemon
     relation: part_of
-    source_part: null
-    target: blockdaemon
-    target_part: null

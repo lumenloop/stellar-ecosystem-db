@@ -1,50 +1,25 @@
-title: Solarkraft
+slug: solarkraft
+name: Solarkraft
 type: project
+category: Developer Tooling
+tags:
+  - Security
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/solarkraft
-other_names: null
-parent: null
+based_in: Austria
+regions:
+  - Global
 description: Runtime monitoring of Soroban smart contracts to aid developers and auditors in finding critical bugs before and in production.
+tagline: Runtime monitoring and bug detection for Soroban contracts
+page: https://lumenloop.com/projects/solarkraft
 links:
-  website: []
-  x: []
   github:
-    - github.com/freespek/solarkraft
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Austria
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-    - 29
-  awarded_total: 117000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec05ielYqgWQu4OH
-    - communityfund.stellar.org/submissions/recTmGxt9atX6ovnz
-  total_paid_usd: 117000
-funding: []
-parts: []
-relations: []
+    - https://github.com/freespek/solarkraft
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+      - 'SCF #29'
+    amount_usd: 117000
+    link: https://lumenloop.com/projects/solarkraft

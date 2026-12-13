@@ -1,62 +1,43 @@
-title: Kryptos
+slug: kryptos
+name: Kryptos
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
 status: unknown
-page: lumenloop.com/projects/kryptos
-other_names: null
-parent: null
+based_in: Sweden
+regions:
+  - Africa
+  - Asia Pacific
+  - Europe
+  - North America
 description: Comprehensive platform for cryptocurrency tax reporting, portfolio tracking, and DeFi analytics with Stellar network support.
+tagline: Crypto tax reporting, portfolio tracking, and analytics
+page: https://lumenloop.com/projects/kryptos
+logo: https://lumenloop.com/projects/kryptos/logo
 links:
   website:
-    - kryptos.io
+    - https://kryptos.io
   x:
-    - kryptosconnect
+    - https://x.com/kryptosconnect
   github:
-    - github.com/kryptoskatt
+    - https://github.com/kryptoskatt
   discord:
-    - discord.gg/VZPVFBKsRX
+    - https://discord.gg/VZPVFBKsRX
   telegram:
-    - t.me/hellokryptos
-  reddit: []
-  medium: []
+    - https://t.me/hellokryptos
   youtube:
-    - youtube.com/@hellokryptos
+    - https://youtube.com/@hellokryptos
   linkedin:
-    - linkedin.com/company/hellokryptos
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/hellokryptos
   blog:
-    - kryptos.io/blog
-  other: []
+    - https://kryptos.io/blog
   instagram:
-    - hellokryptos
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Europe
-    - North America
-  based_in: Sweden
-images:
-  avatar: https://media.lumenloop.com/projects/kryptos/github_avatar.png
-  icon: https://media.lumenloop.com/projects/kryptos/apple_touch.png
-  logo: https://media.lumenloop.com/projects/kryptos/logo.svg
-  og_image: https://media.lumenloop.com/projects/kryptos/og.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 30
-  awarded_total: 35000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec8oYbd5tHsa1sGc
-  total_paid_usd: 35000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/hellokryptos
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #30'
+    amount_usd: 35000
+    link: https://lumenloop.com/projects/kryptos

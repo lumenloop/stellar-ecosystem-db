@@ -1,56 +1,35 @@
-title: Conomy
+slug: conomy
+name: Conomy
 type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Ramps
 status: unknown
-page: lumenloop.com/projects/conomy
-other_names: null
-parent: null
+based_in: Chile
+regions:
+  - Latin America
 description: Conomy is a payments infrastructure platform for Latin America, with APIs for collections, payouts, on and off ramps, smart accounts and split payments across local payment rails.
+tagline: Latin American payment APIs for ramps and payouts
+page: https://lumenloop.com/projects/conomy
+logo: https://lumenloop.com/projects/conomy/logo
 links:
   website:
-    - conomyhq.com
+    - https://conomyhq.com
   x:
-    - conomyhq
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/conomyhq
   linkedin:
-    - linkedin.com/company/conomy-hq
-  farcaster: []
+    - https://linkedin.com/company/conomy-hq
   docs:
-    - docs.conomyhq.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Payouts
-    - Ramps
-  operating_region:
-    - Latin America
-  based_in: Chile
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-ef4b-73b6-869c-342f131b60e8/logo/cf9ed617604f0f8e/2026-12-06T09-11-57-579Z-72f68b1587307ac3.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 103000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec3vyNehOjmYB0L2
-  total_paid_usd: 61800
-funding: []
-parts: []
-relations: []
+    - https://docs.conomyhq.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 103000
+    link: https://lumenloop.com/projects/conomy

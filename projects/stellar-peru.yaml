@@ -1,50 +1,20 @@
-title: Stellar Peru
+slug: stellar-peru
+name: Stellar Peru
 type: chapter
+category: Education & Community
+tags:
+  - Community
 status: operating
-page: lumenloop.com/projects/stellar-peru
-other_names: null
-parent: null
+based_in: Peru
+regions:
+  - Latin America
 description: The Stellar Ambassador Program's chapter in Peru.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Latin America
-  based_in: Peru
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+tagline: Ambassador Program community chapter in Peru
+page: https://lumenloop.com/projects/stellar-peru
+related:
   -
-    relation: affiliated_with
-    source_part: null
-    target: stellar-ambassador-program
-    target_part: null
-  -
+    project: starmaker-latam
     relation: operated_by
-    source_part: null
-    target: starmaker-latam
-    target_part: null
+  -
+    project: stellar-ambassador-program
+    relation: affiliated_with

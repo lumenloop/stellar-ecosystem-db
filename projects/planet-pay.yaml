@@ -1,55 +1,29 @@
-title: Planet Pay
-type: project
-status: unknown
-page: lumenloop.com/projects/planet-pay
-other_names:
+slug: planet-pay
+name: Planet Pay
+also_known_as:
   - Stellar Flow
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Automation
+  - Payments
+  - Ramps
+  - Wallet Infrastructure
+status: unknown
+based_in: Argentina
+regions:
+  - Asia Pacific
+  - Europe
+  - Latin America
 description: PlanetPay provides advanced workflow tooling, Stellar and Soroban support, and a fully-fledged API for creating non-custodial wallets, KYC/KYB, and global payments, alongside white-label solutions for apps with on/off-ramps and card integrations.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Automation
-    - Payments
-    - Ramps
-    - Wallet Infrastructure
-  operating_region:
-    - Asia Pacific
-    - Europe
-    - Latin America
-  based_in: Argentina
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 14
-    - 21
-  awarded_total: 145500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec6OemBgG8xOkFk1
-    - communityfund.stellar.org/submissions/reckrr0bqgDyL0AX8
-  total_paid_usd: 144773.28
-funding: []
-parts: []
-relations: []
+tagline: Wallet, KYC, ramp, and global payments API and tooling
+page: https://lumenloop.com/projects/planet-pay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #14'
+      - 'SCF #21'
+    amount_usd: 145500
+    link: https://lumenloop.com/projects/planet-pay

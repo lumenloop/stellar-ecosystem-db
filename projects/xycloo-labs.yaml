@@ -1,51 +1,35 @@
-title: Xycloo Labs
-type: studio
-status: operating
-page: lumenloop.com/projects/xycloo-labs
-other_names:
+slug: xycloo-labs
+name: Xycloo Labs
+also_known_as:
   - Xycloo
-parent: null
+type: studio
+category: Infrastructure & Services
+tags:
+  - Developer Tools
+  - Indexing
+  - Smart Contracts
+status: operating
+regions:
+  - Global
 description: Infrastructure and protocol engineering studio building data indexing tools, smart contract primitives, and validator operations.
+tagline: Protocol studio for data indexing and validator ops
+page: https://lumenloop.com/projects/xycloo-labs
+logo: https://lumenloop.com/projects/xycloo-labs/logo
 links:
-  website: []
   x:
-    - xycloolabs
+    - https://x.com/xycloolabs
   github:
-    - github.com/xycloo
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Developer Tools
-    - Indexing
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a25143-771a-7062-b59a-585275d5c186/logo/d77c492ab1b283f2/2026-12-07T16-10-08-221Z-501be7ad60cfc891.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://github.com/xycloo
+related:
   -
+    project: mercury
+    relation: has_part
+  -
+    project: reflector
     relation: affiliated_with
-    source_part: null
-    target: reflector
-    target_part: null
+  -
+    project: stex
+    relation: has_part
+  -
+    project: xycloans
+    relation: has_part

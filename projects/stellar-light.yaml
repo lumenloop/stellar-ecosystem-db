@@ -1,63 +1,38 @@
-title: Stellar Light
+slug: stellar-light
+name: Stellar Light
 type: project
+category: Applications
+tags:
+  - Analytics
 status: operating
-page: lumenloop.com/projects/stellar-light
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: "Explore and Navigate dApps, Tools, Stablecoins, DAOs, Wallets, NFTs \u2028& more built on Soroban."
+tagline: Directory of Soroban dApps, wallets, and tools
+page: https://lumenloop.com/projects/stellar-light
+logo: https://lumenloop.com/projects/stellar-light/logo
 links:
   website:
-    - stellarlight.xyz
-  x: []
+    - https://stellarlight.xyz
   github:
-    - github.com/stellar-light
+    - https://github.com/stellar-light
   discord:
-    - discord.gg/8KtTHJPB8f
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Analytics
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  avatar: https://media.lumenloop.com/projects/stellar-light/github_avatar.png
-  icon: https://media.lumenloop.com/projects/stellar-light/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-    - SCF Public Goods - Q1 '26
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q4 '26
-  awarded_total: 213000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recvrlsJ7CvVR5aLv
-    - communityfund.stellar.org/submissions/recfG12GDWbAsWRUA
-    - communityfund.stellar.org/submissions/recp9S7xkzWbRGoNL
-    - communityfund.stellar.org/submissions/recYUJpLxBlezcEun
-    - communityfund.stellar.org/submissions/recJd8jrH5KrNCFrT
-    - communityfund.stellar.org/submissions/recVMcWETwt1S4y8s
-    - communityfund.stellar.org/submissions/reclofAv9jDSFcAvV
-  total_paid_usd: 213000
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/8KtTHJPB8f
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+      - SCF Public Goods - Q1 '26
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '25
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '25
+      - SCF Public Goods - Q4 '26
+    amount_usd: 213000
+    link: https://lumenloop.com/projects/stellar-light
+related:
+  -
+    project: stellar-passport
+    relation: integrates_with

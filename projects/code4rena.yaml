@@ -1,50 +1,27 @@
-title: Code4rena
+slug: code4rena
+name: Code4rena
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
 status: shut_down
-page: lumenloop.com/projects/code4rena
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Top auditors compete to keep high severity bugs out of production. Start a public or private audit within 48 hours.
+tagline: Competitive smart contract security audit platform
+page: https://lumenloop.com/projects/code4rena
+logo: https://lumenloop.com/projects/code4rena/logo
 links:
   website:
-    - code4rena.com
+    - https://code4rena.com
   x:
-    - code4rena
+    - https://x.com/code4rena
   github:
-    - github.com/code-423n4
+    - https://github.com/code-423n4
   discord:
-    - discord.gg/code4rena
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/code4rena
   linkedin:
-    - linkedin.com/company/code4rena
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/code4rena
   blog:
-    - code4rena.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/code4rena/github_avatar.png
-  icon: https://media.lumenloop.com/projects/code4rena/apple_touch.png
-  logo: https://media.lumenloop.com/projects/code4rena/logo.svg
-  og_image: https://media.lumenloop.com/projects/code4rena/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://code4rena.com/blog

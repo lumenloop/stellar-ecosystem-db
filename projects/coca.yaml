@@ -1,79 +1,48 @@
-title: Coca
-type: project
-status: operating
-page: lumenloop.com/projects/coca
-other_names:
+slug: coca
+name: Coca
+also_known_as:
   - COCA.XYZ
-parent: null
+type: project
+category: Applications
+tags:
+  - Custody
+  - Payments
+  - Wallets
+status: operating
+based_in: United Kingdom
+regions:
+  - Global
 description: COCA is a digital wallet that integrates Multi-Party Computation technology with a non-custodial debit card, offering enhanced security and flexibility for cryptocurrency users. It supports both virtual and physical cards, enabling users to spend their digital assets at over 40 million merchants worldwide without the need to preload funds.
+tagline: MPC crypto wallet with non-custodial debit cards
+page: https://lumenloop.com/projects/coca
+logo: https://lumenloop.com/projects/coca/logo
 links:
   website:
-    - coca.xyz
+    - https://coca.xyz
   x:
-    - coca_wallet
-  github: []
+    - https://x.com/coca_wallet
   discord:
-    - discord.gg/AVxksnCubn
+    - https://discord.gg/AVxksnCubn
   telegram:
-    - t.me/coca_wallet
-  reddit: []
-  medium: []
+    - https://t.me/coca_wallet
   youtube:
-    - youtube.com/@cocawallet
+    - https://youtube.com/@cocawallet
   linkedin:
-    - linkedin.com/company/cocawallet
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/cocawallet
   blog:
-    - coca.xyz/blog
-    - medium.com/@cocawallet
-  other: []
+    - https://coca.xyz/blog
+    - https://medium.com/@cocawallet
   instagram:
-    - cocawallet
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Custody
-    - Payments
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/coca/apple_touch.png
-  logo: https://media.lumenloop.com/projects/coca/logo.png
-  og_image: https://media.lumenloop.com/projects/coca/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec2VJOCKxuBhs62G
-  total_paid_usd: 50000
+    - https://instagram.com/cocawallet
 funding:
   -
-    id: 01a26beb-c71b-75b7-9176-b719b1d9b2f4
-    program: enterprise_fund
-    recipient: COCA
-    title: $1M Series A Strategic Investment in COCA
-    summary: The Stellar Development Foundation led COCA's Series A strategic round with a $1 million Enterprise Fund investment to expand non-custodial stablecoin card payments and Stellar integrations.
-    track: null
-    instrument: null
+    program: SCF
+    rounds:
+      - 'SCF #25'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/coca
+  -
+    program: Stellar Enterprise Fund
+    date: 2025-03
     amount_usd: 1000000
-    undisclosed: false
-    announced_on: 2025-03
-    standing: active
-    acquirer: null
-    note: SDF led the round; COCA was approved for an Enterprise Fund investment by 2024 after SCF funding.
-    sources:
-      - lumenloop.com/news/coca-secures-strategic-investment-stellar-development-3
-      - lumenloop.com/news/2025-review-celebrating-coca-innovation-wins-growth
-      - lumenloop.com/media/getting-funded-stellar-ecosystem?t=10
-parts: []
-relations: []
+    link: https://lumenloop.com/news/coca-secures-strategic-investment-stellar-development-3

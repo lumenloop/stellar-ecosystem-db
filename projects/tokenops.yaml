@@ -1,66 +1,43 @@
-title: TokenOps
+slug: tokenops
+name: TokenOps
 type: project
+category: Applications
+tags:
+  - Creators
+  - Funding
+  - Governance
+  - Payouts
+  - Token Launches
+  - Tokenization
 status: unknown
-page: lumenloop.com/projects/tokenops
-other_names: null
-parent: null
+based_in: Portugal
+regions:
+  - Global
 description: TokenOps is a platform for managing token cap tables and lifecycles, offering tools for vesting schedules, automated distributions, and detailed analytics. It integrates with popular protocols and accounting tools to simplify token management for companies, investors, and community members.
+tagline: Token cap-table, vesting, and distribution platform
+page: https://lumenloop.com/projects/tokenops
+logo: https://lumenloop.com/projects/tokenops/logo
 links:
   website:
-    - tokenops.xyz
+    - https://tokenops.xyz
   x:
-    - tokenops_xyz
+    - https://x.com/tokenops_xyz
   github:
-    - github.com/vestinglabs
-    - github.com/vestinglabs/stellar_vesting
-  discord: []
+    - https://github.com/vestinglabs
+    - https://github.com/vestinglabs/stellar_vesting
   telegram:
-    - t.me/+k2etwfui_s4xmtnk
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+k2etwfui_s4xmtnk
   linkedin:
-    - linkedin.com/company/tokenops
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Creators
-    - Funding
-    - Governance
-    - Payouts
-    - Token Launches
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  avatar: https://media.lumenloop.com/projects/tokenops/github_avatar.png
-  icon: https://media.lumenloop.com/projects/tokenops/favicon.svg
-  logo: https://media.lumenloop.com/projects/tokenops/logo.svg
-  og_image: https://media.lumenloop.com/projects/tokenops/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Security Audit Report TokenOps
-      url: sorobansecurity.com/report/30
-      date: '2025-03-24'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 30
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recq4UtMlUBoNw4TP
-  total_paid_usd: 60000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/tokenops
+audits:
+  -
+    auditor: Runtime Verification
+    date: '2025-03-24'
+    url: https://sorobansecurity.com/report/30
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #30'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/tokenops

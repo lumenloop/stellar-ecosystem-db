@@ -1,47 +1,22 @@
-title: SStream
+slug: sstream
+name: SStream
 type: project
+category: Developer Tooling
+tags:
+  - Payments
 status: unknown
-page: lumenloop.com/projects/sstream
-other_names: null
-parent: null
+regions:
+  - Global
 description: Composable streaming payments on Soroban.
+tagline: Composable streaming payments protocol for Soroban
+page: https://lumenloop.com/projects/sstream
 links:
-  website: []
-  x: []
   github:
-    - github.com/rahimklaber/sstream
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 36000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recnfJhEt3t2QogUI
-  total_paid_usd: 36000
-funding: []
-parts: []
-relations: []
+    - https://github.com/rahimklaber/sstream
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 36000
+    link: https://lumenloop.com/projects/sstream

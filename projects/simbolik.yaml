@@ -1,59 +1,38 @@
-title: Simbolik
+slug: simbolik
+name: Simbolik
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/simbolik
-other_names: null
-parent: Runtime Verification
+based_in: United States
+regions:
+  - Global
 description: Simbolik is a smart contract debugger from Runtime Verification that runs inside VS Code and Cursor. Developers can step through contract execution, set breakpoints and inspect state.
+tagline: Smart contract debugger for VS Code and Cursor
+page: https://lumenloop.com/projects/simbolik
+logo: https://lumenloop.com/projects/simbolik/logo
 links:
   website:
-    - simbolik.dev
+    - https://simbolik.dev
   x:
-    - rv_inc
+    - https://x.com/rv_inc
   github:
-    - github.com/runtimeverification/simbolik-vscode
-    - github.com/runtimeverification/stellar-debugger
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/runtimeverification/simbolik-vscode
+    - https://github.com/runtimeverification/stellar-debugger
   linkedin:
-    - linkedin.com/company/3142238
-  farcaster: []
+    - https://linkedin.com/company/3142238
   docs:
-    - runtimeverification.github.io/simbolik-docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/01a1da4c-f3b5-7fe5-bc7d-6ecc751689f2/icon/f6ae5a923a607e94/2026-12-10T03-07-02-701Z-ab2ac3395a21feeb.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDYQJ63TqlNBacf
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations:
+    - https://runtimeverification.github.io/simbolik-docs
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/simbolik
+related:
+  -
+    project: runtime-verification
     relation: part_of
-    source_part: null
-    target: runtime-verification
-    target_part: null

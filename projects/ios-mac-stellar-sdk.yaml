@@ -1,62 +1,32 @@
-title: iOS Mac Stellar SDK
+slug: ios-mac-stellar-sdk
+name: iOS Mac Stellar SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: operating
-page: lumenloop.com/projects/ios-mac-stellar-sdk
-other_names: null
-parent: Soneso
+based_in: Spain
+regions:
+  - Global
 description: A native Swift SDK for building Stellar apps on iOS and macOS. It lets developers manage accounts, build and submit transactions, connect to Horizon and RPC servers, use SEP standards and call Soroban smart contracts.
+tagline: Native Swift SDK for Apple apps and smart contracts
+page: https://lumenloop.com/projects/ios-mac-stellar-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/soneso/stellar-ios-mac-sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - SCF Public Goods - Q1 '26
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q4 '26
-  awarded_total: 85500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recV6DdahZuef9Yor
-    - communityfund.stellar.org/submissions/recTuRT4NdND9msw2
-    - communityfund.stellar.org/submissions/recngj2gQvIYskqqx
-    - communityfund.stellar.org/submissions/recBnPffsFMPG9Ffr
-    - communityfund.stellar.org/submissions/recVv0DCRIfJSoeaO
-    - communityfund.stellar.org/submissions/recvVJeIiqsSZJuL9
-  total_paid_usd: 85500
-funding: []
-parts: []
-relations:
+    - https://github.com/soneso/stellar-ios-mac-sdk
+funding:
   -
+    program: SCF
+    rounds:
+      - SCF Public Goods - Q1 '26
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '25
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '25
+      - SCF Public Goods - Q4 '26
+    amount_usd: 85500
+    link: https://lumenloop.com/projects/ios-mac-stellar-sdk
+related:
+  -
+    project: soneso
     relation: part_of
-    source_part: null
-    target: soneso
-    target_part: null

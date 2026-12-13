@@ -1,59 +1,40 @@
-title: idOS
-type: project
-status: unknown
-page: lumenloop.com/projects/idos
-other_names:
+slug: idos
+name: idOS
+also_known_as:
   - Identity Operating System (idOS)
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Compliance
+  - Identity
+status: unknown
+based_in: Portugal
+regions:
+  - Global
 description: The idOS is a decentralized identity and storage layer for user data. The idOS enables KYC re-usability in a compliant way.
+tagline: Decentralized identity layer for reusable KYC
+page: https://lumenloop.com/projects/idos
+logo: https://lumenloop.com/projects/idos/logo
 links:
   website:
-    - idos.network
+    - https://idos.network
   x:
-    - idos_network
+    - https://x.com/idos_network
   github:
-    - github.com/idos-network
-    - github.com/idos-network/idos-sdk-js
-  discord: []
+    - https://github.com/idos-network
+    - https://github.com/idos-network/idos-sdk-js
   telegram:
-    - t.me/idos_community
-  reddit: []
-  medium: []
+    - https://t.me/idos_community
   youtube:
-    - youtube.com/@idOS_network
+    - https://youtube.com/@idOS_network
   linkedin:
-    - linkedin.com/company/idos-network
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/idos-network
   blog:
-    - medium.com/idos-publication
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Compliance
-    - Identity
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  avatar: https://media.lumenloop.com/projects/idos/github_avatar.png
-  icon: https://media.lumenloop.com/projects/idos/apple_touch.jpg
-  og_image: https://media.lumenloop.com/projects/idos/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-  awarded_total: 125000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFctBzb2Zo3VO4z
-  total_paid_usd: 83333.34
-funding: []
-parts: []
-relations: []
+    - https://medium.com/idos-publication
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+    amount_usd: 125000
+    link: https://lumenloop.com/projects/idos

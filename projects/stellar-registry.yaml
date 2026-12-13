@@ -1,64 +1,38 @@
-title: Stellar Registry
+slug: stellar-registry
+name: Stellar Registry
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - SDKs
 status: operating
-page: lumenloop.com/projects/stellar-registry
-other_names: null
-parent: The Aha Company
+based_in: France
+regions:
+  - Global
 description: A naming and discovery system for deployed smart contracts on the Stellar network. Lets developers browse WebAssembly modules (WASMs) and live contract instances by name, and import contract clients directly in Soroban projects via a Rust crate (`cargo add stellar-registry`).
+tagline: Naming and discovery directory for Soroban contracts
+page: https://lumenloop.com/projects/stellar-registry
+logo: https://lumenloop.com/projects/stellar-registry/logo
 links:
   website:
-    - rgstry.xyz
-  x: []
+    - https://rgstry.xyz
   github:
-    - github.com/stellar-registry
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - SDKs
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-fe19-7454-8b0b-610f3a813e7f/logo/c38c2a983259a12a/2026-12-06T07-50-49-572Z-569fa2069d621d5a.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Scaffold Registry Audit Report
-      url: sorobansecurity.com/report/63
-      date: '2025-12-19'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '26
-  awarded_total: 117500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recK2lxTCZhUINmak
-    - communityfund.stellar.org/submissions/rec1VCkKFipVzksgb
-    - communityfund.stellar.org/submissions/rec1Ge0O0Citp1sZG
-  total_paid_usd: 117500
-funding: []
-parts: []
-relations:
+    - https://github.com/stellar-registry
+audits:
   -
+    auditor: Veridise
+    date: '2025-12-19'
+    url: https://sorobansecurity.com/report/63
+funding:
+  -
+    program: SCF
+    rounds:
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '26
+    amount_usd: 117500
+    link: https://lumenloop.com/projects/stellar-registry
+related:
+  -
+    project: aha-labs
     relation: part_of
-    source_part: null
-    target: aha-labs
-    target_part: null

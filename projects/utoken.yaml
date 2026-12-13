@@ -1,66 +1,46 @@
-title: Utoken
-type: project
-status: unknown
-page: lumenloop.com/projects/utoken
-other_names:
+slug: utoken
+name: Utoken
+also_known_as:
   - Upesa (formerly utoken)
   - Liquid by Upesa
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Freelance
+  - Payments
+  - Stablecoins
+status: unknown
+based_in: Nigeria
+regions:
+  - Africa
+  - Europe
+  - North America
 description: Utoken is a mobile app that enables users to pay for services like airtime, utilities, and subscriptions using stablecoins across multiple blockchain networks with instant settlement and no off-ramping fees.
+tagline: Mobile app for paying bills and airtime with stablecoins
+page: https://lumenloop.com/projects/utoken
+logo: https://lumenloop.com/projects/utoken/logo
 links:
   website:
-    - upesa.app
+    - https://upesa.app
   x:
-    - upesahq
+    - https://x.com/upesahq
   github:
-    - github.com/utokens
-  discord: []
+    - https://github.com/utokens
   telegram:
-    - t.me/upesaapp
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/upesaapp
   linkedin:
-    - linkedin.com/company/upesa
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/upesa
   instagram:
-    - upesahq
-  tiktok: []
+    - https://instagram.com/upesahq
   linktree:
-    - upesahq
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Freelance
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Africa
-    - Europe
-    - North America
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/utoken/utoken-favicon-tdm8g2.ico
-  logo: https://media.lumenloop.com/projects/utoken/utoken-logo-tdm8g1.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 35
-    - 42
-  awarded_total: 145979
-  submission_urls:
-    - communityfund.stellar.org/submissions/rechwhwWyyUgGgDlC
-    - communityfund.stellar.org/submissions/rec4AtmuZ3tC2S6WP
-    - communityfund.stellar.org/submissions/recjh7svJ58hpDwNV
-  total_paid_usd: 146295
-funding: []
-parts: []
-relations: []
+    - https://linktr.ee/upesahq
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #35'
+      - 'SCF #42'
+    amount_usd: 145979
+    link: https://lumenloop.com/projects/utoken

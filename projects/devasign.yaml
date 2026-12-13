@@ -1,57 +1,36 @@
-title: DevAsign
+slug: devasign
+name: DevAsign
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Automation
+  - Payouts
 status: operating
-page: lumenloop.com/projects/devasign
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Global
 description: AI code reviewer that checks pull requests against the ticket, issue thread and linked material rather than the diff alone, with optional bounties on open-source issues paid in USDC from an escrow contract once the fix is merged.
+tagline: AI pull-request reviewer with USDC escrow bounties
+page: https://lumenloop.com/projects/devasign
+logo: https://lumenloop.com/projects/devasign/logo
 links:
   website:
-    - devasign.com
+    - https://devasign.com
   x:
-    - devasign
+    - https://x.com/devasign
   github:
-    - github.com/devasignhq
+    - https://github.com/devasignhq
   discord:
-    - discord.gg/GtvqA4UPwT
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/GtvqA4UPwT
   linkedin:
-    - linkedin.com/company/devasign
-  farcaster: []
+    - https://linkedin.com/company/devasign
   docs:
-    - devasign.com/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Automation
-    - Payouts
-  operating_region:
-    - Global
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/devasign/github_avatar.png
-  icon: https://media.lumenloop.com/projects/devasign/favicon.svg
-  logo: https://media.lumenloop.com/projects/devasign/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 39
-  awarded_total: 80000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recPtIJ6s4UFHTEWs
-  total_paid_usd: 160000
-funding: []
-parts: []
-relations: []
+    - https://devasign.com/docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #39'
+    amount_usd: 80000
+    link: https://lumenloop.com/projects/devasign

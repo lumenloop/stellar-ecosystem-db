@@ -1,53 +1,31 @@
-title: Linq
+slug: linq
+name: Linq
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
+  - Ramps
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/linq
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Linq is a stablecoin payments app that lets people cash out crypto to Nigerian bank accounts, fund their wallet with naira, pay bills and save, with a merchant gateway for businesses to accept stablecoin payments.
+tagline: Stablecoin payments app and merchant gateway for Nigeria
+page: https://lumenloop.com/projects/linq
+logo: https://lumenloop.com/projects/linq/logo
 links:
   website:
-    - uselinq.xyz
+    - https://uselinq.xyz
   x:
-    - uselinq
+    - https://x.com/uselinq
   github:
-    - github.com/rinku-labs/linqb2b
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0015-7b62-a72a-713ee59414dc/logo/0e1360102bf7e861/2026-12-06T09-13-24-027Z-db19447b38efa952.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 78000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDM7afXOAQwZ3Vl
-  total_paid_usd: 46800
-funding: []
-parts: []
-relations: []
+    - https://github.com/rinku-labs/linqb2b
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 78000
+    link: https://lumenloop.com/projects/linq

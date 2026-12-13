@@ -1,61 +1,39 @@
-title: Seevcash
+slug: seevcash
+name: Seevcash
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
+  - Yield
 status: operating
-page: lumenloop.com/projects/seevcash
-other_names: null
-parent: null
+based_in: Ghana
+regions:
+  - Africa
+  - Europe
+  - North America
 description: Seevcash is a cross-border payments app for Africans abroad and freelancers. Users hold USD, GBP and EUR accounts, send money to Ghana, deposit USDC, save and spend with a virtual card, and businesses get checkout, payment links and team cards.
+tagline: Cross-border payments app for Africans and freelancers
+page: https://lumenloop.com/projects/seevcash
+logo: https://lumenloop.com/projects/seevcash/logo
 links:
   website:
-    - seevcash.com
+    - https://seevcash.com
   x:
-    - seevcash
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/seevcash
   linkedin:
-    - linkedin.com/company/seevcash
-  farcaster: []
+    - https://linkedin.com/company/seevcash
   docs:
-    - docs.seevcash.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Ramps
-    - Remittances
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Africa
-    - Europe
-    - North America
-  based_in: Ghana
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-d62b-727d-aee8-8a8be896ec6d/logo/315e7f937f867339/2026-12-06T08-36-59-607Z-1de744030e395b9f.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 36
-    - 43
-  awarded_total: 291659
-  submission_urls:
-    - communityfund.stellar.org/submissions/recdkrQ2CVdze8GWp
-    - communityfund.stellar.org/submissions/rec2GNk4v48jmexrS
-  total_paid_usd: 291659
-funding: []
-parts: []
-relations: []
+    - https://docs.seevcash.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #36'
+      - 'SCF #43'
+    amount_usd: 291659
+    link: https://lumenloop.com/projects/seevcash

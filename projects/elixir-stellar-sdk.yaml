@@ -1,47 +1,23 @@
-title: Elixir Stellar SDK
+slug: elixir-stellar-sdk
+name: Elixir Stellar SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: operating
-page: lumenloop.com/projects/elixir-stellar-sdk
-other_names: null
-parent: null
+based_in: Colombia
+regions:
+  - Global
 description: An Elixir library for interacting with the Stellar blockchain, enabling transaction construction, signing, and integration with Horizon server endpoints.
+tagline: Library for transactions, signing, and Horizon APIs
+page: https://lumenloop.com/projects/elixir-stellar-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/kommitters/stellar_sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Colombia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-  awarded_total: 12000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recipARqM4ji5SJK4
-  total_paid_usd: 12000
-funding: []
-parts: []
-relations: []
+    - https://github.com/kommitters/stellar_sdk
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+    amount_usd: 12000
+    link: https://lumenloop.com/projects/elixir-stellar-sdk

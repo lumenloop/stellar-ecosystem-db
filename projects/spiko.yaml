@@ -1,53 +1,29 @@
-title: Spiko
+slug: spiko
+name: Spiko
 type: project
+category: Financial Protocols
+tags:
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/spiko
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Tokenized money market fund platform enabling users to earn daily interest on cash through Treasury Bill investments.
+tagline: Tokenized money market funds backed by Treasury bills
+page: https://lumenloop.com/projects/spiko
+logo: https://lumenloop.com/projects/spiko/logo
 links:
   website:
-    - spiko.io
+    - https://spiko.io
   x:
-    - spiko_finance
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/spiko_finance
   linkedin:
-    - linkedin.com/company/spiko-tech
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/spiko-tech
   blog:
-    - spiko.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: France
-images:
-  icon: https://media.lumenloop.com/projects/spiko/apple_touch.png
-  logo: https://media.lumenloop.com/projects/spiko/logo.png
-  og_image: https://media.lumenloop.com/projects/spiko/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Stellar Contracts - Spiko
-      url: sorobansecurity.com/report/66
-      date: '2025-10-03'
-      auditor: Halborn
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://www.spiko.io/blog
+audits:
+  -
+    auditor: Halborn
+    date: '2025-10-03'
+    url: https://sorobansecurity.com/report/66

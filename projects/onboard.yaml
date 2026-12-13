@@ -1,56 +1,35 @@
-title: Onboard
+slug: onboard
+name: Onboard
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Stablecoins
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/onboard
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Global
 description: Onboard is a licensed cross-border payments platform offering a consumer mobile app, virtual accounts, cards, and a business payouts API. Users and businesses hold multi-currency balances and send local-currency payouts across global corridors.
+tagline: Cross-border accounts, cards, and business payouts API
+page: https://lumenloop.com/projects/onboard
+logo: https://lumenloop.com/projects/onboard/logo
 links:
   website:
-    - onboard.xyz
+    - https://onboard.xyz
   x:
-    - onboardglobal
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/onboardglobal
   linkedin:
-    - linkedin.com/company/onboardbynestcoin
-  farcaster: []
+    - https://linkedin.com/company/onboardbynestcoin
   docs:
-    - docs.onboard.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Stablecoins
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a252b0-ea59-7d03-a13a-9a9f0d520fd8/logo/5f571ae0627df10d/2026-12-07T22-48-44-529Z-1837a8ea80cf38d2.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 89000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recYkVbw1IA77YLkt
-  total_paid_usd: 26700
-funding: []
-parts: []
-relations: []
+    - https://docs.onboard.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 89000
+    link: https://lumenloop.com/projects/onboard

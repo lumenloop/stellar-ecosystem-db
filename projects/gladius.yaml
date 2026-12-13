@@ -1,54 +1,33 @@
-title: Gladius
-type: project
-status: unknown
-page: lumenloop.com/projects/gladius
-other_names:
+slug: gladius
+name: Gladius
+also_known_as:
   - 'Gladius: play'
   - ' learn'
   - ' earn'
-parent: null
+type: project
+category: Applications
+tags:
+  - Education
+  - Gaming
+  - NFTs
+status: unknown
+based_in: Estonia
+regions:
+  - Europe
 description: Gladius gamifies education, connecting parents, sports clubs, and students with NFT prizes and rewards.
+tagline: Gamified education platform with NFT rewards
+page: https://lumenloop.com/projects/gladius
 links:
   website:
-    - gladiusclub.com
+    - https://gladiusclub.com
   x:
-    - dcromp88
+    - https://x.com/dcromp88
   github:
-    - github.com/gladiusclub
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Education
-    - Gaming
-    - NFTs
-  operating_region:
-    - Europe
-  based_in: Estonia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-  awarded_total: 45000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recfsyLeAtOamI3vm
-  total_paid_usd: 45000
-funding: []
-parts: []
-relations: []
+    - https://github.com/gladiusclub
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+    amount_usd: 45000
+    link: https://lumenloop.com/projects/gladius

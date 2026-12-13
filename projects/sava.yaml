@@ -1,55 +1,33 @@
-title: Sava
+slug: sava
+name: Sava
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Lending
+  - Ramps
+  - Savings
+  - Stablecoins
+  - Yield
 status: operating
-page: lumenloop.com/projects/sava
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Middle East
 description: Sava is a mobile savings app for Turkey that converts lira paid by card into USDC in a self-custody wallet, with an optional lending vault that earns a variable yield.
+tagline: Self-custodial USDC savings app for Turkey
+page: https://lumenloop.com/projects/sava
+logo: https://lumenloop.com/projects/sava/logo
 links:
   website:
-    - getsava.app
-  x: []
+    - https://getsava.app
   github:
-    - github.com/tolgayayci/sava
-  discord: []
+    - https://github.com/tolgayayci/sava
   telegram:
-    - t.me/getsava
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Lending
-    - Ramps
-    - Savings
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Middle East
-  based_in: Türkiye
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f9ff-76ba-b985-00eadf36e872/logo/5abfa72b20b20525/2026-12-06T08-47-02-441Z-9c3712e14a13f053.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 125000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recRqHHGFPpC9Q3vE
-  total_paid_usd: 75000
-funding: []
-parts: []
-relations: []
+    - https://t.me/getsava
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 125000
+    link: https://lumenloop.com/projects/sava

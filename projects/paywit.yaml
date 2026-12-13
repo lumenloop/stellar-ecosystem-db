@@ -1,54 +1,32 @@
-title: Paywit
+slug: paywit
+name: Paywit
 type: project
+category: Applications
+tags:
+  - APIs
+  - Merchant Payments
+  - Payments
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/paywit
-other_names: null
-parent: null
+regions:
+  - Global
 description: Paywit lets merchants accept stablecoin payments from any compatible wallet through one integration. It offers hosted checkout, payment links, webhooks, a merchant dashboard and JavaScript and Flutter SDKs, with funds settling directly to the merchant's own wallet.
+tagline: Merchant stablecoin checkout, payment links, and SDKs
+page: https://lumenloop.com/projects/paywit
+logo: https://lumenloop.com/projects/paywit/logo
 links:
   website:
-    - paywit.xyz
+    - https://paywit.xyz
   x:
-    - paywit_xyz
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/paywit_xyz
   linkedin:
-    - linkedin.com/company/paywit-xyz
-  farcaster: []
+    - https://linkedin.com/company/paywit-xyz
   docs:
-    - docs.paywit.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Merchant Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f681-703c-9476-97a64903e370/logo/0ddfa115991dd031/2026-12-06T08-50-02-209Z-b4c95110d46e6f16.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 70000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recwi8VbpSqDG1nvR
-  total_paid_usd: 42000
-funding: []
-parts: []
-relations: []
+    - https://docs.paywit.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 70000
+    link: https://lumenloop.com/projects/paywit

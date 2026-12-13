@@ -1,59 +1,35 @@
-title: Soroban Timelock Contract
+slug: soroban-timelock-contract
+name: Soroban Timelock Contract
 type: project
+category: Developer Tooling
+tags:
+  - Governance
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/soroban-timelock-contract
-other_names: null
-parent: 57Blocks
+based_in: China
+regions:
+  - Global
 description: A standard timelock contract that can be leveraged by Soroban protocol developers to increase user trust.
+tagline: Standard timelock smart contract for Soroban protocols
+page: https://lumenloop.com/projects/soroban-timelock-contract
 links:
   website:
-    - 57blocks.io
-  x: []
+    - https://57blocks.io
   github:
-    - github.com/57blocks/stellar-timelock-contract
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Governance
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: China
-images: null
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Auditing Report Hardening Blockchain Security with Formal Methods for 57Blocks Stellar Timelock Contract
-      url: sorobansecurity.com/report/26
-      date: '2024-08-05'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 24000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reclhILl81OAe3spU
-  total_paid_usd: 24000
-funding: []
-parts: []
-relations:
+    - https://github.com/57blocks/stellar-timelock-contract
+audits:
   -
+    auditor: Veridise
+    date: '2024-08-05'
+    url: https://sorobansecurity.com/report/26
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 24000
+    link: https://lumenloop.com/projects/soroban-timelock-contract
+related:
+  -
+    project: 57-blocks
     relation: part_of
-    source_part: null
-    target: 57-blocks
-    target_part: null

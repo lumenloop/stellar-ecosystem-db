@@ -1,50 +1,26 @@
-title: Bidali
+slug: bidali
+name: Bidali
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
 status: unknown
-page: lumenloop.com/projects/bidali
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: Bidali is a platform for purchasing digital gift cards with cryptocurrency, bridging crypto usability in everyday transactions, supporting global brands, and ensuring fast, secure payments. XLM and Stellar USDC are supported.
+tagline: Digital gift card platform accepting XLM and USDC
+page: https://lumenloop.com/projects/bidali
+logo: https://lumenloop.com/projects/bidali/logo
 links:
   website:
-    - bidali.com
+    - https://bidali.com
   x:
-    - bidalihq
+    - https://x.com/bidalihq
   github:
-    - github.com/bidalihq
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/bidalihq
   linkedin:
-    - linkedin.com/company/bidali
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bidali
   blog:
-    - bidali.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  avatar: https://media.lumenloop.com/projects/bidali/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bidali/apple_touch.png
-  logo: https://media.lumenloop.com/projects/bidali/logo.png
-  og_image: https://media.lumenloop.com/projects/bidali/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://bidali.com/blog

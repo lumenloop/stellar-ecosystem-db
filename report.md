@@ -1,100 +1,69 @@
 # Stellar Ecosystem Data Report
 
-## Summary
+Lumen Loop rewrites this report with every export. Each project's page on [lumenloop.com](https://lumenloop.com) and the Lumen Loop API carry more detail than these files.
 
-| Metric | Count |
-|--------|------:|
-| Exported projects | **971** |
-| SCF-funded projects | 730 |
-| Community projects | 241 |
+## Projects
 
-dropped_wire_keys: 0
+**971** projects are listed.
 
-## Data Coverage
+| Type | Projects |
+|---|---:|
+| project | 875 |
+| service-provider | 43 |
+| institution | 27 |
+| chapter | 16 |
+| studio | 8 |
+| foundation | 2 |
 
-| Field | Count | Coverage |
-|-------|------:|---------:|
+| Status | Projects |
+|---|---:|
+| unknown | 470 |
+| operating | 425 |
+| shut_down | 70 |
+| acquired | 6 |
+
+Top 10 categories:
+
+| Category | Projects |
+|---|---:|
+| Applications | 393 |
+| Financial Protocols | 185 |
+| Infrastructure & Services | 181 |
+| Developer Tooling | 161 |
+| Education & Community | 51 |
+
+## Field coverage
+
+| Field | Projects | Coverage |
+|---|---:|---:|
 | description | 971/971 | 100.0% |
+| category | 971/971 | 100.0% |
+| based_in | 857/971 | 88.3% |
 | website | 847/971 | 87.2% |
 | x | 707/971 | 72.8% |
 | github | 655/971 | 67.5% |
-| discord | 218/971 | 22.5% |
-| telegram | 168/971 | 17.3% |
-| reddit | 15/971 | 1.5% |
-| medium | 2/971 | 0.2% |
-| youtube | 177/971 | 18.2% |
-| linkedin | 461/971 | 47.5% |
-| farcaster | 0/971 | 0.0% |
 | docs | 153/971 | 15.8% |
-| blog | 292/971 | 30.1% |
-| other | 22/971 | 2.3% |
-| instagram | 109/971 | 11.2% |
-| tiktok | 23/971 | 2.4% |
-| linktree | 6/971 | 0.6% |
-| category | 971/971 | 100.0% |
-| tags | 970/971 | 99.9% |
-| operating_region | 969/971 | 99.8% |
-| based_in | 857/971 | 88.3% |
+| discord | 218/971 | 22.5% |
+| linkedin | 461/971 | 47.5% |
 
-## Enrichment vs SCF Airtable
+## Funding
 
-Per-project comparison of our **971** projects (incl. **237** community projects not in SCF) against **741** in SCF Airtable:
+| Program | Projects | Entries | Disclosed (USD) | Undisclosed |
+|---|---:|---:|---:|---:|
+| SCF | 730 | 730 | 74,177,618 | 0 |
+| Stellar Enterprise Fund | 50 | 52 | 102,850,000 | 28 |
+| SDF grant | 5 | 5 | 500,000 | 4 |
+| SDF operational treasury | 2 | 2 | 20,000,000 | 1 |
+| SDF Assets and Liquidity | 3 | 3 | 30,000,000 | 1 |
 
-| Field | We Added | We Modified |
-|-------|------:|------:|
-| description | +298 | 673 |
-| website | +265 | 582 |
-| github | +298 | 357 |
-| x | +417 | 290 |
-| linkedin | +255 | 206 |
-| discord | +120 | 98 |
-| based_in | +379 | 478 |
-| telegram | +168 | 0 |
-| reddit | +15 | 0 |
-| medium | +2 | 0 |
-| youtube | +177 | 0 |
-| farcaster | +0 | 0 |
-| docs | +153 | 0 |
-| blog | +292 | 0 |
-| other | +22 | 0 |
-| instagram | +109 | 0 |
-| tiktok | +23 | 0 |
-| linktree | +6 | 0 |
+## Audits
 
-*"Added" = we filled a field SCF didn't have. "Modified" = SCF had a value, we store a different one.*
-
-## SCF Project Coverage
-
-Of **730** SCF-funded projects:
-
-| Field | Count | Coverage |
-|-------|------:|---------:|
-| awarded_total | 730/730 | 100.0% |
-| total_paid_usd | 720/730 | 98.6% |
-| awarded_round | 730/730 | 100.0% |
-| website | 632/730 | 86.6% |
-| github | 541/730 | 74.1% |
-
-## Ecosystem Activity
-
-*Based on last GitHub push and last tweet from tracked accounts.*
-
-| Period | GitHub | Twitter |
-|--------|------:|--------:|
-| Tracked projects | 565 | 514 |
-| Active last week | 184 | 173 |
-| Active last month | 265 | 219 |
-| Active last 3 months | 346 | 310 |
-| Active last year | 443 | 406 |
-
-## Audit Data
-
-**58** projects audited with **87** reports.
+**58** projects audited, with **87** reports.
 
 *Audit data provided by [Soroban Security](https://sorobansecurity.com).*
 
 | Auditor | Reports |
-|---------|--------:|
+|---|---:|
 | Veridise | 14 |
 | Runtime Verification | 13 |
 | Halborn | 12 |
@@ -111,14 +80,14 @@ Of **730** SCF-funded projects:
 | Hashlock | 1 |
 | Сoinspect | 1 |
 
-## Funding Beyond SCF
+## Activity
 
-**92** records, **62** of them linked to an exported project.
+Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loop follows.
 
-| Program | Records | Linked | Disclosed (USD) | Undisclosed |
-|---------|------:|------:|------:|------:|
-| Stellar Enterprise Fund | 78 | 52 | 134,515,000 | 40 |
-| SDF grant | 8 | 5 | 500,000 | 7 |
-| SDF operational treasury | 2 | 2 | 20,000,000 | 1 |
-| SDF Assets and Liquidity | 4 | 3 | 30,000,000 | 2 |
-
+| When | Pushed to GitHub | Posted on X |
+|---|---:|---:|
+| Projects followed | 565 | 514 |
+| In the last week | 185 | 173 |
+| In the last month | 265 | 219 |
+| In the last 3 months | 346 | 310 |
+| In the last year | 443 | 406 |

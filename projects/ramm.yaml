@@ -1,58 +1,38 @@
-title: RAMM
-type: project
-status: unknown
-page: lumenloop.com/projects/ramm
-other_names:
+slug: ramm
+name: RAMM
+also_known_as:
   - 'RAMM: Global Retail Commerce'
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Merchant Payments
+  - Trading
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: A novel DEX/AMM where brands sell direct to consumers w/out the high selling fees of Amazon/eBay, while keeping all customer data.
+tagline: Direct-to-consumer brand commerce DEX and AMM
+page: https://lumenloop.com/projects/ramm
+logo: https://lumenloop.com/projects/ramm/logo
 links:
   website:
-    - ramm.ai
+    - https://ramm.ai
   x:
-    - rammagentic
+    - https://x.com/rammagentic
   github:
-    - github.com/jamiels/ramm.ai
-  discord: []
+    - https://github.com/jamiels/ramm.ai
   telegram:
-    - t.me/rammaichat
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/rammaichat
   linkedin:
-    - linkedin.com/company/ramm.ai
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/ramm.ai
   instagram:
-    - rammagentic
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Merchant Payments
-    - Trading
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/ramm/apple_touch.png
-  logo: https://media.lumenloop.com/projects/ramm/logo.png
-  og_image: https://media.lumenloop.com/projects/ramm/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-  awarded_total: 38500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec3MBR9xIV3XOJw1
-  total_paid_usd: 38500
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/rammagentic
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+    amount_usd: 38500
+    link: https://lumenloop.com/projects/ramm

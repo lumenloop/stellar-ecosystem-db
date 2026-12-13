@@ -1,59 +1,38 @@
-title: Ibis
+slug: ibis
+name: Ibis
 type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Freelance
+  - Payments
+  - Payouts
+  - Ramps
+  - Remittances
+  - Stablecoins
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/ibis
-other_names: null
-parent: null
+based_in: Venezuela
+regions:
+  - Latin America
 description: Ibis is a self-custody stablecoin wallet for freelancers in Latin America to get paid by international clients, exchange and send money, with an API that lets businesses fund payouts in stablecoins and settle them in bolivares.
+tagline: Stablecoin wallet and payout API for LatAm freelancers
+page: https://lumenloop.com/projects/ibis
+logo: https://lumenloop.com/projects/ibis/logo
 links:
   website:
-    - usaibis.com
+    - https://usaibis.com
   x:
-    - usaibis
+    - https://x.com/usaibis
   github:
-    - github.com/ibis-vzla
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/ibis-vzla
   linkedin:
-    - linkedin.com/company/usaibis
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Freelance
-    - Payments
-    - Payouts
-    - Ramps
-    - Remittances
-    - Stablecoins
-    - Wallets
-  operating_region:
-    - Latin America
-  based_in: Venezuela
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f1a2-74bc-b56e-1cc1bee367e9/logo/17d4a873db951802/2026-12-06T09-14-24-419Z-2a071e80b8dd6089.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUoLSNwuzcfj8oL
-  total_paid_usd: 60600
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/usaibis
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/ibis

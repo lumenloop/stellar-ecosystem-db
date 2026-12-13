@@ -1,52 +1,30 @@
-title: Felix Pago
+slug: felix-pago
+name: Felix Pago
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Remittances
 status: operating
-page: lumenloop.com/projects/felix-pago
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Latin America
+  - North America
 description: Félix Pago enables users in the United States to send money to Mexico, Guatemala, and Honduras instantly through WhatsApp, eliminating the need for additional apps or in-person visits.
+tagline: WhatsApp remittances from the U.S. to Latin America
+page: https://lumenloop.com/projects/felix-pago
+logo: https://lumenloop.com/projects/felix-pago/logo
 links:
   website:
-    - felixpago.com
+    - https://felixpago.com
   x:
-    - felixpago
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/felixpago
   linkedin:
-    - linkedin.com/company/felix-pago
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/felix-pago
   blog:
-    - felixpago.com/blog
-  other: []
+    - https://felixpago.com/blog
   instagram:
-    - felixpago
+    - https://instagram.com/felixpago
   tiktok:
-    - felixpago
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Remittances
-  operating_region:
-    - Latin America
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/felix-pago/apple_touch.jpg
-  logo: https://media.lumenloop.com/projects/felix-pago/logo.svg
-  og_image: https://media.lumenloop.com/projects/felix-pago/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@felixpago

@@ -1,62 +1,41 @@
-title: Remi
+slug: remi
+name: Remi
 type: project
+category: Financial Protocols
+tags:
+  - APIs
+  - Compliance
+  - Cross-Border Payments
+  - Institutions
+  - Payments
+  - Privacy
+  - Remittances
 status: operating
-page: lumenloop.com/projects/remi
-other_names: null
-parent: null
+based_in: Egypt
+regions:
+  - Global
 description: Borderless settlement infrastructure connecting network operators and participants for instant, transparent and compliant global money movement.
+tagline: Compliant cross-border settlement infrastructure
+page: https://lumenloop.com/projects/remi
+logo: https://lumenloop.com/projects/remi/logo
 links:
   website:
-    - remi.ae
+    - https://remi.ae
   x:
-    - remi_ae_
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - APIs
-    - Compliance
-    - Cross-Border Payments
-    - Institutions
-    - Payments
-    - Privacy
-    - Remittances
-  operating_region:
-    - Global
-  based_in: Egypt
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0a09-7573-922a-8eb6964c5480/logo/ec63f9290ad5f244/2026-12-06T07-50-57-579Z-9d2c612f9da61077.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 133700
-  submission_urls:
-    - communityfund.stellar.org/submissions/recCJsvZpqeNpRztT
-  total_paid_usd: 80220
-funding: []
+    - https://x.com/remi_ae_
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 133700
+    link: https://lumenloop.com/projects/remi
 parts:
   -
     slug: remura
     name: Remura
     kind: product
-    status: active
-    one_liner: Institutional confidential payments platform on Stellar mainnet built on confidential token contracts with REST APIs, batch settlement, and revocable Audit Passes.
-    parent_part: null
-relations: []
+    tagline: Institutional confidential payments platform and REST API
+    links:
+      website:
+        - https://remura.xyz

@@ -1,58 +1,34 @@
-title: Smart Deploy
+slug: smart-deploy
+name: Smart Deploy
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/smart-deploy
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Smart Deploy is an advanced platform designed to streamline and simplify the uploading, invoking, deploying, and upgrading of smart contracts on Soroban.
+tagline: Soroban smart contract deployment and upgrade platform
+page: https://lumenloop.com/projects/smart-deploy
+logo: https://lumenloop.com/projects/smart-deploy/logo
 links:
   website:
-    - smartdeploy.dev
+    - https://smartdeploy.dev
   x:
-    - tenkdao
+    - https://x.com/tenkdao
   github:
-    - github.com/tenk-dao/smart-deploy
+    - https://github.com/tenk-dao/smart-deploy
   discord:
-    - discord.gg/6fKqnSfr
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/6fKqnSfr
   linkedin:
-    - linkedin.com/company/tenk-studio
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/smart-deploy/favicon.ico
-  logo: https://media.lumenloop.com/projects/smart-deploy/logo.png
-  og_image: https://media.lumenloop.com/projects/smart-deploy/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 14
-    - 16
-    - 21
-  awarded_total: 194800
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec3DmdhPUyEJWyWB
-    - communityfund.stellar.org/submissions/recs6MedZFNwjZzRh
-    - communityfund.stellar.org/submissions/rec1vVPm4VMQCb6ZK
-  total_paid_usd: 194800
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/tenk-studio
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #14'
+      - 'SCF #16'
+      - 'SCF #21'
+    amount_usd: 194800
+    link: https://lumenloop.com/projects/smart-deploy

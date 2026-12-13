@@ -1,56 +1,40 @@
-title: Scalps
+slug: scalps
+name: Scalps
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
 status: unknown
-page: lumenloop.com/projects/scalps
-other_names: null
-parent: null
+based_in: South Africa
+regions:
+  - Global
 description: Scalps is a social payments network offering merchant discovery, payments, social interactions, and an on-chain loyalty system.
+tagline: Social payments network with on-chain merchant loyalty
+page: https://lumenloop.com/projects/scalps
 links:
   website:
-    - scalps.co
+    - https://scalps.co
   x:
-    - scalpsfinance
+    - https://x.com/scalpsfinance
   github:
-    - github.com/imobi/scalps-core-api
+    - https://github.com/imobi/scalps-core-api
   discord:
-    - discord.gg/zepshzbr
+    - https://discord.gg/zepshzbr
   telegram:
-    - t.me/scalpsannouncements
-  reddit: []
-  medium: []
+    - https://t.me/scalpsannouncements
   youtube:
-    - youtube.com/@scalps_official
+    - https://youtube.com/@scalps_official
   linkedin:
-    - linkedin.com/company/scalps
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/scalps
   blog:
-    - medium.com/@scalps.finance
-  other: []
+    - https://medium.com/@scalps.finance
   instagram:
-    - scalps.finance
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Global
-  based_in: South Africa
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-  awarded_total: 30600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFle2Dv0grIDayf
-  total_paid_usd: 30600
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/scalps.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #18'
+    amount_usd: 30600
+    link: https://lumenloop.com/projects/scalps

@@ -1,54 +1,32 @@
-title: GeekPay
+slug: geekpay
+name: GeekPay
 type: project
+category: Applications
+tags:
+  - AI
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/geekpay
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Global
 description: GeekPay is a non-custodial stablecoin payments platform for companies, contractors, and AI agents. It supports batch payroll, invoicing, claimable payment links, and automated agent payments across wallets.
+tagline: Non-custodial stablecoin payments for teams and AI agents
+page: https://lumenloop.com/projects/geekpay
+logo: https://lumenloop.com/projects/geekpay/logo
 links:
   website:
-    - geekpay.co
+    - https://geekpay.co
   x:
-    - geekpayco
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/geekpayco
   linkedin:
-    - linkedin.com/company/geekpay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/01a261fa-8382-79b6-b19b-5305b3ef30f4/logo/b60c2c32463ea767/2026-12-10T22-03-19-167Z-dfd4369c9a81fab4.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 46
-  awarded_total: 42000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec9aQw2g5pM7U7ep
-  total_paid_usd: 0
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/geekpay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 42000
+    link: https://lumenloop.com/projects/geekpay

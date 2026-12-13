@@ -1,73 +1,41 @@
-title: Tala
+slug: tala
+name: Tala
 type: project
+category: Applications
+tags:
+  - Financial Inclusion
+  - Payments
+  - Savings
 status: operating
-page: lumenloop.com/projects/tala
-other_names: null
-parent: null
+based_in: New Zealand
+regions:
+  - Africa
+  - Asia Pacific
+  - Latin America
 description: Tala is a digital financial services provider in emerging markets, offering credit, payments, savings, and other financial tools to underserved populations.
+tagline: Emerging-market credit, payments, and savings app
+page: https://lumenloop.com/projects/tala
+logo: https://lumenloop.com/projects/tala/logo
 links:
   website:
-    - tala.co
+    - https://tala.co
   x:
-    - talamobile
+    - https://x.com/talamobile
   github:
-    - github.com/inventure
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/inventure
   youtube:
-    - youtube.com/channel/UCwOxJtVFsb1dYATcuGMpBNQ
+    - https://youtube.com/channel/UCwOxJtVFsb1dYATcuGMpBNQ
   linkedin:
-    - linkedin.com/company/tala-mobile
-  farcaster: []
+    - https://linkedin.com/company/tala-mobile
   docs:
-    - docs.tala.co/
+    - https://docs.tala.co/
   blog:
-    - tala.co/blog
-  other: []
+    - https://tala.co/blog
   instagram:
-    - talamobile
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Financial Inclusion
-    - Payments
-    - Savings
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Latin America
-  based_in: New Zealand
-images:
-  avatar: https://media.lumenloop.com/projects/tala/github_avatar.png
-  icon: https://media.lumenloop.com/projects/tala/apple_touch.png
-  logo: https://media.lumenloop.com/projects/tala/logo.svg
-  og_image: https://media.lumenloop.com/projects/tala/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://instagram.com/talamobile
 funding:
   -
-    id: 01a26beb-833b-7056-98e7-b26343a09410
-    program: enterprise_fund
-    recipient: Tala
-    title: $40M Enterprise Fund Series E investment in Tala
-    summary: The Stellar Development Foundation invested $40 million from its Enterprise Fund in emerging-markets fintech Tala in October 2021 as part of Tala's $145 million Series E round to expand Stellar-based digital banking services.
-    track: core
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2021-10-14'
     amount_usd: 40000000
-    undisclosed: false
-    announced_on: '2021-10-14'
-    standing: active
-    acquirer: null
-    note: SDF's part of a $145M Series E.
-    sources:
-      - lumenloop.com/news/tala-joins-stellar-ecosystem-build-digital-banking
-      - lumenloop.com/media/stellar-development-foundation-q3-2021-review?t=83
-parts: []
-relations: []
+    link: https://lumenloop.com/news/tala-joins-stellar-ecosystem-build-digital-banking

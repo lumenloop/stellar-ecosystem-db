@@ -1,60 +1,39 @@
-title: Lumen Loop
+slug: lumen-loop
+name: Lumen Loop
 type: project
+category: Applications
+tags:
+  - Analytics
+  - Indexing
 status: operating
-page: lumenloop.com/projects/lumen-loop
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: Lumen Loop aggregates the latest news, projects and events from the Stellar ecosystem into one central hub.
+tagline: Ecosystem directory, news, and events hub
+page: https://lumenloop.com/projects/lumen-loop
+logo: https://lumenloop.com/projects/lumen-loop/logo
 links:
   website:
-    - lumenloop.com
+    - https://lumenloop.com
   x:
-    - lumenloop
+    - https://x.com/lumenloop
   github:
-    - github.com/lumenloop
+    - https://github.com/lumenloop
   discord:
-    - discord.gg/lumenloop
+    - https://discord.gg/lumenloop
   telegram:
-    - t.me/lumenloop
-  reddit: []
-  medium: []
+    - https://t.me/lumenloop
   youtube:
-    - youtube.com/@lumenloopstudio
+    - https://youtube.com/@lumenloopstudio
   linkedin:
-    - linkedin.com/company/lumenloop
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Analytics
-    - Indexing
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  icon: https://media.lumenloop.com/projects/lumen-loop/lumen-loop-apple_touch-th7tuw.webp
-  logo: https://media.lumenloop.com/projects/lumen-loop/lumen-loop-logo-tfen8m.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-    - 35
-    - SCF Public Goods - Q4 '26
-  awarded_total: 155720
-  submission_urls:
-    - communityfund.stellar.org/submissions/recIejuRkvbm4kZSv
-    - communityfund.stellar.org/submissions/recvuncPCLe4CJJZE
-    - communityfund.stellar.org/submissions/recykPUbTomMW5wis
-  total_paid_usd: 155720
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/lumenloop
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+      - 'SCF #35'
+      - SCF Public Goods - Q4 '26
+    amount_usd: 155720
+    link: https://lumenloop.com/projects/lumen-loop

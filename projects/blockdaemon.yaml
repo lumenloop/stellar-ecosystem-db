@@ -1,69 +1,36 @@
-title: Blockdaemon
+slug: blockdaemon
+name: Blockdaemon
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - RPC
 status: unknown
-page: lumenloop.com/projects/blockdaemon
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Blockdaemon is a blockchain infrastructure platform that offers node deployment, staking, and API solutions across multiple networks.
+tagline: Multi-chain node deployment, staking, and API platform
+page: https://lumenloop.com/projects/blockdaemon
+logo: https://lumenloop.com/projects/blockdaemon/logo
 links:
   website:
-    - blockdaemon.com
+    - https://blockdaemon.com
   x:
-    - blockdaemonhq
+    - https://x.com/blockdaemonhq
   github:
-    - github.com/blockdaemon
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/blockdaemon
   linkedin:
-    - linkedin.com/company/blockdaemon
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/blockdaemon
   blog:
-    - blockdaemon.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/blockdaemon/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/blockdaemon/apple_touch.png
-  logo: https://media.lumenloop.com/projects/blockdaemon/logo.svg
-  og_image: https://media.lumenloop.com/projects/blockdaemon/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://blockdaemon.com/blog
 funding:
   -
-    id: 01a26f4b-8f2e-7f5f-8482-25df307991a8
-    program: enterprise_fund
-    recipient: Blockdaemon
-    title: Enterprise Fund investment in Blockdaemon
-    summary: The Stellar Development Foundation made an undisclosed Enterprise Fund investment in institutional blockchain infrastructure provider Blockdaemon during Q2 2026, deepening its relationship with a long-standing Tier 1 Stellar validator.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2026-07
     amount_usd: null
-    undisclosed: true
-    announced_on: 2026-07
-    standing: active
-    acquirer: null
-    note: Listed under Enterprise Fund Investments in SDF's Q2 2026 Quarter in Review (April to June 2026); amount and structure were not disclosed.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
-      - blockdaemon.com/blog/announcing-support-for-soroban
-      - lumenloop.com/news/wallet-infrastructure-behind-dtcc-tokenization-milestone
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+related:
+  -
+    project: expand
+    relation: has_part

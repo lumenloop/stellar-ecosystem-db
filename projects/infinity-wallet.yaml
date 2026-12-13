@@ -1,56 +1,35 @@
-title: Infinity Wallet
+slug: infinity-wallet
+name: Infinity Wallet
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - DeFi
+  - Payments
+  - Wallets
 status: shut_down
-page: lumenloop.com/projects/infinity-wallet
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Desktop wallet providing a one-stop solution for payments & seamless use of DeFi with Web3 browser for easy access to Web3.
+tagline: Desktop crypto wallet with DeFi and Web3 browser
+page: https://lumenloop.com/projects/infinity-wallet
+logo: https://lumenloop.com/projects/infinity-wallet/logo
 links:
   website:
-    - infinitywallet.io
+    - https://infinitywallet.io
   x:
-    - infinitywallet
+    - https://x.com/infinitywallet
   github:
-    - github.com/infinitywallet
+    - https://github.com/infinitywallet
   discord:
-    - discord.gg/nqmnwxjdvy
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/nqmnwxjdvy
   youtube:
-    - youtube.com/channel/ucpnnmxafczetpnnf1brnghg
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - DeFi
-    - Payments
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  avatar: https://media.lumenloop.com/projects/infinity-wallet/github_avatar.png
-  icon: https://media.lumenloop.com/projects/infinity-wallet/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 130000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec19YyUKPo2XVINi
-  total_paid_usd: 130000
-funding: []
-parts: []
-relations: []
+    - https://youtube.com/channel/ucpnnmxafczetpnnf1brnghg
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 130000
+    link: https://lumenloop.com/projects/infinity-wallet

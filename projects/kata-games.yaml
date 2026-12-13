@@ -1,57 +1,36 @@
-title: Kata.Games
+slug: kata-games
+name: Kata.Games
 type: project
+category: Applications
+tags:
+  - Gaming
+  - SDKs
 status: unknown
-page: lumenloop.com/projects/kata-games
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Empowering indie developers with tools to create and share innovative online games using Web3 and Stellar technologies.
+tagline: Web3 tools for indie developers to build and share games
+page: https://lumenloop.com/projects/kata-games
+logo: https://lumenloop.com/projects/kata-games/logo
 links:
   website:
-    - kata.games
+    - https://kata.games
   x:
-    - createplayearn
+    - https://x.com/createplayearn
   github:
-    - github.com/gaudiatech/pyved-engine
-    - github.com/pyved-solution
+    - https://github.com/gaudiatech/pyved-engine
+    - https://github.com/pyved-solution
   discord:
-    - discord.gg/shdjhcwvqd
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/shdjhcwvqd
   youtube:
-    - youtube.com/@wkta11
+    - https://youtube.com/@wkta11
   linkedin:
-    - linkedin.com/company/kata-games
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Gaming
-    - SDKs
-  operating_region:
-    - Global
-  based_in: France
-images:
-  avatar: https://media.lumenloop.com/projects/kata-games/github_avatar.png
-  icon: https://media.lumenloop.com/projects/kata-games/github_avatar.png
-  logo: https://media.lumenloop.com/projects/kata-games/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 11
-  awarded_total: 25000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recHtbbed2g2fGLlZ
-  total_paid_usd: 25000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/kata-games
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #11'
+    amount_usd: 25000
+    link: https://lumenloop.com/projects/kata-games

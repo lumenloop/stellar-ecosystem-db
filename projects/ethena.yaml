@@ -1,57 +1,39 @@
-title: Ethena
-type: project
-status: operating
-page: lumenloop.com/projects/ethena
-other_names:
+slug: ethena
+name: Ethena
+also_known_as:
   - Ethena Labs
   - USDe
   - sUSDe
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Bridges
+  - Custody
+  - DeFi
+  - Governance
+  - Stablecoins
+  - Yield
+status: operating
+regions:
+  - Global
 description: Synthetic dollar protocol issuing USDe and its yield-bearing staked version sUSDe, maintaining a dollar peg through hedged collateral and derivatives.
+tagline: Synthetic dollar protocol issuing USDe and sUSDe
+page: https://lumenloop.com/projects/ethena
+logo: https://lumenloop.com/projects/ethena/logo
 links:
   website:
-    - ethena.fi
+    - https://ethena.fi
   x:
-    - ethena_labs
+    - https://x.com/ethena_labs
   github:
-    - github.com/ethena-labs
+    - https://github.com/ethena-labs
   discord:
-    - discord.gg/cepXWnXHaa
+    - https://discord.gg/cepXWnXHaa
   telegram:
-    - t.me/ethena_labs
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/ethena_labs
   docs:
-    - docs.ethena.fi
+    - https://docs.ethena.fi
   blog:
-    - ethena.fi/blog
+    - https://ethena.fi/blog
   other:
-    - gov.ethenafoundation.com
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-    - Custody
-    - DeFi
-    - Governance
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a259cb-0b10-7ec0-a4d4-c538054c4b49/logo/e33880fe1d4c0574/2026-12-09T07-54-18-541Z-bef2b40076bf631f.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://gov.ethenafoundation.com

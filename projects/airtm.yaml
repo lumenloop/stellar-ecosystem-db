@@ -1,86 +1,46 @@
-title: Airtm
+slug: airtm
+name: Airtm
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Remittances
 status: operating
-page: lumenloop.com/projects/airtm
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Global
 description: Digital wallet and peer-to-peer exchange platform for sending, receiving, and managing money globally. Its Enterprise Platform helps businesses run cross-border mass payouts and collections via 500+ payment methods across emerging markets.
+tagline: Global P2P digital wallet and mass payout platform
+page: https://lumenloop.com/projects/airtm
+logo: https://lumenloop.com/projects/airtm/logo
 links:
   website:
-    - airtm.com
+    - https://airtm.com
   x:
-    - airtminc
-  github: []
+    - https://x.com/airtminc
   discord:
-    - discord.gg/airners
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/airners
   youtube:
-    - youtube.com/AirtmInc
+    - https://youtube.com/AirtmInc
   linkedin:
-    - linkedin.com/company/airtm
-  farcaster: []
+    - https://linkedin.com/company/airtm
   docs:
-    - api.enterprise.airtm.com/docs/
+    - https://api.enterprise.airtm.com/docs/
   blog:
-    - airtm.com/es/blog
-  other: []
+    - https://airtm.com/es/blog
   instagram:
-    - airtminc
+    - https://instagram.com/airtminc
   tiktok:
-    - airtminc
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Remittances
-  operating_region:
-    - Global
-  based_in: Argentina
-images:
-  icon: https://media.lumenloop.com/projects/airtm/apple_touch.png
-  logo: https://media.lumenloop.com/projects/airtm/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://tiktok.com/@airtminc
 funding:
   -
-    id: 01a26beb-8829-724d-9b87-df3e8542848f
-    program: enterprise_fund
-    recipient: Airtm
-    title: Enterprise Fund follow-on investment in Airtm
-    summary: The Stellar Development Foundation disclosed a follow-on Enterprise Fund investment in digital wallet and payments platform Airtm during its Q2 2023 quarterly review, expanding on its $15 million May 2021 backing.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2023-07
     amount_usd: 1250000
-    undisclosed: false
-    announced_on: 2023-07
-    standing: active
-    acquirer: null
-    note: Reinvestment named on the Q2 2023 quarterly review.
-    sources:
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2023?t=941
+    link: https://lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2023?t=941
   -
-    id: 01a26beb-85bc-7266-abea-a5bec2dd1aa5
-    program: enterprise_fund
-    recipient: Airtm
-    title: $15M Enterprise Fund investment in Airtm
-    summary: The Stellar Development Foundation invested $15 million from its Enterprise Fund in Mexico City-based digital wallet and P2P exchange Airtm in May 2021 to fund its integration with Stellar.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2021-05-25'
     amount_usd: 15000000
-    undisclosed: false
-    announced_on: '2021-05-25'
-    standing: active
-    acquirer: null
-    note: SDF's largest ecosystem investment at the time.
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-15
-      - lumenloop.com/media/stellar-development-foundation-q2-2021-review?t=77
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-15

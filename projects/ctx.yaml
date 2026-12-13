@@ -1,56 +1,36 @@
-title: CTX
-type: project
-status: operating
-page: lumenloop.com/projects/ctx
-other_names:
+slug: ctx
+name: CTX
+also_known_as:
   - CTX.com
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Merchant Payments
+  - Oracles
+  - Payments
+status: operating
+based_in: United Kingdom
+regions:
+  - Global
 description: CTX provides gift card and payment solutions for businesses, with an API covering the gift card and rewards flow. It also runs CTX Rates, a public API that aggregates crypto and fiat exchange rates from many sources.
+tagline: Business gift card, payments, and exchange-rate APIs
+page: https://lumenloop.com/projects/ctx
+logo: https://lumenloop.com/projects/ctx/logo
 links:
   website:
-    - ctx.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://ctx.com
   docs:
-    - rates.ctx.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Merchant Payments
-    - Oracles
-    - Payments
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/ctx/favicon.ico
-  logo: https://media.lumenloop.com/projects/ctx/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 19
-    - 41
-  awarded_total: 226200
-  submission_urls:
-    - communityfund.stellar.org/submissions/recs3a3kKPgwjWT1Y
-    - communityfund.stellar.org/submissions/recaJkqF1MOWhu3Z5
-  total_paid_usd: 171000
-funding: []
-parts: []
-relations: []
+    - https://rates.ctx.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #19'
+      - 'SCF #41'
+    amount_usd: 226200
+    link: https://lumenloop.com/projects/ctx
+related:
+  -
+    project: loop-finance
+    relation: used_by

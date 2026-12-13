@@ -1,59 +1,36 @@
-title: Kwickbit
-type: project
-status: unknown
-page: lumenloop.com/projects/kwickbit
-other_names:
+slug: kwickbit
+name: Kwickbit
+also_known_as:
   - 'Kwickbit: Corp DeFi Accounting'
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - DeFi
+status: unknown
+based_in: Estonia
+regions:
+  - Global
 description: Enhance DeFi accounting with full transaction history, reconciliation, financial reports via UI/API, expand protocol integration.
+tagline: DeFi accounting, reconciliation, and reporting API
+page: https://lumenloop.com/projects/kwickbit
+logo: https://lumenloop.com/projects/kwickbit/logo
 links:
   website:
-    - kwickbit.com
+    - https://kwickbit.com
   x:
-    - kwickbit
+    - https://x.com/kwickbit
   github:
-    - github.com/kwickbit
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/kwickbit
   linkedin:
-    - linkedin.com/company/kwickbit
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/kwickbit
   blog:
-    - kwickbit.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - DeFi
-  operating_region:
-    - Global
-  based_in: Estonia
-images:
-  avatar: https://media.lumenloop.com/projects/kwickbit/github_avatar.png
-  icon: https://media.lumenloop.com/projects/kwickbit/apple_touch.png
-  logo: https://media.lumenloop.com/projects/kwickbit/logo.svg
-  og_image: https://media.lumenloop.com/projects/kwickbit/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-    - 24
-  awarded_total: 119000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4NbrgB4FWGVIm4
-    - communityfund.stellar.org/submissions/recrcyLc9CBiDZ8Ev
-  total_paid_usd: 119000
-funding: []
-parts: []
-relations: []
+    - https://kwickbit.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+      - 'SCF #24'
+    amount_usd: 119000
+    link: https://lumenloop.com/projects/kwickbit

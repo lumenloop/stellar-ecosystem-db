@@ -1,56 +1,36 @@
-title: ChainsAtlas
+slug: chainsatlas
+name: ChainsAtlas
 type: project
+category: Developer Tooling
+tags:
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/chainsatlas
-other_names: null
-parent: null
+based_in: Brazil
+regions:
+  - Global
 description: Integrates ChainsAtlas' Virtualization Unit with Soroban, enabling devs to run Solidity on Soroban natively with no adjustments.
+tagline: Virtualization layer for running Solidity on Soroban
+page: https://lumenloop.com/projects/chainsatlas
+logo: https://lumenloop.com/projects/chainsatlas/logo
 links:
   website:
-    - chainsatlas.com
+    - https://chainsatlas.com
   x:
-    - chainsatlas
+    - https://x.com/chainsatlas
   github:
-    - github.com/chainsatlas
+    - https://github.com/chainsatlas
   discord:
-    - discord.gg/deqmcp4sb8
+    - https://discord.gg/deqmcp4sb8
   telegram:
-    - t.me/chainsatlasannouncement
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/chainsatlasannouncement
   linkedin:
-    - linkedin.com/company/chainsatlas
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/chainsatlas
   blog:
-    - chainsatlas.com/announcements
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Brazil
-images:
-  avatar: https://media.lumenloop.com/projects/chainsatlas/github_avatar.png
-  icon: https://media.lumenloop.com/projects/chainsatlas/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/chainsatlas/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-  awarded_total: 49240
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec6i1x0pe4BSySPD
-  total_paid_usd: 49240
-funding: []
-parts: []
-relations: []
+    - https://chainsatlas.com/announcements
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+    amount_usd: 49240
+    link: https://lumenloop.com/projects/chainsatlas

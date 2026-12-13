@@ -1,49 +1,25 @@
-title: Soroban Assistant
+slug: soroban-assistant
+name: Soroban Assistant
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Security
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/soroban-assistant
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: AI assistant for Soroban Q&A, smart-contract code writing & rigorous testing to elevate your smart-contract projects.
+tagline: AI coding, Q&A, and testing helper for Soroban contracts
+page: https://lumenloop.com/projects/soroban-assistant
 links:
   website:
-    - soroban-assistant.herokuapp.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: France
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 14
-  awarded_total: 15000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec0jGQZos0pFphvx
-  total_paid_usd: 15000
-funding: []
-parts: []
-relations: []
+    - https://soroban-assistant.herokuapp.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #14'
+    amount_usd: 15000
+    link: https://lumenloop.com/projects/soroban-assistant

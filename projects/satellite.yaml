@@ -1,57 +1,34 @@
-title: Satellite
-type: project
-status: unknown
-page: lumenloop.com/projects/satellite
-other_names:
+slug: satellite
+name: Satellite
+also_known_as:
   - Satellite + We Work Out
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Automation
+  - Creators
+  - Oracles
+  - Payments
+  - SDKs
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: A platform for deploying smart contracts linked to third party app data. Like Zapier, but for Soroban.
+tagline: Soroban smart contract automation linked to app data
+page: https://lumenloop.com/projects/satellite
+logo: https://lumenloop.com/projects/satellite/logo
 links:
   website:
-    - getsatellite.io
-  x: []
+    - https://getsatellite.io
   github:
-    - github.com/spaceboatdvlp/hello-soroban
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Automation
-    - Creators
-    - Oracles
-    - Payments
-    - SDKs
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-82d6-76dd-8bf1-4e01b9592048/logo/e07ab6083fff3e16/2026-12-06T08-59-54-458Z-ec0329a361efa8c6.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-    - 24
-  awarded_total: 100210
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec19jhYls3BBJx9H
-    - communityfund.stellar.org/submissions/recmo7OFBROky1vev
-  total_paid_usd: 100210
-funding: []
-parts: []
-relations: []
+    - https://github.com/spaceboatdvlp/hello-soroban
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+      - 'SCF #24'
+    amount_usd: 100210
+    link: https://lumenloop.com/projects/satellite

@@ -1,80 +1,55 @@
-title: OrbitCDP
+slug: orbitcdp
+name: OrbitCDP
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Stablecoins
 status: shut_down
-page: lumenloop.com/projects/orbitcdp
-other_names: null
-parent: Zenith Protocols
+based_in: United States
+regions:
+  - Global
 description: OrbitCDP is a decentralized collateralized debt position (CDP) protocol that lets users lock collateral in smart contracts to mint stablecoins.
+tagline: Decentralized CDP protocol for minting stablecoins
+page: https://lumenloop.com/projects/orbitcdp
+logo: https://lumenloop.com/projects/orbitcdp/logo
 links:
   website:
-    - orbitcdp.finance
+    - https://orbitcdp.finance
   x:
-    - zenithprotocols
+    - https://x.com/zenithprotocols
   github:
-    - github.com/orbitcdp
-    - github.com/zenith-protocols
+    - https://github.com/orbitcdp
+    - https://github.com/zenith-protocols
   discord:
-    - discord.gg/QVUX6jTWNR
+    - https://discord.gg/QVUX6jTWNR
   telegram:
-    - t.me/loomnetwork
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/loomnetwork
   linkedin:
-    - linkedin.com/company/orbitcdp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/orbitcdp
   blog:
-    - blog.loom.money
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/orbitcdp/apple_touch.svg
-  og_image: https://media.lumenloop.com/projects/orbitcdp/og.png
-mainnet:
-  tokens:
-    -
-      code: oUSD
-      issuer: GBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT
-      decimals: 7
-  audits:
-    -
-      name: 'Veridise Audit Report: OrbitCDP'
-      url: sorobansecurity.com/report/20
-      date: '2024-12-25'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 21
-    - 21
-    - 25
-    - 29
-    - Liquidity Award - '25 Q2
-  awarded_total: 280000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5F9VZMtI9VazK9
-    - communityfund.stellar.org/submissions/recb8O4gXWaS4RsaM
-    - communityfund.stellar.org/submissions/recAH1SPekMp9LIYX
-    - communityfund.stellar.org/submissions/recgGLPg9l5ZoIcL5
-    - communityfund.stellar.org/submissions/recdC0QovtR9jgTIS
-  total_paid_usd: 330000
-funding: []
-parts: []
-relations:
+    - https://blog.loom.money
+tokens:
   -
+    code: oUSD
+    issuer: GBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT
+audits:
+  -
+    auditor: Veridise
+    date: '2024-12-25'
+    url: https://sorobansecurity.com/report/20
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #21'
+      - 'SCF #25'
+      - 'SCF #29'
+      - Liquidity Award - '25 Q2
+    amount_usd: 280000
+    link: https://lumenloop.com/projects/orbitcdp
+related:
+  -
+    project: zenith-protocols
     relation: part_of
-    source_part: null
-    target: zenith-protocols
-    target_part: null

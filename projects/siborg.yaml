@@ -1,59 +1,41 @@
-title: SiBorg
+slug: siborg
+name: SiBorg
 type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Creators
+  - DeFi
+  - Payments
+  - SDKs
+  - Tokenization
 status: unknown
-page: lumenloop.com/projects/siborg
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: SiBorg is creating a decentralized monetization protocol that transforms media and creator visibility into a new asset class by tokenizing advertising spaces across various interfaces, enabling buyers to speculate on the future growth of publishers.
+tagline: Protocol for tokenizing media and creator ad spaces
+page: https://lumenloop.com/projects/siborg
+logo: https://lumenloop.com/projects/siborg/logo
 links:
   website:
-    - siborg.io
+    - https://siborg.io
   x:
-    - siborglabs
+    - https://x.com/siborglabs
   github:
-    - github.com/siborg-ads/stellar-client
+    - https://github.com/siborg-ads/stellar-client
   discord:
-    - discord.gg/siborglabs
+    - https://discord.gg/siborglabs
   telegram:
-    - t.me/noodlesdotfun
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/noodlesdotfun
   linkedin:
-    - linkedin.com/company/siborg
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/siborg
   blog:
-    - mirror.xyz/0x075e07cface72e7256a47509c833c1515d2508b6
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Creators
-    - DeFi
-    - Payments
-    - SDKs
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-86b6-7322-bbaf-f102990b074d/logo/bcd89ebe45ea7182/2026-12-06T08-57-03-240Z-6305fed641b4493d.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-  awarded_total: 95900
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec7DMQ1TCxcapjR3
-  total_paid_usd: 95900
-funding: []
-parts: []
-relations: []
+    - https://mirror.xyz/0x075e07cface72e7256a47509c833c1515d2508b6
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+    amount_usd: 95900
+    link: https://lumenloop.com/projects/siborg

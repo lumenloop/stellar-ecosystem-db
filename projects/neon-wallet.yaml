@@ -1,51 +1,30 @@
-title: Neon Wallet
+slug: neon-wallet
+name: Neon Wallet
 type: project
+category: Applications
+tags:
+  - Wallets
 status: operating
-page: lumenloop.com/projects/neon-wallet
-other_names: null
-parent: null
+based_in: Brazil
+regions:
+  - Global
 description: Neon Wallet is an open-source self-custody wallet from City of Zion for desktop and mobile, for managing assets across several blockchains in one app.
+tagline: Open-source self-custody desktop and mobile wallet
+page: https://lumenloop.com/projects/neon-wallet
+logo: https://lumenloop.com/projects/neon-wallet/logo
 links:
   website:
-    - coz.io/neon-wallet
+    - https://coz.io/neon-wallet
   x:
-    - coz_official
+    - https://x.com/coz_official
   github:
-    - github.com/cityofzion/neon-wallet-desktop
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/cityofzion/neon-wallet-desktop
   linkedin:
-    - linkedin.com/company/coz
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Brazil
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0650-7d05-b10b-93e9cf1edba5/logo/86df831fa2257abe/2026-12-06T08-37-02-912Z-20c93e3d32e24d76.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 129000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recAWuToMsPa2Fops
-  total_paid_usd: 38700
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/coz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 129000
+    link: https://lumenloop.com/projects/neon-wallet

@@ -1,52 +1,28 @@
-title: Apay
-type: project
-status: shut_down
-page: lumenloop.com/projects/apay
-other_names:
+slug: apay
+name: Apay
+also_known_as:
   - Apay.io
   - Papaya
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Ramps
+status: shut_down
+regions:
+  - Global
 description: Apay.io, also known as Papaya, was a cryptocurrency anchor on the Stellar network that enabled users to deposit and withdraw various cryptocurrencies—including Bitcoin (BTC), Ethereum (ETH), and ERC20 tokens—by issuing corresponding tokens on the Stellar network.
+tagline: Former cryptocurrency anchor for BTC, ETH, and ERC20
+page: https://lumenloop.com/projects/apay
+logo: https://lumenloop.com/projects/apay/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/apay-io
-  discord: []
+    - https://github.com/apay-io
   telegram:
-    - t.me/papayafeedback
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Ramps
-  operating_region:
-    - Global
-  based_in: null
-images:
-  avatar: https://media.lumenloop.com/projects/apay/github_avatar.png
-  icon: https://media.lumenloop.com/projects/apay/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 4
-  awarded_total: 38019
-  submission_urls:
-    - communityfund.stellar.org/submissions/recEs9206olVJrm5i
-  total_paid_usd: 38019.29
-funding: []
-parts: []
-relations: []
+    - https://t.me/papayafeedback
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #4'
+    amount_usd: 38019
+    link: https://lumenloop.com/projects/apay

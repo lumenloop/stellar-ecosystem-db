@@ -1,48 +1,24 @@
-title: PayPal
+slug: paypal
+name: PayPal
 type: institution
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Institutions
+  - Payments
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/paypal
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: PayPal is a global digital payments company serving consumers and merchants worldwide. Its U.S. dollar stablecoin, PayPal USD (PYUSD), is issued by Paxos Trust Company for cross-border payments and settlements.
+tagline: Global digital payments company behind PYUSD
+page: https://lumenloop.com/projects/paypal
+logo: https://lumenloop.com/projects/paypal/logo
 links:
   website:
-    - paypal.com
+    - https://paypal.com
   x:
-    - paypal
+    - https://x.com/paypal
   github:
-    - github.com/paypal
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Cross-Border Payments
-    - Institutions
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/01a252c0-5265-7389-b0e4-f8e8b69cd3a9/icon/79dada82763cf439/2026-12-07T23-06-01-752Z-efde135467ab96c6.png
-  icon: https://media.lumenloop.com/projects/01a252c0-5265-7389-b0e4-f8e8b69cd3a9/icon/79dada82763cf439/2026-12-07T23-06-01-752Z-efde135467ab96c6.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/paypal

@@ -1,49 +1,32 @@
-title: DTCC
+slug: dtcc
+name: DTCC
 type: institution
+category: Infrastructure & Services
+tags:
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/dtcc
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: The Depository Trust & Clearing Corporation (DTCC) provides post-trade financial market infrastructure for clearing, settlement, and asset servicing. Through its DTC subsidiary, it is enabling tokenization of custodied assets such as equities, ETFs, and US Treasuries.
+tagline: Post-trade clearing, settlement, and asset tokenization
+page: https://lumenloop.com/projects/dtcc
+logo: https://lumenloop.com/projects/dtcc/logo
 links:
   website:
-    - dtcc.com
+    - https://dtcc.com
   x:
-    - the_dtcc
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/the_dtcc
   youtube:
-    - youtube.com/c/thedtcc1973
+    - https://youtube.com/c/thedtcc1973
   linkedin:
-    - linkedin.com/company/dtcc
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/dtcc
   blog:
-    - dtcc.com/dtcc-connection
-    - dtcc.com/press-room
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f928-7512-b380-5de81f8246f2/logo/09e2d5cb4155f2ae/2026-12-06T07-45-22-965Z-652ed19ea0ea609a.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://dtcc.com/dtcc-connection
+    - https://dtcc.com/press-room
+related:
+  -
+    project: securrency
+    relation: has_part

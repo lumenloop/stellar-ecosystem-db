@@ -1,62 +1,41 @@
-title: EquitX
+slug: equitx
+name: EquitX
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
 status: unknown
-page: lumenloop.com/projects/equitx
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: A decentralized finance platform that enables users to mint, trade, and stake "xAssets," which are synthetic assets mirroring the value of real-world stocks
+tagline: DeFi platform for minting and trading synthetic stocks
+page: https://lumenloop.com/projects/equitx
+logo: https://lumenloop.com/projects/equitx/logo
 links:
   website:
-    - equitx.com
+    - https://equitx.com
   x:
-    - equit_x
+    - https://x.com/equit_x
   github:
-    - github.com/equitxcompany
+    - https://github.com/equitxcompany
   discord:
-    - discord.gg/8DSpdbwk
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/8DSpdbwk
   linkedin:
-    - linkedin.com/company/equitx
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/equitx
   blog:
-    - equitx.substack.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: France
-images:
-  icon: https://media.lumenloop.com/projects/equitx/favicon.png
-  logo: https://media.lumenloop.com/projects/equitx/logo.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: EquitX - Security Audit Report
-      url: sorobansecurity.com/report/55
-      date: '2025-11-16'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-    - 31
-  awarded_total: 150300
-  submission_urls:
-    - communityfund.stellar.org/submissions/recgGcVWMy7qp8CAd
-    - communityfund.stellar.org/submissions/recVpLJSgXgMroJVF
-  total_paid_usd: 150300
-funding: []
-parts: []
-relations: []
+    - https://equitx.substack.com
+audits:
+  -
+    auditor: Runtime Verification
+    date: '2025-11-16'
+    url: https://sorobansecurity.com/report/55
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+      - 'SCF #31'
+    amount_usd: 150300
+    link: https://lumenloop.com/projects/equitx

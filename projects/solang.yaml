@@ -1,64 +1,36 @@
-title: Solang
-type: project
-status: operating
-page: lumenloop.com/projects/solang
-other_names:
+slug: solang
+name: Solang
+also_known_as:
   - Hyperledger Solang
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+status: operating
+regions:
+  - Global
 description: Solang is an open-source Solidity compiler with Soroban as a compilation target, so developers can write Soroban smart contracts in Solidity. It also has a browser-based playground for compiling and deploying contracts.
+tagline: Open-source Solidity compiler for Soroban contracts
+page: https://lumenloop.com/projects/solang
+logo: https://lumenloop.com/projects/solang/logo
 links:
   website:
-    - solang.io
-  x: []
+    - https://solang.io
   github:
-    - github.com/hyperledger-solang
-    - github.com/hyperledger-solang/solang
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/hyperledger-solang
+    - https://github.com/hyperledger-solang/solang
   docs:
-    - solang.readthedocs.io
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-8aa5-7411-b0ed-3bc190c0f9e7/logo/8e8498533c0e12a3/2026-12-06T08-54-29-949Z-b71e67ea980ecf2b.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-    - 23
-    - 33
-    - 41
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '26
-  awarded_total: 221000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recWWbmWDvFunh3xR
-    - communityfund.stellar.org/submissions/recKGeG7HDjxMYAaM
-    - communityfund.stellar.org/submissions/rec51IC0ycDCBWjDz
-    - communityfund.stellar.org/submissions/recZfT9q0kYI6zjkE
-    - communityfund.stellar.org/submissions/recWFHiIn1FsHGJdB
-    - communityfund.stellar.org/submissions/recigihdEnvmaJ0MJ
-    - communityfund.stellar.org/submissions/recYfObxvssFrTL1b
-  total_paid_usd: 217666.67
-funding: []
-parts: []
-relations: []
+    - https://solang.readthedocs.io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+      - 'SCF #23'
+      - 'SCF #33'
+      - 'SCF #41'
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '26
+    amount_usd: 221000
+    link: https://lumenloop.com/projects/solang

@@ -1,59 +1,43 @@
-title: Techfiesta
-type: project
-status: unknown
-page: lumenloop.com/projects/techfiesta
-other_names:
+slug: techfiesta
+name: Techfiesta
+also_known_as:
   - Stellar Talent Platform
-parent: null
+type: project
+category: Education & Community
+tags:
+  - Education
+  - Freelance
+  - Payments
+  - Payouts
+status: unknown
+based_in: Germany
+regions:
+  - Global
 description: Educate, validate, onboard and pay talent on Stellar via techfiesta.dev.
+tagline: Developer education, onboarding, and talent payout hub
+page: https://lumenloop.com/projects/techfiesta
+logo: https://lumenloop.com/projects/techfiesta/logo
 links:
   website:
-    - techfiesta.dev
+    - https://techfiesta.dev
   x:
-    - techfiesta_hack
+    - https://x.com/techfiesta_hack
   github:
-    - github.com/ekolance-official
+    - https://github.com/ekolance-official
   discord:
-    - discord.gg/xn8xbxxem9
+    - https://discord.gg/xn8xbxxem9
   telegram:
-    - t.me/+r2dfgg-ib5nlyzg0
-  reddit: []
-  medium: []
+    - https://t.me/+r2dfgg-ib5nlyzg0
   youtube:
-    - youtube.com/@techfiesta_hack
+    - https://youtube.com/@techfiesta_hack
   linkedin:
-    - linkedin.com/company/techfiesta
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/techfiesta
   blog:
-    - medium.com/@techfiesta
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Education
-    - Freelance
-    - Payments
-    - Payouts
-  operating_region:
-    - Global
-  based_in: Germany
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-a936-704a-9f24-a15e6f36802d/logo/2dfaff0d89e7a1df/2026-12-09T23-47-49-238Z-b0d4fe9bc7d7a4a2.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 41000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recLvmSw4cVbIKjHx
-  total_paid_usd: 41000
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@techfiesta
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 41000
+    link: https://lumenloop.com/projects/techfiesta

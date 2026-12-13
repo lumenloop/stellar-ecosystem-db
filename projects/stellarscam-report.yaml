@@ -1,49 +1,25 @@
-title: Stellarscam.report
+slug: stellarscam-report
+name: Stellarscam.report
 type: project
+category: Education & Community
+tags:
+  - Community
+  - Security
 status: unknown
-page: lumenloop.com/projects/stellarscam-report
-other_names: null
-parent: null
+regions:
+  - Global
 description: Collect scam reports and assist with taking site down and spreading info.
+tagline: Community platform for scam reporting and site takedowns
+page: https://lumenloop.com/projects/stellarscam-report
 links:
   website:
-    - stellarscam.report
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://stellarscam.report
   blog:
-    - stellarscam-report.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-    - Security
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 6
-  awarded_total: 5445
-  submission_urls:
-    - communityfund.stellar.org/submissions/recGmQ4CAX2gjf7qz
-  total_paid_usd: 5445
-funding: []
-parts: []
-relations: []
+    - https://stellarscam-report.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #6'
+    amount_usd: 5445
+    link: https://lumenloop.com/projects/stellarscam-report

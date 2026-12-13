@@ -1,67 +1,51 @@
-title: Runtime Verification
+slug: runtime-verification
+name: Runtime Verification
 type: service-provider
+category: Developer Tooling
+tags:
+  - Security
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/runtime-verification
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Runtime Verification is a formal verification and smart contract security audit firm. In the Stellar ecosystem, it audits Soroban smart contracts (including through SDF's Soroban Audit Bank) and builds open-source developer tools including Simbolik (Stellar Debugger) and Komet.
+tagline: Formal verification audits and Soroban developer tools
+page: https://lumenloop.com/projects/runtime-verification
+logo: https://lumenloop.com/projects/runtime-verification/logo
 links:
   website:
-    - runtimeverification.com
+    - https://runtimeverification.com
   x:
-    - rv_inc
+    - https://x.com/rv_inc
   github:
-    - github.com/runtimeverification
-    - github.com/runtimeverification/komet
+    - https://github.com/runtimeverification
+    - https://github.com/runtimeverification/komet
   discord:
-    - discord.gg/CurfmXNtbN
+    - https://discord.gg/CurfmXNtbN
   telegram:
-    - t.me/rv_inc
-  reddit: []
-  medium: []
+    - https://t.me/rv_inc
   youtube:
-    - youtube.com/channel/UCZeDdn8F5ARtK5LmRngiLnA
+    - https://youtube.com/channel/UCZeDdn8F5ARtK5LmRngiLnA
   linkedin:
-    - linkedin.com/company/3142238
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/3142238
   blog:
-    - runtimeverification.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/runtime-verification/github_avatar.png
-  icon: https://media.lumenloop.com/projects/runtime-verification/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 30
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reciIW33y5UCN7CLd
-    - communityfund.stellar.org/submissions/recX2wXDG0aIJ4z4I
-  total_paid_usd: 150000
-funding: []
+    - https://runtimeverification.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #30'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/runtime-verification
 parts:
   -
     slug: komet
     name: Komet
     kind: product
-    status: active
-    one_liner: Open-source property-testing, fuzzing, and formal verification tool for Soroban smart contracts built by Runtime Verification.
-    parent_part: null
-relations: []
+    tagline: Property-testing and fuzzing tool for Soroban contracts
+related:
+  -
+    project: simbolik
+    relation: has_part

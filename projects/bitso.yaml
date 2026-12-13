@@ -1,54 +1,35 @@
-title: Bitso
+slug: bitso
+name: Bitso
 type: project
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Remittances
+  - Trading
 status: operating
-page: lumenloop.com/projects/bitso
-other_names: null
-parent: null
+based_in: Mexico
+regions:
+  - Latin America
+  - North America
 description: Bitso is a leading Latin American cryptocurrency exchange that enables trading, remittances, and cross-border payments. Integrated with the Stellar network, Bitso supports USDC-based international transfers — powering corridors like US-to-Mexico remittances and B2B cross-border payments across LatAm.
+tagline: Latin American crypto exchange and remittance rail
+page: https://lumenloop.com/projects/bitso
+logo: https://lumenloop.com/projects/bitso/logo
 links:
   website:
-    - bitso.com
+    - https://bitso.com
   x:
-    - bitso
-  github: []
-  discord: []
+    - https://x.com/bitso
   telegram:
-    - t.me/bitso_latam
-  reddit: []
-  medium: []
+    - https://t.me/bitso_latam
   youtube:
-    - youtube.com/bitso
+    - https://youtube.com/bitso
   linkedin:
-    - linkedin.com/company/bitso
-  farcaster: []
+    - https://linkedin.com/company/bitso
   docs:
-    - docs.bitso.com/
+    - https://docs.bitso.com/
   blog:
-    - blog.bitso.com
-  other: []
+    - https://blog.bitso.com
   instagram:
-    - bitso
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Remittances
-    - Trading
-  operating_region:
-    - Latin America
-    - North America
-  based_in: Mexico
-images:
-  icon: https://media.lumenloop.com/projects/bitso/bitso-apple_touch-tgjt1t.webp
-  logo: https://media.lumenloop.com/projects/bitso/bitso-logo-tgjt1t.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/bitso

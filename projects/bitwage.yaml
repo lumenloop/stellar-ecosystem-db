@@ -1,68 +1,34 @@
-title: Bitwage
+slug: bitwage
+name: Bitwage
 type: project
+category: Applications
+tags:
+  - Payments
+  - Payouts
 status: unknown
-page: lumenloop.com/projects/bitwage
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Allows employees and freelancers to receive payment in a variety of currencies, including Bitcoin, Ethereum, stablecoins (including Stellar USDC), and local currencies.
+tagline: Crypto and stablecoin payroll for global workers
+page: https://lumenloop.com/projects/bitwage
+logo: https://lumenloop.com/projects/bitwage/logo
 links:
   website:
-    - bitwage.com
+    - https://bitwage.com
   x:
-    - bitwage
+    - https://x.com/bitwage
   github:
-    - github.com/bitwage
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/bitwage
   youtube:
-    - youtube.com/channel/ucazosizbquq-6pgmxunf1pw
+    - https://youtube.com/channel/ucazosizbquq-6pgmxunf1pw
   linkedin:
-    - linkedin.com/company/bitwage
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bitwage
   blog:
-    - blog.bitwage.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Payouts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/bitwage/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bitwage/apple_touch.png
-  logo: https://media.lumenloop.com/projects/bitwage/logo.png
-  og_image: https://media.lumenloop.com/projects/bitwage/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://blog.bitwage.com
 funding:
   -
-    id: 01a26beb-950c-75b8-b278-36407fba9a50
-    program: enterprise_fund
-    recipient: Bitwage
-    title: Matching Fund investment (inaugural cohort)
-    summary: The Stellar Development Foundation backed crypto payroll provider Bitwage in March 2022 as part of the inaugural $1.5 million Matching Fund cohort; Bitwage was acquired by Paystand in November 2025.
-    track: matching_fund
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2022-03-15'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2022-03-15'
-    standing: active
-    acquirer: null
-    note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
-      - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-launches-30-million-fund

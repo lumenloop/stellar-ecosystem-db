@@ -1,55 +1,31 @@
-title: Stellar Atlas
+slug: stellar-atlas
+name: Stellar Atlas
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
 status: unknown
-page: lumenloop.com/projects/stellar-atlas
-other_names: null
-parent: null
+regions:
+  - Global
 description: Network intelligence and observability platform for monitoring validators, quorum sets, history archive verification, and ledger data, with REST, GraphQL, and streaming APIs.
+tagline: Validator monitoring and network observability platform
+page: https://lumenloop.com/projects/stellar-atlas
 links:
   website:
-    - stellaratlas.io
+    - https://stellaratlas.io
   x:
-    - stellaratlasx
+    - https://x.com/stellaratlasx
   github:
-    - github.com/stellar-atlas
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - SCF Public Goods - Q4 '26
-  awarded_total: 19000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recgp6hiUOzY3DfUG
-  total_paid_usd: 19000
-funding: []
-parts: []
-relations:
+    - https://github.com/stellar-atlas
+funding:
   -
+    program: SCF
+    rounds:
+      - SCF Public Goods - Q4 '26
+    amount_usd: 19000
+    link: https://lumenloop.com/projects/stellar-atlas
+related:
+  -
+    project: stellarbeat
     relation: fork_of
-    source_part: null
-    target: stellarbeat
-    target_part: null

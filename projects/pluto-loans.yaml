@@ -1,58 +1,37 @@
-title: Pluto Loans
-type: project
-status: shut_down
-page: lumenloop.com/projects/pluto-loans
-other_names:
+slug: pluto-loans
+name: Pluto Loans
+also_known_as:
   - Pluto Loans B2B
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Yield
+status: shut_down
+based_in: Argentina
+regions:
+  - Latin America
 description: Pluto Loans is a self-repaying lending protocol where users deposit yield-bearing collateral such as yUSDC to borrow against their future yield, with the loan automatically repaid over time by generated interest.
+tagline: Self-repaying lending protocol backed by yield collateral
+page: https://lumenloop.com/projects/pluto-loans
+logo: https://lumenloop.com/projects/pluto-loans/logo
 links:
   website:
-    - plutoloans.com
+    - https://plutoloans.com
   x:
-    - plutodaofinance
+    - https://x.com/plutodaofinance
   github:
-    - github.com/plutodao
+    - https://github.com/plutodao
   discord:
-    - discord.gg/9hkx2avhpc
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/9hkx2avhpc
   linkedin:
-    - linkedin.com/company/plutodao
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Yield
-  operating_region:
-    - Latin America
-  based_in: Argentina
-images:
-  avatar: https://media.lumenloop.com/projects/pluto-loans/github_avatar.png
-  icon: https://media.lumenloop.com/projects/pluto-loans/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-    - 15
-  awarded_total: 141180
-  submission_urls:
-    - communityfund.stellar.org/submissions/reccHsP7ESotRVcIv
-    - communityfund.stellar.org/submissions/recVYQzThUCdFa0N5
-  total_paid_usd: 141180
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/plutodao
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+      - 'SCF #15'
+    amount_usd: 141180
+    link: https://lumenloop.com/projects/pluto-loans

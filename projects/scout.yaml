@@ -1,72 +1,49 @@
-title: Scout
+slug: scout
+name: Scout
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Security
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/scout
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Global
 description: CoinFabrik is a blockchain security and development company that has developed Scout, an open-source tool designed to assist Soroban smart contract developers and auditors in detecting common security issues and deviations from best practices.
+tagline: Open-source security scanner for Soroban contracts
+page: https://lumenloop.com/projects/scout
+logo: https://lumenloop.com/projects/scout/logo
 links:
   website:
-    - coinfabrik.com
+    - https://coinfabrik.com
   x:
-    - coinfabrik
+    - https://x.com/coinfabrik
   github:
-    - github.com/coinfabrik
-    - github.com/coinfabrik/scout-audit
-  discord: []
+    - https://github.com/coinfabrik
+    - https://github.com/coinfabrik/scout-audit
   telegram:
-    - t.me/+ifsn9hszqrlkm2e5
+    - https://t.me/+ifsn9hszqrlkm2e5
   reddit:
-    - r/coinfabrik
-  medium: []
+    - https://reddit.com/r/coinfabrik
   youtube:
-    - youtube.com/@coinfabrik
+    - https://youtube.com/@coinfabrik
   linkedin:
-    - linkedin.com/company/coinfabrik
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/coinfabrik
   blog:
-    - medium.com/@coinfabrik
-  other: []
+    - https://medium.com/@coinfabrik
   instagram:
-    - coinfabrik
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Argentina
-images:
-  icon: https://media.lumenloop.com/projects/scout/apple_touch.webp
-  logo: https://media.lumenloop.com/projects/scout/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-    - 23
-    - 27
-    - SCF Public Goods - Q1 '26
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q4 '25
-  awarded_total: 389000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec9qEUMQyHnfk1ln
-    - communityfund.stellar.org/submissions/recPOG1QJ1ggXcygp
-    - communityfund.stellar.org/submissions/reckierHxbkwUbx3s
-    - communityfund.stellar.org/submissions/recxCmbSSQoXqVZIO
-    - communityfund.stellar.org/submissions/recVfkO2bbEv48eng
-    - communityfund.stellar.org/submissions/reckI3IOJ3WuGCDQR
-    - communityfund.stellar.org/submissions/reccVlz8v2H1wi423
-  total_paid_usd: 389000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/coinfabrik
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+      - 'SCF #23'
+      - 'SCF #27'
+      - SCF Public Goods - Q1 '26
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '25
+      - SCF Public Goods - Q4 '25
+    amount_usd: 389000
+    link: https://lumenloop.com/projects/scout

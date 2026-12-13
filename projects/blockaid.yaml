@@ -1,48 +1,27 @@
-title: Blockaid
+slug: blockaid
+name: Blockaid
 type: project
+category: Infrastructure & Services
+tags:
+  - Security
 status: operating
-page: lumenloop.com/projects/blockaid
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Blockaid is an onchain security platform that provides real-time detection and response for Web3 builders and operators. The platform monitors, detects, and responds to fraud, scams, phishing, and exploits before they happen. Founded in 2022 by former Israeli cyber intelligence operatives, Blockaid is trusted by leading Web3 companies including Coinbase, MetaMask, Stellar, Polymarket, and World.org.
+tagline: Real-time fraud, phishing, and exploit detection
+page: https://lumenloop.com/projects/blockaid
+logo: https://lumenloop.com/projects/blockaid/logo
 links:
   website:
-    - blockaid.io
+    - https://blockaid.io
   x:
-    - blockaid_
+    - https://x.com/blockaid_
   github:
-    - github.com/blockaid-official
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/blockaid-official
   linkedin:
-    - linkedin.com/company/blockaid
-  farcaster: []
+    - https://linkedin.com/company/blockaid
   docs:
-    - docs.blockaid.io
+    - https://docs.blockaid.io
   blog:
-    - blockaid.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/blockaid/blockaid-github_avatar-tgb1in.webp
-  icon: https://media.lumenloop.com/projects/blockaid/blockaid-github_avatar-tgb1in.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blockaid.io/blog

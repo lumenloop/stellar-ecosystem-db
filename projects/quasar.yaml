@@ -1,47 +1,26 @@
-title: Quasar
+slug: quasar
+name: Quasar
 type: project
+category: Infrastructure & Services
+tags:
+  - DeFi
+  - Oracles
 status: unknown
-page: lumenloop.com/projects/quasar
-other_names: null
-parent: null
+based_in: Finland
+regions:
+  - Global
 description: Decentralized price feed oracle grid for Stellar DeFi smart contracts to support derivatives, lending, and asset management.
+tagline: Decentralized price feed oracle network for DeFi
+page: https://lumenloop.com/projects/quasar
 links:
   website:
-    - eiger.co
+    - https://eiger.co
   x:
-    - eiger_co
+    - https://x.com/eiger_co
   github:
-    - github.com/eigerco/nebula
-    - github.com/eigerco/quasar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/eigerco/nebula
+    - https://github.com/eigerco/quasar
   linkedin:
-    - linkedin.com/company/eigerco
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/eigerco
   blog:
-    - eiger.co/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - DeFi
-    - Oracles
-  operating_region:
-    - Global
-  based_in: Finland
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://eiger.co/blog

@@ -1,54 +1,31 @@
-title: Pipeline
-type: project
-status: unknown
-page: lumenloop.com/projects/pipeline
-other_names:
+slug: pipeline
+name: Pipeline
+also_known_as:
   - Commodity Trade Finance Protocol
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Institutions
+  - Lending
+  - Real-World Assets
+  - Yield
+status: unknown
+regions:
+  - Global
 description: Pipeline is a decentralized commodity trade finance platform that generates yield from short-duration, asset-backed commodity financing trades, with institutional custody and KYC/AML compliance controls.
+tagline: Decentralized commodity trade finance yield platform
+page: https://lumenloop.com/projects/pipeline
+logo: https://lumenloop.com/projects/pipeline/logo
 links:
   website:
-    - pipeline.one
-  x: []
+    - https://pipeline.one
   github:
-    - github.com/eq-lab/pipeline
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Institutions
-    - Lending
-    - Real-World Assets
-    - Yield
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-fcb1-7815-8a5a-8b7e73432714/logo/7ff7143a63e0221e/2026-12-07T23-21-30-500Z-f4db55dfb81d6d10.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 140000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recBY9t2rdEv609rl
-  total_paid_usd: 140000
-funding: []
-parts: []
-relations: []
+    - https://github.com/eq-lab/pipeline
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 140000
+    link: https://lumenloop.com/projects/pipeline

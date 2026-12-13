@@ -1,54 +1,35 @@
-title: BAF
-type: service-provider
-status: operating
-page: lumenloop.com/projects/baf
-other_names:
+slug: baf
+name: BAF
+also_known_as:
   - 'BAF: Summer of Stellar'
-parent: null
+type: service-provider
+category: Education & Community
+tags:
+  - Community
+  - Education
+status: operating
+based_in: United States
+regions:
+  - Global
 description: The Blockchain Acceleration Foundation (BAF) is a nonprofit organization promoting blockchain education by partnering with universities to establish courses, host hackathons, and facilitate career opportunities. BAF aims to accelerate blockchain adoption through community collaboration and academic research support.
+tagline: Nonprofit advancing university blockchain education
+page: https://lumenloop.com/projects/baf
+logo: https://lumenloop.com/projects/baf/logo
 links:
   website:
-    - blockchainacceleration.org
+    - https://blockchainacceleration.org
   x:
-    - thebafnetwork
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/thebafnetwork
   youtube:
-    - youtube.com/@blockchainaccelerationfoun1011
+    - https://youtube.com/@blockchainaccelerationfoun1011
   linkedin:
-    - linkedin.com/company/thebafnetwork
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
+    - https://linkedin.com/company/thebafnetwork
   linktree:
-    - bafnetwork
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-    - Education
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-20f2-7ebf-9077-d1c62b07a043/logo/04b4f98e4b63c913/2026-12-06T08-44-42-946Z-6f91fae47cfc0f7b.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-  awarded_total: 37500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recMMWmxb6Qfg3Lbx
-  total_paid_usd: 37500
-funding: []
-parts: []
-relations: []
+    - https://linktr.ee/bafnetwork
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+    amount_usd: 37500
+    link: https://lumenloop.com/projects/baf

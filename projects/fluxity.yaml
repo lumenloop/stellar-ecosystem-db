@@ -1,56 +1,34 @@
-title: Fluxity
+slug: fluxity
+name: Fluxity
 type: project
+category: Applications
+tags:
+  - APIs
+  - Payments
+  - SDKs
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/fluxity
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Global
 description: Offers businesses and individuals unprecedented payment customizability through a precision-crafted token streaming platform.
+tagline: Customizable token streaming platform for payments
+page: https://lumenloop.com/projects/fluxity
+logo: https://lumenloop.com/projects/fluxity/logo
 links:
   website:
-    - fluxity.finance
+    - https://fluxity.finance
   x:
-    - luanlabs
+    - https://x.com/luanlabs
   github:
-    - github.com/luanlabs
-    - github.com/luanlabs/fluxity-v1-core
-  discord: []
+    - https://github.com/luanlabs
+    - https://github.com/luanlabs/fluxity-v1-core
   telegram:
-    - discord.gg/jnt7kpeuqs
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Payments
-    - SDKs
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  avatar: https://media.lumenloop.com/projects/fluxity/github_avatar.png
-  icon: https://media.lumenloop.com/projects/fluxity/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 21
-  awarded_total: 68000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDXtqYuR8g9FMXt
-  total_paid_usd: 82750
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/jnt7kpeuqs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #21'
+    amount_usd: 68000
+    link: https://lumenloop.com/projects/fluxity

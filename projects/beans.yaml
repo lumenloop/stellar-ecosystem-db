@@ -1,88 +1,57 @@
-title: Beans
-type: project
-status: operating
-page: lumenloop.com/projects/beans
-other_names:
+slug: beans
+name: Beans
+also_known_as:
   - Beans app
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - DeFi
+  - Payments
+  - Wallets
+status: operating
+based_in: Netherlands
+regions:
+  - Global
 description: Beans is a non-custodial payments and savings app built on the Stellar blockchain, designed to provide the general public with a seamless banking experience that leverages blockchain technology. By abstracting complex blockchain elements, Beans offers instant, free, and secure international money transfers, currency conversions at competitive rates and savings accounts.
+tagline: Non-custodial global payments and savings app
+page: https://lumenloop.com/projects/beans
+logo: https://lumenloop.com/projects/beans/logo
 links:
   website:
-    - beansapp.com
+    - https://beansapp.com
   x:
-    - beansapp
+    - https://x.com/beansapp
   github:
-    - github.com/beans-bv
+    - https://github.com/beans-bv
   discord:
-    - discord.gg/gpanszrcdp
+    - https://discord.gg/gpanszrcdp
   telegram:
-    - t.me/wearebeansapp
-  reddit: []
-  medium: []
+    - https://t.me/wearebeansapp
   youtube:
-    - youtube.com/@beansapp
+    - https://youtube.com/@beansapp
   linkedin:
-    - linkedin.com/company/beans-bv
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/beans-bv
   blog:
-    - beansapp.com/blog
-  other: []
+    - https://beansapp.com/blog
   instagram:
-    - beansapp_
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - DeFi
-    - Payments
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Netherlands
-images:
-  avatar: https://media.lumenloop.com/projects/beans/github_avatar.png
-  icon: https://media.lumenloop.com/projects/beans/apple_touch.jpg
-  logo: https://media.lumenloop.com/projects/beans/logo.svg
-  og_image: https://media.lumenloop.com/projects/beans/og.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-    - 15
-    - 21
-    - 29
-  awarded_total: 490160
-  submission_urls:
-    - communityfund.stellar.org/submissions/reclezdtsxQM16L25
-    - communityfund.stellar.org/submissions/recoZCxDJu6l9Sy9S
-    - communityfund.stellar.org/submissions/recCm6EsKKmPbx6ow
-    - communityfund.stellar.org/submissions/recl9kp1khhJSoxKF
-  total_paid_usd: 490160
+    - https://instagram.com/beansapp_
 funding:
   -
-    id: 01a26f4b-9fb1-79ff-830d-ab0f4eca9626
-    program: sdf_grant
-    recipient: Beans
-    title: $500K Marketing Support grant
-    summary: Beans received a $500,000 marketing grant from the Stellar Development Foundation in Q2 2025 to fund user acquisition campaigns for its Stellar-based payments and DeFi savings app.
-    track: null
-    instrument: grant
+    program: SCF
+    rounds:
+      - 'SCF #10'
+      - 'SCF #15'
+      - 'SCF #21'
+      - 'SCF #29'
+    amount_usd: 490160
+    link: https://lumenloop.com/projects/beans
+  -
+    program: SDF grant
+    date: '2025'
     amount_usd: 500000
-    undisclosed: false
-    announced_on: '2025'
-    standing: active
-    acquirer: null
-    note: Awarded in Q2 2025 from SDF's Marketing Support mandate wallet and disclosed in SDF's Q3 2025 Quarterly Report (p. 23).
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/a285464d16fb0c198e6b9c60085671c4657c4042.pdf
-      - lumenloop.com/news/stellar-i-awards-2025
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+related:
+  -
+    project: net-sdk
+    relation: has_part

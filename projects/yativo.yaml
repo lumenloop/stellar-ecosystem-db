@@ -1,55 +1,34 @@
-title: Yativo
+slug: yativo
+name: Yativo
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Payments
+  - Payouts
 status: unknown
-page: lumenloop.com/projects/yativo
-other_names: null
-parent: null
+based_in: Chile
+regions:
+  - Africa
+  - Europe
+  - Latin America
+  - North America
 description: Yativo is a financial infrastructure platform that enables companies to build, launch, and scale financial products in emerging markets like Latin America and Asia. Their services include virtual accounts, payouts, wallets, identity verification, and foreign exchange liquidity, all accessible through a single API.
+tagline: Emerging-market payments, accounts, and FX API platform
+page: https://lumenloop.com/projects/yativo
+logo: https://lumenloop.com/projects/yativo/logo
 links:
   website:
-    - yativo.com
+    - https://yativo.com
   x:
-    - yativohq
+    - https://x.com/yativohq
   github:
-    - github.com/yativo
-  discord: []
+    - https://github.com/yativo
   telegram:
-    - t.me/yativocommunity
-  reddit: []
-  medium: []
+    - https://t.me/yativocommunity
   youtube:
-    - youtube.com/@Yativo
+    - https://youtube.com/@Yativo
   linkedin:
-    - linkedin.com/company/yativo
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/yativo
   blog:
-    - yativo.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Payments
-    - Payouts
-  operating_region:
-    - Africa
-    - Europe
-    - Latin America
-    - North America
-  based_in: Chile
-images:
-  avatar: https://media.lumenloop.com/projects/yativo/yativo-github_avatar-tdrsc7.webp
-  icon: https://media.lumenloop.com/projects/yativo/apple_touch.svg
-  logo: https://media.lumenloop.com/projects/yativo/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://yativo.com/blog

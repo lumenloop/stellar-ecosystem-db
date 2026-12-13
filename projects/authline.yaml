@@ -1,58 +1,34 @@
-title: Authline
+slug: authline
+name: Authline
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Real-World Assets
+  - SDKs
+  - Stablecoins
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/authline
-other_names: null
-parent: The Aha Company
+based_in: France
+regions:
+  - Global
 description: Authline is an asset onboarding tool for people, wallets, exchanges and token issuers. It lets anyone add a token to their account and get approved to hold it in one step, and lets issuers of regulated assets set who can hold them without approving each holder by hand.
+tagline: One-step regulated asset onboarding and holder approval
+page: https://lumenloop.com/projects/authline
+logo: https://lumenloop.com/projects/authline/logo
 links:
   website:
-    - authline.io
-  x: []
+    - https://authline.io
   github:
-    - github.com/theahaco/authline
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Real-World Assets
-    - SDKs
-    - Stablecoins
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0cd6-7a3c-8881-b309f9592fc6/logo/86fee4a5055af919/2026-12-06T09-09-02-645Z-0cd405768a2df15d.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 75000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recVyBmi9h4ycsMy6
-  total_paid_usd: 75750
-funding: []
-parts: []
-relations:
+    - https://github.com/theahaco/authline
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 75000
+    link: https://lumenloop.com/projects/authline
+related:
+  -
+    project: aha-labs
     relation: part_of
-    source_part: null
-    target: aha-labs
-    target_part: null

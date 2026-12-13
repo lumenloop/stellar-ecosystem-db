@@ -1,62 +1,36 @@
-title: Emigro
+slug: emigro
+name: Emigro
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Stablecoins
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/emigro
-other_names: null
-parent: null
+based_in: Brazil
+regions:
+  - Latin America
 description: Emigro is the traveler's digital wallet. A fiat stablecoin-based, card-less digital payments wallet for digital nomads, long-term travelers and expats in LatAm.
+tagline: Cardless stablecoin wallet for Latin America travelers
+page: https://lumenloop.com/projects/emigro
+logo: https://lumenloop.com/projects/emigro/logo
 links:
   website:
-    - emigro.co
+    - https://emigro.co
   x:
-    - emigrofi
+    - https://x.com/emigrofi
   github:
-    - github.com/emigro
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/emigro
   linkedin:
-    - linkedin.com/company/emigro-inc
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Stablecoins
-    - Wallets
-  operating_region:
-    - Latin America
-  based_in: Brazil
-images:
-  avatar: https://media.lumenloop.com/projects/emigro/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/emigro/apple_touch.png
-  logo: https://media.lumenloop.com/projects/emigro/logo.png
-  og_image: https://media.lumenloop.com/projects/emigro/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-    - 20
-    - 25
-  awarded_total: 170320
-  submission_urls:
-    - communityfund.stellar.org/submissions/recMpM56WpU1AMLd1
-    - communityfund.stellar.org/submissions/rec3V2931dtXFcoML
-    - communityfund.stellar.org/submissions/recrEOmS40AmR6y25
-  total_paid_usd: 176320
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/emigro-inc
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+      - 'SCF #20'
+      - 'SCF #25'
+    amount_usd: 170320
+    link: https://lumenloop.com/projects/emigro

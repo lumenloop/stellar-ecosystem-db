@@ -1,54 +1,33 @@
-title: LendWise
+slug: lendwise
+name: LendWise
 type: project
+category: Applications
+tags:
+  - APIs
+  - DeFi
+  - Lending
 status: operating
-page: lumenloop.com/projects/lendwise
-other_names: null
-parent: null
+regions:
+  - Global
 description: LendWise is a lending market aggregator that tracks and compares supply and borrow rates across lending protocols, with a portfolio view and an API for developers.
+tagline: Lending rate aggregator, portfolio tracker, and API
+page: https://lumenloop.com/projects/lendwise
+logo: https://lumenloop.com/projects/lendwise/logo
 links:
   website:
-    - lendwise.fi
+    - https://lendwise.fi
   x:
-    - lendwisefi
+    - https://x.com/lendwisefi
   github:
-    - github.com/lendwise-fi
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/lendwise-fi
   linkedin:
-    - linkedin.com/company/lendwise-fi
-  farcaster: []
+    - https://linkedin.com/company/lendwise-fi
   docs:
-    - lendwise.fi/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - DeFi
-    - Lending
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-12ea-7563-80f3-6e0a2add73a6/logo/2d3d7c148abb07fa/2026-12-06T09-12-41-902Z-49a20f1b088ba632.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 66670
-  submission_urls:
-    - communityfund.stellar.org/submissions/recmK8tdxCKvSU3GS
-  total_paid_usd: 67336.7
-funding: []
-parts: []
-relations: []
+    - https://lendwise.fi/docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 66670
+    link: https://lumenloop.com/projects/lendwise

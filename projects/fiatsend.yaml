@@ -1,54 +1,34 @@
-title: Fiatsend
+slug: fiatsend
+name: Fiatsend
 type: project
+category: Financial Protocols
+tags:
+  - Merchant Payments
+  - Payments
+  - Payouts
 status: operating
-page: lumenloop.com/projects/fiatsend
-other_names: null
-parent: null
+based_in: Ghana
+regions:
+  - Africa
 description: Fiatsend is a B2B and consumer payment platform for Africa. Businesses collect local currency or USDC, create payment links and QR codes, and run bulk payouts to mobile money and local bank accounts.
+tagline: African B2B and consumer stablecoin payment platform
+page: https://lumenloop.com/projects/fiatsend
+logo: https://lumenloop.com/projects/fiatsend/logo
 links:
   website:
-    - fiatsend.com
+    - https://fiatsend.com
   x:
-    - fiatsend
+    - https://x.com/fiatsend
   github:
-    - github.com/fiatsend
+    - https://github.com/fiatsend
   discord:
-    - discord.gg/tdz2cgfu
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/tdz2cgfu
   linkedin:
-    - linkedin.com/company/fiatsend
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Merchant Payments
-    - Payments
-    - Payouts
-  operating_region:
-    - Africa
-  based_in: Ghana
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0477-7a2d-9838-4d66a5e5192d/logo/ee0b1f6fa1d49f45/2026-12-06T07-56-44-729Z-14aa01900086d33e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 92000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZ23IC37puouoSd
-  total_paid_usd: 92000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/fiatsend
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 92000
+    link: https://lumenloop.com/projects/fiatsend

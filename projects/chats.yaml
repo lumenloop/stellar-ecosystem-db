@@ -1,60 +1,41 @@
-title: CHATS
-type: project
-status: unknown
-page: lumenloop.com/projects/chats
-other_names:
+slug: chats
+name: CHATS
+also_known_as:
   - Convexity Humanitarian Aid Transfer Solution (CHATS)
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Humanitarian Aid
+  - Merchant Payments
+  - Remittances
+  - Stablecoins
+  - Tokenization
+status: unknown
+based_in: Nigeria
+regions:
+  - Africa
 description: CHATS offers blockchain-based cash and voucher solutions to improve programs by MercyCorps, UNICEF  and other iNGOs partners and donors to ensure transparent, secure, and efficient aid distribution.
+tagline: Blockchain cash and voucher aid platform for NGOs
+page: https://lumenloop.com/projects/chats
+logo: https://lumenloop.com/projects/chats/logo
 links:
   website:
-    - chats.cash
+    - https://chats.cash
   x:
-    - withconvexity_
+    - https://x.com/withconvexity_
   github:
-    - github.com/convexityteam
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/convexityteam
   youtube:
-    - youtube.com/@withconvexity
+    - https://youtube.com/@withconvexity
   linkedin:
-    - linkedin.com/company/convexity
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/convexity
   instagram:
-    - withconvexity
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Humanitarian Aid
-    - Merchant Payments
-    - Remittances
-    - Stablecoins
-    - Tokenization
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/chats/favicon.png
-  logo: https://media.lumenloop.com/projects/chats/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 30
-  awarded_total: 89500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recsfR7WfhvD7zd8o
-  total_paid_usd: 89499.99
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/withconvexity
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #30'
+    amount_usd: 89500
+    link: https://lumenloop.com/projects/chats

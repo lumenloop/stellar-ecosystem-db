@@ -1,57 +1,35 @@
-title: Freelii
+slug: freelii
+name: Freelii
 type: project
+category: Applications
+tags:
+  - Payments
+  - Ramps
+  - Savings
+  - Security
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/freelii
-other_names: null
-parent: null
+based_in: Philippines
+regions:
+  - Asia Pacific
+  - Latin America
 description: Non-custodial Stellar wallet with built-in fiat on/off ramps, peer-to-peer payments, and savings features for everyday users.
+tagline: Non-custodial wallet with fiat ramps, P2P, and savings
+page: https://lumenloop.com/projects/freelii
+logo: https://lumenloop.com/projects/freelii/logo
 links:
   website:
-    - freelii.app
-  x: []
+    - https://freelii.app
   github:
-    - github.com/freelii
-  discord: []
+    - https://github.com/freelii
   telegram:
-    - t.me/freelibot
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/freelibot
   linkedin:
-    - linkedin.com/company/freelii
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Ramps
-    - Savings
-    - Security
-    - Wallets
-  operating_region:
-    - Asia Pacific
-    - Latin America
-  based_in: Philippines
-images:
-  avatar: https://media.lumenloop.com/projects/freelii/github_avatar.png
-  icon: https://media.lumenloop.com/projects/freelii/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 32
-  awarded_total: 72500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec350A9UiLypplJB
-  total_paid_usd: 72500
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/freelii
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #32'
+    amount_usd: 72500
+    link: https://lumenloop.com/projects/freelii

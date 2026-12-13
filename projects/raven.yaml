@@ -1,50 +1,26 @@
-title: Raven
+slug: raven
+name: Raven
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Developer Tools
 status: operating
-page: lumenloop.com/projects/raven
-other_names: null
-parent: Stellar Development Foundation
+based_in: United States
+regions:
+  - Global
 description: Stellar Raven is a remote MCP server that gives AI agents Stellar developer docs, ecosystem project data, news and community context, and step-by-step playbooks through one connection. Builders add it to tools like Claude Code, Codex, Cursor or VS Code with a single browser sign-in and no API keys.
+tagline: Remote MCP server for developer docs and ecosystem data
+page: https://lumenloop.com/projects/raven
+logo: https://lumenloop.com/projects/raven/logo
 links:
   website:
-    - raven.stellar.org
-  x: []
+    - https://raven.stellar.org
   github:
-    - github.com/stellar-experimental/stellar-raven
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/stellar-experimental/stellar-raven
   docs:
-    - raven.stellar.org/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-095a-7d59-8380-bf1dab9319e7/logo/a70f7f242f008115/2026-12-06T08-21-12-568Z-11d67d8798d60c8b.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://raven.stellar.org/docs
+related:
   -
+    project: stellar-development-foundation
     relation: part_of
-    source_part: null
-    target: stellar-development-foundation
-    target_part: null

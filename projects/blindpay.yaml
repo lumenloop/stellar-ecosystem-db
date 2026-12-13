@@ -1,62 +1,40 @@
-title: BlindPay
+slug: blindpay
+name: BlindPay
 type: project
+category: Applications
+tags:
+  - APIs
+  - Compliance
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/blindpay
-other_names: null
-parent: null
+based_in: Brazil
+regions:
+  - Europe
+  - Latin America
+  - North America
 description: BlindPay is a stablecoin payments API connecting stablecoins, local fiat payment rails, business accounts, and regulatory compliance through a single integration.
+tagline: Stablecoin payments API linked to local fiat rails
+page: https://lumenloop.com/projects/blindpay
+logo: https://lumenloop.com/projects/blindpay/logo
 links:
   website:
-    - blindpay.com
+    - https://blindpay.com
   x:
-    - blindpay
+    - https://x.com/blindpay
   github:
-    - github.com/blindpaylabs
+    - https://github.com/blindpaylabs
   discord:
-    - discord.gg/x7ap6Gkbe9
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/x7ap6Gkbe9
   linkedin:
-    - linkedin.com/company/blindpay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Compliance
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Europe
-    - Latin America
-    - North America
-  based_in: Brazil
-images:
-  avatar: https://media.lumenloop.com/projects/blindpay/github_avatar.png
-  icon: https://media.lumenloop.com/projects/blindpay/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/blindpay/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 33
-  awarded_total: 40000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec9omQfwyAe5KiKD
-  total_paid_usd: 40000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/blindpay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #33'
+    amount_usd: 40000
+    link: https://lumenloop.com/projects/blindpay

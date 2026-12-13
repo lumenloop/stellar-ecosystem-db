@@ -1,59 +1,39 @@
-title: Jumpa
+slug: jumpa
+name: Jumpa
 type: project
+category: Applications
+tags:
+  - AI
+  - DeFi
+  - Payments
+  - Ramps
+  - Savings
+  - Stablecoins
+  - Wallets
+  - Yield
 status: unknown
-page: lumenloop.com/projects/jumpa
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Jumpa is a chat-based money app for everyday users in Nigeria and other emerging markets. People type or say what they want to do to send and receive money, buy and sell crypto, and save on their own or with friends.
+tagline: Chat-based payments and savings app for emerging markets
+page: https://lumenloop.com/projects/jumpa
+logo: https://lumenloop.com/projects/jumpa/logo
 links:
   website:
-    - usejumpa.com
+    - https://usejumpa.com
   x:
-    - jumpahq
+    - https://x.com/jumpahq
   github:
-    - github.com/official-jumpa
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/official-jumpa
   youtube:
-    - youtube.com/@usejumpa
+    - https://youtube.com/@usejumpa
   linkedin:
-    - linkedin.com/company/jumpahq
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - DeFi
-    - Payments
-    - Ramps
-    - Savings
-    - Stablecoins
-    - Wallets
-    - Yield
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0c58-750d-80f9-965ae2678e4c/logo/809c869b827300a0/2026-12-06T09-14-21-540Z-fc7f15b412be739f.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 89700
-  submission_urls:
-    - communityfund.stellar.org/submissions/recbAXB0DwzTWo81d
-  total_paid_usd: 53820
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/jumpahq
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 89700
+    link: https://lumenloop.com/projects/jumpa

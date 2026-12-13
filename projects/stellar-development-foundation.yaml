@@ -1,202 +1,213 @@
-title: Stellar Development Foundation
-type: foundation
-status: operating
-page: lumenloop.com/projects/stellar-development-foundation
-other_names:
+slug: stellar-development-foundation
+name: Stellar Development Foundation
+also_known_as:
   - SDF
-parent: null
+type: foundation
+category: Infrastructure & Services
+tags:
+  - Funding
+  - Payments
+status: operating
+based_in: United States
+regions:
+  - Global
 description: The Stellar Development Foundation (SDF) is a non-profit organization that supports the development and growth of the Stellar network.
+tagline: Non-profit supporting the Stellar network
+page: https://lumenloop.com/projects/stellar-development-foundation
+logo: https://lumenloop.com/projects/stellar-development-foundation/logo
 links:
   website:
-    - stellar.org
+    - https://stellar.org
   x:
-    - stellarorg
+    - https://x.com/stellarorg
   github:
-    - github.com/stellar
+    - https://github.com/stellar
   discord:
-    - discord.gg/zVYdY3ktTn
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/zVYdY3ktTn
   youtube:
-    - youtube.com/@StellarDevelopmentFoundation
+    - https://youtube.com/@StellarDevelopmentFoundation
   linkedin:
-    - linkedin.com/company/stellar-development-foundation
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Funding
-    - Payments
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/stellar-development-foundation/github_avatar.png
-  icon: https://media.lumenloop.com/projects/stellar-development-foundation/favicon.png
-  og_image: https://media.lumenloop.com/projects/stellar-development-foundation/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Auditing Report for Soroban Stellar Soroban Core V2
-      url: sorobansecurity.com/report/28
-      date: '2024-01-02'
-      auditor: Veridise
-    -
-      name: Soroban Stellar Soroban Core V2.1 (Intended Behavior and Invalid Issues moved to the Appendix)
-      url: sorobansecurity.com/report/42
-      date: '2025-09-26'
-      auditor: Veridise
-    -
-      name: Stellar Core Protocol 23 Changes
-      url: sorobansecurity.com/report/102
-      date: '2025-10-17'
-      auditor: Oak Security
-    -
-      name: Stellar Core Protocol 24 Changes
-      url: sorobansecurity.com/report/101
-      date: '2025-11-13'
-      auditor: Oak Security
-is_scf: false
-scf: null
-funding: []
+    - https://linkedin.com/company/stellar-development-foundation
+audits:
+  -
+    auditor: Veridise
+    date: '2024-01-02'
+    url: https://sorobansecurity.com/report/28
+  -
+    auditor: Veridise
+    date: '2025-09-26'
+    url: https://sorobansecurity.com/report/42
+  -
+    auditor: Oak Security
+    date: '2025-10-17'
+    url: https://sorobansecurity.com/report/102
+  -
+    auditor: Oak Security
+    date: '2025-11-13'
+    url: https://sorobansecurity.com/report/101
 parts:
   -
     slug: anchor-platform
     name: Anchor Platform
     kind: product
-    status: active
-    one_liner: Ready-to-deploy middleware helping financial institutions and fintechs build compliant fiat on- and off-ramps.
-    parent_part: null
+    tagline: Open-source middleware for fiat on- and off-ramps
+    links:
+      github:
+        - https://github.com/stellar/anchor-platform
+      docs:
+        - https://developers.stellar.org/docs/platforms/anchor-platform
   -
     slug: archive-rpc
     name: Archive RPC
     kind: service
-    status: active
-    one_liner: Stellar RPC archive service for querying full historical Stellar ledger data through the standard JSON-RPC API.
-    parent_part: null
+    tagline: Full-history JSON-RPC node for archived ledger data
   -
     slug: enterprise-fund
     name: Stellar Enterprise Fund
     kind: program
-    status: active
-    one_liner: SDF's venture-style investment fund backing startups and companies building on the Stellar network.
-    parent_part: null
+    tagline: SDF venture fund backing ecosystem startups and companies
+    links:
+      website:
+        - https://stellar.org/enterprise-fund
   -
     slug: frontier-lab
     name: Frontier Lab
     kind: team
-    status: active
-    one_liner: SDF's R&D team turning new Stellar capabilities into developer tools, open-source code, and testnet experiments.
-    parent_part: null
+    tagline: SDF R&D team building developer tools and experiments
+    links:
+      website:
+        - https://stellar.org/frontier
   -
     slug: galexie
     name: Galexie
     kind: product
-    status: active
-    one_liner: Open-source Stellar ledger data extractor for exporting and storing raw ledger metadata to object storage for indexers.
-    parent_part: null
+    tagline: Open-source ledger data extractor for object storage
+    links:
+      docs:
+        - https://developers.stellar.org/docs/data/indexers/build-your-own/galexie
   -
     slug: horizon
     name: Horizon
     kind: service
-    status: active
-    one_liner: Client-facing RESTful HTTP API server for querying Stellar accounts, transactions, and ledger history, and submitting transactions.
-    parent_part: null
+    tagline: REST API server for accounts, history, and transactions
   -
     slug: hubble
     name: Hubble
     kind: service
-    status: active
-    one_liner: SDF's open-source BigQuery data warehouse providing historical and near-real-time Stellar ledger analytics.
-    parent_part: null
+    tagline: Open-source BigQuery data warehouse for ledger analytics
+    links:
+      docs:
+        - https://developers.stellar.org/docs/data/analytics/hubble
   -
     slug: laboratory
     name: Laboratory
     kind: product
-    status: active
-    one_liner: Web-based developer toolkit for building, signing, and submitting transactions, querying APIs, and decoding XDR.
-    parent_part: null
+    tagline: Web toolkit for building transactions and decoding XDR
+    links:
+      website:
+        - https://laboratory.stellar.org
+      github:
+        - https://github.com/stellar/laboratory
   -
     slug: passkey-kit
     name: Passkey Kit
     kind: product
-    status: active
-    one_liner: TypeScript SDK for creating and managing WebAuthn passkey smart-wallet contracts on Stellar.
-    parent_part: null
+    tagline: TypeScript SDK for WebAuthn passkey smart wallets
+    links:
+      github:
+        - https://github.com/stellar/passkey-kit
   -
     slug: project-thruput
     name: Project Thruput
     kind: initiative
-    status: active
-    one_liner: Experimental open-source blockchain execution model by SDF using unordered block transactions, commutative storage, and zero per-transaction fees.
-    parent_part: null
+    tagline: Experimental parallel-execution blockchain R&D preview
+    links:
+      website:
+        - https://www.thruput.network
+      github:
+        - https://github.com/thruputchain
+      docs:
+        - https://www.thruput.network/docs/
   -
     slug: scf
     name: Stellar Community Fund
     kind: program
-    status: active
-    one_liner: Open-application grants and awards program funding developers, startups, and public goods building on Stellar.
-    parent_part: null
+    tagline: Open-application grants program for ecosystem builders
   -
     slug: smart-account-kit
     name: Smart Account Kit
     kind: product
-    status: active
-    one_liner: TypeScript SDK for deploying and managing OpenZeppelin smart account contracts on Stellar with WebAuthn passkeys.
-    parent_part: null
+    tagline: TypeScript SDK for OpenZeppelin passkey smart accounts
+    links:
+      github:
+        - https://github.com/stellar/smart-account-kit
   -
     slug: stellar-aid-assist
     name: Stellar Aid Assist
     kind: product
-    status: active
-    one_liner: Humanitarian cash-assistance disbursement system built for aid organizations to deliver digital dollars directly to recipients.
-    parent_part: null
+    tagline: Humanitarian cash-assistance disbursement system
   -
     slug: stellar-cli
     name: Stellar CLI
     kind: product
-    status: active
-    one_liner: Command-line interface for building, testing, deploying, and invoking Soroban smart contracts and interacting with Stellar.
-    parent_part: null
+    tagline: Command-line tool for Soroban contracts and networks
+    links:
+      github:
+        - https://github.com/stellar/stellar-cli
   -
     slug: stellar-disbursement-platform
     name: Stellar Disbursement Platform
     kind: product
-    status: active
-    one_liner: Open-source bulk payment platform for organizations to disburse digital assets directly to recipients.
-    parent_part: null
+    tagline: Open-source platform for bulk digital asset payouts
+    links:
+      github:
+        - https://github.com/stellar/stellar-disbursement-platform-backend
+      docs:
+        - https://developers.stellar.org/docs/platforms/stellar-disbursement-platform
   -
     slug: stellar-quest
     name: Stellar Quest
     kind: program
-    status: active
-    one_liner: Gamified developer education program offering hands-on challenges and badges to learn Stellar and Soroban development.
-    parent_part: null
+    tagline: Gamified developer education challenges and badges
+    links:
+      website:
+        - https://quest.stellar.org
+      x:
+        - https://x.com/stellarquest
+      github:
+        - https://github.com/stellar/soroban-quest
+      discord:
+        - https://quest.stellar.org/join
   -
     slug: stellar-rpc
     name: Stellar RPC
     kind: service
-    status: active
-    one_liner: Core JSON-RPC server for querying Soroban smart contract state, simulating transactions, and submitting transactions to Stellar.
-    parent_part: null
+    tagline: JSON-RPC server for Soroban state and transactions
+    links:
+      github:
+        - https://github.com/stellar/stellar-rpc
   -
     slug: wallet-backend
     name: Wallet Backend
     kind: product
-    status: active
-    one_liner: Open-source backend service maintained by SDF for wallet ingestion, account tracking, and Stellar transaction workflows.
-    parent_part: null
-relations:
+    tagline: Open-source backend for wallet ingestion and tracking
+    links:
+      github:
+        - https://github.com/stellar/wallet-backend
+related:
   -
+    project: openzeppelin
     relation: integrates_with
-    source_part: smart-account-kit
-    target: openzeppelin
-    target_part: null
+    part: smart-account-kit
+  -
+    project: raven
+    relation: has_part
+  -
+    project: stellar-ambassador-program
+    relation: has_part
+  -
+    project: varial
+    relation: has_part
+  -
+    project: vesseo
+    relation: affiliated_with

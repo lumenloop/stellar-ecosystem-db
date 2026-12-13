@@ -1,55 +1,35 @@
-title: Figure
+slug: figure
+name: Figure
 type: institution
+category: Financial Protocols
+tags:
+  - Lending
+  - RPC
+  - Real-World Assets
+  - Stablecoins
+  - Yield
 status: operating
-page: lumenloop.com/projects/figure
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - North America
 description: Figure is a US lending and capital markets company. It runs a marketplace that originates, funds and sells home equity, auto and small business loans, issues YLDS, an SEC-registered yield-bearing dollar security, and operates Figure Markets, an exchange for trading and borrowing.
+tagline: Lending, YLDS yield security, and exchange operator
+page: https://lumenloop.com/projects/figure
+logo: https://lumenloop.com/projects/figure/logo
 links:
   website:
-    - figure.com
+    - https://figure.com
   x:
-    - figure
+    - https://x.com/figure
   github:
-    - github.com/figuretechnologies
-  discord: []
+    - https://github.com/figuretechnologies
   telegram:
-    - t.me/figuretechnologysolutions
-  reddit: []
-  medium: []
+    - https://t.me/figuretechnologysolutions
   youtube:
-    - youtube.com/@FigureTechnologies
+    - https://youtube.com/@FigureTechnologies
   linkedin:
-    - linkedin.com/company/figuretechnologies
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/figuretechnologies
   blog:
-    - figure.com/blog
+    - https://figure.com/blog
   other:
-    - ylds.com
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Lending
-    - RPC
-    - Real-World Assets
-    - Stablecoins
-    - Yield
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/figure/figure-apple_touch-tgb2nl.webp
-  logo: https://media.lumenloop.com/projects/figure/figure-logo-tgb2nk.webp
-  og_image: https://media.lumenloop.com/projects/figure/figure-og-tgb2nk.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://www.ylds.com

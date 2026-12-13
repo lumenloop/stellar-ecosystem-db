@@ -1,53 +1,31 @@
-title: Sendana
+slug: sendana
+name: Sendana
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Freelance
+  - Payments
+  - Ramps
 status: operating
-page: lumenloop.com/projects/sendana
-other_names: null
-parent: null
+based_in: Jamaica
+regions:
+  - Global
 description: Sendana is a global account for freelancers, remote workers and content creators, starting with the Caribbean. Users get a virtual USD account to receive payments from clients and platforms, hold the funds as digital dollars, cash out to a local bank or at MoneyGram, and spend with a Sendana card.
+tagline: Global USD account and card for Caribbean freelancers
+page: https://lumenloop.com/projects/sendana
+logo: https://lumenloop.com/projects/sendana/logo
 links:
   website:
-    - usesendana.com
+    - https://usesendana.com
   x:
-    - sendanaglobal
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/sendanaglobal
   linkedin:
-    - linkedin.com/company/sendana
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Freelance
-    - Payments
-    - Ramps
-  operating_region:
-    - Global
-  based_in: Jamaica
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-15ae-7d29-ab49-643b052e61b0/logo/0c68b17d6299c864/2026-12-06T09-17-32-943Z-c898242a27f286a4.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 100000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recCdCU3fL28whRZW
-  total_paid_usd: 10000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/sendana
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 100000
+    link: https://lumenloop.com/projects/sendana

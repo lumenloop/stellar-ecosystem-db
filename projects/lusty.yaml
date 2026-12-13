@@ -1,54 +1,34 @@
-title: Lusty
+slug: lusty
+name: Lusty
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
+  - Yield
 status: unknown
-page: lumenloop.com/projects/lusty
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Global
 description: Lusty is an options yield app. Users sell covered calls or cash-secured puts on XLM, choosing a strike price and a weekly expiry, and receive the option premium in their wallet as soon as they deposit collateral.
+tagline: XLM covered call and cash-secured put options yield app
+page: https://lumenloop.com/projects/lusty
+logo: https://lumenloop.com/projects/lusty/logo
 links:
   website:
-    - lusty.finance
+    - https://lusty.finance
   x:
-    - lustyfinance
+    - https://x.com/lustyfinance
   github:
-    - github.com/utkurock/lusty
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/utkurock/lusty
   linkedin:
-    - linkedin.com/company/lusty-finance
-  farcaster: []
+    - https://linkedin.com/company/lusty-finance
   docs:
-    - lusty.finance/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0aa8-7019-963d-e2908fe8d496/logo/825d524eda18b352/2026-12-06T09-13-25-948Z-719cd30949ef317a.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 82500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec3f7RaBpmtsN85N
-  total_paid_usd: 49500
-funding: []
-parts: []
-relations: []
+    - https://lusty.finance/docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 82500
+    link: https://lumenloop.com/projects/lusty

@@ -1,57 +1,34 @@
-title: Bevor
+slug: bevor
+name: Bevor
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Security
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/bevor
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Bevor is an AI-assisted smart contract security platform. It maps a codebase's execution paths and keeps security findings linked to the code as it changes, for development teams, auditors and AI agents. It supports Rust and Soroban contracts.
+tagline: AI-assisted security analysis for Soroban contracts
+page: https://lumenloop.com/projects/bevor
+logo: https://lumenloop.com/projects/bevor/logo
 links:
   website:
-    - bevor.io
+    - https://bevor.io
   x:
-    - bevor_io
+    - https://x.com/bevor_io
   github:
-    - github.com/bevor-protocol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/bevor-protocol
   linkedin:
-    - linkedin.com/company/bevor
-  farcaster: []
+    - https://linkedin.com/company/bevor
   docs:
-    - bevor.io/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/bevor/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bevor/favicon.png
-  logo: https://media.lumenloop.com/projects/bevor/logo.png
-  og_image: https://media.lumenloop.com/projects/bevor/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 102000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec0TflVXwHWBEZiq
-  total_paid_usd: 34000
-funding: []
-parts: []
-relations: []
+    - https://www.bevor.io/docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 102000
+    link: https://lumenloop.com/projects/bevor

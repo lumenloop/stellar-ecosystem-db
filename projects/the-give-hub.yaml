@@ -1,59 +1,40 @@
-title: The Give Hub
+slug: the-give-hub
+name: The Give Hub
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Humanitarian Aid
+  - Lending
+  - Payments
 status: unknown
-page: lumenloop.com/projects/the-give-hub
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Africa
+  - Latin America
 description: A crowdfunding and microloan platform for social causes focusing on remote regions of Latin America and Africa.
+tagline: Crowdfunding and microloans for LatAm and Africa causes
+page: https://lumenloop.com/projects/the-give-hub
+logo: https://lumenloop.com/projects/the-give-hub/logo
 links:
   website:
-    - thegivehub.com
+    - https://thegivehub.com
   x:
-    - therealgivehub
+    - https://x.com/therealgivehub
   github:
-    - github.com/thegivehub
+    - https://github.com/thegivehub
   discord:
-    - discord.gg/tjredehv
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/tjredehv
   youtube:
-    - youtube.com/@thegivehub
+    - https://youtube.com/@thegivehub
   linkedin:
-    - linkedin.com/company/thegivehub
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/thegivehub
   blog:
-    - blog.thegivehub.com/en
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Humanitarian Aid
-    - Lending
-    - Payments
-  operating_region:
-    - Africa
-    - Latin America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/the-give-hub/github_avatar.png
-  icon: https://media.lumenloop.com/projects/the-give-hub/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 33
-  awarded_total: 45000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recrpQc2euTFMrS72
-  total_paid_usd: 30000
-funding: []
-parts: []
-relations: []
+    - https://blog.thegivehub.com/en
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #33'
+    amount_usd: 45000
+    link: https://lumenloop.com/projects/the-give-hub

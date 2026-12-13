@@ -1,54 +1,33 @@
-title: BWB
-type: project
-status: unknown
-page: lumenloop.com/projects/bwb
-other_names:
+slug: bwb
+name: BWB
+also_known_as:
   - BWB Digital Assets
-parent: null
+type: project
+category: Applications
+tags:
+  - Real Estate
+  - Real-World Assets
+  - Smart Contracts
+  - Tokenization
+status: unknown
+based_in: Brazil
+regions:
+  - Latin America
 description: BWB Digital Assets is a real estate investment platform in Brazil that connects property issuers, qualified investors and distribution partners. Investors buy into audited real estate offerings, and the platform handles investor onboarding, allocation, income distributions and partner commissions.
+tagline: Tokenized real estate investment platform in Brazil
+page: https://lumenloop.com/projects/bwb
+logo: https://lumenloop.com/projects/bwb/logo
 links:
   website:
-    - bwbi.com.br
-  x: []
+    - https://bwbi.com.br
   github:
-    - github.com/bwb-labs/bwb-stellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/bwb-labs/bwb-stellar
   linkedin:
-    - linkedin.com/company/bwbi
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Real Estate
-    - Real-World Assets
-    - Smart Contracts
-    - Tokenization
-  operating_region:
-    - Latin America
-  based_in: Brazil
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-11f3-7500-bb5d-b4d6bf2efa92/logo/a5aa64bc4bf82aff/2026-12-06T09-08-33-849Z-88ccd6d01ff4c19f.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec8bhUAafIcSJUzA
-  total_paid_usd: 45000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/bwbi
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/bwb

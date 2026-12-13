@@ -1,52 +1,30 @@
-title: Alchemy
+slug: alchemy
+name: Alchemy
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Developer Tools
+  - Indexing
+  - RPC
 status: operating
-page: lumenloop.com/projects/alchemy
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Alchemy is a web3 developer platform providing enterprise-grade RPC infrastructure, enhanced APIs, and developer tooling across 10+ blockchains including Stellar.
+tagline: Multi-chain RPC infrastructure and developer APIs
+page: https://lumenloop.com/projects/alchemy
+logo: https://lumenloop.com/projects/alchemy/logo
 links:
   website:
-    - alchemy.com
+    - https://alchemy.com
   x:
-    - alchemy
-  github: []
+    - https://x.com/alchemy
   discord:
-    - discord.gg/9GnAcXQYZ6
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/9GnAcXQYZ6
   youtube:
-    - youtube.com/c/alchemyplatform
+    - https://youtube.com/c/alchemyplatform
   linkedin:
-    - linkedin.com/company/alchemyinc
-  farcaster: []
+    - https://linkedin.com/company/alchemyinc
   docs:
-    - alchemy.com/docs/reference/stellar-api-quickstart
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Developer Tools
-    - Indexing
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/alchemy/alchemy-apple_touch-tgcds6.svg
-  logo: https://media.lumenloop.com/projects/alchemy/alchemy-logo-tgcds5.svg
-  og_image: https://media.lumenloop.com/projects/alchemy/alchemy-og-tgcds5.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://www.alchemy.com/docs/reference/stellar-api-quickstart

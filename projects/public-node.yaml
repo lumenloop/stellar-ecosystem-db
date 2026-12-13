@@ -1,62 +1,37 @@
-title: Public Node
+slug: public-node
+name: Public Node
 type: project
+category: Infrastructure & Services
+tags:
+  - RPC
 status: unknown
-page: lumenloop.com/projects/public-node
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: A nonprofit organization that supports and brings a trusted and meaningful public voice to open and inclusive blockchain networks.
+tagline: Nonprofit advocating for open blockchain networks
+page: https://lumenloop.com/projects/public-node
+logo: https://lumenloop.com/projects/public-node/logo
 links:
   website:
-    - publicnode.org
+    - https://publicnode.org
   x:
-    - publicnode
+    - https://x.com/publicnode
   github:
-    - github.com/publicnode
+    - https://github.com/publicnode
   discord:
-    - discord.gg/pVR29p5NxK
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://discord.gg/pVR29p5NxK
   blog:
-    - publicnode.org/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/public-node/github_avatar.png
-  icon: https://media.lumenloop.com/projects/public-node/apple_touch.png
-  logo: https://media.lumenloop.com/projects/public-node/logo.png
-  og_image: https://media.lumenloop.com/projects/public-node/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 3
-    - 13
-  awarded_total: 183224
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTji3f3i7o27OUM
-    - communityfund.stellar.org/submissions/recyLIn8jG3DJVJz3
-  total_paid_usd: 183223.62
-funding: []
-parts: []
-relations:
+    - https://publicnode.org/blog
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #3'
+      - 'SCF #13'
+    amount_usd: 183224
+    link: https://lumenloop.com/projects/public-node
+related:
+  -
+    project: reflector
     relation: affiliated_with
-    source_part: null
-    target: reflector
-    target_part: null

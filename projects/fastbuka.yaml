@@ -1,59 +1,37 @@
-title: Choppaddi
-type: project
-status: operating
-page: lumenloop.com/projects/fastbuka
-other_names:
+slug: fastbuka
+name: Choppaddi
+also_known_as:
   - Fastbuka
-parent: null
+type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Stablecoins
+  - Wallet Infrastructure
+status: operating
+based_in: Nigeria
+regions:
+  - Africa
 description: Marketplace app for ordering food, groceries and other goods from local sellers with delivery, plus a wallet and payment links for paying vendors, riders and anyone outside the marketplace in stablecoins.
+tagline: Local delivery marketplace with stablecoin wallet
+page: https://lumenloop.com/projects/fastbuka
+logo: https://lumenloop.com/projects/fastbuka/logo
 links:
   website:
-    - choppaddi.com
+    - https://choppaddi.com
   x:
-    - choppaddi
+    - https://x.com/choppaddi
   github:
-    - github.com/fastbuka
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/fastbuka
   linkedin:
-    - linkedin.com/company/choppaddi
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-    - Payouts
-    - Stablecoins
-    - Wallet Infrastructure
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/fastbuka/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/fastbuka/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-    - 44
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXUXrowPzwvX8EZ
-    - communityfund.stellar.org/submissions/recgP37fNORj33Hlt
-  total_paid_usd: 118700
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/choppaddi
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+      - 'SCF #44'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/fastbuka

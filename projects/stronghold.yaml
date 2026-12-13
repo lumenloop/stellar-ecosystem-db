@@ -1,50 +1,25 @@
-title: Stronghold
+slug: stronghold
+name: Stronghold
 type: project
+category: Applications
+tags:
+  - Merchant Payments
 status: unknown
-page: lumenloop.com/projects/stronghold
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - North America
 description: Stronghold® creates virtual payment networks that enable instant settlement and interoperability between legacy and new payment networks.
+tagline: Virtual payment networks bridging legacy and crypto
+page: https://lumenloop.com/projects/stronghold
+logo: https://lumenloop.com/projects/stronghold/logo
 links:
   website:
-    - stronghold.co
+    - https://stronghold.co
   x:
-    - strongholdpay
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/strongholdpay
   linkedin:
-    - linkedin.com/company/strongholdpay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/stronghold/stronghold-apple_touch-tgb2ob.webp
-  logo: https://media.lumenloop.com/projects/stronghold/stronghold-logo-tgb2o9.svg
-  og_image: https://media.lumenloop.com/projects/stronghold/stronghold-og-tgb2oa.webp
-mainnet:
-  tokens:
-    -
-      code: SHX
-      issuer: GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH
-      decimals: 0
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/strongholdpay
+tokens:
+  -
+    code: SHX
+    issuer: GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH

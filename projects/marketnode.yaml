@@ -1,62 +1,27 @@
-title: Marketnode
+slug: marketnode
+name: Marketnode
 type: institution
+category: Financial Protocols
+tags:
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/marketnode
-other_names: null
-parent: null
+based_in: Singapore
+regions:
+  - Asia Pacific
 description: Marketnode is a Singapore-based digital market infrastructure operator for tokenisation and fund distribution. In collaboration with the Stellar Development Foundation it offers on-chain access to select BNY Investments funds on Stellar. As of October 2026, its offering of BNY Investments' US dollar liquidity fund on Stellar is live for institutional and accredited investors.
+tagline: Singapore tokenization and fund distribution operator
+page: https://lumenloop.com/projects/marketnode
+logo: https://lumenloop.com/projects/marketnode/logo
 links:
   website:
-    - marketnode.com
+    - https://marketnode.com
   x:
-    - marketnode
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Asia Pacific
-  based_in: Singapore
-images:
-  logo: https://media.lumenloop.com/projects/01a232b9-efa9-731d-83a2-3171582a83c8/logo/27a1d049e82b5b5b/2026-12-06T08-11-26-926Z-67dd6853d3ff58df.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/marketnode
 funding:
   -
-    id: 01a26beb-db3b-7a7b-aa2e-fb92efadffed
-    program: enterprise_fund
-    recipient: Marketnode
-    title: Strategic Investment in Marketnode for Asia-Pacific Tokenized RWAs
-    summary: The Stellar Development Foundation announced an undisclosed strategic investment in Marketnode at Meridian 2026 to expand institutional tokenized fund and credit distribution on Stellar across Asia-Pacific.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2026-10
     amount_usd: null
-    undisclosed: true
-    announced_on: 2026-10
-    standing: active
-    acquirer: null
-    note: Announced at Meridian 2026.
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-makes-strategic-investment-2
-      - lumenloop.com/media/stellar-q3-2026-review-institutional-adoption-asset-growth?t=1338
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-makes-strategic-investment-2

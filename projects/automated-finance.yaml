@@ -1,54 +1,34 @@
-title: Automated Finance
-type: project
-status: unknown
-page: lumenloop.com/projects/automated-finance
-other_names:
+slug: automated-finance
+name: Automated Finance
+also_known_as:
   - AutoFi
-parent: null
+type: project
+category: Applications
+tags:
+  - Automation
+  - DeFi
+status: unknown
+based_in: Brazil
+regions:
+  - Latin America
+  - North America
 description: Automated Finance (AutoFi) is a no-code platform for automating on-chain workflows such as recurring payments, swaps, yield deposits and payouts. Users build a flow from triggers and actions or describe it in plain language, approve each step, and the platform runs it.
+tagline: No-code platform for automating on-chain DeFi workflows
+page: https://lumenloop.com/projects/automated-finance
+logo: https://lumenloop.com/projects/automated-finance/logo
 links:
   website:
-    - automated.finance
+    - https://automated.finance
   x:
-    - autofinrun
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/autofinrun
   linkedin:
-    - linkedin.com/company/automated-finance
-  farcaster: []
+    - https://linkedin.com/company/automated-finance
   docs:
-    - docs.automated.finance
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Automation
-    - DeFi
-  operating_region:
-    - Latin America
-    - North America
-  based_in: Brazil
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f0ae-7734-aea1-eae1fb7ab0bb/logo/8cdee91265abd26b/2026-12-06T09-07-29-926Z-706d514153691ab9.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 118500
-  submission_urls:
-    - communityfund.stellar.org/submissions/reck8KJ9pPNtUVKLa
-  total_paid_usd: 71100
-funding: []
-parts: []
-relations: []
+    - https://docs.automated.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 118500
+    link: https://lumenloop.com/projects/automated-finance

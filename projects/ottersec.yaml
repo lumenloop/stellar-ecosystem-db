@@ -1,56 +1,34 @@
-title: OtterSec
+slug: ottersec
+name: OtterSec
 type: service-provider
+category: Developer Tooling
+tags:
+  - Security
 status: unknown
-page: lumenloop.com/projects/ottersec
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: OtterSec is a blockchain security firm specializing in comprehensive audits to protect blockchain projects across multiple networks.
+tagline: Blockchain security and smart contract auditing firm
+page: https://lumenloop.com/projects/ottersec
+logo: https://lumenloop.com/projects/ottersec/logo
 links:
   website:
-    - osec.io
+    - https://osec.io
   x:
-    - osec_io
+    - https://x.com/osec_io
   github:
-    - github.com/otter-sec
+    - https://github.com/otter-sec
   discord:
-    - discord.gg/qne5b7pgrs
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/qne5b7pgrs
   linkedin:
-    - linkedin.com/company/91739484
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/91739484
   blog:
-    - osec.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/ottersec/github_avatar.png
-  icon: https://media.lumenloop.com/projects/ottersec/favicon.svg
-  logo: https://media.lumenloop.com/projects/ottersec/logo.svg
-  og_image: https://media.lumenloop.com/projects/ottersec/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-  awarded_total: 137500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUtPJPaKlIhvc6E
-  total_paid_usd: 137500
-funding: []
-parts: []
-relations: []
+    - https://osec.io/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #18'
+    amount_usd: 137500
+    link: https://lumenloop.com/projects/ottersec

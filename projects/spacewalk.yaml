@@ -1,62 +1,44 @@
-title: Spacewalk
-type: project
-status: shut_down
-page: lumenloop.com/projects/spacewalk
-other_names:
+slug: spacewalk
+name: Spacewalk
+also_known_as:
   - Pendulum
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Bridges
+  - Oracles
+status: shut_down
+based_in: Germany
+regions:
+  - Global
 description: 'The first bridge to Polkadot: giving Stellar users more access to the DeFi world.'
+tagline: Cross-chain asset bridge connecting to Polkadot
+page: https://lumenloop.com/projects/spacewalk
+logo: https://lumenloop.com/projects/spacewalk/logo
 links:
   website:
-    - pendulumchain.org/spacewalk
+    - https://pendulumchain.org/spacewalk
   x:
-    - pendulum_chain
+    - https://x.com/pendulum_chain
   github:
-    - github.com/pendulum-chain
-    - github.com/pendulum-chain/spacewalk
+    - https://github.com/pendulum-chain
+    - https://github.com/pendulum-chain/spacewalk
   discord:
-    - discord.gg/wJ2fQh776B
+    - https://discord.gg/wJ2fQh776B
   telegram:
-    - t.me/pendulum_community
+    - https://t.me/pendulum_community
   reddit:
-    - r/pendulum_chain
-  medium: []
-  youtube: []
+    - https://reddit.com/r/pendulum_chain
   linkedin:
-    - linkedin.com/company/pendulum-chain
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/pendulum-chain
   blog:
-    - medium.com/pendulum-chain
-  other: []
-  instagram: []
-  tiktok: []
+    - https://medium.com/pendulum-chain
   linktree:
-    - pendulum_chain
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-    - Oracles
-  operating_region:
-    - Global
-  based_in: Germany
-images:
-  avatar: https://media.lumenloop.com/projects/spacewalk/github_avatar.png
-  icon: https://media.lumenloop.com/projects/spacewalk/apple_touch.png
-  logo: https://media.lumenloop.com/projects/spacewalk/logo.png
-  og_image: https://media.lumenloop.com/projects/spacewalk/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 11
-  awarded_total: 100000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recY3x0bUhYwPUUSY
-  total_paid_usd: 100000
-funding: []
-parts: []
-relations: []
+    - https://linktr.ee/pendulum_chain
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #11'
+    amount_usd: 100000
+    link: https://lumenloop.com/projects/spacewalk

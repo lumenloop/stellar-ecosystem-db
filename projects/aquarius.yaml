@@ -1,77 +1,56 @@
-title: Aquarius
+slug: aquarius
+name: Aquarius
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
 status: operating
-page: lumenloop.com/projects/aquarius
-other_names: null
-parent: null
+based_in: Poland
+regions:
+  - Global
 description: Aquarius is a liquidity layer designed to incentivize market-making and liquidity provision on the Stellar network's native decentralized exchange (DEX) and automated market makers (AMMs). It utilizes AQUA tokens to reward liquidity providers, with the community voting on which markets to incentivize.
+tagline: Liquidity incentive and voting layer for DEX markets
+page: https://lumenloop.com/projects/aquarius
+logo: https://lumenloop.com/projects/aquarius/logo
 links:
   website:
-    - aqua.network
+    - https://aqua.network
   x:
-    - aquariusdefi
+    - https://x.com/aquariusdefi
   github:
-    - github.com/aquariusdefi
+    - https://github.com/aquariusdefi
   discord:
-    - discord.gg/sgzFscHp4C
+    - https://discord.gg/sgzFscHp4C
   telegram:
-    - t.me/aquarius_official_community
+    - https://t.me/aquarius_official_community
   reddit:
-    - r/aquariusaqua
-  medium: []
+    - https://reddit.com/r/aquariusaqua
   youtube:
-    - youtube.com/@aqua.network
-  linkedin: []
-  farcaster: []
+    - https://youtube.com/@aqua.network
   docs:
-    - docs.aqua.network
+    - https://docs.aqua.network
   blog:
-    - medium.com/aquarius-aqua
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Poland
-images:
-  avatar: https://media.lumenloop.com/projects/aquarius/github_avatar.png
-  icon: https://media.lumenloop.com/projects/aquarius/favicon.png
-  og_image: https://media.lumenloop.com/projects/aquarius/og.png
-mainnet:
-  tokens:
-    -
-      code: AQUA
-      issuer: GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA
-      decimals: 7
-  audits:
-    -
-      name: Aquarius AMM Security Report by Certora
-      url: sorobansecurity.com/report/5
-      date: '2024-12-12'
-      auditor: certora
-    -
-      name: Cantina Aquarius Competition Security Report
-      url: sorobansecurity.com/report/41
-      date: '2025-08-31'
-      auditor: Cantina
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-    - 23
-    - 27
-  awarded_total: 291000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recRUJxeF1PdlM6aV
-    - communityfund.stellar.org/submissions/recmDHN0X0EQoxVWw
-    - communityfund.stellar.org/submissions/recn8gHxphN9KtVXj
-  total_paid_usd: 291000
-funding: []
-parts: []
-relations: []
+    - https://medium.com/aquarius-aqua
+tokens:
+  -
+    code: AQUA
+    issuer: GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA
+audits:
+  -
+    auditor: certora
+    date: '2024-12-12'
+    url: https://sorobansecurity.com/report/5
+  -
+    auditor: Cantina
+    date: '2025-08-31'
+    url: https://sorobansecurity.com/report/41
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+      - 'SCF #23'
+      - 'SCF #27'
+    amount_usd: 291000
+    link: https://lumenloop.com/projects/aquarius

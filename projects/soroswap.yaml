@@ -1,80 +1,57 @@
-title: Soroswap
-type: project
-status: operating
-page: lumenloop.com/projects/soroswap
-other_names:
+slug: soroswap
+name: Soroswap
+also_known_as:
   - Soroswap.Finance
-parent: PaltaLabs
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
+status: operating
+based_in: Chile
+regions:
+  - Global
 description: Open-source AMM protocol and AMM Aggregator with Ecosystem Interoperability for providing liquidity and trading Stellar Assets in Soroban.
+tagline: Open-source Soroban AMM and swap aggregator
+page: https://lumenloop.com/projects/soroswap
+logo: https://lumenloop.com/projects/soroswap/logo
 links:
   website:
-    - soroswap.finance
+    - https://soroswap.finance
   x:
-    - soroswapfinance
+    - https://x.com/soroswapfinance
   github:
-    - github.com/soroswap
+    - https://github.com/soroswap
   discord:
-    - discord.gg/8qHbAYmZ8g
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/8qHbAYmZ8g
   youtube:
-    - youtube.com/@soroswap.finance
+    - https://youtube.com/@soroswap.finance
   linkedin:
-    - linkedin.com/company/soroswap
-  farcaster: []
+    - https://linkedin.com/company/soroswap
   docs:
-    - docs.soroswap.finance
+    - https://docs.soroswap.finance
   blog:
-    - medium.com/soroswap
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Chile
-images:
-  avatar: https://media.lumenloop.com/projects/soroswap/github_avatar.png
-  icon: https://media.lumenloop.com/projects/soroswap/github_avatar.png
-  logo: https://media.lumenloop.com/projects/soroswap/logo.svg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Soroswap Audit
-      url: sorobansecurity.com/report/27
-      date: '2023-12-26'
-      auditor: OtterSec
-    -
-      name: Security Audit Report Soroswap Aggregator
-      url: sorobansecurity.com/report/29
-      date: '2024-08-30'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 15
-    - 17
-    - 21
-    - Liquidity Award - '24 Q1
-  awarded_total: 346750
-  submission_urls:
-    - communityfund.stellar.org/submissions/recQcIB562ZHDFqdJ
-    - communityfund.stellar.org/submissions/recDy2knwdmwAPWBd
-    - communityfund.stellar.org/submissions/recfVynUAvAjZO4Nj
-    - communityfund.stellar.org/submissions/recWFIADW1gqmyvl7
-  total_paid_usd: 346750
-funding: []
-parts: []
-relations:
+    - https://medium.com/soroswap
+audits:
   -
+    auditor: OtterSec
+    date: '2023-12-26'
+    url: https://sorobansecurity.com/report/27
+  -
+    auditor: Runtime Verification
+    date: '2024-08-30'
+    url: https://sorobansecurity.com/report/29
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #15'
+      - 'SCF #17'
+      - 'SCF #21'
+      - Liquidity Award - '24 Q1
+    amount_usd: 346750
+    link: https://lumenloop.com/projects/soroswap
+related:
+  -
+    project: paltalabs
     relation: part_of
-    source_part: null
-    target: paltalabs
-    target_part: null

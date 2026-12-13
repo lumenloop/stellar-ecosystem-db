@@ -1,55 +1,36 @@
-title: Dig
+slug: dig
+name: Dig
 type: project
+category: Applications
+tags:
+  - Analytics
+  - DeFi
+  - Trading
 status: operating
-page: lumenloop.com/projects/dig
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Dig is an AI-assisted on-chain analytics and trading terminal. Its DeFi dashboard tracks protocol metrics, aggregates multi-wallet portfolios and alerts, and lets users swap and deposit directly from the interface.
+tagline: AI-assisted DeFi analytics and multi-wallet terminal
+page: https://lumenloop.com/projects/dig
+logo: https://lumenloop.com/projects/dig/logo
 links:
   website:
-    - getdig.ai
+    - https://getdig.ai
   x:
-    - dig_agentic
+    - https://x.com/dig_agentic
   github:
-    - github.com/mael-wnb/dig-stellar
+    - https://github.com/mael-wnb/dig-stellar
   discord:
-    - discord.gg/3qaPSTt3k7
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/3qaPSTt3k7
   docs:
-    - docs.getdig.ai/dig
-  blog: []
+    - https://docs.getdig.ai/dig
   other:
-    - dig-stellar-web.vercel.app
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Analytics
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0236-7ad6-827b-c5f7a1595bdb/logo/0484de7d31d02ddb/2026-12-06T09-10-20-379Z-7af7c6a7cce2fd6a.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 75000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recJYN4fvS3EaRjp7
-  total_paid_usd: 75750
-funding: []
-parts: []
-relations: []
+    - https://dig-stellar-web.vercel.app
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 75000
+    link: https://lumenloop.com/projects/dig

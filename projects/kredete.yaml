@@ -1,76 +1,38 @@
-title: Kredete
+slug: kredete
+name: Kredete
 type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Lending
+  - Payments
+  - Remittances
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/kredete
-other_names: null
-parent: null
+regions:
+  - Africa
+  - Canada
+  - Europe
+  - United Kingdom
+  - United States
 description: Kredete is a financial technology platform for African diaspora and emerging-market users that combines stablecoin-powered cross-border transfers, multi-currency accounts, payment cards, and credit-building tools. The platform lets users send remittances internationally, spend stablecoins with a Visa credit card across Africa, and build U.S. credit histories through regular payments.
+tagline: Stablecoin remittances, Visa card, and credit builder
+page: https://lumenloop.com/projects/kredete
+logo: https://lumenloop.com/projects/kredete/logo
 links:
   website:
-    - kredete.io
+    - https://kredete.io
   x:
-    - kredete
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/kredete
   linkedin:
-    - linkedin.com/company/kredete
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/kredete
   blog:
-    - kredete.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Lending
-    - Payments
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Africa
-    - Canada
-    - Europe
-    - United Kingdom
-    - United States
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a26f52-e929-7cdb-b5c1-836c6b840f90/logo/43277ebe6e0be787/2026-12-13T17-42-09-029Z-27c28342d3718348.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://kredete.io/blog
 funding:
   -
-    id: 01a26f4b-a0d9-7be9-b723-e296a95609b4
-    program: enterprise_fund
-    recipient: Kredete Inc
-    title: Enterprise Fund investment in Kredete
-    summary: Kredete Inc received an undisclosed Stellar Enterprise Fund investment in Q3 2024 to expand its stablecoin-powered cross-border payment and credit-building platform for African diaspora and emerging-market users.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2024-11
     amount_usd: null
-    undisclosed: true
-    announced_on: 2024-11
-    standing: active
-    acquirer: null
-    note: Disclosed in the Q3 2024 Enterprise Fund lumen distribution table alongside Kredete's October 2024 $2.25M seed round; SDF's check size was not disclosed.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/8102e5b5b83d2c5a4a74c9dd189c892c418961fe.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
-      - kredete.io/blog/announcing-kredetes-225m-raise/
-      - kredete.io/blog/series-a-22m/
-      - kredete.io/blog/kredete-launches-africas-first-stablecoin-backed-credit-card/
-      - lumenloop.com/media/lightning-talks-featuring-ondo-finance-etherfuse-kredete
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/8102e5b5b83d2c5a4a74c9dd189c892c418961fe.pdf

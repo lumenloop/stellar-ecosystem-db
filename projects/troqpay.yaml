@@ -1,67 +1,46 @@
-title: TroqPay
-type: project
-status: operating
-page: lumenloop.com/projects/troqpay
-other_names:
+slug: troqpay
+name: TroqPay
+also_known_as:
   - Troq
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Stablecoins
+status: operating
+based_in: Brazil
+regions:
+  - Latin America
 description: TroqPay provides self-custodial global USDC accounts on Stellar for individuals and businesses. Account holders can receive US dollars and euros, fund balances via Pix or SPEI, send local payouts worldwide, and enable optional liquid USDC earnings. Business accounts also include team roles and a payout API with owner approval controls.
+tagline: Self-custodial global USDC accounts and payout API
+page: https://lumenloop.com/projects/troqpay
+logo: https://lumenloop.com/projects/troqpay/logo
 links:
   website:
-    - troqpay.com
+    - https://troqpay.com
   x:
-    - troqpay
+    - https://x.com/troqpay
   github:
-    - github.com/troqpay
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/troqpay
   linkedin:
-    - linkedin.com/company/troqpay
-  farcaster: []
+    - https://linkedin.com/company/troqpay
   docs:
-    - docs.troqpay.com
-    - help.troqpay.com
+    - https://docs.troqpay.com
+    - https://help.troqpay.com
   blog:
-    - troqpay.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Brazil
-images:
-  icon: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/icon/001db26be63ba5b9/2026-12-12T11-15-05-333Z-3b81ffb405781a29.png
-  logo: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/logo/17f5e32e12c2c2ea/2026-12-06T09-20-27-835Z-6e071bd0d488d403.jpg
-  og_image: https://media.lumenloop.com/projects/01a1da4d-09d6-72a2-bea6-772a846fc83d/og/b8752f9d31a3588d/2026-12-12T11-14-34-674Z-3ca6ba8c9155d06e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recidiiEnQNycc3LA
-  total_paid_usd: 60000
-funding: []
+    - https://troqpay.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/troqpay
 parts:
   -
     slug: troqpay-api
     name: TroqPay API
     kind: product
-    status: active
-    one_liner: Public API and TypeScript SDK for payouts, quotes, recipients and webhooks, with a sandbox on Stellar testnet.
-    parent_part: null
-relations: []
+    tagline: Public API and TypeScript SDK for stablecoin payouts

@@ -1,59 +1,39 @@
-title: Dapplooker
+slug: dapplooker
+name: Dapplooker
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
 status: unknown
-page: lumenloop.com/projects/dapplooker
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: Stellar Network integration for No-Code Web3 Business Intelligence, Community Analytics, and Visualization.
+tagline: No-code Web3 analytics, dashboards, and visualization
+page: https://lumenloop.com/projects/dapplooker
+logo: https://lumenloop.com/projects/dapplooker/logo
 links:
   website:
-    - dapplooker.com
+    - https://dapplooker.com
   x:
-    - dapplooker
+    - https://x.com/dapplooker
   github:
-    - github.com/dapplooker
+    - https://github.com/dapplooker
   discord:
-    - discord.gg/s2bywumtq4
+    - https://discord.gg/s2bywumtq4
   telegram:
-    - t.me/dapplooker
-  reddit: []
-  medium: []
+    - https://t.me/dapplooker
   youtube:
-    - youtube.com/channel/uc1kjmtb3uhnwsn_sdv71_fg
+    - https://youtube.com/channel/uc1kjmtb3uhnwsn_sdv71_fg
   linkedin:
-    - linkedin.com/company/dapplooker
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/dapplooker
   blog:
-    - medium.com/@dapplooker
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/dapplooker/github_avatar.png
-  icon: https://media.lumenloop.com/projects/dapplooker/favicon.ico
-  logo: https://media.lumenloop.com/projects/dapplooker/logo.svg
-  og_image: https://media.lumenloop.com/projects/dapplooker/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-  awarded_total: 27700
-  submission_urls:
-    - communityfund.stellar.org/submissions/recRWimCH2fHeod4L
-  total_paid_usd: 27700
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@dapplooker
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+    amount_usd: 27700
+    link: https://lumenloop.com/projects/dapplooker

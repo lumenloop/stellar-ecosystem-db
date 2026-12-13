@@ -1,59 +1,37 @@
-title: Soroban Resource Usage Reporter
+slug: soroban-resource-usage-reporter
+name: Soroban Resource Usage Reporter
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/soroban-resource-usage-reporter
-other_names: null
-parent: 57Blocks
+based_in: China
+regions:
+  - Global
 description: Developer tool for tracking resource usage and key metrics during Soroban smart contract development and testing, enabling efficient and cost-effective builds.
+tagline: Developer metrics tool for smart contract testing
+page: https://lumenloop.com/projects/soroban-resource-usage-reporter
+logo: https://lumenloop.com/projects/soroban-resource-usage-reporter/logo
 links:
   website:
-    - 57blocks.io
+    - https://57blocks.io
   x:
-    - 57blocks
+    - https://x.com/57blocks
   github:
-    - github.com/57blocks/stellar-resource-usage-report
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/57blocks/stellar-resource-usage-report
   linkedin:
-    - linkedin.com/company/57blocks
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/57blocks
   blog:
-    - 57blocks.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: China
-images:
-  icon: https://media.lumenloop.com/projects/soroban-resource-usage-reporter/favicon.ico
-  logo: https://media.lumenloop.com/projects/soroban-resource-usage-reporter/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-  awarded_total: 18240
-  submission_urls:
-    - communityfund.stellar.org/submissions/recqvm203drzGVJ0t
-  total_paid_usd: 18240
-funding: []
-parts: []
-relations:
+    - https://57blocks.io/blog
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+    amount_usd: 18240
+    link: https://lumenloop.com/projects/soroban-resource-usage-reporter
+related:
+  -
+    project: 57-blocks
     relation: part_of
-    source_part: null
-    target: 57-blocks
-    target_part: null

@@ -1,64 +1,41 @@
-title: HedgePay
+slug: hedgepay
+name: HedgePay
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Ramps
+  - Savings
+  - Stablecoins
+  - Wallets
+  - Yield
 status: operating
-page: lumenloop.com/projects/hedgepay
-other_names: null
-parent: null
+based_in: Estonia
+regions:
+  - Latin America
 description: Self-custodial app that gives people a dollar and euro account, with US and EU account details for receiving payments and a wallet whose keys only they hold.
+tagline: Self-custodial wallet with US dollar and euro accounts
+page: https://lumenloop.com/projects/hedgepay
+logo: https://lumenloop.com/projects/hedgepay/logo
 links:
   website:
-    - hedgepay.app
+    - https://hedgepay.app
   x:
-    - hedgepayapp
+    - https://x.com/hedgepayapp
   github:
-    - github.com/hedgepayapp
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/hedgepayapp
   linkedin:
-    - linkedin.com/company/hedgepayapp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/hedgepayapp
   blog:
-    - hedgepay.app/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Ramps
-    - Savings
-    - Stablecoins
-    - Wallets
-    - Yield
-  operating_region:
-    - Latin America
-  based_in: Estonia
-images:
-  avatar: https://media.lumenloop.com/projects/hedgepay/github_avatar.png
-  icon: https://media.lumenloop.com/projects/hedgepay/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/hedgepay/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 118600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXabRsOF9ZnIkcm
-  total_paid_usd: 79066.67
-funding: []
-parts: []
-relations:
+    - https://hedgepay.app/blog
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 118600
+    link: https://lumenloop.com/projects/hedgepay
+related:
+  -
+    project: defindex
     relation: uses
-    source_part: null
-    target: defindex
-    target_part: null

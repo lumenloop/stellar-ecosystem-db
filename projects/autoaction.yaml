@@ -1,56 +1,34 @@
-title: AutoAction
+slug: autoaction
+name: AutoAction
 type: project
+category: Developer Tooling
+tags:
+  - Automation
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/autoaction
-other_names: null
-parent: 57Blocks
+based_in: China
+regions:
+  - Global
 description: AutoAction is a smart contract automation tool for implementing custom logic, time-based, and event-based automated transactions.
+tagline: Time- and event-based smart contract automation tool
+page: https://lumenloop.com/projects/autoaction
 links:
   website:
-    - 57blocks.io
+    - https://57blocks.io
   x:
-    - 57blocks
+    - https://x.com/57blocks
   github:
-    - github.com/57blocks/stellar-autoaction
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/57blocks/stellar-autoaction
   linkedin:
-    - linkedin.com/company/57blocks
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Automation
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: China
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recYCCDvRv9w5fGoe
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations:
+    - https://linkedin.com/company/57blocks
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/autoaction
+related:
+  -
+    project: 57-blocks
     relation: part_of
-    source_part: null
-    target: 57-blocks
-    target_part: null

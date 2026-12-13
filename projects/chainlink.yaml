@@ -1,49 +1,28 @@
-title: Chainlink
-type: project
-status: operating
-page: lumenloop.com/projects/chainlink
-other_names:
+slug: chainlink
+name: Chainlink
+also_known_as:
   - Chainlink Labs
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Developer Tools
+  - Institutions
+  - Oracles
+status: operating
+regions:
+  - Global
 description: Decentralized oracle network providing price data feeds, real-time market data streams, and cross-chain messaging for smart contracts and institutional finance.
+tagline: Decentralized oracle network and cross-chain messaging
+page: https://lumenloop.com/projects/chainlink
+logo: https://lumenloop.com/projects/chainlink/logo
 links:
   website:
-    - chain.link
+    - https://chain.link
   x:
-    - chainlink
+    - https://x.com/chainlink
   github:
-    - github.com/smartcontractkit
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/smartcontractkit
   docs:
-    - docs.chain.link
+    - https://docs.chain.link
   blog:
-    - blog.chain.link
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Developer Tools
-    - Institutions
-    - Oracles
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a259cb-0a60-7b20-8ae8-131afcb0d912/logo/ed2761bb4eb23bc1/2026-12-09T07-54-17-788Z-813f125ac8dfedef.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.chain.link

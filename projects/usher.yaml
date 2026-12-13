@@ -1,58 +1,37 @@
-title: Usher
-type: project
-status: unknown
-page: lumenloop.com/projects/usher
-other_names:
+slug: usher
+name: Usher
+also_known_as:
   - Anchor Transparency Node
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Payments
+status: unknown
+based_in: Australia
+regions:
+  - Global
 description: 'Enhancing Stellar''s Anchors with the T Node: Secure, verifiable, and transparent off-chain Payment Rails data verified on-chain.'
+tagline: On-chain verification of off-chain anchor payment rails
+page: https://lumenloop.com/projects/usher
+logo: https://lumenloop.com/projects/usher/logo
 links:
   website:
-    - usher.so
+    - https://usher.so
   x:
-    - usher_web3
+    - https://x.com/usher_web3
   github:
-    - github.com/usherlabs
-    - github.com/usherlabs/stellar-transparency
+    - https://github.com/usherlabs
+    - https://github.com/usherlabs/stellar-transparency
   discord:
-    - go.usher.so/discord
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://go.usher.so/discord
   linkedin:
-    - linkedin.com/company/usherlabs
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/usherlabs
   blog:
-    - medium.com/@rsoury
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: Australia
-images:
-  avatar: https://media.lumenloop.com/projects/usher/github_avatar.png
-  icon: https://media.lumenloop.com/projects/usher/apple_touch.png
-  logo: https://media.lumenloop.com/projects/usher/logo.png
-  og_image: https://media.lumenloop.com/projects/usher/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-  awarded_total: 40000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recVxyQ6OUzSnT44d
-  total_paid_usd: 40000
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@rsoury
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+    amount_usd: 40000
+    link: https://lumenloop.com/projects/usher

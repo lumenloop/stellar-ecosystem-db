@@ -1,55 +1,31 @@
-title: Backyard
+slug: backyard
+name: Backyard
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Stablecoins
+  - Trading
+  - Yield
 status: operating
-page: lumenloop.com/projects/backyard
-other_names: null
-parent: null
+based_in: Poland
+regions:
+  - Global
 description: Backyard is a stablecoin yield platform on Stellar that lets users allocate USDC across multiple yield vaults through dedicated Soroban strategy contracts. Its Stellar app integrates USDC vaults from Blend, DeFindex, Templar, and Upshift, with optional automated rebalancing.
+tagline: Multi-vault USDC yield allocator with rebalancing
+page: https://lumenloop.com/projects/backyard
+logo: https://lumenloop.com/projects/backyard/logo
 links:
   website:
-    - backyard.finance
+    - https://backyard.finance
   x:
-    - backyard_fi
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
+    - https://x.com/backyard_fi
   other:
-    - stellar.backyard.finance
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Stablecoins
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: Poland
-images:
-  icon: https://media.lumenloop.com/projects/backyard/backyard-favicon-tgb2mz.svg
-  logo: https://media.lumenloop.com/projects/backyard/backyard-logo-tgb2mv.svg
-  og_image: https://media.lumenloop.com/projects/backyard/backyard-og-tgb2mw.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 100000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec82KrT17FqBpntt
-  total_paid_usd: 100000
-funding: []
-parts: []
-relations: []
+    - https://stellar.backyard.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 100000
+    link: https://lumenloop.com/projects/backyard

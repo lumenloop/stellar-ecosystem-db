@@ -1,40 +1,13 @@
-title: Ownbit
+slug: ownbit
+name: Ownbit
 type: project
+category: Applications
 status: unknown
-page: lumenloop.com/projects/ownbit
-other_names: null
-parent: null
 description: Ownbit is a self-custody wallet for iOS and Android with multisignature accounts and offline signing. It supports XLM and Stellar-issued assets such as USDC, Stellar multisignature accounts, and QR-based signing with a separate offline phone.
+tagline: Mobile self-custody wallet with multisig offline signing
+page: https://lumenloop.com/projects/ownbit
 links:
   website:
-    - ownbit.io/en
+    - https://ownbit.io/en
   x:
-    - ownbitwallet
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags: []
-  operating_region: []
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/ownbitwallet

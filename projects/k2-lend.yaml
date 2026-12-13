@@ -1,48 +1,26 @@
-title: K2 Lend
+slug: k2-lend
+name: K2 Lend
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Lending
 status: operating
-page: lumenloop.com/projects/k2-lend
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: A lending protocol on Stellar featuring pooled, isolated, and gated lending markets.
+tagline: Pooled, isolated, and gated DeFi lending protocol
+page: https://lumenloop.com/projects/k2-lend
+logo: https://lumenloop.com/projects/k2-lend/logo
 links:
   website:
-    - k2lend.com
+    - https://k2lend.com
   x:
-    - k2_lend
-  github: []
+    - https://x.com/k2_lend
   discord:
-    - discord.gg/345zrBZMAm
+    - https://discord.gg/345zrBZMAm
   telegram:
-    - t.me/kineticsoro
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/kineticsoro
   docs:
-    - docs.k2lend.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Lending
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/k2-lend/k2-lend-favicon-tgb2nq.webp
-  logo: https://media.lumenloop.com/projects/k2-lend/k2-lend-logo-tgb2np.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.k2lend.com

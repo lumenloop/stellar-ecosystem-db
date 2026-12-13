@@ -1,52 +1,29 @@
-title: VANK
-type: project
-status: unknown
-page: lumenloop.com/projects/vank
-other_names:
+slug: vank
+name: VANK
+also_known_as:
   - Vankcomex
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+status: unknown
+based_in: Colombia
+regions:
+  - Latin America
+  - North America
 description: VANK is a B2B payments platform for cross-border trade between the US and Latin America, offering businesses multicurrency accounts and international payments.
+tagline: B2B cross-border trade payments between the US and LatAm
+page: https://lumenloop.com/projects/vank
+logo: https://lumenloop.com/projects/vank/logo
 links:
   website:
-    - vank.co
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-  operating_region:
-    - Latin America
-    - North America
-  based_in: Colombia
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-fcfd-772b-8cac-e226be378949/logo/d68bd5b95e9f68c9/2026-12-06T09-21-40-142Z-413a15fb16759760.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 96800
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZv0mHzFOod8c4t
-  total_paid_usd: 96800
-funding: []
-parts: []
-relations: []
+    - https://vank.co
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 96800
+    link: https://lumenloop.com/projects/vank

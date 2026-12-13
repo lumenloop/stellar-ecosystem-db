@@ -1,90 +1,54 @@
-title: Meru
+slug: meru
+name: Meru
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - DeFi
+  - Freelance
+  - Payments
+  - Ramps
+  - Savings
+  - Wallets
 status: operating
-page: lumenloop.com/projects/meru
-other_names: null
-parent: null
+based_in: Colombia
+regions:
+  - Europe
+  - Latin America
+  - North America
 description: Financial services app for Freelancers and remote workers in Latin America.
+tagline: Financial app for freelancers in Latin America
+page: https://lumenloop.com/projects/meru
+logo: https://lumenloop.com/projects/meru/logo
 links:
   website:
-    - getmeru.com
+    - https://getmeru.com
   x:
-    - somosmeru
-  github: []
+    - https://x.com/somosmeru
   discord:
-    - discord.gg/dgAdX37rHN
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/dgAdX37rHN
   youtube:
-    - youtube.com/channel/ucaskxcwwm7oot5bwimgttrg
+    - https://youtube.com/channel/ucaskxcwwm7oot5bwimgttrg
   linkedin:
-    - linkedin.com/company/88967421
-    - linkedin.com/company/meru-r3mit-solutions-inc
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/88967421
+    - https://linkedin.com/company/meru-r3mit-solutions-inc
   blog:
-    - getmeru.com/blog
-  other: []
+    - https://getmeru.com/blog
   instagram:
-    - meru.app
+    - https://instagram.com/meru.app
   tiktok:
-    - meru.app
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - DeFi
-    - Freelance
-    - Payments
-    - Ramps
-    - Savings
-    - Wallets
-  operating_region:
-    - Europe
-    - Latin America
-    - North America
-  based_in: Colombia
-images:
-  icon: https://media.lumenloop.com/projects/meru/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/meru/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 14
-    - 22
-    - 25
-  awarded_total: 225360
-  submission_urls:
-    - communityfund.stellar.org/submissions/reck9KKpu9MWkU3Bf
-    - communityfund.stellar.org/submissions/recdQqHy4AR9ZBWyO
-    - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
-  total_paid_usd: 225360
+    - https://tiktok.com/@meru.app
 funding:
   -
-    id: 01a26f4b-9e8a-74f5-bee8-9bb16a4603d1
-    program: enterprise_fund
-    recipient: Meru
-    title: Enterprise Fund investment in Meru (R3mit Solutions)
-    summary: Meru (operated by R3mit Solutions Inc.) received undisclosed Stellar Enterprise Fund investments in Q1 2025 and Q3 2025 to scale its self-custodial dollar account and stablecoin payment app across Latin America.
-    track: core
-    instrument: null
+    program: SCF
+    rounds:
+      - 'SCF #14'
+      - 'SCF #22'
+      - 'SCF #25'
+    amount_usd: 225360
+    link: https://lumenloop.com/projects/meru
+  -
+    program: Stellar Enterprise Fund
+    date: 2025-05
     amount_usd: null
-    undisclosed: true
-    announced_on: 2025-05
-    standing: active
-    acquirer: null
-    note: Disclosed as R3mit in the Q1 2025 Enterprise Fund table and as Meru in the Q3 2025 Enterprise Fund table; amounts were not disclosed.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
-      - getmeru.com/terms-and-conditions/
-      - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
-      - lumenloop.com/media/lightning-talks-featuring-decaf-meru
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf

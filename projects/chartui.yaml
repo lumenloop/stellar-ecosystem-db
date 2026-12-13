@@ -1,45 +1,23 @@
-title: Chartui
+slug: chartui
+name: Chartui
 type: project
+category: Financial Protocols
+tags:
+  - Trading
 status: unknown
-page: lumenloop.com/projects/chartui
-other_names: null
-parent: null
+based_in: Finland
+regions:
+  - Global
 description: Chartui is a customizable trading client for the Stellar Decentralized Exchange, offering real-time cryptocurrency prices, charts, order books, and recent trades. It aims to provide traders with an efficient and flexible way to interact with the Stellar DeFi ecosystem.
+tagline: Customizable DEX trading terminal with live order books
+page: https://lumenloop.com/projects/chartui
+logo: https://lumenloop.com/projects/chartui/logo
 links:
   website:
-    - chartui.com
+    - https://chartui.com
   x:
-    - chartuicom
-  github: []
+    - https://x.com/chartuicom
   discord:
-    - discord.gg/tWmtVyGqs9
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://discord.gg/tWmtVyGqs9
   blog:
-    - medium.com/@chartui
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Trading
-  operating_region:
-    - Global
-  based_in: Finland
-images:
-  icon: https://media.lumenloop.com/projects/chartui/favicon.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@chartui

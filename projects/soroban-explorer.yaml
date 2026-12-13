@@ -1,51 +1,27 @@
-title: Soroban Explorer
+slug: soroban-explorer
+name: Soroban Explorer
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
 status: unknown
-page: lumenloop.com/projects/soroban-explorer
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Block explorer enabling Stellar users to verify smart contract code, helping avoid malicious contracts and increasing transparency and adoption.
+tagline: Block explorer for verifying Soroban smart contract code
+page: https://lumenloop.com/projects/soroban-explorer
+logo: https://lumenloop.com/projects/soroban-explorer/logo
 links:
   website:
-    - sorobanexp.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
+    - https://sorobanexp.com
   other:
-    - gitlab.com/soroban-explorer
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/soroban-explorer/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 19
-    - 23
-  awarded_total: 161000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recB7Lz9t4Zl69bac
-    - communityfund.stellar.org/submissions/rec85RVkmAjDXl8T5
-  total_paid_usd: 161000
-funding: []
-parts: []
-relations: []
+    - https://gitlab.com/soroban-explorer
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #19'
+      - 'SCF #23'
+    amount_usd: 161000
+    link: https://lumenloop.com/projects/soroban-explorer

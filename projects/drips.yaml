@@ -1,57 +1,37 @@
-title: Drips
+slug: drips
+name: Drips
 type: project
+category: Infrastructure & Services
+tags:
+  - Funding
+  - Payments
 status: operating
-page: lumenloop.com/projects/drips
-other_names: null
-parent: null
+based_in: Germany
+regions:
+  - Global
 description: Drips is an open-source funding protocol offering continuous payment streams, dependency funding, Drip Lists, and RetroPGF distribution for software projects. On Stellar, Drips powers Drips Wave — a recurring monthly bounty cycle where developers compete to contribute to open-source Stellar ecosystem projects and earn on-chain rewards, while maintainers run transparent, time-bound funding rounds.
+tagline: Open-source funding streams and developer bounty cycles
+page: https://lumenloop.com/projects/drips
+logo: https://lumenloop.com/projects/drips/logo
 links:
   website:
-    - drips.network
+    - https://drips.network
   x:
-    - dripsnetwork
+    - https://x.com/dripsnetwork
   github:
-    - github.com/drips-network
+    - https://github.com/drips-network
   discord:
-    - discord.gg/BakDKKDpHF
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/BakDKKDpHF
   docs:
-    - docs.drips.network
+    - https://docs.drips.network
   blog:
-    - drips.network/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Funding
-    - Payments
-  operating_region:
-    - Global
-  based_in: Germany
-images:
-  avatar: https://media.lumenloop.com/projects/drips/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/drips/favicon.png
-  og_image: https://media.lumenloop.com/projects/drips/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
+    - https://www.drips.network/blog
 parts:
   -
     slug: drips-wave
     name: Drips Wave
     kind: program
-    status: active
-    one_liner: null
-    parent_part: null
-relations: []
+    tagline: Monthly open-source contributor rewards program
+    links:
+      website:
+        - https://www.drips.network/wave/stellar

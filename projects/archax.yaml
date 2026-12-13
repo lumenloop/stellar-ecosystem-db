@@ -1,65 +1,30 @@
-title: Archax
+slug: archax
+name: Archax
 type: institution
+category: Applications
+tags:
+  - Custody
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+  - Trading
 status: operating
-page: lumenloop.com/projects/archax
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Europe
+  - North America
 description: UK-regulated digital asset exchange, broker, and custodian targeting professional and institutional investors globally. Founded by traditional capital markets experts, Archax supports all types of digital assets — from cryptocurrencies to regulated tokenised real-world assets (RWAs). Covers the full digital lifecycle from token issuance and fundraising through to trading and custody.
+tagline: UK-regulated institutional RWA exchange and custodian
+page: https://lumenloop.com/projects/archax
+logo: https://lumenloop.com/projects/archax/logo
 links:
   website:
-    - archax.com
+    - https://archax.com
   x:
-    - archaxex
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Custody
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-    - Trading
-  operating_region:
-    - Europe
-    - North America
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-fdd7-7542-ab1f-4798d867c458/logo/d3b359e461f76af2/2026-12-06T08-11-16-548Z-79c8564a92e0a4d9.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/archaxex
 funding:
   -
-    id: 01a26beb-b7f9-74b5-aee7-93ec4c56b447
-    program: enterprise_fund
-    recipient: Archax
-    title: $4M Strategic Investment in Archax Group
-    summary: The Stellar Development Foundation invested $4 million in UK-regulated digital asset exchange Archax Group to scale institutional real-world asset tokenization on Stellar.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2025-08
     amount_usd: 4000000
-    undisclosed: false
-    announced_on: 2025-08
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - lumenloop.com/news/archax-stellar-cement-strategic-collaboration-tokenised-rwas-2
-      - lumenloop.com/media/coindesk-live-stellar-meridian-2026-day-2?t=2845
-parts: []
-relations: []
+    link: https://lumenloop.com/news/archax-stellar-cement-strategic-collaboration-tokenised-rwas-2

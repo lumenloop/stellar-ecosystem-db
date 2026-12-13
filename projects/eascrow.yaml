@@ -1,57 +1,31 @@
-title: Eascrow
+slug: eascrow
+name: Eascrow
 type: project
+category: Financial Protocols
+tags:
+  - Creators
+  - Cross-Border Payments
+  - Freelance
+  - Payments
+  - Security
 status: shut_down
-page: lumenloop.com/projects/eascrow
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Eascrow is a web3 escrow platform powered by Stellar smart contracts, ensuring secure and transparent online transactions. It simplifies cross-border payments and builds trust for freelancers, businesses, and individuals.
+tagline: Smart contract escrow platform for cross-border payments
+page: https://lumenloop.com/projects/eascrow
+logo: https://lumenloop.com/projects/eascrow/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/eascrow/eascrow
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/eascrow/eascrow
   linkedin:
-    - linkedin.com/company/eascrow
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Creators
-    - Cross-Border Payments
-    - Freelance
-    - Payments
-    - Security
-  operating_region:
-    - Global
-  based_in: France
-images:
-  avatar: https://media.lumenloop.com/projects/eascrow/github_avatar.png
-  icon: https://media.lumenloop.com/projects/eascrow/github_avatar.png
-  logo: https://media.lumenloop.com/projects/eascrow/logo.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-    - 32
-  awarded_total: 147950
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5SQUCL0doQ1r5M
-    - communityfund.stellar.org/submissions/rec6VkAae8WVHS0XA
-  total_paid_usd: 147950
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/eascrow
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+      - 'SCF #32'
+    amount_usd: 147950
+    link: https://lumenloop.com/projects/eascrow

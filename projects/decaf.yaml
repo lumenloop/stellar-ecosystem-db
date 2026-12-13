@@ -1,64 +1,45 @@
-title: Decaf
-type: project
-status: operating
-page: lumenloop.com/projects/decaf
-other_names:
+slug: decaf
+name: Decaf
+also_known_as:
   - Decaf Pay
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Remittances
+  - Wallets
+status: operating
+based_in: Mexico
+regions:
+  - Global
 description: Decaf is a non-custodial wallet operating on the Solana and Stellar blockchains, designed to facilitate seamless transitions between fiat and cryptocurrency across nearly 200 countries. It offers features such as global onramps and offramps, multi-currency support, currency conversion, and investment opportunities in tokenized government bonds.
+tagline: Non-custodial wallet with global fiat on- and off-ramps
+page: https://lumenloop.com/projects/decaf
+logo: https://lumenloop.com/projects/decaf/logo
 links:
   website:
-    - decaf.so
+    - https://decaf.so
   x:
-    - decaf_so
+    - https://x.com/decaf_so
   github:
-    - github.com/decafteam
+    - https://github.com/decafteam
   discord:
-    - discord.gg/NfxBb3TqUF
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/NfxBb3TqUF
   youtube:
-    - youtu.be/aaClTluc3AU
+    - https://youtu.be/aaClTluc3AU
   linkedin:
-    - linkedin.com/company/decafpay
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/decafpay
   blog:
-    - medium.com/@decafpay
-  other: []
+    - https://medium.com/@decafpay
   instagram:
-    - decaf.so
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Remittances
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Mexico
-images:
-  avatar: https://media.lumenloop.com/projects/decaf/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/decaf/github_avatar.jpg
-  logo: https://media.lumenloop.com/projects/decaf/logo.png
-  og_image: https://media.lumenloop.com/projects/decaf/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recp4q5jA9dXq7to6
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/decaf.so
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/decaf

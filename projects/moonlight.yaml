@@ -1,64 +1,41 @@
-title: Moonlight
-type: project
-status: operating
-page: lumenloop.com/projects/moonlight
-other_names:
+slug: moonlight
+name: Moonlight
+also_known_as:
   - Moonlight Protocol
-parent: The Aha Company
+type: project
+category: Infrastructure & Services
+tags:
+  - Payments
+  - Privacy
+  - SDKs
+status: operating
+based_in: France
+regions:
+  - Global
 description: Non-custodial privacy solution on Stellar using zero-knowledge proofs to enable confidential transactions while preserving compliance capabilities.
+tagline: Non-custodial zero-knowledge privacy protocol
+page: https://lumenloop.com/projects/moonlight
+logo: https://lumenloop.com/projects/moonlight/logo
 links:
   website:
-    - moonlight-10.gitbook.io/moonlight-docs
-  x: []
+    - https://moonlight-10.gitbook.io/moonlight-docs
   github:
-    - github.com/moonlight-protocol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/moonlight-protocol
   linkedin:
-    - linkedin.com/company/aha-labs-dev
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Payments
-    - Privacy
-    - SDKs
-  operating_region:
-    - Global
-  based_in: France
-images:
-  avatar: https://media.lumenloop.com/projects/moonlight/github_avatar.png
-  icon: https://media.lumenloop.com/projects/moonlight/github_avatar.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Moonlight core
-      url: sorobansecurity.com/report/78
-      date: '2026-07-24'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 37
-  awarded_total: 134990
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNF9qwGZwrMlDfu
-  total_paid_usd: 134990
-funding: []
-parts: []
-relations:
+    - https://linkedin.com/company/aha-labs-dev
+audits:
   -
+    auditor: Runtime Verification
+    date: '2026-07-24'
+    url: https://sorobansecurity.com/report/78
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #37'
+    amount_usd: 134990
+    link: https://lumenloop.com/projects/moonlight
+related:
+  -
+    project: aha-labs
     relation: part_of
-    source_part: null
-    target: aha-labs
-    target_part: null

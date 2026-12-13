@@ -1,58 +1,37 @@
-title: ROSEN
+slug: rosen
+name: ROSEN
 type: project
+category: Applications
+tags:
+  - Creators
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Freelance
+  - Payments
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/rosen
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Rosen is a borderless social earning platform for Gen Z to monetize easily & globally via AI & stablecoins. Live on App Store/Google Play with 30K+ users. Awards winning project and backed by PayPal PYUSD, Circle (USDC), Google Cloud, Draper University.
+tagline: Social earning app for Gen Z using AI and stablecoins
+page: https://lumenloop.com/projects/rosen
+logo: https://lumenloop.com/projects/rosen/logo
 links:
   website:
-    - gorosen.xyz
+    - https://gorosen.xyz
   x:
-    - go_rosen
+    - https://x.com/go_rosen
   github:
-    - github.com/gorosen/rosen-stellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/gorosen/rosen-stellar
   linkedin:
-    - linkedin.com/company/gorosen
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/gorosen
   instagram:
-    - rosen.app
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Creators
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Freelance
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/rosen/github_avatar.png
-  icon: https://media.lumenloop.com/projects/rosen/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 37
-  awarded_total: 75000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recguZ1xyGTZEZhNX
-  total_paid_usd: 75000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/rosen.app
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #37'
+    amount_usd: 75000
+    link: https://lumenloop.com/projects/rosen

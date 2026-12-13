@@ -1,63 +1,42 @@
-title: Gearup
-type: project
-status: unknown
-page: lumenloop.com/projects/gearup
-other_names:
+slug: gearup
+name: Gearup
+also_known_as:
   - Gearup - Marketplace
-parent: null
+type: project
+category: Applications
+tags:
+  - Creators
+  - Freelance
+  - Payments
+  - Tokenization
+status: unknown
+based_in: Nigeria
+regions:
+  - Africa
 description: GearUp is a Stellar-based P2P marketplace for African creators to rent, buy, sell gear, studio spaces, courses, and find gig opportunities.
+tagline: African creator marketplace for gear, studios, and gigs
+page: https://lumenloop.com/projects/gearup
+logo: https://lumenloop.com/projects/gearup/logo
 links:
   website:
-    - gearup.market
+    - https://gearup.market
   x:
-    - gearupmarket
+    - https://x.com/gearupmarket
   github:
-    - github.com/gearup-market
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/gearup-market
   linkedin:
-    - linkedin.com/company/gearup-market
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/gearup-market
   blog:
-    - gearup.market/blog
-  other: []
+    - https://gearup.market/blog
   instagram:
-    - gearup.market
+    - https://instagram.com/gearup.market
   tiktok:
-    - gearup.market
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Creators
-    - Freelance
-    - Payments
-    - Tokenization
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/gearup/github_avatar.png
-  icon: https://media.lumenloop.com/projects/gearup/favicon.png
-  logo: https://media.lumenloop.com/projects/gearup/logo.png
-  og_image: https://media.lumenloop.com/projects/gearup/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 32
-  awarded_total: 124500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec6upUevElzRhgCs
-    - communityfund.stellar.org/submissions/recDsUIvFwd7tIAXc
-  total_paid_usd: 124500
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@gearup.market
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #32'
+    amount_usd: 124500
+    link: https://lumenloop.com/projects/gearup

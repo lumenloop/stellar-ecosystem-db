@@ -1,52 +1,29 @@
-title: ZKELLA
+slug: zkella
+name: ZKELLA
 type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Developer Tools
+  - Privacy
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/zkella
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: ZKELLA is an open-source confidential finance layer for Soroban that enables private transfers, confidential asset flows, and compliance-ready selective disclosure using zero-knowledge proofs and opt-in viewing keys.
+tagline: Open-source zero-knowledge confidential finance layer
+page: https://lumenloop.com/projects/zkella
+logo: https://lumenloop.com/projects/zkella/logo
 links:
   website:
-    - zkella.com
-  x: []
+    - https://zkella.com
   github:
-    - github.com/zkella-org/zkella
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Compliance
-    - Developer Tools
-    - Privacy
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a25298-37fb-77ec-bc07-4757891146a2/logo/c24d5cded394ae10/2026-12-07T22-22-01-969Z-13157a3134a99396.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 127800
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec9KPsHHPpwSAA64
-  total_paid_usd: 129078
-funding: []
-parts: []
-relations: []
+    - https://github.com/zkella-org/zkella
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 127800
+    link: https://lumenloop.com/projects/zkella

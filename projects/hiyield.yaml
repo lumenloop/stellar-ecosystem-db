@@ -1,82 +1,48 @@
-title: HiYield
+slug: hiyield
+name: HiYield
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Real-World Assets
+  - Tokenization
+  - Yield
 status: unknown
-page: lumenloop.com/projects/hiyield
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: HiYield is an on-chain capital markets platform for tokenized real-world assets and fixed-income collateral. Users can buy curated RWAs, borrow against them, and lend USDC.
+tagline: Tokenized RWA marketplace and fixed-income lending
+page: https://lumenloop.com/projects/hiyield
+logo: https://lumenloop.com/projects/hiyield/logo
 links:
   website:
-    - hiyield.xyz
+    - https://hiyield.xyz
   x:
-    - hiyield_xyz
-  github: []
+    - https://x.com/hiyield_xyz
   discord:
-    - discord.gg/VqVsdubDB6
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/VqVsdubDB6
   youtube:
-    - youtube.com/@hiyield_xyz
+    - https://youtube.com/@hiyield_xyz
   linkedin:
-    - linkedin.com/company/hiyield-xyz
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/hiyield-xyz
   instagram:
-    - hiyield.xyz
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Real-World Assets
-    - Tokenization
-    - Yield
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/hiyield/logo.svg
-  og_image: https://media.lumenloop.com/projects/hiyield/og.jpg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: 'Lydia Labs: HiYield'
-      url: sorobansecurity.com/report/67
-      date: '2024-05-29'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recjwQ8Ebg6OIV4BT
-  total_paid_usd: 150000
+    - https://instagram.com/hiyield.xyz
+audits:
+  -
+    auditor: Veridise
+    date: '2024-05-29'
+    url: https://sorobansecurity.com/report/67
 funding:
   -
-    id: 01a26f4b-a1e9-7c49-87bc-c094b338cc57
-    program: enterprise_fund
-    recipient: HiYield
-    title: $200K Matching Fund investment in HiYield
-    summary: HiYield (built by Lydia Labs) received a $200,000 Matching Fund investment from the Stellar Enterprise Fund in Q2 2024 to expand tokenized real-world asset liquidity and USDC settlement on Stellar.
-    track: matching_fund
-    instrument: null
+    program: SCF
+    rounds:
+      - 'SCF #18'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/hiyield
+  -
+    program: Stellar Enterprise Fund
+    date: 2024-07
     amount_usd: 200000
-    undisclosed: false
-    announced_on: 2024-07
-    standing: active
-    acquirer: null
-    note: Q2 2024 Matching Fund investment; disbursed to operating entity Lydia Labs in the Q2 2024 mandate table.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
-      - veridise.com/audits-archive/company/lydia-labs/hiyield-2024-05-29/
-      - communityfund.stellar.org/submissions/recjwQ8Ebg6OIV4BT
-      - docs.hiyield.xyz/legal-structure
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf

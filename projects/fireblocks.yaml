@@ -1,49 +1,28 @@
-title: Fireblocks
+slug: fireblocks
+name: Fireblocks
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Custody
+  - Institutions
+  - Security
+  - Wallets
 status: operating
-page: lumenloop.com/projects/fireblocks
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Fireblocks is an institutional digital asset custody, wallet, and settlement platform. It provides multi-party computation wallet infrastructure, tokenization tools, and payment rails for banks, fintechs, and asset issuers.
+tagline: Institutional MPC custody and settlement platform
+page: https://lumenloop.com/projects/fireblocks
+logo: https://lumenloop.com/projects/fireblocks/logo
 links:
   website:
-    - fireblocks.com
+    - https://www.fireblocks.com
   x:
-    - fireblockshq
+    - https://x.com/fireblockshq
   github:
-    - github.com/fireblocks
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/fireblocks
   docs:
-    - developers.fireblocks.com
+    - https://developers.fireblocks.com
   blog:
-    - fireblocks.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Custody
-    - Institutions
-    - Security
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a259d3-ff35-77b8-8c71-72c87dafc33a/logo/8b92eb9af0f81eba/2026-12-09T08-04-50-115Z-96f38d306bc88c0e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://www.fireblocks.com/blog

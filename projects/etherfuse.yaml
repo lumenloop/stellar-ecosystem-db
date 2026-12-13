@@ -1,76 +1,42 @@
-title: Etherfuse
+slug: etherfuse
+name: Etherfuse
 type: project
+category: Financial Protocols
+tags:
+  - Real-World Assets
+  - Stablecoins
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/etherfuse
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Etherfuse offers Stablebonds, tokenized government bonds that provide retail investors with secure and transparent yield bearing investment opportunities.
+tagline: Tokenized government bonds for retail investors
+page: https://lumenloop.com/projects/etherfuse
+logo: https://lumenloop.com/projects/etherfuse/logo
 links:
   website:
-    - etherfuse.com
+    - https://etherfuse.com
   x:
-    - etherfuse
+    - https://x.com/etherfuse
   github:
-    - github.com/etherfuse
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/etherfuse
   linkedin:
-    - linkedin.com/company/etherfuse
-  farcaster: []
+    - https://linkedin.com/company/etherfuse
   docs:
-    - docs.etherfuse.com
+    - https://docs.etherfuse.com
   blog:
-    - etherfuse.substack.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Real-World Assets
-    - Stablecoins
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/etherfuse/github_avatar.png
-  icon: https://media.lumenloop.com/projects/etherfuse/apple_touch.png
-  logo: https://media.lumenloop.com/projects/etherfuse/logo.svg
-mainnet:
-  tokens:
-    -
-      code: CETES
-      issuer: GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
-      decimals: 7
-    -
-      code: USTRY
-      issuer: GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
-      decimals: 7
-  audits: []
-is_scf: false
-scf: null
+    - https://etherfuse.substack.com
+tokens:
+  -
+    code: CETES
+    issuer: GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+  -
+    code: USTRY
+    issuer: GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
 funding:
   -
-    id: 01a26beb-a8f3-74e1-80e9-bea067f6fe1e
-    program: enterprise_fund
-    recipient: Etherfuse
-    title: $200K Seed Investment in Etherfuse
-    summary: The Stellar Development Foundation invested $200,000 through the Enterprise Fund in Etherfuse's $3 million seed round to support tokenized sovereign government bonds on Stellar.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2024-07
     amount_usd: 200000
-    undisclosed: false
-    announced_on: 2024-07
-    standing: active
-    acquirer: null
-    note: Part of a $3M seed round.
-    sources:
-      - lumenloop.com/news/etherfuse-raises-3m-bring-emerging-market-debt-chain
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
-parts: []
-relations: []
+    link: https://lumenloop.com/news/etherfuse-raises-3m-bring-emerging-market-debt-chain

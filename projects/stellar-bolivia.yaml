@@ -1,50 +1,20 @@
-title: Stellar Bolivia
+slug: stellar-bolivia
+name: Stellar Bolivia
 type: chapter
+category: Education & Community
+tags:
+  - Community
 status: operating
-page: lumenloop.com/projects/stellar-bolivia
-other_names: null
-parent: null
+based_in: Bolivia
+regions:
+  - Latin America
 description: The Stellar Ambassador Program's chapter in Bolivia.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Latin America
-  based_in: Bolivia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+tagline: Ambassador Program community chapter in Bolivia
+page: https://lumenloop.com/projects/stellar-bolivia
+related:
   -
-    relation: affiliated_with
-    source_part: null
-    target: stellar-ambassador-program
-    target_part: null
-  -
+    project: starmaker-latam
     relation: operated_by
-    source_part: null
-    target: starmaker-latam
-    target_part: null
+  -
+    project: stellar-ambassador-program
+    relation: affiliated_with

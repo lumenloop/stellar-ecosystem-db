@@ -1,54 +1,33 @@
-title: Ballast Re
+slug: ballast-re
+name: Ballast Re
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Institutions
+  - Real-World Assets
+  - Yield
 status: unknown
-page: lumenloop.com/projects/ballast-re
-other_names: null
-parent: null
+based_in: Bermuda
+regions:
+  - Global
 description: Ballast Re is a reinsurance-backed yield vault for investors. Depositors put in USDC and receive baUSD, a token whose value grows with premiums earned on US reinsurance contracts.
+tagline: USDC yield vault backed by US reinsurance contracts
+page: https://lumenloop.com/projects/ballast-re
+logo: https://lumenloop.com/projects/ballast-re/logo
 links:
   website:
-    - ballastre.xyz
-  x: []
+    - https://ballastre.xyz
   github:
-    - github.com/chrisc999/ballast-re
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/chrisc999/ballast-re
   linkedin:
-    - linkedin.com/company/ballastre
-  farcaster: []
-  docs: []
-  blog: []
+    - https://linkedin.com/company/ballastre
   other:
-    - app.ballastre.xyz
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Institutions
-    - Real-World Assets
-    - Yield
-  operating_region:
-    - Global
-  based_in: Bermuda
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0e3f-7f9c-b56a-a0cefcd40161/logo/5185b19dd57e7e54/2026-12-10T03-44-09-621Z-cbb2fd96f1e2cad4.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 85000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reccpljqDQH7Miz7r
-  total_paid_usd: 51000
-funding: []
-parts: []
-relations: []
+    - https://app.ballastre.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 85000
+    link: https://lumenloop.com/projects/ballast-re

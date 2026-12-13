@@ -1,73 +1,37 @@
-title: OwlTing
-type: project
-status: operating
-page: lumenloop.com/projects/owlting
-other_names:
+slug: owlting
+name: OwlTing
+also_known_as:
   - OwlTing Group
   - OwlPay
   - OBOOK Holdings
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Compliance
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Stablecoins
+  - Wallets
+status: operating
+based_in: Taiwan
+regions:
+  - Asia Pacific
+  - Global
+  - Taiwan
+  - United States
 description: 'Taiwan-based blockchain technology and cross-border payments company (Nasdaq: OWLS) operating OwlPay Wallet Pro and OwlPay Harbor. Backed by the Stellar Enterprise Fund, OwlTing supports USDC settlement on Stellar for enterprise cross-border payments and U.S. dollar accounts.'
+tagline: Enterprise USDC cross-border payments and wallet firm
+page: https://lumenloop.com/projects/owlting
+logo: https://lumenloop.com/projects/owlting/logo
 links:
   website:
-    - owlting.com
+    - https://www.owlting.com
   x:
-    - owlting
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Compliance
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Stablecoins
-    - Wallets
-  operating_region:
-    - Asia Pacific
-    - Global
-    - Taiwan
-    - United States
-  based_in: Taiwan
-images:
-  icon: https://media.lumenloop.com/projects/01a26b62-bedf-7cee-b4f7-a47ee19e159d/icon/afe08f7953795108/2026-12-12T17-53-49-142Z-79f38eaceb1d90b6.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/owlting
 funding:
   -
-    id: 01a26f4b-35a7-7d4f-aa5d-7a870a98d891
-    program: enterprise_fund
-    recipient: OwlTing Group
-    title: $3M Series C equity investment in OwlTing Group
-    summary: OwlTing Group received a $3 million Series C equity investment from the Stellar Enterprise Fund in Q4 2023 to integrate Stellar USDC into its OwlPay payment infrastructure and expand Asian cross-border payment interoperability.
-    track: core
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: 2023-11
     amount_usd: 3000000
-    undisclosed: false
-    announced_on: 2023-11
-    standing: active
-    acquirer: null
-    note: Q4 2023 Series C equity investment paired with a November 2023 commercial agreement; OwlTing later listed on Nasdaq as OWLS in October 2025.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/638a9ff85575bae3fe1856c06cb9af4c5a202513.pdf
-      - sec.gov/Archives/edgar/data/2025416/000119312526191909/owls-20251231.htm
-      - lumenloop.com/news/owlting-unveils-integration-stellar-support-usdc-stablecoin
-      - sec.gov/Archives/edgar/data/2025416/000119312526421071/owls-ex99_1.htm
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/638a9ff85575bae3fe1856c06cb9af4c5a202513.pdf

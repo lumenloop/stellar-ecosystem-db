@@ -1,58 +1,35 @@
-title: Arrel
+slug: arrel
+name: Arrel
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Institutions
+  - Stablecoins
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/arrel
-other_names: null
-parent: null
+based_in: Mauritius
+regions:
+  - Africa
+  - Middle East
 description: Digital asset infrastructure for African financial institutions, with one API that connects custody providers, exchanges, stablecoin settlement and compliance tools for payments, trading, treasury and tokenization.
+tagline: Unified digital asset API for African institutions
+page: https://lumenloop.com/projects/arrel
+logo: https://lumenloop.com/projects/arrel/logo
 links:
   website:
-    - arreltech.com
+    - https://arreltech.com
   x:
-    - arreltechnology
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/arreltechnology
   linkedin:
-    - linkedin.com/company/arrel-technology
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/arrel-technology
   blog:
-    - arreltech.com/resources/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Institutions
-    - Stablecoins
-    - Wallet Infrastructure
-  operating_region:
-    - Africa
-    - Middle East
-  based_in: Mauritius
-images:
-  icon: https://media.lumenloop.com/projects/arrel/favicon.png
-  logo: https://media.lumenloop.com/projects/arrel/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-    - 38
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recb03CISF3JCSdeW
-    - communityfund.stellar.org/submissions/recL7TgbOTRyALF2W
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://arreltech.com/resources/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+      - 'SCF #38'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/arrel

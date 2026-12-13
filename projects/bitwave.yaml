@@ -1,79 +1,44 @@
-title: Bitwave
+slug: bitwave
+name: Bitwave
 type: project
+category: Infrastructure & Services
+tags:
+  - Automation
+  - Compliance
+  - Cross-Border Payments
+  - Institutions
+  - Merchant Payments
+  - Payments
+  - Privacy
 status: unknown
-page: lumenloop.com/projects/bitwave
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Bitwave is a digital asset finance platform designed to manage the intersection of digital asset accounting, tax, and compliance.
+tagline: Enterprise crypto accounting, tax, and compliance suite
+page: https://lumenloop.com/projects/bitwave
+logo: https://lumenloop.com/projects/bitwave/logo
 links:
   website:
-    - bitwave.io
+    - https://bitwave.io
   x:
-    - bitwaveplatform
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/bitwaveplatform
   youtube:
-    - youtube.com/channel/UC3eA1Ql5Ay8aio4BDCG4pSA
+    - https://youtube.com/channel/UC3eA1Ql5Ay8aio4BDCG4pSA
   linkedin:
-    - linkedin.com/company/bitwaveplatform
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bitwaveplatform
   blog:
-    - bitwave.io/blog
-    - medium.com/@bitwave_platform
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Automation
-    - Compliance
-    - Cross-Border Payments
-    - Institutions
-    - Merchant Payments
-    - Payments
-    - Privacy
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/bitwave/favicon.png
-  logo: https://media.lumenloop.com/projects/bitwave/logo.webp
-  og_image: https://media.lumenloop.com/projects/bitwave/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-    - 29
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recuqcat2t0W9ya9o
-    - communityfund.stellar.org/submissions/recTq3wV5OuPXU0mp
-  total_paid_usd: 150000
+    - https://bitwave.io/blog
+    - https://medium.com/@bitwave_platform
 funding:
   -
-    id: 01a26beb-adc9-7572-9cc7-447b0551ccb4
-    program: enterprise_fund
-    recipient: Bitwave
-    title: Enterprise Fund investment
-    summary: The Stellar Enterprise Fund holds an undisclosed investment in enterprise digital asset accounting and payments platform Bitwave, separate from Bitwave's $150,000 in Stellar Community Fund grants.
-    track: null
-    instrument: null
+    program: SCF
+    rounds:
+      - 'SCF #24'
+      - 'SCF #29'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/bitwave
+  -
+    program: Stellar Enterprise Fund
     amount_usd: null
-    undisclosed: true
-    announced_on: null
-    standing: active
-    acquirer: null
-    note: On the Enterprise Fund portfolio page (#32).
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-parts: []
-relations: []
+    link: https://stellar.org/enterprise-fund/portfolio

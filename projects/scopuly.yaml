@@ -1,65 +1,50 @@
-title: Scopuly
+slug: scopuly
+name: Scopuly
 type: project
+category: Applications
+tags:
+  - Payments
+  - Ramps
+  - Trading
+  - Wallets
 status: operating
-page: lumenloop.com/projects/scopuly
-other_names: null
-parent: null
+based_in: Lithuania
+regions:
+  - Global
 description: Scopuly is a self-custody crypto wallet for everyday users, available on phone, desktop, web and as a browser extension. People use it to hold and send assets, trade and swap, add to liquidity pools, and buy or sell crypto with cards and bank transfers.
+tagline: Multi-platform self-custody wallet with DEX and ramps
+page: https://lumenloop.com/projects/scopuly
+logo: https://lumenloop.com/projects/scopuly/logo
 links:
   website:
-    - scopuly.com
+    - https://scopuly.com
   x:
-    - scopuly
+    - https://x.com/scopuly
   github:
-    - github.com/scopuly
+    - https://github.com/scopuly
   discord:
-    - discord.gg/FVU6SJunJx
+    - https://discord.gg/FVU6SJunJx
   telegram:
-    - t.me/scopuly
-  reddit: []
+    - https://t.me/scopuly
   medium:
-    - scopuly.medium.com
+    - https://scopuly.medium.com
   youtube:
-    - youtube.com/@Scopuly
+    - https://youtube.com/@Scopuly
   linkedin:
-    - linkedin.com/company/scopuly
-  farcaster: []
+    - https://linkedin.com/company/scopuly
   docs:
-    - scopuly.gitbook.io/welcome
-  blog: []
+    - https://scopuly.gitbook.io/welcome
   other:
-    - apps.apple.com/app/scopuly-stellar-defi-wallet/id1383402218
-    - play.google.com/store/apps/details?id=com.sdex.app
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Ramps
-    - Trading
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Lithuania
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0d1f-7908-bd32-9e864fc343c8/logo/9e406945e5a212ec/2026-12-06T09-17-32-250Z-a673c2f7df52ce5f.jpg
-mainnet:
-  tokens:
-    -
-      code: SCOP
-      issuer: GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ
-      decimals: 7
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 80000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recoGxVg899tOZr5o
-  total_paid_usd: 48000
-funding: []
-parts: []
-relations: []
+    - https://apps.apple.com/app/scopuly-stellar-defi-wallet/id1383402218
+    - https://play.google.com/store/apps/details?id=com.sdex.app
+tokens:
+  -
+    code: SCOP
+    issuer: GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 80000
+    link: https://lumenloop.com/projects/scopuly

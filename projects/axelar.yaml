@@ -1,77 +1,52 @@
-title: Axelar
+slug: axelar
+name: Axelar
 type: project
+category: Infrastructure & Services
+tags:
+  - Bridges
 status: operating
-page: lumenloop.com/projects/axelar
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Axelar is a decentralized interoperability network that connects multiple blockchains, enabling seamless cross-chain communication and asset transfers. It employs a hub-and-spoke architecture, allowing developers to build cross-chain applications with ease, and utilizes a proof-of-stake consensus mechanism to ensure network security.
+tagline: Decentralized cross-chain messaging and bridge network
+page: https://lumenloop.com/projects/axelar
+logo: https://lumenloop.com/projects/axelar/logo
 links:
   website:
-    - axelar.network
+    - https://axelar.network
   x:
-    - axelar
+    - https://x.com/axelar
   github:
-    - github.com/axelarnetwork
+    - https://github.com/axelarnetwork
   discord:
-    - discord.gg/axelar
+    - https://discord.gg/axelar
   telegram:
-    - t.me/axelarcommunity
-  reddit: []
-  medium: []
+    - https://t.me/axelarcommunity
   youtube:
-    - youtube.com/@axelar-network
+    - https://youtube.com/@axelar-network
   linkedin:
-    - linkedin.com/company/axelarnetwork
-  farcaster: []
+    - https://linkedin.com/company/axelarnetwork
   docs:
-    - docs.axelar.dev
+    - https://docs.axelar.dev
   blog:
-    - axelar.network/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Bridges
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/axelar/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/axelar/github_avatar.jpg
-  logo: https://media.lumenloop.com/projects/axelar/logo.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Axelar Stellar Security Assessment
-      url: sorobansecurity.com/report/45
-      date: '2025-04-08'
-      auditor: OtterSec
-is_scf: false
-scf: null
+    - https://axelar.network/blog
+audits:
+  -
+    auditor: OtterSec
+    date: '2025-04-08'
+    url: https://sorobansecurity.com/report/45
 funding:
   -
-    id: 01a26f4b-a9d8-7265-b922-bab86cfc56a3
-    program: sdf_grant
-    recipient: Axelar
-    title: Stellar Bridge Bounty Program grant
-    summary: Axelar was named one of five finalists in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to connect Stellar to its cross-chain messaging and token transfer network.
-    track: null
-    instrument: grant
+    program: SDF grant
+    date: '2022-10-10'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2022-10-10'
-    standing: active
-    acquirer: null
-    note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; also listed in Q1 2023 Currency Support and Q2 2026 Product and Innovation tables.
-    sources:
-      - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/a285464d16fb0c198e6b9c60085671c4657c4042.pdf
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
-      - lumenloop.com/news/axelar-network-integrates-stellar-accelerate-onchain
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+related:
+  -
+    project: squid-router
+    relation: integrates_with
+  -
+    project: ultra-stellar
+    relation: used_by
+    project_part: ultra-token

@@ -1,57 +1,37 @@
-title: Airswift
-type: project
-status: unknown
-page: lumenloop.com/projects/airswift
-other_names:
+slug: airswift
+name: Airswift
+also_known_as:
   - Pelago (Airswift)
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Supply Chain
+status: unknown
+based_in: Canada
+regions:
+  - Global
 description: Airswift's Supply Chain Financing Platform uses Stellar's Soroban to tokenize and fractionalize account receivables, enabling suppliers to access advanced stablecoin loans and optimize working capital.
+tagline: Soroban supply chain financing via tokenized receivables
+page: https://lumenloop.com/projects/airswift
+logo: https://lumenloop.com/projects/airswift/logo
 links:
   website:
-    - pelagotech.com
+    - https://pelagotech.com
   x:
-    - airswifttech
+    - https://x.com/airswifttech
   github:
-    - github.com/airswiftio
-    - github.com/airswiftio/scf
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/airswiftio
+    - https://github.com/airswiftio/scf
   youtube:
-    - youtube.com/@airswifttechnology
+    - https://youtube.com/@airswifttechnology
   linkedin:
-    - linkedin.com/company/airswiftfintech
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Supply Chain
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  avatar: https://media.lumenloop.com/projects/airswift/github_avatar.png
-  icon: https://media.lumenloop.com/projects/airswift/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recX7oeV1IsHlgDy5
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/airswiftfintech
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/airswift

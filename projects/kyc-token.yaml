@@ -1,50 +1,28 @@
-title: KYC Token
-type: project
-status: unknown
-page: lumenloop.com/projects/kyc-token
-other_names:
+slug: kyc-token
+name: KYC Token
+also_known_as:
   - KYC Token & UI for RWA
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Identity
+  - Real-World Assets
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: Build a KYC token with Soroban to accelerate the adoption of Real World Assets on Stellar for Financial Service Providers.
+tagline: Soroban-based identity verification token for RWAs
+page: https://lumenloop.com/projects/kyc-token
 links:
-  website: []
-  x: []
   github:
-    - github.com/tigerblocks/bbf
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://github.com/tigerblocks/bbf
   blog:
-    - bbf.tigerblocks.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Identity
-    - Real-World Assets
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-  awarded_total: 45000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recK8gdGynSRyEhc5
-  total_paid_usd: 45000
-funding: []
-parts: []
-relations: []
+    - https://bbf.tigerblocks.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+    amount_usd: 45000
+    link: https://lumenloop.com/projects/kyc-token

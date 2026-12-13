@@ -1,62 +1,28 @@
-title: Cashlink
+slug: cashlink
+name: Cashlink
 type: institution
+category: Infrastructure & Services
+tags:
+  - Custody
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/cashlink
-other_names: null
-parent: null
+based_in: Germany
+regions:
+  - Europe
 description: Cashlink Technologies is a regulated European provider of token-based capital market infrastructure. It offers end-to-end issuance and settlement services for token-based securities, operating as a licensed crypto securities registrar and custodian. The company serves major financial institutions including Deutsche Bank, KfW, DZ Bank, and Helaba, with over €850 million in transaction volume and 300+ live issuances.
+tagline: Regulated European tokenized securities registrar
+page: https://lumenloop.com/projects/cashlink
+logo: https://lumenloop.com/projects/cashlink/logo
 links:
   website:
-    - cashlink.de
+    - https://cashlink.de
   x:
-    - cashlinkhq
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Custody
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Europe
-  based_in: Germany
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-013e-737e-912a-08f65084eca2/logo/7a11feaef1ae7bf2/2026-12-06T07-51-02-370Z-f17e6ed4830eccd0.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/cashlinkhq
 funding:
   -
-    id: 01a26beb-d114-731f-afe2-024a5d427894
-    program: enterprise_fund
-    recipient: Cashlink
-    title: Strategic Equity Stake in Cashlink Technologies
-    summary: The Stellar Development Foundation acquired an undisclosed strategic equity stake in German regulated crypto securities registrar Cashlink Technologies to advance tokenized European capital market infrastructure on Stellar.
-    track: null
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: 2026-04
     amount_usd: null
-    undisclosed: true
-    announced_on: 2026-04
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-acquires-strategic-stake
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-acquires-strategic-stake

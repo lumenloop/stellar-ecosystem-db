@@ -1,61 +1,37 @@
-title: LINK
-type: project
-status: unknown
-page: lumenloop.com/projects/link
-other_names:
+slug: link
+name: LINK
+also_known_as:
   - LINK IO
-parent: null
+type: project
+category: Applications
+tags:
+  - Wallet Infrastructure
+status: unknown
+based_in: United Kingdom
+regions:
+  - Global
 description: LINK is a financial technology company that provides a comprehensive web3 infrastructure for global cross-border payments, focusing on real-time foreign exchange and stablecoin payment solutions.
+tagline: Global FX and stablecoin payment infrastructure
+page: https://lumenloop.com/projects/link
+logo: https://lumenloop.com/projects/link/logo
 links:
   website:
-    - linkio.world
+    - https://linkio.world
   x:
-    - link_io
+    - https://x.com/link_io
   github:
-    - github.com/linkioafrica
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/linkioafrica
   linkedin:
-    - linkedin.com/company/link-xyz
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/link-xyz
   instagram:
-    - link.io_
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/link/github_avatar.png
-  icon: https://media.lumenloop.com/projects/link/github_avatar.png
-  og_image: https://media.lumenloop.com/projects/link/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-    - 15
-    - 18
-    - 28
-  awarded_total: 307600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recWONcXU1LVBGZfQ
-    - communityfund.stellar.org/submissions/recIf1jFrLDhF2wvL
-    - communityfund.stellar.org/submissions/recjsi9sxCFtNeYwi
-    - communityfund.stellar.org/submissions/recM5WNSe47TmTcfA
-  total_paid_usd: 277000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/link.io_
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+      - 'SCF #15'
+      - 'SCF #18'
+      - 'SCF #28'
+    amount_usd: 307600
+    link: https://lumenloop.com/projects/link

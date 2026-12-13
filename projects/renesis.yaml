@@ -1,60 +1,40 @@
-title: Renesis
-type: project
-status: operating
-page: lumenloop.com/projects/renesis
-other_names:
+slug: renesis
+name: Renesis
+also_known_as:
   - Autowhale
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Analytics
+  - Asset Management
+  - DeFi
+  - Institutions
+  - Real-World Assets
+  - Trading
+status: operating
+based_in: Austria
+regions:
+  - Europe
+  - Global
 description: Portfolio management and order execution system for institutional investors accessing Stellar's DeFi and RWA ecosystem.
+tagline: Institutional DeFi and RWA portfolio execution system
+page: https://lumenloop.com/projects/renesis
+logo: https://lumenloop.com/projects/renesis/logo
 links:
   website:
-    - renesis.fi
+    - https://renesis.fi
   x:
-    - renesisfi
+    - https://x.com/renesisfi
   github:
-    - github.com/autowhale
-  discord: []
+    - https://github.com/autowhale
   telegram:
-    - t.me/renesisfi
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/renesisfi
   linkedin:
-    - linkedin.com/company/renesis-fi
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Analytics
-    - Asset Management
-    - DeFi
-    - Institutions
-    - Real-World Assets
-    - Trading
-  operating_region:
-    - Europe
-    - Global
-  based_in: Austria
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-b8c0-79e2-a663-a3cf306cd3fc/logo/1cfdb55368799d75/2026-12-06T08-27-04-481Z-65333f8b639515c5.png
-  og_image: https://media.lumenloop.com/projects/autowhale/og.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckUfLS3PLCeRDvU
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/renesis-fi
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/renesis

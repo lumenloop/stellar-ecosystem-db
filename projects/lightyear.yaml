@@ -1,48 +1,21 @@
-title: Interstellar (Lightyear)
-type: project
-status: acquired
-page: lumenloop.com/projects/lightyear
-other_names:
+slug: lightyear
+name: Interstellar (Lightyear)
+also_known_as:
   - Lightyear
   - Lightyear.io
   - Interstellar
-parent: Velo
+type: project
+category: Infrastructure & Services
+tags:
+  - Institutions
+status: acquired
+based_in: United States
+regions:
+  - Global
 description: Enterprise blockchain company originally launched as Lightyear.io to help financial institutions integrate with Stellar, later forming Interstellar through its acquisition of Chain before merging with Velo Labs.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Institutions
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+tagline: Former enterprise blockchain firm merged into Velo Labs
+page: https://lumenloop.com/projects/lightyear
+related:
   -
+    project: velo
     relation: part_of
-    source_part: null
-    target: velo
-    target_part: null

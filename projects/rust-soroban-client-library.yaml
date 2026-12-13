@@ -1,52 +1,26 @@
-title: Rust Soroban Client Library
+slug: rust-soroban-client-library
+name: Rust Soroban Client Library
 type: project
+category: Developer Tooling
+tags:
+  - RPC
+  - SDKs
 status: operating
-page: lumenloop.com/projects/rust-soroban-client-library
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: Rust library for communicating with Soroban RPC servers and building client-side Stellar applications.
+tagline: Client library for Soroban RPC and contract apps
+page: https://lumenloop.com/projects/rust-soroban-client-library
 links:
-  website: []
-  x: []
   github:
-    - github.com/rahul-soshte/rs-soroban-client
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - RPC
-    - SDKs
-  operating_region:
-    - Global
-  based_in: India
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-    - 32
-    - SCF Public Goods - Q4 '26
-  awarded_total: 63500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recJ1m2AzJdAiqm8Q
-    - communityfund.stellar.org/submissions/rec2Va7FjwZ5EM8y8
-    - communityfund.stellar.org/submissions/recj0uyd97Wu5y4Ul
-  total_paid_usd: 63500
-funding: []
-parts: []
-relations: []
+    - https://github.com/rahul-soshte/rs-soroban-client
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+      - 'SCF #32'
+      - SCF Public Goods - Q4 '26
+    amount_usd: 63500
+    link: https://lumenloop.com/projects/rust-soroban-client-library

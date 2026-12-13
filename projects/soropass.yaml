@@ -1,51 +1,32 @@
-title: Soropass
+slug: soropass
+name: Soropass
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/soropass
-other_names: null
-parent: null
+regions:
+  - Global
 description: SoroPass is a passkey SDK and set of UI components that let wallets and apps add Face ID or Touch ID sign-in to Soroban smart accounts. Users create, sign with and recover an account using a device passkey instead of a seed phrase, and wallets can turn it on as a module in Stellar Wallets Kit.
+tagline: Passkey SDK and UI kit for Soroban smart accounts
+page: https://lumenloop.com/projects/soropass
+logo: https://lumenloop.com/projects/soropass/logo
 links:
   website:
-    - soropass.dev
-  x: []
+    - https://soropass.dev
   github:
-    - github.com/justmert/soropass
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/justmert/soropass
   docs:
-    - docs.soropass.dev
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0b8c-78e8-bf42-c3f5cc00f81a/logo/b6798cd0781e71c2/2026-12-06T09-18-24-578Z-e7d5c58c81124898.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 95000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recKoOv9KoxgFTDE8
-  total_paid_usd: 95000
-funding: []
-parts: []
-relations: []
+    - https://docs.soropass.dev
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 95000
+    link: https://lumenloop.com/projects/soropass
+related:
+  -
+    project: rail402
+    relation: affiliated_with

@@ -1,50 +1,27 @@
-title: EA Kazi
+slug: ea-kazi
+name: EA Kazi
 type: project
+category: Applications
+tags:
+  - Education
+  - Freelance
+  - NFTs
 status: unknown
-page: lumenloop.com/projects/ea-kazi
-other_names: null
-parent: null
+based_in: Tanzania
+regions:
+  - Africa
 description: EaKazi combines and decentralizes Udemy+Freelancer allowing easy access to freelancers with verifiable credentials.
+tagline: Decentralized courses and verified freelance marketplace
+page: https://lumenloop.com/projects/ea-kazi
 links:
   website:
-    - biotlabs.africa/projects/ea-kazi
-  x: []
+    - https://biotlabs.africa/projects/ea-kazi
   github:
-    - github.com/grants-projects/ea_kazi_backend_ic
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Education
-    - Freelance
-    - NFTs
-  operating_region:
-    - Africa
-  based_in: Tanzania
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-  awarded_total: 36000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFjl5hx6W6MpaKT
-  total_paid_usd: 36000
-funding: []
-parts: []
-relations: []
+    - https://github.com/grants-projects/ea_kazi_backend_ic
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+    amount_usd: 36000
+    link: https://lumenloop.com/projects/ea-kazi

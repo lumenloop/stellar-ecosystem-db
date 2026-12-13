@@ -1,52 +1,30 @@
-title: Bitbond
+slug: bitbond
+name: Bitbond
 type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/bitbond
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Global
 description: Bitbond is a fintech platform that facilitates the issuance of tokenized securities and offers a Stellar-based token creation tool on Soroban. It incorporates regulatory and compliance features to streamline global digital asset issuance.
+tagline: Compliant digital asset and token issuance platform
+page: https://lumenloop.com/projects/bitbond
+logo: https://lumenloop.com/projects/bitbond/logo
 links:
   website:
-    - bitbond.com
+    - https://bitbond.com
   x:
-    - bitbond
+    - https://x.com/bitbond
   github:
-    - github.com/bitbond
-  discord: []
+    - https://github.com/bitbond
   telegram:
-    - t.me/tokentoolbitbond
-  reddit: []
-  medium: []
+    - https://t.me/tokentoolbitbond
   youtube:
-    - youtube.com/c/BitbondNet
+    - https://youtube.com/c/BitbondNet
   linkedin:
-    - linkedin.com/company/bitbond
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bitbond
   blog:
-    - bitbond.com/resources
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Compliance
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/bitbond/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bitbond/apple_touch.png
-  logo: https://media.lumenloop.com/projects/bitbond/logo.png
-  og_image: https://media.lumenloop.com/projects/bitbond/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://bitbond.com/resources

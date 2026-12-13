@@ -1,48 +1,25 @@
-title: Lenme
+slug: lenme
+name: Lenme
 type: project
+category: Applications
+tags:
+  - Lending
 status: unknown
-page: lumenloop.com/projects/lenme
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - North America
 description: Lenme is a peer-to-peer lending platform that connects borrowers seeking micro-loans ranging from $50 to $5,000 with investors looking to fund these loans. Through its mobile app, Lenme facilitates quick loan requests and competitive interest rates, aiming to provide transparent and immediate access to capital for borrowers, while offering investors a streamlined loan management experience.
+tagline: Peer-to-peer microloan lending platform
+page: https://lumenloop.com/projects/lenme
+logo: https://lumenloop.com/projects/lenme/logo
 links:
   website:
-    - lenme.com
+    - https://lenme.com
   x:
-    - lenmeapp
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/lenmeapp
   linkedin:
-    - linkedin.com/company/lenmecorp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/lenmecorp
   blog:
-    - lenme.com/blog
-  other: []
+    - https://lenme.com/blog
   instagram:
-    - lenmeapp
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Lending
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/lenme/apple_touch.png
-  logo: https://media.lumenloop.com/projects/lenme/logo.png
-  og_image: https://media.lumenloop.com/projects/lenme/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/lenmeapp

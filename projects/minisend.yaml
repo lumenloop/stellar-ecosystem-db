@@ -1,54 +1,33 @@
-title: Minisend
+slug: minisend
+name: Minisend
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/minisend
-other_names: null
-parent: null
+based_in: Kenya
+regions:
+  - Africa
 description: Minisend is a stablecoin payments and settlement platform for Africa. Users and businesses convert USDC directly to local mobile money (M-Pesa, Airtel Money) and bank accounts across Kenya, Nigeria, Ghana, and Uganda.
+tagline: USDC to mobile money and bank settlement for Africa
+page: https://lumenloop.com/projects/minisend
+logo: https://lumenloop.com/projects/minisend/logo
 links:
   website:
-    - minisend.xyz
+    - https://minisend.xyz
   x:
-    - minisendapp
-  github: []
-  discord: []
+    - https://x.com/minisendapp
   telegram:
-    - t.me/minisendapp
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/minisendapp
   docs:
-    - docs.minisend.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Kenya
-images:
-  logo: https://media.lumenloop.com/projects/01a252a7-2c03-737c-bcf1-d043f50cb25a/logo/742a2d6a81c9a99a/2026-12-07T22-39-49-271Z-b9ef8ec47cdd0e93.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 100000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4jx1JP9g7NnfHB
-  total_paid_usd: 30000
-funding: []
-parts: []
-relations: []
+    - https://docs.minisend.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 100000
+    link: https://lumenloop.com/projects/minisend

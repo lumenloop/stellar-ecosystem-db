@@ -1,54 +1,34 @@
-title: WOWMAX
+slug: wowmax
+name: WOWMAX
 type: project
+category: Applications
+tags:
+  - Bridges
+  - Trading
 status: operating
-page: lumenloop.com/projects/wowmax
-other_names: null
-parent: null
+regions:
+  - Global
 description: WOWMAX is a DEX aggregator that routes swaps across DEXes for best execution, with cross-chain swaps, copy-trading of top wallets, and an API for developers.
+tagline: DEX aggregator with cross-chain swaps and copy-trading
+page: https://lumenloop.com/projects/wowmax
+logo: https://lumenloop.com/projects/wowmax/logo
 links:
   website:
-    - wowmax.exchange
+    - https://wowmax.exchange
   x:
-    - wowmaxexchange
+    - https://x.com/wowmaxexchange
   github:
-    - github.com/wowmax-exchange/wowmax-stellar-contracts
+    - https://github.com/wowmax-exchange/wowmax-stellar-contracts
   discord:
-    - discord.gg/7RxCV4qkKa
+    - https://discord.gg/7RxCV4qkKa
   telegram:
-    - t.me/wowmaxexchange
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/wowmaxexchange
   docs:
-    - wowmax.gitbook.io/product-docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Bridges
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-fcd6-7659-aa41-a5282d0fce08/logo/8ab106d16be5da85/2026-12-06T09-21-27-441Z-7f99a9605ca176fc.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 98560
-  submission_urls:
-    - communityfund.stellar.org/submissions/recYYnklyzTFFvASl
-  total_paid_usd: 98560
-funding: []
-parts: []
-relations: []
+    - https://wowmax.gitbook.io/product-docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 98560
+    link: https://lumenloop.com/projects/wowmax

@@ -1,49 +1,26 @@
-title: OmniLumen
+slug: omnilumen
+name: OmniLumen
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/omnilumen
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Comprehensive development environment for Stellar and Soroban, providing tools for building, testing, and deploying smart contracts.
+tagline: Development environment for Soroban smart contracts
+page: https://lumenloop.com/projects/omnilumen
 links:
   website:
-    - omnilumen.net
-  x: []
+    - https://omnilumen.net
   github:
-    - github.com/omnilumen
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recowXcSbEYnfaD1C
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://github.com/omnilumen
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/omnilumen

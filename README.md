@@ -1,6 +1,6 @@
 # Stellar Ecosystem Database
 
-An open dataset of the projects building on [Stellar](https://stellar.org), as listed on [Lumen Loop](https://lumenloop.com). Lumen Loop generates this repository from its directory, and every export rewrites it.
+An open dataset of the projects building on [Stellar](https://stellar.org), as listed on [Lumen Loop](https://lumenloop.com). Lumen Loop generates this repository from its directory, and every export rewrites it. Each project's page on Lumen Loop, and the Lumen Loop API, carry more detail than these files.
 
 ## What's inside
 
@@ -8,79 +8,49 @@ An open dataset of the projects building on [Stellar](https://stellar.org), as l
 |------|---------------|
 | `projects/<slug>.yaml` | One file per listed project: **971** projects, **730** of them funded by the Stellar Community Fund. |
 | `contracts/<slug>.yaml` | The Soroban contracts of each project that has any. |
-| `funding/<program>.yaml` | Every standing record of each program beyond SCF: **92** records, **62** of them linked to a listed project. |
 | `SCHEMA.md` | Every field, what it means and its vocabulary. |
-| `report.md` | Field coverage, SCF coverage, activity, audits and funding totals. |
+| `report.md` | Counts by type, status and category, field coverage, funding by program, audits and activity. |
 
 ## Example
 
 This project is made up; its file has the shape every project file has.
 
 ```yaml
-title: Example Wallet
+slug: example-wallet
+name: Example Wallet
 type: project
+category: Wallets
+tags:
+  - Payments
 status: operating
-page: lumenloop.com/projects/example-wallet
-other_names: null
-parent: null
+based_in: Portugal
+regions:
+  - Global
 description: A self-custody wallet for payments on Stellar.
+tagline: Self-custody wallet for payments
+page: https://lumenloop.com/projects/example-wallet
+logo: https://lumenloop.com/projects/example-wallet/logo
 links:
   website:
-    - example.com
-  x: []
+    - https://example.com
   github:
-    - github.com/example-wallet
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Wallets
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: Portugal
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 30
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recExample00000001
-  total_paid_usd: 50000
+    - https://github.com/example-wallet
 funding:
   -
-    id: 01a2b3c4-d5e6-7f80-9a1b-2c3d4e5f6a7b
-    program: enterprise_fund
-    recipient: Example Wallet
-    title: Seed investment
-    summary: A seed round in a self-custody wallet for Stellar payments.
-    track: core
-    instrument: equity
+    program: SCF
+    rounds:
+      - 'SCF #30'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/example-wallet
+  -
+    program: Stellar Enterprise Fund
+    date: 2024-05
     amount_usd: 500000
-    undisclosed: false
-    announced_on: 2024-05
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-parts: []
-relations: []
+    link: https://stellar.org/enterprise-fund/portfolio
+related:
+  -
+    project: example-labs
+    relation: part_of
 ```
 
 ## Get listed
@@ -101,7 +71,7 @@ Each file is standalone YAML:
 import glob, yaml
 
 projects = [yaml.safe_load(open(path)) for path in glob.glob("projects/*.yaml")]
-funded = [p for p in projects if p["is_scf"] or p["funding"]]
+funded = [p for p in projects if p.get("funding")]
 print(f"{len(funded)} funded projects")
 ```
 

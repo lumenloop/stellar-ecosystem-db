@@ -1,47 +1,25 @@
-title: Solv Protocol
-type: project
-status: operating
-page: lumenloop.com/projects/solv-protocol
-other_names:
+slug: solv-protocol
+name: Solv Protocol
+also_known_as:
   - Solv
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Tokenization
+  - Yield
+status: operating
+based_in: Singapore
+regions:
+  - Global
 description: Solv Protocol is the operating layer of Bitcoin, enabling more efficient capital flow through Bitcoin yield products and native tokenization. Backed by Binance Labs and Blockchain Capital.
+tagline: Bitcoin yield and native tokenization protocol
+page: https://lumenloop.com/projects/solv-protocol
+logo: https://lumenloop.com/projects/solv-protocol/logo
 links:
   website:
-    - solv.finance
+    - https://solv.finance
   x:
-    - solvprotocol
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://x.com/solvprotocol
   docs:
-    - docs.solv.finance
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Tokenization
-    - Yield
-  operating_region:
-    - Global
-  based_in: Singapore
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-e520-73f3-84aa-8b6262cebf70/logo/2ff89e3cbab18270/2026-12-06T08-36-15-406Z-1a1b38a8c69106d7.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.solv.finance

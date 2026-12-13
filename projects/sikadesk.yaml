@@ -1,56 +1,34 @@
-title: Sikadesk
+slug: sikadesk
+name: Sikadesk
 type: project
+category: Financial Protocols
+tags:
+  - Automation
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Stablecoins
+  - Trading
 status: operating
-page: lumenloop.com/projects/sikadesk
-other_names: null
-parent: null
+regions:
+  - Africa
 description: 'Sikadesk is cross-border trading and settlement infrastructure for African businesses: OTC USDT/USDC trading with fiat-to-stablecoin settlement, plus a settlement layer for commodity payments.'
+tagline: OTC stablecoin trading and settlement for African trade
+page: https://lumenloop.com/projects/sikadesk
+logo: https://lumenloop.com/projects/sikadesk/logo
 links:
   website:
-    - sikadesk.com
+    - https://sikadesk.com
   x:
-    - sikadesk
+    - https://x.com/sikadesk
   github:
-    - github.com/sikadesk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/sikadesk
   linkedin:
-    - linkedin.com/company/sikadesk
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Automation
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Stablecoins
-    - Trading
-  operating_region:
-    - Africa
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-10e1-770e-b628-1e2fbb189097/logo/4212bdd45d9afd90/2026-12-06T09-17-33-564Z-1979e7fd8f59ec5b.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 112000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recqGOOjzFp6WU5iX
-  total_paid_usd: 67200
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/sikadesk
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 112000
+    link: https://lumenloop.com/projects/sikadesk

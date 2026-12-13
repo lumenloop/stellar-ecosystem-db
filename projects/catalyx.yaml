@@ -1,57 +1,38 @@
-title: CatalyX
-type: project
-status: unknown
-page: lumenloop.com/projects/catalyx
-other_names:
+slug: catalyx
+name: CatalyX
+also_known_as:
   - Catalyst
   - Catalyst Blockchain Manager
   - CatalyX by IntellectEU
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - RPC
+  - Tokenization
+status: unknown
+based_in: Ukraine
+regions:
+  - Global
 description: Blockchain operations and digital asset infrastructure suite by IntellectEU, providing node and validator management, smart contract orchestration, package management, and tokenization tools for institutions.
+tagline: Institutional node, validator, and tokenization suite
+page: https://lumenloop.com/projects/catalyx
+logo: https://lumenloop.com/projects/catalyx/logo
 links:
   website:
-    - catalyx.solutions
+    - https://catalyx.solutions
   x:
-    - catalyx_suite
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/catalyx_suite
   youtube:
-    - youtube.com/watch?v=rADZZ7OsIHA
+    - https://youtube.com/watch?v=rADZZ7OsIHA
   linkedin:
-    - linkedin.com/showcase/catalyx-suite
-  farcaster: []
-  docs: []
+    - https://linkedin.com/showcase/catalyx-suite
   blog:
-    - catalyx.solutions/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - RPC
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Ukraine
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-306c-7032-a940-d80bf179d4ae/logo/910ac9c21bf90a45/2026-12-07T00-12-01-669Z-ddc07dba33ee6201.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-  awarded_total: 91800
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNpbO0bjz8Gs5DO
-  total_paid_usd: 91800
-funding: []
-parts: []
-relations: []
+    - https://catalyx.solutions/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+    amount_usd: 91800
+    link: https://lumenloop.com/projects/catalyx

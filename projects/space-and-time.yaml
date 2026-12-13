@@ -1,53 +1,33 @@
-title: Space and Time
-type: project
-status: unknown
-page: lumenloop.com/projects/space-and-time
-other_names:
+slug: space-and-time
+name: Space and Time
+also_known_as:
   - SxT
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Indexing
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: Verifiable data infrastructure securing onchain finance with zero-knowledge proofs for smart contracts and applications.
+tagline: Zero-knowledge verifiable data layer for smart contracts
+page: https://lumenloop.com/projects/space-and-time
+logo: https://lumenloop.com/projects/space-and-time/logo
 links:
   website:
-    - spaceandtime.io
+    - https://spaceandtime.io
   x:
-    - spaceandtimedb
+    - https://x.com/spaceandtimedb
   github:
-    - github.com/spaceandtimefdn/sxt-node-op-contracts
+    - https://github.com/spaceandtimefdn/sxt-node-op-contracts
   discord:
-    - discord.gg/spaceandtimedb
+    - https://discord.gg/spaceandtimedb
   telegram:
-    - t.me/spaceandtimedb
-  reddit: []
-  medium: []
+    - https://t.me/spaceandtimedb
   youtube:
-    - youtube.com/channel/UCXJyE7ahmqCH11aO7L76PBA
+    - https://youtube.com/channel/UCXJyE7ahmqCH11aO7L76PBA
   linkedin:
-    - linkedin.com/company/space-and-time-db
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/space-and-time-db
   instagram:
-    - spaceandtimedb
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Indexing
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/space-and-time/github_avatar.png
-  icon: https://media.lumenloop.com/projects/space-and-time/apple_touch.png
-  logo: https://media.lumenloop.com/projects/space-and-time/logo.svg
-  og_image: https://media.lumenloop.com/projects/space-and-time/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/spaceandtimedb

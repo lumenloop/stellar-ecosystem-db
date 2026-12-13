@@ -1,58 +1,36 @@
-title: HOT Protocol
-type: project
-status: unknown
-page: lumenloop.com/projects/hot-protocol
-other_names:
+slug: hot-protocol
+name: HOT Protocol
+also_known_as:
   - HOT Labs
   - HOT DAO
-parent: null
+type: project
+category: Applications
+tags:
+  - Custody
+  - Security
+status: unknown
+based_in: Ukraine
+regions:
+  - Global
 description: Chain signature protocol enabling secure multi-chain cryptocurrency operations through decentralized MPC wallets.
+tagline: Multi-chain signature protocol for MPC wallets
+page: https://lumenloop.com/projects/hot-protocol
+logo: https://lumenloop.com/projects/hot-protocol/logo
 links:
   website:
-    - hot-labs.org
+    - https://hot-labs.org
   x:
-    - hotdao_
+    - https://x.com/hotdao_
   github:
-    - github.com/hot-dao/hot-connector
-  discord: []
+    - https://github.com/hot-dao/hot-connector
   telegram:
-    - t.me/hotonnear
-  reddit: []
-  medium: []
+    - https://t.me/hotonnear
   youtube:
-    - youtube.com/@hot-labs
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://youtube.com/@hot-labs
   instagram:
-    - hot_labs
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Custody
-    - Security
-  operating_region:
-    - Global
-  based_in: Ukraine
-images:
-  avatar: https://media.lumenloop.com/projects/hot-protocol/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/hot-protocol/favicon.png
-  logo: https://media.lumenloop.com/projects/hot-protocol/logo.svg
-  og_image: https://media.lumenloop.com/projects/hot-protocol/og.jpg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Veridise Auditing Report for Hot Bridge
-      url: sorobansecurity.com/report/49
-      date: '2025-08-31'
-      auditor: Veridise
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/hot_labs
+audits:
+  -
+    auditor: Veridise
+    date: '2025-08-31'
+    url: https://sorobansecurity.com/report/49

@@ -1,62 +1,42 @@
-title: Axal
+slug: axal
+name: Axal
 type: project
+category: Applications
+tags:
+  - AI
+  - Asset Management
+  - Automation
+  - DeFi
+  - Yield
 status: unknown
-page: lumenloop.com/projects/axal
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - North America
 description: AI-powered automation platform expanding into Stellar with Autopilot support, custom ecosystem indices, and agent-powered onboarding.
+tagline: AI-powered DeFi automation and custom index platform
+page: https://lumenloop.com/projects/axal
+logo: https://lumenloop.com/projects/axal/logo
 links:
   website:
-    - axal.com
+    - https://axal.com
   x:
-    - getaxal
+    - https://x.com/getaxal
   github:
-    - github.com/getaxal/verified-signer
-  discord: []
-  telegram: []
+    - https://github.com/getaxal/verified-signer
   reddit:
-    - r/axalsavings
-  medium: []
-  youtube: []
+    - https://reddit.com/r/axalsavings
   linkedin:
-    - linkedin.com/company/getaxal
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/getaxal
   blog:
-    - axal.substack.com
-  other: []
+    - https://axal.substack.com
   instagram:
-    - getaxal
+    - https://instagram.com/getaxal
   tiktok:
-    - getaxal
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - Asset Management
-    - Automation
-    - DeFi
-    - Yield
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/axal/github_avatar.png
-  icon: https://media.lumenloop.com/projects/axal/apple_touch.png
-  logo: https://media.lumenloop.com/projects/axal/logo.svg
-  og_image: https://media.lumenloop.com/projects/axal/og.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 35
-  awarded_total: 60800
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNrEDwY9wYbK6fl
-  total_paid_usd: 20266.67
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@getaxal
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #35'
+    amount_usd: 60800
+    link: https://lumenloop.com/projects/axal

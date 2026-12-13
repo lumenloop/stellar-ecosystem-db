@@ -1,61 +1,40 @@
-title: One Click
-type: project
-status: unknown
-page: lumenloop.com/projects/one-click
-other_names:
+slug: one-click
+name: One Click
+also_known_as:
   - OneClick.Fi
-parent: null
+type: project
+category: Applications
+tags:
+  - AI
+  - DeFi
+  - Token Launches
+  - Trading
+  - Yield
+status: unknown
+based_in: Netherlands
+regions:
+  - Global
 description: OneClick.Fi offers an all-in-one DeFi onboarding platform to help web3 users get access to the best DeFi protocols/opportunities in one click with simple UX, gamification, and AI-powered risk assessments.
+tagline: DeFi onboarding platform with AI risk assessments
+page: https://lumenloop.com/projects/one-click
+logo: https://lumenloop.com/projects/one-click/logo
 links:
   website:
-    - oneclick.fi
+    - https://oneclick.fi
   x:
-    - oneclickfi
+    - https://x.com/oneclickfi
   github:
-    - github.com/one-click-crypto
+    - https://github.com/one-click-crypto
   discord:
-    - discord.gg/oneclickfi
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/oneclickfi
   linkedin:
-    - linkedin.com/company/oneclickfi
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/oneclickfi
   blog:
-    - medium.com/oneclickfi
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - DeFi
-    - Token Launches
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: Netherlands
-images:
-  avatar: https://media.lumenloop.com/projects/one-click/github_avatar.png
-  icon: https://media.lumenloop.com/projects/one-click/apple_touch.png
-  logo: https://media.lumenloop.com/projects/one-click/logo.svg
-  og_image: https://media.lumenloop.com/projects/one-click/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 32
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recVvr1MlNxJEIRvs
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://medium.com/oneclickfi
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #32'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/one-click

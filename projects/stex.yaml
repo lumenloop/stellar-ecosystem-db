@@ -1,61 +1,40 @@
-title: sTeX
+slug: stex
+name: sTeX
 type: project
+category: Developer Tooling
+tags:
+  - NFTs
+  - Tokenization
+  - Trading
 status: unknown
-page: lumenloop.com/projects/stex
-other_names: null
-parent: Xycloo Labs
+based_in: Italy
+regions:
+  - Global
 description: sTeX is a cloud environment to write, compile, share, and tokenize LaTeX documents.
+tagline: Cloud environment to write, compile, and tokenize LaTeX
+page: https://lumenloop.com/projects/stex
+logo: https://lumenloop.com/projects/stex/logo
 links:
   website:
-    - stex.xycloo.com
+    - https://stex.xycloo.com
   x:
-    - xycloolabs
+    - https://x.com/xycloolabs
   github:
-    - github.com/xycloo/documents-marketplace-devenv
+    - https://github.com/xycloo/documents-marketplace-devenv
   discord:
-    - discord.gg/hsrsvbmest
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/hsrsvbmest
   linkedin:
-    - linkedin.com/company/xycloolabs
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/xycloolabs
   blog:
-    - blog.xycloo.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - NFTs
-    - Tokenization
-    - Trading
-  operating_region:
-    - Global
-  based_in: Italy
-images:
-  avatar: https://media.lumenloop.com/projects/stex/github_avatar.png
-  icon: https://media.lumenloop.com/projects/stex/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 11
-  awarded_total: 17000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recYsvymcjyhXY4XV
-  total_paid_usd: 17000
-funding: []
-parts: []
-relations:
+    - https://blog.xycloo.com
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #11'
+    amount_usd: 17000
+    link: https://lumenloop.com/projects/stex
+related:
+  -
+    project: xycloo-labs
     relation: part_of
-    source_part: null
-    target: xycloo-labs
-    target_part: null

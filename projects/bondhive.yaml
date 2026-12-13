@@ -1,64 +1,42 @@
-title: Bondhive
-type: project
-status: unknown
-page: lumenloop.com/projects/bondhive
-other_names:
+slug: bondhive
+name: Bondhive
+also_known_as:
   - BondHive:OnChain Fixed Deposit
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Savings
+  - Tokenization
+  - Yield
+status: unknown
+based_in: United Kingdom
+regions:
+  - Global
 description: Bond Hive simplifies on-chain savings, offering fixed returns by tokenizing funding fees, making complex futures easy for everyone.
+tagline: Fixed-return on-chain savings via tokenized funding fees
+page: https://lumenloop.com/projects/bondhive
+logo: https://lumenloop.com/projects/bondhive/logo
 links:
   website:
-    - bondhive.xyz
+    - https://bondhive.xyz
   x:
-    - bondhive
+    - https://x.com/bondhive
   github:
-    - github.com/bond-hive
-    - github.com/bond-hive/soroban_contracts
-  discord: []
+    - https://github.com/bond-hive
+    - https://github.com/bond-hive/soroban_contracts
   telegram:
-    - t.me/bondhive
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Savings
-    - Tokenization
-    - Yield
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/bondhive/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bondhive/apple_touch.svg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: BondHive Audit
-      url: sorobansecurity.com/report/12
-      date: '2024-09-29'
-      auditor: CoinFabrik
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-    - 29
-  awarded_total: 140000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec1ukEnQRTCfaoHw
-    - communityfund.stellar.org/submissions/recFFYDdyYhSVQ9np
-  total_paid_usd: 140000
-funding: []
-parts: []
-relations: []
+    - https://t.me/bondhive
+audits:
+  -
+    auditor: CoinFabrik
+    date: '2024-09-29'
+    url: https://sorobansecurity.com/report/12
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+      - 'SCF #29'
+    amount_usd: 140000
+    link: https://lumenloop.com/projects/bondhive

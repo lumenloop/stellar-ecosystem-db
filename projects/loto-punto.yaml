@@ -1,60 +1,40 @@
-title: Loto Punto
-type: project
-status: unknown
-page: lumenloop.com/projects/loto-punto
-other_names:
+slug: loto-punto
+name: Loto Punto
+also_known_as:
   - 'Loto Punto: Automated Remmitance Kiosks'
-parent: null
+type: project
+category: Applications
+tags:
+  - Automation
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Remittances
+  - Stablecoins
+status: unknown
+based_in: Colombia
+regions:
+  - Latin America
 description: Self-service kiosk network enabling affordable cross-border transactions and stablecoin purchases in Latin America via Stellar.
+tagline: LatAm kiosk network for cross-border stablecoin payments
+page: https://lumenloop.com/projects/loto-punto
+logo: https://lumenloop.com/projects/loto-punto/logo
 links:
   website:
-    - lotopunto.co
+    - https://lotopunto.co
   x:
-    - victuol
+    - https://x.com/victuol
   github:
-    - github.com/victuol/stellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/victuol/stellar
   linkedin:
-    - linkedin.com/company/loto-punto
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Automation
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Merchant Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Colombia
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-c7aa-7df1-a707-bdfc9e56b0e4/logo/cd397a770e2fdae3/2026-12-06T09-04-09-778Z-0c66450cd991f6fd.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 75975
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDxUmYAHp872SMJ
-  total_paid_usd: 75975
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/loto-punto
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 75975
+    link: https://lumenloop.com/projects/loto-punto

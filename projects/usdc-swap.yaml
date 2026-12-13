@@ -1,65 +1,44 @@
-title: USDC Swap
-type: project
-status: unknown
-page: lumenloop.com/projects/usdc-swap
-other_names:
+slug: usdc-swap
+name: USDC Swap
+also_known_as:
   - 'USDC Swap: Stellar CCTP Bridge'
-parent: Ultra Stellar
+type: project
+category: Applications
+tags:
+  - Bridges
+  - DeFi
+  - Payments
+  - Stablecoins
+  - Trading
+status: unknown
+based_in: Cayman Islands
+regions:
+  - Global
 description: USDC Swap is a platform that facilitates seamless conversions between USDC on the Ethereum blockchain and USDC on the Stellar network, enabling users to leverage Stellar's fast and low-cost transactions.
+tagline: Cross-chain Ethereum USDC conversion bridge
+page: https://lumenloop.com/projects/usdc-swap
+logo: https://lumenloop.com/projects/usdc-swap/logo
 links:
   website:
-    - usdcswap.com
+    - https://usdcswap.com
   x:
-    - usdcswap
-  github: []
-  discord: []
+    - https://x.com/usdcswap
   telegram:
-    - t.me/usdc_swap_official
-  reddit: []
-  medium: []
+    - https://t.me/usdc_swap_official
   youtube:
-    - youtube.com/channel/uczowdrjm-z1vekm_ssyaikg
+    - https://youtube.com/channel/uczowdrjm-z1vekm_ssyaikg
   linkedin:
-    - linkedin.com/company/ultra-stellar
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/ultra-stellar
   blog:
-    - medium.com/ultra-stellar
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Bridges
-    - DeFi
-    - Payments
-    - Stablecoins
-    - Trading
-  operating_region:
-    - Global
-  based_in: Cayman Islands
-images:
-  icon: https://media.lumenloop.com/projects/usdc-swap/favicon.png
-  logo: https://media.lumenloop.com/projects/usdc-swap/logo.svg
-  og_image: https://media.lumenloop.com/projects/usdc-swap/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recqE4Pq1SlYXqzuC
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations:
+    - https://medium.com/ultra-stellar
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/usdc-swap
+related:
+  -
+    project: ultra-stellar
     relation: part_of
-    source_part: null
-    target: ultra-stellar
-    target_part: null

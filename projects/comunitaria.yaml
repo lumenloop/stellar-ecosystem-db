@@ -1,59 +1,38 @@
-title: Comunitaria
+slug: comunitaria
+name: Comunitaria
 type: project
+category: Applications
+tags:
+  - Community
+  - Creators
+  - Cross-Border Payments
+  - Payments
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/comunitaria
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Europe
 description: Comunitaria leverages Soroban smart contracts to deploy community currencies, enabling governments and NGOs to distribute funds and boost local commerce with efficiency and simplicity.
+tagline: Soroban community currencies for governments and NGOs
+page: https://lumenloop.com/projects/comunitaria
+logo: https://lumenloop.com/projects/comunitaria/logo
 links:
   website:
-    - comunitaria.com
+    - https://comunitaria.com
   x:
-    - comunitaria_com
+    - https://x.com/comunitaria_com
   github:
-    - github.com/comunitaria
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/comunitaria
   linkedin:
-    - linkedin.com/company/comunitariacom
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/comunitariacom
   blog:
-    - comunitaria.com/category/blog
-  other: []
+    - https://comunitaria.com/category/blog
   instagram:
-    - comunitaria_com
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Community
-    - Creators
-    - Cross-Border Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Europe
-  based_in: Argentina
-images:
-  icon: https://media.lumenloop.com/projects/comunitaria/apple_touch.png
-  logo: https://media.lumenloop.com/projects/comunitaria/logo.png
-  og_image: https://media.lumenloop.com/projects/comunitaria/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 49000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recO9eIoSvayjH7mb
-  total_paid_usd: 49000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/comunitaria_com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 49000
+    link: https://lumenloop.com/projects/comunitaria

@@ -1,60 +1,42 @@
-title: Token Tails
+slug: token-tails
+name: Token Tails
 type: project
+category: Applications
+tags:
+  - Gaming
+  - NFTs
 status: unknown
-page: lumenloop.com/projects/token-tails
-other_names: null
-parent: null
+based_in: Lithuania
+regions:
+  - Global
 description: Token Tails is a Web3 play-to-save game where players adopt virtual NFT cats linked to real shelter cats, combining gaming with philanthropy. By caring for their virtual pets and participating in various in-game activities, players earn tokens and contribute to the welfare of real cats in shelters.
+tagline: Play-to-save NFT cat game supporting animal shelters
+page: https://lumenloop.com/projects/token-tails
+logo: https://lumenloop.com/projects/token-tails/logo
 links:
   website:
-    - tokentails.com
+    - https://tokentails.com
   x:
-    - tokentails
+    - https://x.com/tokentails
   github:
-    - github.com/zbagdzevicius/tokentails
+    - https://github.com/zbagdzevicius/tokentails
   discord:
-    - discord.gg/4FVYmnd7Hg
+    - https://discord.gg/4FVYmnd7Hg
   telegram:
-    - t.me/+ofypnifnx5w4zjm8
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+ofypnifnx5w4zjm8
   linkedin:
-    - linkedin.com/company/token-tails
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/token-tails
   blog:
-    - tokentails.com/feed
-  other: []
+    - https://tokentails.com/feed
   instagram:
-    - tokentails
+    - https://instagram.com/tokentails
   tiktok:
-    - tokentails
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Gaming
-    - NFTs
-  operating_region:
-    - Global
-  based_in: Lithuania
-images:
-  logo: https://media.lumenloop.com/projects/token-tails/logo.webp
-  og_image: https://media.lumenloop.com/projects/token-tails/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-    - 30
-  awarded_total: 144000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reco9b4GbncGKoSNb
-    - communityfund.stellar.org/submissions/recEC30UHrhQ3h2Ue
-  total_paid_usd: 144000
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@tokentails
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+      - 'SCF #30'
+    amount_usd: 144000
+    link: https://lumenloop.com/projects/token-tails

@@ -1,64 +1,38 @@
-title: Stellar Passport
+slug: stellar-passport
+name: Stellar Passport
 type: project
+category: Applications
+tags:
+  - Community
+  - Identity
+  - NFTs
+  - Wallets
 status: operating
-page: lumenloop.com/projects/stellar-passport
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Event check-in and onboarding app that gives people a passkey wallet and records the events they attend and the challenges they complete as non-transferable stamps.
+tagline: Event check-in app with passkey wallets and stamps
+page: https://lumenloop.com/projects/stellar-passport
+logo: https://lumenloop.com/projects/stellar-passport/logo
 links:
   website:
-    - stellarpassport.xyz
+    - https://stellarpassport.xyz
   x:
-    - stellarpassport
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://x.com/stellarpassport
   docs:
-    - stellarpassport.xyz/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Community
-    - Identity
-    - NFTs
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-d851-7267-ac64-dd48039b9767/logo/fd34a928c5e3cb30/2026-12-06T08-28-49-457Z-936ef433ed1032d1.jpg
-  og_image: https://media.lumenloop.com/projects/stellar-passport/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNtjEdsDndBoRBD
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations:
+    - https://stellarpassport.xyz/docs
+funding:
   -
-    relation: affiliated_with
-    source_part: null
-    target: tellus-cooperative
-    target_part: null
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/stellar-passport
+related:
   -
+    project: stellar-light
     relation: integrates_with
-    source_part: null
-    target: stellar-light
-    target_part: null
+  -
+    project: tellus-cooperative
+    relation: affiliated_with

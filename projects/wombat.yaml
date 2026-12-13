@@ -1,64 +1,46 @@
-title: Wombat
-type: project
-status: unknown
-page: lumenloop.com/projects/wombat
-other_names:
+slug: wombat
+name: Wombat
+also_known_as:
   - Wombat Exchange
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
+status: unknown
+based_in: Hong Kong SAR China
+regions:
+  - Global
 description: Wombat Exchange is a decentralized exchange enabling low-slippage swaps and single-sided liquidity pools for efficient capital use. It supports multichain operations and incentivizes user engagement through gamified features.
+tagline: Multichain DEX with single-sided liquidity pools
+page: https://lumenloop.com/projects/wombat
+logo: https://lumenloop.com/projects/wombat/logo
 links:
   website:
-    - wombat.exchange
+    - https://wombat.exchange
   x:
-    - wombatexchange
+    - https://x.com/wombatexchange
   github:
-    - github.com/wombat-exchange
+    - https://github.com/wombat-exchange
   discord:
-    - discord.gg/Wombat
+    - https://discord.gg/Wombat
   telegram:
-    - t.me/wombatexchange
-  reddit: []
-  medium: []
+    - https://t.me/wombatexchange
   youtube:
-    - youtube.com/@wombatexchange
+    - https://youtube.com/@wombatexchange
   linkedin:
-    - linkedin.com/company/wombat-exchange
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/wombat-exchange
   blog:
-    - medium.com/@wombatexchange
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Hong Kong SAR China
-images:
-  avatar: https://media.lumenloop.com/projects/wombat/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/wombat/apple_touch.png
-  logo: https://media.lumenloop.com/projects/wombat/logo.svg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Auditing Report for Wombat-Exchange
-      url: sorobansecurity.com/report/32
-      date: '2024-12-23'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5a6qOoWCjaHweW
-  total_paid_usd: 150004.63
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@wombatexchange
+audits:
+  -
+    auditor: Veridise
+    date: '2024-12-23'
+    url: https://sorobansecurity.com/report/32
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #18'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/wombat

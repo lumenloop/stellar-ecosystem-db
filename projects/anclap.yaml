@@ -1,67 +1,41 @@
-title: Anclap
+slug: anclap
+name: Anclap
 type: project
+category: Financial Protocols
+tags:
+  - Financial Inclusion
+  - Payments
+  - Ramps
 status: unknown
-page: lumenloop.com/projects/anclap
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Latin America
 description: Infrastructure that connects Web3 to financial systems, makes FIAT<>Crypto interoperable and converts any company into a fintech.
+tagline: Fiat-to-crypto ramp and fintech payments infrastructure
+page: https://lumenloop.com/projects/anclap
+logo: https://lumenloop.com/projects/anclap/logo
 links:
   website:
-    - anclap.com
+    - https://anclap.com
   x:
-    - anclapfintech
+    - https://x.com/anclapfintech
   github:
-    - github.com/anclap
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/anclap
   linkedin:
-    - linkedin.com/company/anclap
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Financial Inclusion
-    - Payments
-    - Ramps
-  operating_region:
-    - Latin America
-  based_in: Argentina
-images:
-  avatar: https://media.lumenloop.com/projects/anclap/github_avatar.png
-  icon: https://media.lumenloop.com/projects/anclap/apple_touch.svg
-  logo: https://media.lumenloop.com/projects/anclap/logo.png
-mainnet:
-  tokens:
-    -
-      code: ARS
-      issuer: GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS
-      decimals: 2
-    -
-      code: PEN
-      issuer: GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN
-      decimals: 2
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 7
-    - 17
-    - 26
-  awarded_total: 572162
-  submission_urls:
-    - communityfund.stellar.org/submissions/reclgGPwy2rlCwsp9
-    - communityfund.stellar.org/submissions/reccDyvfqZISOWHI7
-    - communityfund.stellar.org/submissions/recL0SgcprAhb6uSy
-  total_paid_usd: 572162
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/anclap
+tokens:
+  -
+    code: ARS
+    issuer: GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS
+  -
+    code: PEN
+    issuer: GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #7'
+      - 'SCF #17'
+      - 'SCF #26'
+    amount_usd: 572162
+    link: https://lumenloop.com/projects/anclap

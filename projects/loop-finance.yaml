@@ -1,58 +1,34 @@
-title: Loop Finance
-type: project
-status: operating
-page: lumenloop.com/projects/loop-finance
-other_names:
+slug: loop-finance
+name: Loop Finance
+also_known_as:
   - Loop
-parent: null
+type: project
+category: Applications
+tags:
+  - DeFi
+  - Merchant Payments
+  - Savings
+  - Stablecoins
+  - Yield
+status: operating
+based_in: United Kingdom
+regions:
+  - Europe
+  - North America
 description: Loop is an app for buying digital gift cards from everyday shops and earning cashback on each card. Cashback lands in the user's balance, where it can be spent on another card or moved into savings that earn a variable return. Users sign in with a passkey.
+tagline: Digital gift card app with cashback and yield savings
+page: https://lumenloop.com/projects/loop-finance
 links:
   website:
-    - loopfinance.io
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Merchant Payments
-    - Savings
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Europe
-    - North America
-  based_in: United Kingdom
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 139600
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4yuZebxnpWKXcl
-  total_paid_usd: 46533.33
-funding: []
-parts: []
-relations:
+    - https://loopfinance.io
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 139600
+    link: https://lumenloop.com/projects/loop-finance
+related:
+  -
+    project: ctx
     relation: uses
-    source_part: null
-    target: ctx
-    target_part: null

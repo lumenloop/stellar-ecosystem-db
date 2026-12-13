@@ -1,66 +1,29 @@
-title: CV Labs
+slug: cv-labs
+name: CV Labs
 type: service-provider
+category: Education & Community
+tags:
+  - Community
+  - Education
+  - Partnerships
 status: operating
-page: lumenloop.com/projects/cv-labs
-other_names: null
-parent: null
+based_in: Switzerland
+regions:
+  - Global
 description: CV Labs is a Zug-based blockchain ecosystem builder, accelerator, and co-working hub (part of CV VC). It operates startup acceleration programs, co-investment initiatives, and international events including Web3 Hub Davos.
+tagline: Blockchain startup accelerator, hub, and event host
+page: https://lumenloop.com/projects/cv-labs
+logo: https://lumenloop.com/projects/cv-labs/logo
 links:
   website:
-    - cvlabs.com
+    - https://cvlabs.com
   x:
-    - cv_labs
+    - https://x.com/cv_labs
   github:
-    - github.com/cv-labs
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-    - Education
-    - Partnerships
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  logo: https://media.lumenloop.com/projects/01a252c8-9f64-706f-b6ba-ae0b36cae9db/logo/aa26129cf9e5f104/2026-12-07T23-14-09-052Z-3485132fa66edf35.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://github.com/cv-labs
 funding:
   -
-    id: 01a26f4b-9184-7b2b-947b-91eb60a53349
-    program: sdf_grant
-    recipient: CV Labs
-    title: Stellar x CV Labs EMEA Accelerator funding partnership
-    summary: The Stellar Development Foundation partnered with CV Labs to launch a 12-week EMEA accelerator for 10 startups building on Stellar, committing up to $150,000 in XLM in initial development funding per selected team.
-    track: null
-    instrument: grant
+    program: SDF grant
+    date: '2026-04-28'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2026-04-28'
-    standing: active
-    acquirer: null
-    note: Accelerator partnership operated by CV Labs where SDF committed up to $150,000 in XLM per startup across 10 selected EMEA teams (up to $1.5M total across the cohort).
-    sources:
-      - lumenloop.com/events/stellar-x-cv-labs-accelerator
-      - lumenloop.com/news/stellar-development-foundation-launches-x-cv-labs
-      - lumenloop.com/news/stellar-development-foundation-launches-emea-accelerator
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
-      - lumenloop.com/media/stellar-x-cv-labs-accelerator-demo-day-live-meridian2026
-parts: []
-relations: []
+    link: https://lumenloop.com/events/stellar-x-cv-labs-accelerator

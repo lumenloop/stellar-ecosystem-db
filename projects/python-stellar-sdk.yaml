@@ -1,66 +1,37 @@
-title: Python Stellar SDK
+slug: python-stellar-sdk
+name: Python Stellar SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: operating
-page: lumenloop.com/projects/python-stellar-sdk
-other_names: null
-parent: Lightsail
+based_in: China
+regions:
+  - Global
 description: Python library for communicating with Stellar Horizon and Soroban RPC servers, used for building and signing transactions.
+tagline: Library for transactions, Horizon, and Soroban RPC
+page: https://lumenloop.com/projects/python-stellar-sdk
 links:
   website:
-    - lightsail.network
-  x: []
+    - https://lightsail.network
   github:
-    - github.com/stellarcn/py-stellar-base
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/stellarcn/py-stellar-base
   docs:
-    - stellar-sdk.readthedocs.io
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: China
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 1
-    - SCF Public Goods - Q1 '26
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q4 '26
-  awarded_total: 106361
-  submission_urls:
-    - communityfund.stellar.org/submissions/reciEJw932bi9fM5Y
-    - communityfund.stellar.org/submissions/reciKMa4nq1lzDQtq
-    - communityfund.stellar.org/submissions/rec4x0q5RuQB85yiZ
-    - communityfund.stellar.org/submissions/recYzuhXrSxJxNXBY
-    - communityfund.stellar.org/submissions/receK23T6vqH1f8gK
-    - communityfund.stellar.org/submissions/recdTWx6EDEVvbOrB
-    - communityfund.stellar.org/submissions/recRJH1fuhxdq5z2N
-  total_paid_usd: 106360.59
-funding: []
-parts: []
-relations:
+    - https://stellar-sdk.readthedocs.io
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #1'
+      - SCF Public Goods - Q1 '26
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '25
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '25
+      - SCF Public Goods - Q4 '26
+    amount_usd: 106361
+    link: https://lumenloop.com/projects/python-stellar-sdk
+related:
+  -
+    project: lightsail
     relation: part_of
-    source_part: null
-    target: lightsail
-    target_part: null

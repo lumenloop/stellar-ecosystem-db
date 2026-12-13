@@ -1,56 +1,36 @@
-title: Agnostic
+slug: agnostic
+name: Agnostic
 type: service-provider
+category: Developer Tooling
+tags:
+  - AI
+  - Analytics
+  - Indexing
 status: unknown
-page: lumenloop.com/projects/agnostic
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Data and AI engineering firm that builds data platforms, real-time analytics and AI agent systems, and publishes open-source SQL tools, public datasets and a query interface for blockchain data.
+tagline: Blockchain data, SQL tooling, and AI engineering firm
+page: https://lumenloop.com/projects/agnostic
+logo: https://lumenloop.com/projects/agnostic/logo
 links:
   website:
-    - agnostic.tech
+    - https://agnostic.tech
   x:
-    - agnosticeng
+    - https://x.com/agnosticeng
   github:
-    - github.com/agnosticeng/ch-stellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/agnosticeng/ch-stellar
   linkedin:
-    - linkedin.com/company/agnostic
-  farcaster: []
+    - https://linkedin.com/company/agnostic
   docs:
-    - docs.agnostic.tech
+    - https://docs.agnostic.tech
   blog:
-    - medium.com/agnosticeng
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Analytics
-    - Indexing
-  operating_region:
-    - Global
-  based_in: France
-images:
-  avatar: https://media.lumenloop.com/projects/agnostic/github_avatar.png
-  icon: https://media.lumenloop.com/projects/agnostic/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 121000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recHUylPzwSa61BV8
-  total_paid_usd: 121000
-funding: []
-parts: []
-relations: []
+    - https://medium.com/agnosticeng
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 121000
+    link: https://lumenloop.com/projects/agnostic

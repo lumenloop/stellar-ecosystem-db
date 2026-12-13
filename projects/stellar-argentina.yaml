@@ -1,50 +1,20 @@
-title: Stellar Argentina
+slug: stellar-argentina
+name: Stellar Argentina
 type: chapter
+category: Education & Community
+tags:
+  - Community
 status: operating
-page: lumenloop.com/projects/stellar-argentina
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Latin America
 description: The Stellar Ambassador Program's chapter in Argentina.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Latin America
-  based_in: Argentina
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+tagline: Ambassador Program community chapter in Argentina
+page: https://lumenloop.com/projects/stellar-argentina
+related:
   -
-    relation: affiliated_with
-    source_part: null
-    target: stellar-ambassador-program
-    target_part: null
-  -
+    project: starmaker-latam
     relation: operated_by
-    source_part: null
-    target: starmaker-latam
-    target_part: null
+  -
+    project: stellar-ambassador-program
+    relation: affiliated_with

@@ -1,65 +1,31 @@
-title: CEDAR
+slug: cedar
+name: CEDAR
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
 status: operating
-page: lumenloop.com/projects/cedar
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
+  - Global
 description: Cedar Money is a platform that simplifies cross-border transactions for businesses and individuals, enabling high-volume payments globally with competitive exchange rates and efficient processing.
+tagline: High-volume global cross-border payments platform
+page: https://lumenloop.com/projects/cedar
+logo: https://lumenloop.com/projects/cedar/logo
 links:
   website:
-    - cedar.money
+    - https://cedar.money
   x:
-    - cedar_money
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/cedar_money
   linkedin:
-    - linkedin.com/company/cedar-money
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/cedar-money
   blog:
-    - cedar.money/news
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-  operating_region:
-    - Africa
-    - Global
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/cedar/apple_touch.svg
-  logo: https://media.lumenloop.com/projects/cedar/logo.svg
-  og_image: https://media.lumenloop.com/projects/cedar/og.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://cedar.money/news
 funding:
   -
-    id: 01a26beb-9ef8-7ad0-95da-3fcba616a381
-    program: enterprise_fund
-    recipient: Cedar Money
-    title: Seed round participation ($9.9M round)
-    summary: The Stellar Enterprise Fund participated in Cedar Money's $9.9 million seed round in January 2025 to scale stablecoin-settled cross-border B2B payments across emerging markets.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2025-01-30'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2025-01-30'
-    standing: active
-    acquirer: null
-    note: On the Enterprise Fund portfolio page (#18).
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-parts: []
-relations: []
+    link: https://stellar.org/enterprise-fund/portfolio

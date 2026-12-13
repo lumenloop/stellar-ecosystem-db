@@ -1,79 +1,63 @@
-title: XOXNO
+slug: xoxno
+name: XOXNO
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Trading
 status: operating
-page: lumenloop.com/projects/xoxno
-other_names: null
-parent: null
+based_in: Liechtenstein
+regions:
+  - Global
 description: XOXNO is a DeFi platform with a lending and borrowing market that supports looping strategies, and a swap aggregator that routes trades across DEXes.
+tagline: DeFi lending protocol and DEX swap aggregator
+page: https://lumenloop.com/projects/xoxno
+logo: https://lumenloop.com/projects/xoxno/logo
 links:
   website:
-    - xoxno.com
+    - https://xoxno.com
   x:
-    - xoxnonetwork
+    - https://x.com/xoxnonetwork
   github:
-    - github.com/xoxno
+    - https://github.com/xoxno
   discord:
-    - discord.gg/JV3qcK4HME
+    - https://discord.gg/JV3qcK4HME
   telegram:
-    - t.me/xoxno
-    - t.me/xoxnonews
+    - https://t.me/xoxno
+    - https://t.me/xoxnonews
   reddit:
-    - r/xoxno
-  medium: []
+    - https://reddit.com/r/xoxno
   youtube:
-    - youtube.com/channel/UCeknNkwBJZhrHcPPEMHAYrg
+    - https://youtube.com/channel/UCeknNkwBJZhrHcPPEMHAYrg
   linkedin:
-    - linkedin.com/company/xoxno
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/xoxno
   blog:
-    - xoxno.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Trading
-  operating_region:
-    - Global
-  based_in: Liechtenstein
-images:
-  icon: https://media.lumenloop.com/projects/01a1da4c-fbcf-70cc-9a8b-41574941899d/icon/4b9437b176f4b15e/2026-12-11T21-02-11-965Z-fb80a9d6bd0ef6e2.jpg
-  logo: https://media.lumenloop.com/projects/xoxno/xoxno-logo-tluu78.webp
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: XOXNO Lending
-      url: sorobansecurity.com/report/106
-      date: '2026-11-27'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 135000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recEurBxz99NjcksC
-  total_paid_usd: 135000
-funding: []
+    - https://xoxno.com/blog
+audits:
+  -
+    auditor: Runtime Verification
+    date: '2026-11-27'
+    url: https://sorobansecurity.com/report/106
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 135000
+    link: https://lumenloop.com/projects/xoxno
 parts:
   -
     slug: mihai-eremia
     name: Mihai Eremia
     kind: team
-    status: active
-    one_liner: Founder
-    parent_part: null
+    tagline: Founder
   -
     slug: ulyana
     name: Ulyana
     kind: team
-    status: active
-    one_liner: Founder
-    parent_part: null
-relations: []
+    tagline: Founder
+related:
+  -
+    project: koul
+    relation: integrates_with

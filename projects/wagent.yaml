@@ -1,55 +1,33 @@
-title: Wagent
+slug: wagent
+name: Wagent
 type: project
+category: Applications
+tags:
+  - Automation
+  - Merchant Payments
+  - Payments
 status: operating
-page: lumenloop.com/projects/wagent
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Global
 description: Offers merchants effortless reception and management of crypto payments and easy checkout for the buyers.
+tagline: Crypto payment checkout and management for merchants
+page: https://lumenloop.com/projects/wagent
+logo: https://lumenloop.com/projects/wagent/logo
 links:
   website:
-    - wagent.app
+    - https://wagent.app
   x:
-    - wagentofficial
+    - https://x.com/wagentofficial
   github:
-    - github.com/luanlabs
-    - github.com/luanlabs/wagent-payment
-  discord: []
+    - https://github.com/luanlabs
+    - https://github.com/luanlabs/wagent-payment
   telegram:
-    - t.me/wagentofficial
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Automation
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  icon: https://media.lumenloop.com/projects/wagent/favicon.ico
-  logo: https://media.lumenloop.com/projects/wagent/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 43400
-  submission_urls:
-    - communityfund.stellar.org/submissions/recyhHu5bchmieL0C
-  total_paid_usd: 43400
-funding: []
-parts: []
-relations: []
+    - https://t.me/wagentofficial
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 43400
+    link: https://lumenloop.com/projects/wagent

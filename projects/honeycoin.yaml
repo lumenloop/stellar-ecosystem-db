@@ -1,74 +1,50 @@
-title: Honeycoin
-type: project
-status: operating
-page: lumenloop.com/projects/honeycoin
-other_names:
+slug: honeycoin
+name: Honeycoin
+also_known_as:
   - 'Peer: Flights on Stellar'
   - Peer (by Honeycoin)
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Wallets
+status: operating
+based_in: Kenya
+regions:
+  - Africa
+  - Asia Pacific
+  - Europe
+  - North America
 description: Peer by HoneyCoin is a global, non-custodial financial super app made for the general public and primarily built on Stellar.
+tagline: Global non-custodial payments and wallet super app
+page: https://lumenloop.com/projects/honeycoin
+logo: https://lumenloop.com/projects/honeycoin/logo
 links:
   website:
-    - honeycoin.app
+    - https://honeycoin.app
   x:
-    - honeycoinapp
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/honeycoinapp
   youtube:
-    - youtube.com/@honeycoinapp
+    - https://youtube.com/@honeycoinapp
   linkedin:
-    - linkedin.com/company/67899570
-  farcaster: []
+    - https://linkedin.com/company/67899570
   docs:
-    - docs.honeycoin.app
+    - https://docs.honeycoin.app
   blog:
-    - blog.honeycoin.app
-  other: []
+    - https://blog.honeycoin.app
   instagram:
-    - honeycoinapp
+    - https://instagram.com/honeycoinapp
   tiktok:
-    - honeycoinapp
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Wallets
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Europe
-    - North America
-  based_in: Kenya
-images:
-  icon: https://media.lumenloop.com/projects/honeycoin/apple_touch.png
-  logo: https://media.lumenloop.com/projects/honeycoin/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://tiktok.com/@honeycoinapp
 funding:
   -
-    id: 01a26beb-c9c2-7926-994c-8c408a6e77f1
-    program: enterprise_fund
-    recipient: HoneyCoin
-    title: Seed Investment in HoneyCoin
-    summary: The Stellar Development Foundation participated via the Enterprise Fund in HoneyCoin's $4.9 million seed round to expand stablecoin-powered cross-border payment rails across Africa and global markets.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2025-08
     amount_usd: null
-    undisclosed: true
-    announced_on: 2025-08
-    standing: active
-    acquirer: null
-    note: Part of a $4.9M seed round.
-    sources:
-      - lumenloop.com/news/honeycoin-raises-4-9m-transform-stablecoin-powered-payments
-parts: []
-relations: []
+    link: https://lumenloop.com/news/honeycoin-raises-4-9m-transform-stablecoin-powered-payments
+related:
+  -
+    project: peer
+    relation: has_part

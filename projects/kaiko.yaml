@@ -1,65 +1,32 @@
-title: Kaiko
+slug: kaiko
+name: Kaiko
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Institutions
+  - Oracles
 status: operating
-page: lumenloop.com/projects/kaiko
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Kaiko is an institutional cryptocurrency market data, analytics, indices, and regulated benchmark provider offering onchain Soroban oracle price feeds on Stellar.
+tagline: Institutional market data, indices, and oracle feeds
+page: https://lumenloop.com/projects/kaiko
+logo: https://lumenloop.com/projects/kaiko/logo
 links:
   website:
-    - kaiko.com
+    - https://www.kaiko.com
   x:
-    - kaikodata
+    - https://x.com/kaikodata
   github:
-    - github.com/kaikodata
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/kaikodata
   docs:
-    - docs.kaiko.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - Institutions
-    - Oracles
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/01a25e69-27eb-7376-89bc-5dc87a059365/icon/e0121ed58e99f0c3/2026-12-10T05-25-17-536Z-dd4bf0511eb3e15e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://docs.kaiko.com
 funding:
   -
-    id: 01a26beb-d625-768d-9226-6f68832cbaa7
-    program: enterprise_fund
-    recipient: Kaiko
-    title: Strategic Participation in Kaiko Series B Extension
-    summary: The Stellar Development Foundation participated via the Enterprise Fund in Kaiko's S&P Global-led strategic investment that extended Kaiko's Series B to $110 million total.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2026-09
     amount_usd: null
-    undisclosed: true
-    announced_on: 2026-09
-    standing: active
-    acquirer: null
-    note: Stellar took part in a $110M Series B extension.
-    sources:
-      - lumenloop.com/media/kaiko-110m-raise-nation-onchain-stablecoins-190-countries
-      - lumenloop.com/media/coindesk-live-stellar-meridian-2026-day-2?t=2554
-parts: []
-relations: []
+    link: https://lumenloop.com/media/kaiko-110m-raise-nation-onchain-stablecoins-190-countries

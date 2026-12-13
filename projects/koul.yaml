@@ -1,51 +1,26 @@
-title: Koul
+slug: koul
+name: Koul
 type: project
+category: Applications
+tags:
+  - Automation
+  - DeFi
+  - Trading
 status: operating
-page: lumenloop.com/projects/koul
-other_names: null
-parent: null
+regions:
+  - Global
 description: Koul automates DeFi positions from a user's own wallet on Stellar. Users set rules that are stored in Soroban contracts, a keeper triggers the checks, and the user's smart account executes the allowed actions. It supports lending rules on XOXNO and swaps through XOXNO's aggregator, and is live on Stellar testnet.
+tagline: Automated DeFi position management via smart accounts
+page: https://lumenloop.com/projects/koul
+logo: https://lumenloop.com/projects/koul/logo
 links:
   website:
-    - koul.me
+    - https://koul.me
   x:
-    - koul__me
+    - https://x.com/koul__me
   github:
-    - github.com/koul-me
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Automation
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a23096-db33-708a-ba82-f78f8e1aa741/logo/1f0abfe05b4037f7/2026-12-06T07-56-50-610Z-2b89e657a5a330b6.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://github.com/koul-me
+related:
   -
+    project: xoxno
     relation: integrates_with
-    source_part: null
-    target: xoxno
-    target_part: null

@@ -1,51 +1,26 @@
-title: Astrocore
-type: project
-status: unknown
-page: lumenloop.com/projects/astrocore
-other_names:
+slug: astrocore
+name: Astrocore
+also_known_as:
   - Astrocore
   - Astrocory
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - RPC
+status: unknown
+regions:
+  - Global
 description: Astrocore is an alternative implementation of stellar-core, the core component of the Stellar network.
+tagline: Alternative implementation of the stellar-core node
+page: https://lumenloop.com/projects/astrocore
+logo: https://lumenloop.com/projects/astrocore/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/astroband/astrocore
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - RPC
-  operating_region:
-    - Global
-  based_in: null
-images:
-  avatar: https://media.lumenloop.com/projects/astrocore/github_avatar.png
-  icon: https://media.lumenloop.com/projects/astrocore/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 2
-  awarded_total: 14471
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZlfegu12ecDh0e
-  total_paid_usd: 14470.61
-funding: []
-parts: []
-relations: []
+    - https://github.com/astroband/astrocore
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #2'
+    amount_usd: 14471
+    link: https://lumenloop.com/projects/astrocore

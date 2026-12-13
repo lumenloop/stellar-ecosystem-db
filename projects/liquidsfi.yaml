@@ -1,57 +1,35 @@
-title: LiquidsFi
-type: project
-status: unknown
-page: lumenloop.com/projects/liquidsfi
-other_names:
+slug: liquidsfi
+name: LiquidsFi
+also_known_as:
   - ZKLiquid
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Bridges
+  - DeFi
+  - Oracles
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: LiquidsFi is a decentralized liquidity protocol and interoperability oracle network connecting liquidity and onchain data across siloed blockchains.
+tagline: Cross-chain liquidity protocol and oracle network
+page: https://lumenloop.com/projects/liquidsfi
+logo: https://lumenloop.com/projects/liquidsfi/logo
 links:
   website:
-    - liquids.fi
+    - https://liquids.fi
   x:
-    - liquidsfi
+    - https://x.com/liquidsfi
   github:
-    - github.com/liquidsfi
-  discord: []
+    - https://github.com/liquidsfi
   telegram:
-    - t.me/liquidsfi
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-    - DeFi
-    - Oracles
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/zkliquid/github_avatar.png
-  icon: https://media.lumenloop.com/projects/zkliquid/favicon.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 36
-  awarded_total: 149525
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec97jRXGlg930CDY
-    - communityfund.stellar.org/submissions/rech0Pycwpd2EeWg4
-  total_paid_usd: 149525
-funding: []
-parts: []
-relations: []
+    - https://t.me/liquidsfi
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #36'
+    amount_usd: 149525
+    link: https://lumenloop.com/projects/liquidsfi

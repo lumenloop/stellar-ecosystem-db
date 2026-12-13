@@ -1,51 +1,31 @@
-title: Nirium
+slug: nirium
+name: Nirium
 type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - Compliance
+  - Developer Tools
+  - Payments
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/nirium
-other_names: null
-parent: null
+based_in: Mexico
+regions:
+  - Global
 description: Nirium is a non-custodial verifiable payment receipt and audit trail protocol for applications, fintech backends, and AI agents. It signs, hashes, and anchors the documents and policy records behind ledger transactions so any party can verify which version authorized a payment, escrow release, or x402 transfer.
+tagline: Verifiable payment receipt and audit trail protocol
+page: https://lumenloop.com/projects/nirium
+logo: https://lumenloop.com/projects/nirium/logo
 links:
   website:
-    - nirium.xyz
+    - https://nirium.xyz
   x:
-    - niriumprotocol
+    - https://x.com/niriumprotocol
   github:
-    - github.com/nirium-protocol/nirium
+    - https://github.com/nirium-protocol/nirium
   discord:
-    - discord.gg/gAAznKrSQZ
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/gAAznKrSQZ
   docs:
-    - nirium.xyz/docs
+    - https://nirium.xyz/docs
   blog:
-    - nirium.xyz/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - Compliance
-    - Developer Tools
-    - Payments
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Mexico
-images:
-  logo: https://media.lumenloop.com/projects/01a2624d-667c-786c-a18c-7cafc01b3e60/logo/f09840f4a934f88e/2026-12-10T23-33-08-727Z-7b8185bf74a28233.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://nirium.xyz/blog

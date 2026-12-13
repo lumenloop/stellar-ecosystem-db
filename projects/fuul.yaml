@@ -1,55 +1,35 @@
-title: Fuul
+slug: fuul
+name: Fuul
 type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Analytics
+  - DeFi
+  - SDKs
 status: operating
-page: lumenloop.com/projects/fuul
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Global
 description: Fuul is an incentives platform for crypto and fintech apps. Teams use it to run affiliate, referral, points, liquidity and trading-competition programs, with an SDK and APIs for tracking events and leaderboards.
+tagline: Referral, points, and liquidity incentives platform
+page: https://lumenloop.com/projects/fuul
+logo: https://lumenloop.com/projects/fuul/logo
 links:
   website:
-    - fuul.xyz
+    - https://fuul.xyz
   x:
-    - withfuul
+    - https://x.com/withfuul
   github:
-    - github.com/fuul-protocol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/fuul-protocol
   linkedin:
-    - linkedin.com/company/withfuul
-  farcaster: []
+    - https://linkedin.com/company/withfuul
   docs:
-    - docs.fuul.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Analytics
-    - DeFi
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Argentina
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0de9-7f5d-8446-c92a4102c565/logo/9ad962b52903cd54/2026-12-06T08-35-50-955Z-36b6d9b2af3fa8c9.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 105000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTKSLmfcHgAn3X2
-  total_paid_usd: 105000
-funding: []
-parts: []
-relations: []
+    - https://docs.fuul.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 105000
+    link: https://lumenloop.com/projects/fuul

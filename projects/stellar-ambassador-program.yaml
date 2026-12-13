@@ -1,47 +1,68 @@
-title: Stellar Ambassador Program
+slug: stellar-ambassador-program
+name: Stellar Ambassador Program
 type: project
+category: Education & Community
+tags:
+  - Community
 status: unknown
-page: lumenloop.com/projects/stellar-ambassador-program
-other_names: null
-parent: Stellar Development Foundation
+regions:
+  - Global
 description: The Stellar Development Foundation's program of local Stellar community chapters around the world.
+tagline: Global network of local community chapters
+page: https://lumenloop.com/projects/stellar-ambassador-program
+logo: https://lumenloop.com/projects/stellar-ambassador-program/logo
 links:
   website:
-    - stellar.gitbook.io/ambassador-program
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a24881-c3e5-7890-ac9b-0768a1059835/logo/c22d4172061f9417/2026-12-13T17-39-43-954Z-16c5b755f1a93b34.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://stellar.gitbook.io/ambassador-program
+related:
   -
+    project: stellar-argentina
+    relation: affiliated_with
+  -
+    project: stellar-bolivia
+    relation: affiliated_with
+  -
+    project: stellar-brazil
+    relation: affiliated_with
+  -
+    project: stellar-chile
+    relation: affiliated_with
+  -
+    project: stellar-colombia
+    relation: affiliated_with
+  -
+    project: stellar-costa-rica
+    relation: affiliated_with
+  -
+    project: stellar-development-foundation
     relation: part_of
-    source_part: null
-    target: stellar-development-foundation
-    target_part: null
+  -
+    project: stellar-india
+    relation: affiliated_with
+  -
+    project: stellar-indonesia
+    relation: affiliated_with
+  -
+    project: stellar-kenya
+    relation: affiliated_with
+  -
+    project: stellar-mexico
+    relation: affiliated_with
+  -
+    project: stellar-nigeria
+    relation: affiliated_with
+  -
+    project: stellar-peru
+    relation: affiliated_with
+  -
+    project: stellar-philippines
+    relation: affiliated_with
+  -
+    project: stellar-south-africa
+    relation: affiliated_with
+  -
+    project: stellar-turkiye
+    relation: affiliated_with
+  -
+    project: stellar-vietnam
+    relation: affiliated_with

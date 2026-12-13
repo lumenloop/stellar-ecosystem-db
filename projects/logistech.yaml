@@ -1,52 +1,29 @@
-title: Logistech
+slug: logistech
+name: Logistech
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
 status: unknown
-page: lumenloop.com/projects/logistech
-other_names: null
-parent: null
+based_in: Vietnam
+regions:
+  - Asia Pacific
 description: Payment processor integrating Stellar stablecoins for hospitality and travel businesses including cruises, hotels, and resorts.
+tagline: Stablecoin payment processor for hospitality and travel
+page: https://lumenloop.com/projects/logistech
+logo: https://lumenloop.com/projects/logistech/logo
 links:
   website:
-    - logistechglobal.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://logistechglobal.com
   youtube:
-    - youtube.com/@logistechglobal
+    - https://youtube.com/@logistechglobal
   linkedin:
-    - linkedin.com/company/logistechglobal
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Asia Pacific
-  based_in: Vietnam
-images:
-  icon: https://media.lumenloop.com/projects/logistech/favicon.png
-  logo: https://media.lumenloop.com/projects/logistech/logo.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 101120
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXaSWbuNEsuqFwj
-  total_paid_usd: 101120
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/logistechglobal
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 101120
+    link: https://lumenloop.com/projects/logistech

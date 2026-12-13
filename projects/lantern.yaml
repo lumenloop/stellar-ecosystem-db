@@ -1,58 +1,37 @@
-title: Lantern
-type: project
-status: unknown
-page: lumenloop.com/projects/lantern
-other_names:
+slug: lantern
+name: Lantern
+also_known_as:
   - Lantern Finance XLM Expansion
   - Lantern Finance
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Lending
+status: unknown
+based_in: United States
+regions:
+  - North America
 description: Lantern Finance is a platform offering crypto-backed loans and staking services.
+tagline: Crypto-backed lending and staking platform
+page: https://lumenloop.com/projects/lantern
+logo: https://lumenloop.com/projects/lantern/logo
 links:
   website:
-    - lantern.finance
+    - https://lantern.finance
   x:
-    - lanternfi
+    - https://x.com/lanternfi
   github:
-    - github.com/lanternfi
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/lanternfi
   linkedin:
-    - linkedin.com/company/lantern-fi
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/lantern-fi
   blog:
-    - lantern.finance/blog
-  other: []
+    - https://lantern.finance/blog
   instagram:
-    - lantern.finance
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Lending
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/lantern/github_avatar.png
-  icon: https://media.lumenloop.com/projects/lantern/github_avatar.png
-  logo: https://media.lumenloop.com/projects/lantern/logo.svg
-  og_image: https://media.lumenloop.com/projects/lantern/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-  awarded_total: 48483
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec1emvKo0DFpWx0c
-  total_paid_usd: 48483
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/lantern.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+    amount_usd: 48483
+    link: https://lumenloop.com/projects/lantern

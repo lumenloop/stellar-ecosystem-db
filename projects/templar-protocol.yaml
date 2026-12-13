@@ -1,54 +1,40 @@
-title: Templar Protocol
-type: project
-status: operating
-page: lumenloop.com/projects/templar-protocol
-other_names:
+slug: templar-protocol
+name: Templar Protocol
+also_known_as:
   - Templar
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Decentralized lending protocol allowing users to borrow dollars against Bitcoin collateral without centralized intermediaries.
+tagline: Decentralized dollar lending backed by Bitcoin
+page: https://lumenloop.com/projects/templar-protocol
+logo: https://lumenloop.com/projects/templar-protocol/logo
 links:
   website:
-    - templarfi.org
+    - https://templarfi.org
   x:
-    - templarprotocol
+    - https://x.com/templarprotocol
   github:
-    - github.com/templar-protocol
+    - https://github.com/templar-protocol
   discord:
-    - discord.gg/KAvMtYpbep
+    - https://discord.gg/KAvMtYpbep
   telegram:
-    - t.me/templarprotocol
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/templar-protocol/github_avatar.gif
-  icon: https://media.lumenloop.com/projects/templar-protocol/github_avatar.gif
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Smart Contract Assessment Templar Protocol
-      url: sorobansecurity.com/report/99
-      date: '2026-05-11'
-      auditor: Halborn
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://t.me/templarprotocol
+audits:
+  -
+    auditor: Halborn
+    date: '2026-05-11'
+    url: https://sorobansecurity.com/report/99
+related:
+  -
+    project: gami-labs
+    relation: partner_of
+  -
+    project: re7-labs
+    relation: partner_of

@@ -1,53 +1,34 @@
-title: Task.io
+slug: task-io
+name: Task.io
 type: project
+category: Applications
+tags:
+  - Payments
 status: shut_down
-page: lumenloop.com/projects/task-io
-other_names: null
-parent: null
+based_in: Thailand
+regions:
+  - Global
 description: Connect teams with your social missions  Mobile-first technology powered by blockchain. Gather data, provide user incentives, and report on the impact created.
+tagline: Mobile platform for incentivized social impact missions
+page: https://lumenloop.com/projects/task-io
+logo: https://lumenloop.com/projects/task-io/logo
 links:
-  website: []
   x:
-    - taskdotio
+    - https://x.com/taskdotio
   github:
-    - github.com/taskdotio
-  discord: []
+    - https://github.com/taskdotio
   telegram:
-    - t.me/joinchat/hv8nureptkoxtc-dccofiw
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/joinchat/hv8nureptkoxtc-dccofiw
   linkedin:
-    - linkedin.com/company/taskdotio
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: Thailand
-images:
-  avatar: https://media.lumenloop.com/projects/task-io/github_avatar.png
-  icon: https://media.lumenloop.com/projects/task-io/github_avatar.png
-  og_image: https://media.lumenloop.com/projects/task-io/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 7
-  awarded_total: 283499
-  submission_urls:
-    - communityfund.stellar.org/submissions/rechmD8fdwrII1xaQ
-  total_paid_usd: 283499
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/taskdotio
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #7'
+    amount_usd: 283499
+    link: https://lumenloop.com/projects/task-io
+related:
+  -
+    project: the-blue-marble
+    relation: has_part

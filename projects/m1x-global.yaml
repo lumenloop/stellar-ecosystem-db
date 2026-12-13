@@ -1,52 +1,31 @@
-title: M1X Global
-type: project
-status: operating
-page: lumenloop.com/projects/m1x-global
-other_names:
+slug: m1x-global
+name: M1X Global
+also_known_as:
   - M1X
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Financial Inclusion
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: United States
+regions:
+  - Global
 description: M1X Global is a sovereign financial infrastructure company that partners with governments to design, coordinate, and operate onchain sovereign financial instruments, including the Republic of the Marshall Islands' USDM1 sovereign bond on Stellar.
+tagline: On-chain sovereign bond infrastructure for governments
+page: https://lumenloop.com/projects/m1x-global
+logo: https://lumenloop.com/projects/m1x-global/logo
 links:
   website:
-    - m1xglobal.com
+    - https://m1xglobal.com
   x:
-    - m1xglobal
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Financial Inclusion
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/01a25e6e-09ca-7ee2-8751-be59920dc343/icon/9dcf65519450b8d6/2026-12-10T05-30-22-764Z-4f244174cd35a6b0.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://x.com/m1xglobal
+related:
   -
+    project: dfns
     relation: uses
-    source_part: null
-    target: dfns
-    target_part: null
+  -
+    project: usdm1
+    relation: operates

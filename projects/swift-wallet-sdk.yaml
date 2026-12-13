@@ -1,54 +1,28 @@
-title: Swift Wallet SDK
+slug: swift-wallet-sdk
+name: Swift Wallet SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: operating
-page: lumenloop.com/projects/swift-wallet-sdk
-other_names: null
-parent: Soneso
+based_in: Spain
+regions:
+  - Global
 description: With the Swift Wallet SDK, building an iOS Stellar-enabled wallet or application is faster and easier than ever.
+tagline: Mobile library for building iOS wallets and apps
+page: https://lumenloop.com/projects/swift-wallet-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/soneso/stellar-swift-wallet-sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-    - 36
-  awarded_total: 111800
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5wu2mm18ZnTHqP
-    - communityfund.stellar.org/submissions/recSl2VYW0zBHgqrv
-  total_paid_usd: 111800
-funding: []
-parts: []
-relations:
+    - https://github.com/soneso/stellar-swift-wallet-sdk
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+      - 'SCF #36'
+    amount_usd: 111800
+    link: https://lumenloop.com/projects/swift-wallet-sdk
+related:
+  -
+    project: soneso
     relation: part_of
-    source_part: null
-    target: soneso
-    target_part: null

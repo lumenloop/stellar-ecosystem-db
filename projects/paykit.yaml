@@ -1,62 +1,42 @@
-title: Paykit
-type: project
-status: operating
-page: lumenloop.com/projects/paykit
-other_names:
+slug: paykit
+name: Paykit
+also_known_as:
   - Payroutes
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Merchant Payments
+  - Payments
+  - SDKs
+status: operating
+based_in: Nigeria
+regions:
+  - Global
 description: 'Paykit (Payroutes) builds open-source payment tools for developers. Its Stellar product, StellarTools, offers Stripe-style billing primitives: customers, hosted checkout, subscriptions run by smart contracts, usage-based billing, webhooks and payouts, with adapters for common web frameworks.'
+tagline: Open-source billing, checkout, and subscriptions SDK
+page: https://lumenloop.com/projects/paykit
+logo: https://lumenloop.com/projects/paykit/logo
 links:
   website:
-    - usepaykit.dev
+    - https://usepaykit.dev
   x:
-    - payrouteshq
+    - https://x.com/payrouteshq
   github:
-    - github.com/payrouteshq
-    - github.com/usepaykit/stellar-tools
+    - https://github.com/payrouteshq
+    - https://github.com/usepaykit/stellar-tools
   discord:
-    - discord.gg/SXKv64tq9W
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/SXKv64tq9W
   linkedin:
-    - linkedin.com/company/payrouteshq
-  farcaster: []
+    - https://linkedin.com/company/payrouteshq
   docs:
-    - docs.stellartools.dev
-  blog: []
+    - https://docs.stellartools.dev
   other:
-    - stellartools.dev
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Merchant Payments
-    - Payments
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/paykit/github_avatar.png
-  icon: https://media.lumenloop.com/projects/paykit/favicon.svg
-  logo: https://media.lumenloop.com/projects/paykit/logo.svg
-  og_image: https://media.lumenloop.com/projects/paykit/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 53450
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec7XNe2Q6MQDXkmd
-  total_paid_usd: 53450
-funding: []
-parts: []
-relations: []
+    - https://stellartools.dev
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 53450
+    link: https://lumenloop.com/projects/paykit

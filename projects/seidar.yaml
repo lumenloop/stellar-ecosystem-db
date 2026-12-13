@@ -1,50 +1,27 @@
-title: Seidar
+slug: seidar
+name: Seidar
 type: project
+category: Applications
+tags:
+  - Analytics
+  - Bridges
+  - DeFi
+  - Lending
+  - Trading
+  - Yield
 status: operating
-page: lumenloop.com/projects/seidar
-other_names: null
-parent: null
+regions:
+  - Global
 description: Seidar is a non-custodial DeFi portfolio dashboard and execution workspace. Users connect wallets to track positions across protocols, swap tokens, trade perpetuals, lend and borrow, deposit into liquidity pools and vaults, and bridge assets with transaction simulation.
+tagline: Non-custodial DeFi portfolio and execution dashboard
+page: https://lumenloop.com/projects/seidar
+logo: https://lumenloop.com/projects/seidar/logo
 links:
   website:
-    - seidar.xyz
+    - https://seidar.xyz
   x:
-    - seidarhq
+    - https://x.com/seidarhq
   github:
-    - github.com/seidar-hq/seidar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/seidar-hq/seidar
   docs:
-    - docs.seidar.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Analytics
-    - Bridges
-    - DeFi
-    - Lending
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a2622f-e0f7-7e30-af2b-a7333ea8bc9b/logo/ce62d790967c263a/2026-12-10T23-00-48-060Z-496fd7b8c7f59f69.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.seidar.xyz

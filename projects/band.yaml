@@ -1,65 +1,46 @@
-title: Band
-type: project
-status: unknown
-page: lumenloop.com/projects/band
-other_names:
+slug: band
+name: Band
+also_known_as:
   - Band Protocol
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Oracles
+status: unknown
+based_in: Thailand
+regions:
+  - Global
 description: Band Protocol is a cross-chain data oracle platform that aggregates and connects real-world data and APIs to smart contracts.
+tagline: Cross-chain data oracle connecting APIs to contracts
+page: https://lumenloop.com/projects/band
+logo: https://lumenloop.com/projects/band/logo
 links:
   website:
-    - bandprotocol.com
+    - https://bandprotocol.com
   x:
-    - bandprotocol
+    - https://x.com/bandprotocol
   github:
-    - github.com/bandprotocol
-    - github.com/bandprotocol/band-std-reference-contracts-soroban
+    - https://github.com/bandprotocol
+    - https://github.com/bandprotocol/band-std-reference-contracts-soroban
   discord:
-    - discord.bandprotocol.com
+    - https://discord.bandprotocol.com
   telegram:
-    - t.me/bandprotocol
-  reddit: []
-  medium: []
+    - https://t.me/bandprotocol
   youtube:
-    - youtube.com/@bandprotocolofficial
+    - https://youtube.com/@bandprotocolofficial
   linkedin:
-    - linkedin.com/company
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company
   blog:
-    - blog.bandprotocol.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Oracles
-  operating_region:
-    - Global
-  based_in: Thailand
-images:
-  avatar: https://media.lumenloop.com/projects/band/github_avatar.png
-  icon: https://media.lumenloop.com/projects/band/favicon.ico
-  logo: https://media.lumenloop.com/projects/band/logo.svg
-  og_image: https://media.lumenloop.com/projects/band/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: 'Band Protocol: Soroban - Band Standard Reference Contract'
-      url: sorobansecurity.com/report/8
-      date: '2024-02-18'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recItGzRXb0jGGtzx
-  total_paid_usd: 60000
-funding: []
-parts: []
-relations: []
+    - https://blog.bandprotocol.com
+audits:
+  -
+    auditor: Runtime Verification
+    date: '2024-02-18'
+    url: https://sorobansecurity.com/report/8
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/band

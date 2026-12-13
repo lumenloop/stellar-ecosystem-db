@@ -1,67 +1,30 @@
-title: DeFa
-type: project
-status: operating
-page: lumenloop.com/projects/defa
-other_names:
+slug: defa
+name: DeFa
+also_known_as:
   - DeFa by InvoiceMate
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Payments
+  - Real-World Assets
+status: operating
+based_in: United Arab Emirates
+regions:
+  - Global
 description: DeFa by InvoiceMate is a real-world asset and PayFi protocol connecting on-chain liquidity providers with invoice-backed trade finance and settlement liquidity for licensed cross-border payment operators across Africa and the Gulf.
+tagline: Invoice-backed trade finance and PayFi liquidity
+page: https://lumenloop.com/projects/defa
+logo: https://lumenloop.com/projects/defa/logo
 links:
   website:
-    - imdefa.com
+    - https://imdefa.com
   x:
-    - defaprimitive
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Payments
-    - Real-World Assets
-  operating_region:
-    - Global
-  based_in: United Arab Emirates
-images:
-  logo: https://media.lumenloop.com/projects/01a252c8-9e1b-7198-8077-a3d3e00fd7b2/logo/0c7be8d5788b65e8/2026-12-07T23-13-58-185Z-642989996a5df3d7.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/defaprimitive
 funding:
   -
-    id: 01a26f4b-9808-715d-96bf-aa179fd6b8d1
-    program: enterprise_fund
-    recipient: InvoiceMate Tech
-    title: Enterprise Fund investment in invoice financing and PayFi operator
-    summary: UAE-based invoice financing company InvoiceMate Tech, creator of the DeFa by InvoiceMate PayFi protocol on Stellar, received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q3 2025.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2025-10
     amount_usd: null
-    undisclosed: true
-    announced_on: 2025-10
-    standing: active
-    acquirer: null
-    note: Disclosed in SDF's Q3 2025 Quarterly Report (July to September 2025 distribution); operates DeFa by InvoiceMate on Stellar.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
-      - invoicemate.net/
-      - imdefa.com/
-      - defillama.com/protocol/defa-by-invoicemate
-      - cvlabs.com/press-releases/cv-labs-unveils-elite-global-cohort-transforming-cross-border-finance
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf

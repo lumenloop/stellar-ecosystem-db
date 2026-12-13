@@ -1,56 +1,35 @@
-title: Freedom Pay Wallet
+slug: freedom-pay-wallet
+name: Freedom Pay Wallet
 type: project
+category: Applications
+tags:
+  - Financial Inclusion
+  - Humanitarian Aid
+  - Payments
+  - Payouts
+  - Remittances
+  - Wallets
 status: operating
-page: lumenloop.com/projects/freedom-pay-wallet
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Africa
 description: The Freedom Pay Wallet is a non custodial wallet that makes payments accessible for all, we provide both low cost remittance and payment services. Our mission is about building something that makes a difference for real people. Our digital wallet empowers people in rural Africa by providing the unbanked with essential access to goods and services.
+tagline: Non-custodial remittance wallet for rural Africa
+page: https://lumenloop.com/projects/freedom-pay-wallet
+logo: https://lumenloop.com/projects/freedom-pay-wallet/logo
 links:
   website:
-    - freedompaywallet.com
+    - https://freedompaywallet.com
   x:
-    - freedompaywalet
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://x.com/freedompaywalet
   instagram:
-    - freedompaywallet
+    - https://instagram.com/freedompaywallet
   tiktok:
-    - freedompaywallet
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Financial Inclusion
-    - Humanitarian Aid
-    - Payments
-    - Payouts
-    - Remittances
-    - Wallets
-  operating_region:
-    - Africa
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-beb3-7d62-ae28-524bd382f8ef/logo/83242ee56705b963/2026-12-06T07-45-32-630Z-99d110d5208ca792.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recWJK5XGTVr1XbP4
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://tiktok.com/@freedompaywallet
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/freedom-pay-wallet

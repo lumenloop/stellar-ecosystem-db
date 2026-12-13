@@ -1,54 +1,29 @@
-title: Arcturus
+slug: arcturus
+name: Arcturus
 type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - APIs
+  - Developer Tools
 status: shut_down
-page: lumenloop.com/projects/arcturus
-other_names: null
-parent: Soneso
+based_in: Germany
+regions:
+  - Global
 description: Arcturus is a ChatGPT plugin that can access and combine real-time data from the Stellar Blockchain and Soroban.
+tagline: ChatGPT plugin for real-time ledger and Soroban data
+page: https://lumenloop.com/projects/arcturus
 links:
-  website: []
-  x: []
   github:
-    - github.com/soneso/arcturus
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - APIs
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: Germany
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-  awarded_total: 105120
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec01tLmsvSK8wwj4
-  total_paid_usd: 105120
-funding: []
-parts: []
-relations:
+    - https://github.com/soneso/arcturus
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+    amount_usd: 105120
+    link: https://lumenloop.com/projects/arcturus
+related:
+  -
+    project: soneso
     relation: part_of
-    source_part: null
-    target: soneso
-    target_part: null

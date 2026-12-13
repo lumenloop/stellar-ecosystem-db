@@ -1,57 +1,31 @@
-title: Comet
+slug: comet
+name: Comet
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
 status: unknown
-page: lumenloop.com/projects/comet
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Comet is a weighted AMM protocol that offers soroban projects a flexible solution set when picking liquidity venues.
+tagline: Weighted AMM liquidity protocol for Soroban DeFi
+page: https://lumenloop.com/projects/comet
+logo: https://lumenloop.com/projects/comet/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/cometdex
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/comet/github_avatar.png
-  icon: https://media.lumenloop.com/projects/comet/github_avatar.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Comet Audit
-      url: sorobansecurity.com/report/14
-      date: '2024-01-14'
-      auditor: OtterSec
-is_scf: true
-scf:
-  awarded_round:
-    - 13
-    - 18
-  awarded_total: 291000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recG7Kj7ouwAFP2XY
-    - communityfund.stellar.org/submissions/recIRbsKDA1ayFXCF
-  total_paid_usd: 291000
-funding: []
-parts: []
-relations: []
+    - https://github.com/cometdex
+audits:
+  -
+    auditor: OtterSec
+    date: '2024-01-14'
+    url: https://sorobansecurity.com/report/14
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #13'
+      - 'SCF #18'
+    amount_usd: 291000
+    link: https://lumenloop.com/projects/comet

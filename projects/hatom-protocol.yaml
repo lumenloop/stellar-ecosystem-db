@@ -1,55 +1,34 @@
-title: Hatom Protocol
+slug: hatom-protocol
+name: Hatom Protocol
 type: project
+category: Financial Protocols
+tags:
+  - Automation
+  - DeFi
+  - Lending
+  - Trading
+  - Yield
 status: unknown
-page: lumenloop.com/projects/hatom-protocol
-other_names: null
-parent: null
+based_in: United Arab Emirates
+regions:
+  - Global
 description: Hatom is a lending and liquid staking protocol. Users supply and borrow assets in over-collateralized markets, and liquid staking keeps staked assets usable while they earn rewards.
+tagline: Over-collateralized lending and liquid staking protocol
+page: https://lumenloop.com/projects/hatom-protocol
+logo: https://lumenloop.com/projects/hatom-protocol/logo
 links:
   website:
-    - hatom.com
+    - https://hatom.com
   x:
-    - hatomprotocol
+    - https://x.com/hatomprotocol
   github:
-    - github.com/hatomprotocol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/hatomprotocol
   linkedin:
-    - linkedin.com/company/hatomlabs
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Automation
-    - DeFi
-    - Lending
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: United Arab Emirates
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f269-72cd-aa24-978221a0c16a/logo/13b782600babc394/2026-12-06T09-12-35-961Z-27c61ea53d6bd8cb.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 135000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4gKisx5fu7t8nO
-  total_paid_usd: 81000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/hatomlabs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 135000
+    link: https://lumenloop.com/projects/hatom-protocol

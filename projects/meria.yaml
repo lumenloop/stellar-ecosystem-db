@@ -1,57 +1,39 @@
-title: Meria
-type: project
-status: unknown
-page: lumenloop.com/projects/meria
-other_names:
+slug: meria
+name: Meria
+also_known_as:
   - Meria DeFi
-parent: null
+type: project
+category: Applications
+tags:
+  - DeFi
+  - Institutions
+  - Trading
+  - Yield
+status: unknown
+based_in: France
+regions:
+  - Europe
 description: French platform to buy, sell and stake crypto, with yield products for individuals and businesses and staking services for institutions.
+tagline: French crypto trading, yield, and staking platform
+page: https://lumenloop.com/projects/meria
+logo: https://lumenloop.com/projects/meria/logo
 links:
   website:
-    - meria.com
+    - https://meria.com
   x:
-    - meria_finance
+    - https://x.com/meria_finance
   github:
-    - github.com/meria-finance
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/meria-finance
   linkedin:
-    - linkedin.com/company/meria-finance
-  farcaster: []
+    - https://linkedin.com/company/meria-finance
   docs:
-    - docs.meria.com
+    - https://docs.meria.com
   blog:
-    - meria.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Institutions
-    - Trading
-    - Yield
-  operating_region:
-    - Europe
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-c806-76eb-9574-2a4548375b8b/logo/ef2e23373a08420f/2026-12-06T08-50-10-902Z-e0db52756b032510.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 45000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recU8GVo27XhuIi9R
-  total_paid_usd: 45000
-funding: []
-parts: []
-relations: []
+    - https://meria.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 45000
+    link: https://lumenloop.com/projects/meria

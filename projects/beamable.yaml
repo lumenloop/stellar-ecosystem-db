@@ -1,60 +1,39 @@
-title: Beamable
+slug: beamable
+name: Beamable
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Gaming
+  - SDKs
 status: unknown
-page: lumenloop.com/projects/beamable
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Game backend and live-operations platform with SDKs for Unity, Unreal and web games, offering custom server logic through microservices, player accounts, content and economy tools, plus wallet sign-in and in-game assets handled by smart contracts.
+tagline: Game backend, live-ops, and Web3 asset SDKs
+page: https://lumenloop.com/projects/beamable
+logo: https://lumenloop.com/projects/beamable/logo
 links:
   website:
-    - beamable.com
+    - https://beamable.com
   x:
-    - beamable
+    - https://x.com/beamable
   github:
-    - github.com/beamable
-    - github.com/beamable/stellar-project
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/beamable
+    - https://github.com/beamable/stellar-project
   youtube:
-    - youtube.com/channel/UCM21fAotUddHG3fwrUV3ORg
+    - https://youtube.com/channel/UCM21fAotUddHG3fwrUV3ORg
   linkedin:
-    - linkedin.com/company/beamable
-  farcaster: []
+    - https://linkedin.com/company/beamable
   docs:
-    - docs.beamable.com
+    - https://docs.beamable.com
   blog:
-    - beamable.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Gaming
-    - SDKs
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/beamable/github_avatar.png
-  icon: https://media.lumenloop.com/projects/beamable/apple_touch.svg
-  logo: https://media.lumenloop.com/projects/beamable/logo.svg
-  og_image: https://media.lumenloop.com/projects/beamable/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recjQGgyZFT5SLl0f
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://beamable.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/beamable

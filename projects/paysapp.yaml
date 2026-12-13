@@ -1,47 +1,22 @@
-title: Paysapp
+slug: paysapp
+name: Paysapp
 type: project
+category: Applications
+tags:
+  - Payments
 status: unknown
-page: lumenloop.com/projects/paysapp
-other_names: null
-parent: null
+regions:
+  - Global
 description: Paysapp is a platform that enables users to send Stellar assets via popular messaging apps like WhatsApp, Telegram, and others, using simple text commands for seamless transactions.
+tagline: Text-command asset transfers via WhatsApp and Telegram
+page: https://lumenloop.com/projects/paysapp
 links:
-  website: []
-  x: []
   github:
-    - github.com/kuyawa/paysapp
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 3
-  awarded_total: 28237
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4C0qVstIHsPgm0
-  total_paid_usd: 28236.8
-funding: []
-parts: []
-relations: []
+    - https://github.com/kuyawa/paysapp
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #3'
+    amount_usd: 28237
+    link: https://lumenloop.com/projects/paysapp

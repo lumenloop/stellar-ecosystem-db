@@ -1,50 +1,30 @@
-title: Fonbnk
+slug: fonbnk
+name: Fonbnk
 type: project
+category: Applications
+tags:
+  - Ramps
 status: operating
-page: lumenloop.com/projects/fonbnk
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Africa
+  - Latin America
 description: Fonbnk is a global marketplace that enables users to convert local currencies, including prepaid mobile airtime, into digital assets like stablecoins, facilitating fast and secure dollar-based settlements across Africa.
+tagline: Airtime and local-currency stablecoin ramp for Africa
+page: https://lumenloop.com/projects/fonbnk
+logo: https://lumenloop.com/projects/fonbnk/logo
 links:
   website:
-    - fonbnk.com
+    - https://fonbnk.com
   x:
-    - fonbnk1
+    - https://x.com/fonbnk1
   github:
-    - github.com/fonbnk
-  discord: []
+    - https://github.com/fonbnk
   telegram:
-    - t.me/+nqv508sobglinza0
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+nqv508sobglinza0
   linkedin:
-    - linkedin.com/company/fonbnk
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/fonbnk
   blog:
-    - fonbnk.com/blog
-  other: []
+    - https://fonbnk.com/blog
   instagram:
-    - fonbnk00
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Ramps
-  operating_region:
-    - Africa
-    - Latin America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/fonbnk/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/fonbnk/github_avatar.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/fonbnk00

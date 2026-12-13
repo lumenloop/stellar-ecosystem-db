@@ -1,50 +1,26 @@
-title: TYPIQO
+slug: typiqo
+name: TYPIQO
 type: project
+category: Applications
+tags:
+  - Supply Chain
 status: shut_down
-page: lumenloop.com/projects/typiqo
-other_names: null
-parent: null
+based_in: Italy
+regions:
+  - Europe
 description: TYPIQO connects high-quality local food producers with local high-end Chefs and Restaurants.
+tagline: Marketplace linking local food producers and restaurants
+page: https://lumenloop.com/projects/typiqo
 links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
   youtube:
-    - youtube.com/watch?v=jirjuxxo_m8
+    - https://youtube.com/watch?v=jirjuxxo_m8
   linkedin:
-    - linkedin.com/company/typiqo
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Supply Chain
-  operating_region:
-    - Europe
-  based_in: Italy
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 21
-    - 22
-  awarded_total: 168800
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTIvCjTMsBlJOkP
-    - communityfund.stellar.org/submissions/rech7PySqXaETT3Rl
-  total_paid_usd: 92880
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/typiqo
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #21'
+      - 'SCF #22'
+    amount_usd: 168800
+    link: https://lumenloop.com/projects/typiqo

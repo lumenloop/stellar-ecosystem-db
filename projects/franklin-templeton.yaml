@@ -1,47 +1,28 @@
-title: Franklin Templeton
+slug: franklin-templeton
+name: Franklin Templeton
 type: institution
+category: Financial Protocols
+tags:
+  - Asset Management
+  - Institutions
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/franklin-templeton
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Franklin Templeton is a global asset manager offering tokenized investment products through its Digital Assets division and Benji Investments platform, including the Franklin OnChain U.S. Government Money Fund (FOBXX).
+tagline: Global asset manager issuing tokenized money funds
+page: https://lumenloop.com/projects/franklin-templeton
+logo: https://lumenloop.com/projects/franklin-templeton/logo
 links:
   website:
-    - franklintempleton.com
+    - https://franklintempleton.com
   x:
-    - fti_us
+    - https://x.com/fti_us
   github:
-    - github.com/franklintempleton
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Asset Management
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a252b8-33a4-7553-8e67-f1a0371783a0/logo/7aeb9a14d980c810/2026-12-09T17-48-44-149Z-9f610fe8467a74e5.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/franklintempleton
+related:
+  -
+    project: benji
+    relation: has_part

@@ -1,56 +1,31 @@
-title: SAW
-type: project
-status: unknown
-page: lumenloop.com/projects/saw
-other_names:
+slug: saw
+name: SAW
+also_known_as:
   - Formal VerSo
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Security
+  - Smart Contracts
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: A semi-automated tool for Formal Verification of Soroban contracts using the Software Analysis Workbench (SAW).
+tagline: Semi-automated formal verification tool for Soroban
+page: https://lumenloop.com/projects/saw
+logo: https://lumenloop.com/projects/saw/logo
 links:
   website:
-    - saw.galois.com
-  x: []
+    - https://saw.galois.com
   github:
-    - github.com/galoisinc/formal-verso
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/saw/saw-github_avatar-tof4vz.webp
-  icon: https://media.lumenloop.com/projects/saw/saw-github_avatar-tof4vz.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-    - 23
-    - 27
-  awarded_total: 249700
-  submission_urls:
-    - communityfund.stellar.org/submissions/recSrr56oFNwtem56
-    - communityfund.stellar.org/submissions/recY8VYgnjVw1jIBz
-    - communityfund.stellar.org/submissions/recWlKfh0BaVkHuXD
-  total_paid_usd: 249700
-funding: []
-parts: []
-relations: []
+    - https://github.com/galoisinc/formal-verso
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+      - 'SCF #23'
+      - 'SCF #27'
+    amount_usd: 249700
+    link: https://lumenloop.com/projects/saw

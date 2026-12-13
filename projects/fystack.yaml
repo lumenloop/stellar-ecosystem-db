@@ -1,56 +1,36 @@
-title: Fystack
+slug: fystack
+name: Fystack
 type: project
+category: Infrastructure & Services
+tags:
+  - Custody
+  - Payments
+  - Payouts
+  - Stablecoins
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/fystack
-other_names: null
-parent: null
+based_in: Singapore
+regions:
+  - Global
 description: Fystack is an open platform for stablecoin wallets, payments and payouts built on MPC key management. Its open-source Stellar MPC wallet splits signing across three mpcium nodes with a 2-of-3 threshold, and the published build runs on Stellar testnet.
+tagline: Open-source MPC stablecoin wallet and payout platform
+page: https://lumenloop.com/projects/fystack
+logo: https://lumenloop.com/projects/fystack/logo
 links:
   website:
-    - fystack.io
+    - https://fystack.io
   x:
-    - fystack
+    - https://x.com/fystack
   github:
-    - github.com/fystack
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://github.com/fystack
   blog:
-    - fystack.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Custody
-    - Payments
-    - Payouts
-    - Stablecoins
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: Singapore
-images:
-  logo: https://media.lumenloop.com/projects/01a23096-d342-70c1-8f6c-d5ec3f0f1fa5/logo/f223d4103e9b9269/2026-12-06T07-56-47-853Z-36e6be044fe4a43d.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
+    - https://fystack.io/blog
 parts:
   -
     slug: stellar-mpc-wallet
     name: Stellar MPC Wallet
     kind: product
-    status: active
-    one_liner: Open-source self-hosted MPC wallet for Stellar using 2-of-3 threshold signing; testnet reference build.
-    parent_part: null
-relations: []
+    tagline: Open-source self-hosted 2-of-3 threshold MPC wallet
+    links:
+      github:
+        - https://github.com/fystack/stellar-wallet

@@ -1,54 +1,31 @@
-title: Figo
+slug: figo
+name: Figo
 type: project
+category: Applications
+tags:
+  - Financial Inclusion
+  - Payments
+  - Ramps
+  - Stablecoins
+  - Wallet Infrastructure
+  - Yield
 status: unknown
-page: lumenloop.com/projects/figo
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Fintech platform providing a free virtual Visa card and US dollar account (routing number + IBAN) for global workers, freelancers, and creators across 50+ countries. Built on Stellar for settlement with USDC stablecoins, fiat on/off-ramp via SEP-24 and MoneyGram cash pickup at 350,000+ locations worldwide, and DeFi yield on idle balances through Soroban smart contract integrations.
+tagline: USD accounts, virtual Visa cards, and USDC yield
+page: https://lumenloop.com/projects/figo
+logo: https://lumenloop.com/projects/figo/logo
 links:
   website:
-    - spendfigo.com
+    - https://spendfigo.com
   x:
-    - spendfigo
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Financial Inclusion
-    - Payments
-    - Ramps
-    - Stablecoins
-    - Wallet Infrastructure
-    - Yield
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0282-70cc-b446-221873823691/logo/b069c4343e1ff4f9/2026-12-06T09-10-28-267Z-aa8189dea8e2811d.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 75000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recP5ymj034BApy8s
-  total_paid_usd: 75000
-funding: []
-parts: []
-relations: []
+    - https://x.com/spendfigo
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 75000
+    link: https://lumenloop.com/projects/figo

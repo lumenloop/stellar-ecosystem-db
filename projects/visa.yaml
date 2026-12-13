@@ -1,47 +1,24 @@
-title: Visa
+slug: visa
+name: Visa
 type: institution
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Institutions
+  - Payments
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/visa
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Visa is a global payments network supporting card and cross-border settlement across more than 200 countries and territories. Its stablecoin settlement platform enables issuers and acquirers to settle obligations in USDC, EURC, and other regulated stablecoins.
+tagline: Global payments network with stablecoin settlement
+page: https://lumenloop.com/projects/visa
+logo: https://lumenloop.com/projects/visa/logo
 links:
   website:
-    - visa.com
+    - https://visa.com
   x:
-    - visa
+    - https://x.com/visa
   github:
-    - github.com/visa
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Cross-Border Payments
-    - Institutions
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a252b8-345c-76cd-bc5a-b9109cbe8ff2/logo/5946308f457455c6/2026-12-13T18-58-49-593Z-129161500c8e5056.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/visa

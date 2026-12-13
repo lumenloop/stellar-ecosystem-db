@@ -1,67 +1,48 @@
-title: BIM
-type: project
-status: operating
-page: lumenloop.com/projects/bim
-other_names:
+slug: bim
+name: BIM
+also_known_as:
   - BIM Exchange
   - BIM Finance
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Bridges
+  - DeFi
+  - Trading
+  - Yield
+status: operating
+regions:
+  - Global
 description: BIM Exchange is a DeFi aggregator for buying, selling, swapping, bridging and staking crypto from one interface. It compares routes across DEXs, aggregators and bridges to pick the best one for each trade, and offers auto-compounding yield vaults.
+tagline: DeFi swap and bridge aggregator with yield vaults
+page: https://lumenloop.com/projects/bim
+logo: https://lumenloop.com/projects/bim/logo
 links:
   website:
-    - bim.finance
+    - https://bim.finance
   x:
-    - bim_exchange
+    - https://x.com/bim_exchange
   github:
-    - github.com/bim-finance-org
+    - https://github.com/bim-finance-org
   discord:
-    - discord.gg/3SYQe4aWGc
+    - https://discord.gg/3SYQe4aWGc
   telegram:
-    - t.me/+q08t_c_d0-uwotlk
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+q08t_c_d0-uwotlk
   linkedin:
-    - linkedin.com/company/bim-exchange
-  farcaster: []
+    - https://linkedin.com/company/bim-exchange
   docs:
-    - docs.bim.finance
+    - https://docs.bim.finance
   blog:
-    - blog.bim.finance
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-    - DeFi
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/01a1da4c-f0e7-796b-8d4a-b43275af4b8e/icon/ffab851455bf65f0/2026-12-10T03-08-31-834Z-602489630e79b9c7.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-    - 45
-  awarded_total: 147300
-  submission_urls:
-    - communityfund.stellar.org/submissions/recgzZFtZCFOEqJEi
-    - communityfund.stellar.org/submissions/recMWcSVJ3u1AoGy2
-  total_paid_usd: 147300
-funding: []
-parts: []
-relations:
+    - https://blog.bim.finance
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+      - 'SCF #45'
+    amount_usd: 147300
+    link: https://lumenloop.com/projects/bim
+related:
+  -
+    project: tokeshare
     relation: affiliated_with
-    source_part: null
-    target: tokeshare
-    target_part: null

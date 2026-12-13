@@ -1,48 +1,24 @@
-title: Forge
+slug: forge
+name: Forge
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - RPC
 status: shut_down
-page: lumenloop.com/projects/forge
-other_names: null
-parent: null
+based_in: Georgia
+regions:
+  - Global
 description: Streamlining Horizon API and Soroban RPC node deployment and management.
+tagline: Horizon API and Soroban RPC node deployment tool
+page: https://lumenloop.com/projects/forge
 links:
   website:
-    - forgerpc.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - RPC
-  operating_region:
-    - Global
-  based_in: Georgia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-  awarded_total: 39630
-  submission_urls:
-    - communityfund.stellar.org/submissions/recHPx4sYDpySiM0H
-  total_paid_usd: 39630
-funding: []
-parts: []
-relations: []
+    - https://forgerpc.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #25'
+    amount_usd: 39630
+    link: https://lumenloop.com/projects/forge

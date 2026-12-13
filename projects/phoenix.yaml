@@ -1,66 +1,39 @@
-title: Phoenix
+slug: phoenix
+name: Phoenix
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
 status: unknown
-page: lumenloop.com/projects/phoenix
-other_names: null
-parent: null
+based_in: Germany
+regions:
+  - Global
 description: Phoenix's AMM enables decentralized swaps of crypto assets and is the first of a full suite of synergistic DeFi protocols.
+tagline: Decentralized AMM protocol for token swaps
+page: https://lumenloop.com/projects/phoenix
+logo: https://lumenloop.com/projects/phoenix/logo
 links:
   website:
-    - phoenix-hub.io
+    - https://phoenix-hub.io
   x:
-    - phoenixdefihub
+    - https://x.com/phoenixdefihub
   github:
-    - github.com/phoenix-protocol-group
+    - https://github.com/phoenix-protocol-group
   discord:
-    - discord.gg/yWqJwJ4yza
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Germany
-images:
-  avatar: https://media.lumenloop.com/projects/phoenix/github_avatar.png
-  icon: https://media.lumenloop.com/projects/phoenix/github_avatar.png
-  logo: https://media.lumenloop.com/projects/phoenix/logo.png
-  og_image: https://media.lumenloop.com/projects/phoenix/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Auditing Report Hardening Blockchain Security with Formal Methods for Phoenix DeFi Hub
-      url: sorobansecurity.com/report/21
-      date: '2024-05-02'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-    - 20
-    - 25
-    - Liquidity Award - '24 Q1
-  awarded_total: 394500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recLOzDpEMgJWDbTe
-    - communityfund.stellar.org/submissions/recyJLOWkdnsGtimI
-    - communityfund.stellar.org/submissions/recI6IVWB26SsKBbx
-    - communityfund.stellar.org/submissions/recW43Bu8M9c0Mb0p
-  total_paid_usd: 394500
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/yWqJwJ4yza
+audits:
+  -
+    auditor: Veridise
+    date: '2024-05-02'
+    url: https://sorobansecurity.com/report/21
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+      - 'SCF #20'
+      - 'SCF #25'
+      - Liquidity Award - '24 Q1
+    amount_usd: 394500
+    link: https://lumenloop.com/projects/phoenix

@@ -1,64 +1,31 @@
-title: Bitt
+slug: bitt
+name: Bitt
 type: project
+category: Infrastructure & Services
+tags:
+  - CBDC
+  - Institutions
 status: unknown
-page: lumenloop.com/projects/bitt
-other_names: null
-parent: null
+based_in: Barbados
+regions:
+  - Global
+  - Latin America
 description: Bitt enables central banks and financial institutions to adopt digital currencies through its Digital Currency Management System, supporting economic growth and financial inclusion via blockchain solutions.
+tagline: Digital currency management system for central banks
+page: https://lumenloop.com/projects/bitt
+logo: https://lumenloop.com/projects/bitt/logo
 links:
   website:
-    - bitt.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://bitt.com
   youtube:
-    - youtube.com/channel/ucmqwfiexq8hn_ohsnmu2r6w
+    - https://youtube.com/channel/ucmqwfiexq8hn_ohsnmu2r6w
   linkedin:
-    - linkedin.com/company/bittglobal
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bittglobal
   blog:
-    - bitt.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - CBDC
-    - Institutions
-  operating_region:
-    - Global
-    - Latin America
-  based_in: Barbados
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-27b3-7122-b2cb-cc23385c8d2e/logo/f95b8b0ba40605b8/2026-12-13T18-58-32-664Z-8ed56b89e7da356f.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://bitt.com/blog
 funding:
   -
-    id: 01a26beb-8ab0-7753-ba33-7596672ba0c0
-    program: enterprise_fund
-    recipient: Bitt
-    title: $5M Enterprise Fund investment
-    summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in Bitt in late 2021 to support digital currency infrastructure for central banks and financial institutions.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2022-01-25'
     amount_usd: 5000000
-    undisclosed: false
-    announced_on: '2022-01-25'
-    standing: active
-    acquirer: null
-    note: Named on the Q4 2021 quarterly review.
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-      - lumenloop.com/media/stellar-development-foundation-q4-2021-review?t=0
-parts: []
-relations: []
+    link: https://stellar.org/enterprise-fund/portfolio

@@ -1,44 +1,17 @@
-title: KALIEN
+slug: kalien
+name: KALIEN
 type: project
+category: Applications
+tags:
+  - Gaming
+  - Privacy
 status: unknown
-page: lumenloop.com/projects/kalien
-other_names: null
-parent: null
+regions:
+  - Global
 description: 'Deterministic Asteroids arcade game demonstrating zero-knowledge proofs on Stellar: gameplay runs off-chain and a ZK proof of the final score is verified on-chain using Protocol 25''s cryptographic primitives.'
+tagline: Arcade game verifying scores with zero-knowledge proofs
+page: https://lumenloop.com/projects/kalien
+logo: https://lumenloop.com/projects/kalien/logo
 links:
   website:
-    - kalien.xyz
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Gaming
-    - Privacy
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/kalien/kalien-favicon-tgb2nr.webp
-  og_image: https://media.lumenloop.com/projects/kalien/kalien-og-tgb2nq.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://kalien.xyz

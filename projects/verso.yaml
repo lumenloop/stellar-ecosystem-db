@@ -1,55 +1,34 @@
-title: VERSO
-type: project
-status: unknown
-page: lumenloop.com/projects/verso
-other_names:
+slug: verso
+name: VERSO
+also_known_as:
   - Versotek
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Stablecoins
+  - Trading
+status: unknown
+based_in: Peru
+regions:
+  - Latin America
 description: VERSO is a stablecoin exchange in Peru where individuals and businesses buy and sell USDC and USDT with soles or US dollars, with services for importers, exporters and supplier payments abroad.
+tagline: Peruvian USDC and USDT exchange for soles and USD
+page: https://lumenloop.com/projects/verso
+logo: https://lumenloop.com/projects/verso/logo
 links:
   website:
-    - versotek.io
-  x: []
+    - https://versotek.io
   github:
-    - github.com/wildorap
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/wildorap
   linkedin:
-    - linkedin.com/company/versotek
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Stablecoins
-    - Trading
-  operating_region:
-    - Latin America
-  based_in: Peru
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-169e-71bc-8754-6e2167a81078/logo/e1689709ed3463d1/2026-12-10T03-18-09-230Z-48add5bc22837775.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 110000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4pEX17tlzuaaex
-  total_paid_usd: 110000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/versotek
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 110000
+    link: https://lumenloop.com/projects/verso

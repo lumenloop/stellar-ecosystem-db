@@ -1,53 +1,30 @@
-title: Yellow Card
+slug: yellow-card
+name: Yellow Card
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/yellow-card
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Africa
+  - Asia Pacific
+  - Latin America
 description: Yellow Card is a pan-African fintech company operating across 20 countries, providing secure and cost-effective methods for individuals and businesses to buy and sell cryptocurrencies like BTC, ETH, USDT, USDC, and PYUSD using local currencies. In 2024, Yellow Card integrated USD Coin (USDC) on the Stellar network, enabling users to conduct near-instant, low-cost cross-border transactions across Africa.
+tagline: Pan-African stablecoin and crypto ramp platform
+page: https://lumenloop.com/projects/yellow-card
+logo: https://lumenloop.com/projects/yellow-card/logo
 links:
   website:
-    - yellowcard.io
+    - https://yellowcard.io
   x:
-    - yellowcard_app
+    - https://x.com/yellowcard_app
   github:
-    - github.com/yellowcardfinancial
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/yellowcardfinancial
   linkedin:
-    - linkedin.com/company/yellowcardapp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/yellowcardapp
   blog:
-    - yellowcard.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Latin America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/yellow-card/github_avatar.png
-  icon: https://media.lumenloop.com/projects/yellow-card/favicon.png
-  og_image: https://media.lumenloop.com/projects/yellow-card/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://yellowcard.io/blog

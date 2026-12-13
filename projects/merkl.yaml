@@ -1,53 +1,34 @@
-title: Merkl
+slug: merkl
+name: Merkl
 type: project
+category: Infrastructure & Services
+tags:
+  - Trading
 status: operating
-page: lumenloop.com/projects/merkl
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Onchain distribution infrastructure used by 250+ companies including Circle, PayPal, and Coinbase to send yield, dividends, and rewards onchain.
+tagline: On-chain yield, dividend, and reward distribution
+page: https://lumenloop.com/projects/merkl
+logo: https://lumenloop.com/projects/merkl/logo
 links:
   website:
-    - merkl.xyz
+    - https://merkl.xyz
   x:
-    - merkl_xyz
+    - https://x.com/merkl_xyz
   github:
-    - github.com/angleprotocol/merkl-contracts
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/angleprotocol/merkl-contracts
   docs:
-    - docs.merkl.xyz
+    - https://docs.merkl.xyz
   blog:
-    - merkl.xyz/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Trading
-  operating_region:
-    - Global
-  based_in: France
-images:
-  icon: https://media.lumenloop.com/projects/merkl/merkl-favicon-tgb2nv.webp
-  logo: https://media.lumenloop.com/projects/merkl/merkl-logo-tgb2nt.svg
-  og_image: https://media.lumenloop.com/projects/merkl/merkl-og-tgb2nt.webp
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: 'Merkl Stellar Contracts: Smart Contract Assessment'
-      url: developers.merkl.xyz/merkl-stellar-audit-halborn-2026.pdf
-      date: '2026-05-06'
-      auditor: Halborn
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://merkl.xyz/blog
+audits:
+  -
+    auditor: Halborn
+    date: '2026-05-06'
+    url: https://developers.merkl.xyz/merkl-stellar-audit-halborn-2026.pdf
+related:
+  -
+    project: gami-labs
+    relation: used_by

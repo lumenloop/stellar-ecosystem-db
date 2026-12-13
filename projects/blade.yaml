@@ -1,60 +1,39 @@
-title: Blade
-type: project
-status: unknown
-page: lumenloop.com/projects/blade
-other_names:
+slug: blade
+name: Blade
+also_known_as:
   - 'Blade: TradFi to DeFi Bridge'
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Real-World Assets
+  - Tokenization
+status: unknown
+based_in: Argentina
+regions:
+  - Global
 description: Blade Labs utilizes Stellar & Soroban to offer a suite for enterprises to tokenize RWA's, facilitating a transition to DeFi.
+tagline: Enterprise RWA tokenization suite for Soroban DeFi
+page: https://lumenloop.com/projects/blade
+logo: https://lumenloop.com/projects/blade/logo
 links:
   website:
-    - bladelabs.io
+    - https://bladelabs.io
   x:
-    - bladelabs_
+    - https://x.com/bladelabs_
   github:
-    - github.com/blade-labs
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/blade-labs
   youtube:
-    - youtube.com/@BladeLabsOfficial
+    - https://youtube.com/@BladeLabsOfficial
   linkedin:
-    - linkedin.com/company/blade-group
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/blade-group
   blog:
-    - bladelabs.io/blog
-    - blog.zeroh.io
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Argentina
-images:
-  avatar: https://media.lumenloop.com/projects/blade/github_avatar.png
-  icon: https://media.lumenloop.com/projects/blade/apple_touch.png
-  logo: https://media.lumenloop.com/projects/blade/logo.png
-  og_image: https://media.lumenloop.com/projects/blade/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recggPol2z3X8Ndoi
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://bladelabs.io/blog
+    - https://blog.zeroh.io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #25'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/blade

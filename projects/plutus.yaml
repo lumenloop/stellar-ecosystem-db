@@ -1,51 +1,25 @@
-title: Plutus
+slug: plutus
+name: Plutus
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - NFTs
+  - Tokenization
 status: shut_down
-page: lumenloop.com/projects/plutus
-other_names: null
-parent: null
+regions:
+  - Global
 description: Build infrastructure and sample application for conditional NFT ownership to enable use cases like rental, mortgage, and lending.
+tagline: Conditional NFT ownership infrastructure for DeFi
+page: https://lumenloop.com/projects/plutus
+logo: https://lumenloop.com/projects/plutus/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/mavenarchive/stelien
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - NFTs
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/plutus/apple_touch.png
-  logo: https://media.lumenloop.com/projects/plutus/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-  awarded_total: 98600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUIdWohR9eqJIg8
-  total_paid_usd: 98600
-funding: []
-parts: []
-relations: []
+    - https://github.com/mavenarchive/stelien
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+    amount_usd: 98600
+    link: https://lumenloop.com/projects/plutus

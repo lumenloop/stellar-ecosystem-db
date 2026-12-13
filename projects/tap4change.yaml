@@ -1,53 +1,31 @@
-title: TAP4Change
+slug: tap4change
+name: TAP4Change
 type: project
+category: Applications
+tags:
+  - Humanitarian Aid
+  - Payments
 status: unknown
-page: lumenloop.com/projects/tap4change
-other_names: null
-parent: null
+based_in: Australia
+regions:
+  - Asia Pacific
 description: The social micro-funding platform that makes the Donation Experience (DX) attractive to the younger generations.
+tagline: Social micro-funding and charitable donation platform
+page: https://lumenloop.com/projects/tap4change
+logo: https://lumenloop.com/projects/tap4change/logo
 links:
   website:
-    - tap4change.org
+    - https://tap4change.org
   x:
-    - t4c_app
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/t4c_app
   linkedin:
-    - linkedin.com/company/tap4change
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/tap4change
   blog:
-    - tap4change.org/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Humanitarian Aid
-    - Payments
-  operating_region:
-    - Asia Pacific
-  based_in: Australia
-images:
-  icon: https://media.lumenloop.com/projects/tap4change/favicon.png
-  logo: https://media.lumenloop.com/projects/tap4change/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 21
-  awarded_total: 73280
-  submission_urls:
-    - communityfund.stellar.org/submissions/recX2xrCk7WLPVew0
-  total_paid_usd: 80608
-funding: []
-parts: []
-relations: []
+    - https://tap4change.org/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #21'
+    amount_usd: 73280
+    link: https://lumenloop.com/projects/tap4change

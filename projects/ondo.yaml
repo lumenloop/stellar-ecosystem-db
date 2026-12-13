@@ -1,58 +1,33 @@
-title: Ondo
+slug: ondo
+name: Ondo
 type: project
+category: Financial Protocols
+tags:
+  - Real-World Assets
+  - Stablecoins
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/ondo
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Ondo Finance delivers institutional-grade tokenized real-world assets (RWAs) onchain. Products include USDY (a yield-bearing stablecoin backed by US Treasuries), OUSG (tokenized US Treasuries), and Ondo Global Markets (tokenized stocks and ETFs), available across multiple blockchains including Stellar.
+tagline: Tokenized U.S. Treasuries, stocks, and USDY issuer
+page: https://lumenloop.com/projects/ondo
+logo: https://lumenloop.com/projects/ondo/logo
 links:
   website:
-    - ondo.finance
+    - https://ondo.finance
   x:
-    - ondofinance
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://x.com/ondofinance
   blog:
-    - blog.ondo.finance
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Real-World Assets
-    - Stablecoins
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/ondo/ondo-favicon-tgb2o1.ico
-  og_image: https://media.lumenloop.com/projects/ondo/ondo-og-tgb2o0.webp
-mainnet:
-  tokens:
-    -
-      code: USDY
-      issuer: GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6
-      decimals: 7
-  audits: []
-is_scf: false
-scf: null
-funding: []
+    - https://blog.ondo.finance
+tokens:
+  -
+    code: USDY
+    issuer: GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6
 parts:
   -
     slug: usdy
     name: USDY
     kind: product
-    status: active
-    one_liner: Tokenized note secured by short-term U.S. Treasuries and bank demand deposits.
-    parent_part: null
-relations: []
+    tagline: Yield-bearing note backed by U.S. Treasuries and deposits

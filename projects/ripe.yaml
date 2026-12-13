@@ -1,59 +1,38 @@
-title: Ripe
+slug: ripe
+name: Ripe
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Remittances
 status: unknown
-page: lumenloop.com/projects/ripe
-other_names: null
-parent: null
+based_in: Philippines
+regions:
+  - Asia Pacific
 description: Ripe is a crypto payment platform that converts digital assets into local currencies, enabling seamless payments through existing e-wallet systems like GCash and PayNow across Southeast Asia.
+tagline: Crypto-to-e-wallet payments across Southeast Asia
+page: https://lumenloop.com/projects/ripe
+logo: https://lumenloop.com/projects/ripe/logo
 links:
   website:
-    - ripe.money
+    - https://ripe.money
   x:
-    - paywithripe
+    - https://x.com/paywithripe
   github:
-    - github.com/ripe-money
-  discord: []
+    - https://github.com/ripe-money
   telegram:
-    - t.me/ripemoney
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/ripemoney
   linkedin:
-    - linkedin.com/company/ripemoney
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/ripemoney
   blog:
-    - ripe.money/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Remittances
-  operating_region:
-    - Asia Pacific
-  based_in: Philippines
-images:
-  avatar: https://media.lumenloop.com/projects/ripe/github_avatar.png
-  icon: https://media.lumenloop.com/projects/ripe/apple_touch.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 15
-    - 17
-  awarded_total: 250000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec52b54tNWXJ3tI3
-    - communityfund.stellar.org/submissions/reczm3NWCRztmpQAK
-  total_paid_usd: 100000
-funding: []
-parts: []
-relations: []
+    - https://ripe.money/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #15'
+      - 'SCF #17'
+    amount_usd: 250000
+    link: https://lumenloop.com/projects/ripe

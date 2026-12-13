@@ -1,54 +1,33 @@
-title: Nethermind
+slug: nethermind
+name: Nethermind
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Bridges
+  - Privacy
 status: operating
-page: lumenloop.com/projects/nethermind
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Global
 description: Nethermind is a leading blockchain research and software engineering company building core infrastructure for decentralized systems. On Stellar, Nethermind delivers ZK infrastructure including Stellar Private Payments (SPP) — a privacy-preserving payment protocol — a Stellar ↔ Wormhole cross-chain bridge, and a RISC Zero ZK verifier.
+tagline: Blockchain engineering firm building ZK and bridge tech
+page: https://lumenloop.com/projects/nethermind
+logo: https://lumenloop.com/projects/nethermind/logo
 links:
   website:
-    - nethermind.io
+    - https://nethermind.io
   x:
-    - nethermind
+    - https://x.com/nethermind
   github:
-    - github.com/nethermindeth
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/nethermindeth
   linkedin:
-    - linkedin.com/company/nethermind
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Bridges
-    - Privacy
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/nethermind/nethermind-github_avatar-tgb1iu.webp
-  icon: https://media.lumenloop.com/projects/nethermind/nethermind-github_avatar-tgb1iu.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
+    - https://linkedin.com/company/nethermind
 parts:
   -
     slug: stellar-private-payments
     name: Stellar Private Payments
     kind: product
-    status: active
-    one_liner: Open-source Circom and BN254 Groth16 shielded UTXO pool reference implementation for Stellar with Association Set Providers, Global View Keys, and post-quantum X-Wing memo encryption.
-    parent_part: null
-relations: []
+    tagline: Open-source Groth16 shielded UTXO privacy pool reference
+    links:
+      github:
+        - https://github.com/nethermindeth/stellar-private-payments

@@ -1,50 +1,27 @@
-title: TRAK
-type: project
-status: unknown
-page: lumenloop.com/projects/trak
-other_names:
+slug: trak
+name: TRAK
+also_known_as:
   - Ayadee TRAK
-parent: null
+type: project
+category: Applications
+tags:
+  - Supply Chain
+status: unknown
+regions:
+  - Global
 description: Record product's path through the supply chain on every step from factory to retail purchase.
+tagline: Factory-to-retail product supply chain tracking app
+page: https://lumenloop.com/projects/trak
+logo: https://lumenloop.com/projects/trak/logo
 links:
   website:
-    - trak.id
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://trak.id
   linkedin:
-    - linkedin.com/in/peterjohnson/,https://www.linkedin.com/in/matthew-walker-16384a20/,https://www.linkedin.com/in/salvador-deleon/,https://www.linkedin.com/in/marie-lend%c4%9blov%c3%a1-634561143
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Supply Chain
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/trak/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 6
-  awarded_total: 16737
-  submission_urls:
-    - communityfund.stellar.org/submissions/recJBwJZzLVSH5ppK
-  total_paid_usd: 16737.09
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/in/peterjohnson/,https://www.linkedin.com/in/matthew-walker-16384a20/,https://www.linkedin.com/in/salvador-deleon/,https://www.linkedin.com/in/marie-lend%c4%9blov%c3%a1-634561143
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #6'
+    amount_usd: 16737
+    link: https://lumenloop.com/projects/trak

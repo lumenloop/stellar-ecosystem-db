@@ -1,58 +1,41 @@
-title: Kutana
-type: project
-status: operating
-page: lumenloop.com/projects/kutana
-other_names:
+slug: kutana
+name: Kutana
+also_known_as:
   - Kutana Pay
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Stablecoins
+  - Supply Chain
+status: operating
+based_in: United Kingdom
+regions:
+  - Africa
 description: Kutana is a B2B cross-border trade and payments platform for African SMEs and exporters. Its Trade Secure product combines milestone-based smart escrow with embedded goods-in-transit insurance, alongside trade-based working capital, dispute resolution and stablecoin-backed multi-currency wallets.
+tagline: African B2B trade payments with smart contract escrow
+page: https://lumenloop.com/projects/kutana
+logo: https://lumenloop.com/projects/kutana/logo
 links:
   website:
-    - kutanapay.com
+    - https://kutanapay.com
   x:
-    - kutanapay
+    - https://x.com/kutanapay
   github:
-    - github.com/kutana-technologies
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/kutana-technologies
   youtube:
-    - youtube.com/@KutanaTechnologies
+    - https://youtube.com/@KutanaTechnologies
   linkedin:
-    - linkedin.com/company/kutana-tech
-  farcaster: []
-  docs: []
-  blog: []
+    - https://linkedin.com/company/kutana-tech
   other:
-    - play.google.com/store/apps/details?id=com.kutana.kutana
+    - https://play.google.com/store/apps/details?id=com.kutana.kutana
   instagram:
-    - kutanatech
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Stablecoins
-    - Supply Chain
-  operating_region:
-    - Africa
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-1560-7946-8db6-565f7c973313/logo/7b62826be31e665b/2026-12-09T23-44-02-357Z-c51d8357cfe6a425.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 97000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recaa25kn96XQ8q8f
-  total_paid_usd: 58200
-funding: []
-parts: []
-relations: []
+    - https://www.instagram.com/kutanatech
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 97000
+    link: https://lumenloop.com/projects/kutana

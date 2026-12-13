@@ -1,51 +1,33 @@
-title: Keystone
+slug: keystone
+name: Keystone
 type: project
+category: Applications
+tags:
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/keystone
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Keystone is a hardware wallet that supports a wide range of cryptocurrencies.
+tagline: Multi-cryptocurrency hardware wallet
+page: https://lumenloop.com/projects/keystone
+logo: https://lumenloop.com/projects/keystone/logo
 links:
   website:
-    - keyst.one
+    - https://keyst.one
   x:
-    - keystonewallet
+    - https://x.com/keystonewallet
   github:
-    - github.com/keystonehq
+    - https://github.com/keystonehq
   discord:
-    - keyst.one/discord
+    - https://keyst.one/discord
   telegram:
-    - t.me/keystonewallet
+    - https://t.me/keystonewallet
   reddit:
-    - r/keystonewallet
-  medium: []
+    - https://reddit.com/r/keystonewallet
   youtube:
-    - youtube.com/channel/ucareidawwyppcywgonunf7g
+    - https://youtube.com/channel/ucareidawwyppcywgonunf7g
   linkedin:
-    - linkedin.com/company/keystonewallet
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/keystonewallet
   blog:
-    - blog.keyst.one
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/keystone/github_avatar.png
-  icon: https://media.lumenloop.com/projects/keystone/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.keyst.one

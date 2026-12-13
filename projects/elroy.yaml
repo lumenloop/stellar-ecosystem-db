@@ -1,52 +1,26 @@
-title: Elroy
+slug: elroy
+name: Elroy
 type: project
+category: Applications
+tags:
+  - Payments
 status: shut_down
-page: lumenloop.com/projects/elroy
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Latin America
+  - North America
 description: Banking services without credit checks, offering free debit cards, no hidden fees, and compatibility with Apple Pay and Google Pay.
+tagline: No-credit-check banking and debit card services
+page: https://lumenloop.com/projects/elroy
+logo: https://lumenloop.com/projects/elroy/logo
 links:
-  website: []
   x:
-    - myelroyapp
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://x.com/myelroyapp
   instagram:
-    - myelroyapp
+    - https://instagram.com/myelroyapp
   tiktok:
-    - myelroy
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-  operating_region:
-    - Latin America
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/elroy/apple_touch.png
-  logo: https://media.lumenloop.com/projects/elroy/logo.png
-  og_image: https://media.lumenloop.com/projects/elroy/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://tiktok.com/@myelroy
+related:
   -
+    project: boss-money
     relation: affiliated_with
-    source_part: null
-    target: boss-money
-    target_part: null

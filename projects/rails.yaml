@@ -1,50 +1,27 @@
-title: Rails
+slug: rails
+name: Rails
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Institutions
+  - Trading
 status: operating
-page: lumenloop.com/projects/rails
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: Institutional-grade liquidity infrastructure on Stellar. Provides regulated vaults for crypto derivatives with high-speed settlement and on-chain verification.
+tagline: Regulated liquidity vaults for crypto derivatives
+page: https://lumenloop.com/projects/rails
+logo: https://lumenloop.com/projects/rails/logo
 links:
   website:
-    - rails.xyz
+    - https://rails.xyz
   x:
-    - rails_xyz
-  github: []
+    - https://x.com/rails_xyz
   discord:
-    - discord.gg/rails
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/rails
   linkedin:
-    - linkedin.com/company/railsxyz
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/railsxyz
   blog:
-    - blog.rails.xyz
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Institutions
-    - Trading
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  icon: https://media.lumenloop.com/projects/rails/favicon.ico
-  logo: https://media.lumenloop.com/projects/rails/logo.svg
-  og_image: https://media.lumenloop.com/projects/rails/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.rails.xyz

@@ -1,64 +1,44 @@
-title: New World Savings
-type: project
-status: unknown
-page: lumenloop.com/projects/nws
-other_names:
+slug: nws
+name: New World Savings
+also_known_as:
   - Upwealth
   - NWS
   - New World Savings, Inc.
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - APIs
+  - Custody
+  - DeFi
+  - Institutions
+  - Security
+  - Trading
+status: unknown
+based_in: France
+regions:
+  - North America
 description: AI-powered investment and asset management platform on Stellar, offering tokenized portfolio strategies with automated compliance and reporting.
+tagline: AI-powered tokenized portfolio and asset management
+page: https://lumenloop.com/projects/nws
+logo: https://lumenloop.com/projects/nws/logo
 links:
   website:
-    - nwsinc.tech
+    - https://nwsinc.tech
   x:
-    - upwealth_io
+    - https://x.com/upwealth_io
   github:
-    - github.com/wealthsquare
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/wealthsquare
   youtube:
-    - youtube.com/channel/UC5c_BF02VdoXiX1u3x6CW6g
+    - https://youtube.com/channel/UC5c_BF02VdoXiX1u3x6CW6g
   linkedin:
-    - linkedin.com/company/up-wealth
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/up-wealth
   instagram:
-    - upwealth_invest
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - APIs
-    - Custody
-    - DeFi
-    - Institutions
-    - Security
-    - Trading
-  operating_region:
-    - North America
-  based_in: France
-images:
-  icon: https://media.lumenloop.com/projects/upwealth/favicon.ico
-  logo: https://media.lumenloop.com/projects/upwealth/logo.svg
-  og_image: https://media.lumenloop.com/projects/upwealth/og.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 88000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDz5i2AzFOneh4t
-  total_paid_usd: 89894.13
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/upwealth_invest
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 88000
+    link: https://lumenloop.com/projects/nws

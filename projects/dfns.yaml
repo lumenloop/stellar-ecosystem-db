@@ -1,56 +1,39 @@
-title: DFNS
-type: project
-status: operating
-page: lumenloop.com/projects/dfns
-other_names:
+slug: dfns
+name: DFNS
+also_known_as:
   - Dfns Stellar Support
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Custody
+  - Wallet Infrastructure
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Dfns is a MPC wallet as a service platform, supporting banks, fintechs, tokenization platforms and more.
+tagline: MPC wallet-as-a-service platform for fintechs and banks
+page: https://lumenloop.com/projects/dfns
+logo: https://lumenloop.com/projects/dfns/logo
 links:
   website:
-    - dfns.co
+    - https://dfns.co
   x:
-    - dfnshq
+    - https://x.com/dfnshq
   github:
-    - github.com/dfns
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/dfns
   linkedin:
-    - linkedin.com/company/dfnshq
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/dfnshq
   blog:
-    - dfns.co/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Custody
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/dfns/github_avatar.png
-  icon: https://media.lumenloop.com/projects/dfns/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/dfns/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-  awarded_total: 25000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reciEIStd1IvAErh8
-  total_paid_usd: 25000
-funding: []
-parts: []
-relations: []
+    - https://dfns.co/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #25'
+    amount_usd: 25000
+    link: https://lumenloop.com/projects/dfns
+related:
+  -
+    project: m1x-global
+    relation: used_by

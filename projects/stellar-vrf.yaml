@@ -1,49 +1,24 @@
-title: Stellar-VRF
+slug: stellar-vrf
+name: Stellar-VRF
 type: project
+category: Developer Tooling
+tags:
+  - Oracles
+  - SDKs
+  - Security
 status: operating
-page: lumenloop.com/projects/stellar-vrf
-other_names: null
-parent: null
+regions:
+  - Global
 description: Stellar-VRF is a verifiable randomness oracle for Soroban smart contracts. Contracts request a random value, an oracle returns a BLS12-381 proof anchored to the drand beacon, and the contract verifies the proof on-chain before accepting the result.
+tagline: Verifiable randomness oracle for Soroban smart contracts
+page: https://lumenloop.com/projects/stellar-vrf
 links:
-  website: []
-  x: []
   github:
-    - github.com/nibrasd/stellar-vrf
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Oracles
-    - SDKs
-    - Security
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recHHh2SgBoGOtcZ3
-  total_paid_usd: 50500
-funding: []
-parts: []
-relations: []
+    - https://github.com/nibrasd/stellar-vrf
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/stellar-vrf

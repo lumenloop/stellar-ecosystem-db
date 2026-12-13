@@ -1,55 +1,33 @@
-title: YieldBack.Cash
+slug: yieldback-cash
+name: YieldBack.Cash
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Smart Contracts
+  - Trading
+  - Yield
 status: unknown
-page: lumenloop.com/projects/yieldback-cash
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: Interest-rate trading protocol that splits a yield-bearing vault share into a principal token, which works like a zero-coupon bond with a fixed rate, and a yield token that collects the variable yield, with a market for trading both until maturity.
+tagline: Interest-rate protocol splitting principal and yield
+page: https://lumenloop.com/projects/yieldback-cash
+logo: https://lumenloop.com/projects/yieldback-cash/logo
 links:
   website:
-    - yieldback.cash
+    - https://yieldback.cash
   x:
-    - yieldbackcash
+    - https://x.com/yieldbackcash
   github:
-    - github.com/yieldback-cash
+    - https://github.com/yieldback-cash
   discord:
-    - discord.gg/pEdDZG3Hwu
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Smart Contracts
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  avatar: https://media.lumenloop.com/projects/yieldback-cash/yieldback-cash-github_avatar-thdfjy.webp
-  icon: https://media.lumenloop.com/projects/yieldback-cash/yieldback-cash-github_avatar-thdfjy.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 125000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recxpzY006zBijPD1
-  total_paid_usd: 83333.33
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/pEdDZG3Hwu
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 125000
+    link: https://lumenloop.com/projects/yieldback-cash

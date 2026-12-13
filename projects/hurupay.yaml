@@ -1,62 +1,40 @@
-title: Kolan
-type: project
-status: unknown
-page: lumenloop.com/projects/hurupay
-other_names:
+slug: hurupay
+name: Kolan
+also_known_as:
   - Hurupay
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Freelance
+  - Payments
+  - Payouts
+  - Ramps
+  - Savings
+  - Stablecoins
+  - Yield
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: App for receiving USD, EUR and GBP payments into a stablecoin balance, with a Visa card for spending, crypto and perpetuals trading, and prediction markets.
+tagline: Stablecoin accounts, Visa card, and crypto trading app
+page: https://lumenloop.com/projects/hurupay
+logo: https://lumenloop.com/projects/hurupay/logo
 links:
   website:
-    - kolan.xyz
+    - https://kolan.xyz
   x:
-    - kolan_xyz
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/kolan_xyz
   linkedin:
-    - linkedin.com/company/kolanapp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/kolanapp
   blog:
-    - kolan.xyz/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Freelance
-    - Payments
-    - Payouts
-    - Ramps
-    - Savings
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/hurupay/favicon.svg
-  logo: https://media.lumenloop.com/projects/hurupay/logo.svg
-  og_image: https://media.lumenloop.com/projects/hurupay/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 39
-  awarded_total: 82000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recrbIrawXGYQv5GT
-  total_paid_usd: 82000
-funding: []
-parts: []
-relations: []
+    - https://kolan.xyz/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #39'
+    amount_usd: 82000
+    link: https://lumenloop.com/projects/hurupay

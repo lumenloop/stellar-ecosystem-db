@@ -1,64 +1,29 @@
-title: Turnstay
-type: project
-status: operating
-page: lumenloop.com/projects/turnstay
-other_names:
+slug: turnstay
+name: Turnstay
+also_known_as:
   - TurnStay
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Payouts
+status: operating
+based_in: South Africa
+regions:
+  - Africa
+  - South Africa
 description: Cape Town-based travel payments and merchant-of-record platform helping African lodges, tour operators, and travel businesses accept international cards and settle supplier payouts across currencies. Backed by the Stellar Enterprise Fund alongside CVVC.
+tagline: Travel payments and merchant-of-record for Africa
+page: https://lumenloop.com/projects/turnstay
+logo: https://lumenloop.com/projects/turnstay/logo
 links:
   website:
-    - turnstay.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Payouts
-  operating_region:
-    - Africa
-    - South Africa
-  based_in: South Africa
-images:
-  icon: https://media.lumenloop.com/projects/01a26b62-c0fc-7575-9b2c-3f442cc3e895/icon/7478d5f5f9f4523c/2026-12-12T17-56-04-864Z-27a4ab8875dce069.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://www.turnstay.com
 funding:
   -
-    id: 01a26beb-c20d-7e9c-abe3-3f21049b4822
-    program: enterprise_fund
-    recipient: Turnstay
-    title: Enterprise Fund co-investment with CV VC
-    summary: The Stellar Enterprise Fund co-invested alongside CV VC in South African travel payments startup TurnStay to expand stablecoin-settled cross-border travel payments in Africa.
-    track: null
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2026-06-18'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2026-06-18'
-    standing: active
-    acquirer: null
-    note: Co-invested with CV VC.
-    sources:
-      - lumenloop.com/media/stellar-x-cv-labs-founders-funds
-      - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
-parts: []
-relations: []
+    link: https://lumenloop.com/media/stellar-x-cv-labs-founders-funds

@@ -1,61 +1,42 @@
-title: Vanna Finance
-type: project
-status: operating
-page: lumenloop.com/projects/vanna-finance
-other_names:
+slug: vanna-finance
+name: Vanna Finance
+also_known_as:
   - Vanna Protocol
   - Vanna
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - AI
+  - DeFi
+  - Lending
+  - Trading
+status: operating
+based_in: India
+regions:
+  - Global
 description: Credit protocol where traders, funds and AI agents post the assets they hold into one margin account and borrow against it to trade, lend and earn across spot, perpetuals, options and prediction markets, with a single health check, an AI copilot and an MCP server for agents.
+tagline: Unified margin credit protocol with AI agent tools
+page: https://lumenloop.com/projects/vanna-finance
+logo: https://lumenloop.com/projects/vanna-finance/logo
 links:
   website:
-    - vanna.finance
+    - https://vanna.finance
   x:
-    - vannaprotocol
+    - https://x.com/vannaprotocol
   github:
-    - github.com/vannafinance
+    - https://github.com/vannafinance
   discord:
-    - discord.gg/MmK9rsWdzS
+    - https://discord.gg/MmK9rsWdzS
   telegram:
-    - t.me/vannaprotocol
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/vannaprotocol
   linkedin:
-    - linkedin.com/company/vannaprotocol
-  farcaster: []
+    - https://linkedin.com/company/vannaprotocol
   docs:
-    - docs.vanna.finance
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - AI
-    - DeFi
-    - Lending
-    - Trading
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/vanna-finance/vanna-finance-github_avatar-tdm8cc.webp
-  icon: https://media.lumenloop.com/projects/vanna-finance/vanna-finance-github_avatar-tdm8cc.webp
-  logo: https://media.lumenloop.com/projects/vanna-finance/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 145000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZvgmTQXLR9c52P
-  total_paid_usd: 96666.67
-funding: []
-parts: []
-relations: []
+    - https://docs.vanna.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 145000
+    link: https://lumenloop.com/projects/vanna-finance

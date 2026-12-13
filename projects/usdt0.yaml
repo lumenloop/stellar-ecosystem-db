@@ -1,46 +1,23 @@
-title: USDT0
-type: project
-status: operating
-page: lumenloop.com/projects/usdt0
-other_names:
+slug: usdt0
+name: USDT0
+also_known_as:
   - Everdawn Labs
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Bridges
+  - Stablecoins
+status: operating
+regions:
+  - Global
 description: USDT0 brings Tether's USDT to multiple blockchains through LayerZero's OFT standard and is issued by Everdawn Labs. On Stellar, USDT0 has been live on mainnet since September 2026 as the USDT0 asset (issuer GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q), with Soroban OFT contracts connecting it to USDT0 on other networks.
+tagline: Omnichain Tether USDT bridged via LayerZero OFT
+page: https://lumenloop.com/projects/usdt0
+logo: https://lumenloop.com/projects/usdt0/logo
 links:
   website:
-    - usdt0.to
+    - https://usdt0.to
   x:
-    - usdt0_to
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://x.com/usdt0_to
   docs:
-    - docs.usdt0.to
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a232b9-cf1b-7185-82c1-ce7beaceb1ae/logo/2eb1c10afeb9c4a4/2026-12-06T08-11-10-806Z-9d3187baa61c8da1.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.usdt0.to

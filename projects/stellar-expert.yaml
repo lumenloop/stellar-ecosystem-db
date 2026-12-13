@@ -1,50 +1,31 @@
-title: Stellar Expert
+slug: stellar-expert
+name: Stellar Expert
 type: project
+category: Infrastructure & Services
+tags:
+  - Analytics
 status: operating
-page: lumenloop.com/projects/stellar-expert
-other_names: null
-parent: null
+based_in: Portugal
+regions:
+  - Global
 description: StellarExpert is a comprehensive block explorer and analytics platform for the Stellar Network, providing detailed statistics, price history, and analytic reports for all assets on the network. Users can explore account histories, search transactions and payments, and analyze network performance metrics.
+tagline: Block explorer and network analytics platform
+page: https://lumenloop.com/projects/stellar-expert
+logo: https://lumenloop.com/projects/stellar-expert/logo
 links:
   website:
-    - stellar.expert
+    - https://stellar.expert
   x:
-    - orbitlens
+    - https://x.com/orbitlens
   github:
-    - github.com/stellar-expert
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Analytics
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  icon: https://media.lumenloop.com/projects/stellar-expert/favicon.png
-  logo: https://media.lumenloop.com/projects/stellar-expert/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://github.com/stellar-expert
+related:
   -
+    project: albedo
+    relation: has_part
+  -
+    project: reflector
     relation: affiliated_with
-    source_part: null
-    target: reflector
-    target_part: null
+  -
+    project: refractor
+    relation: has_part

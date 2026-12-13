@@ -1,56 +1,34 @@
-title: Nirvana Labs
+slug: nirvana-labs
+name: Nirvana Labs
 type: project
+category: Infrastructure & Services
+tags:
+  - RPC
 status: unknown
-page: lumenloop.com/projects/nirvana-labs
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Nirvana will build a public RPC endpoint supporting Stellar's Soroban upgrade on a proprietary web3 cloud off AWS & GCP.
+tagline: Public Soroban RPC endpoint on dedicated Web3 cloud
+page: https://lumenloop.com/projects/nirvana-labs
+logo: https://lumenloop.com/projects/nirvana-labs/logo
 links:
   website:
-    - nirvanalabs.io
+    - https://nirvanalabs.io
   x:
-    - nirvanalabsai
+    - https://x.com/nirvanalabsai
   github:
-    - github.com/nirvana-labs
+    - https://github.com/nirvana-labs
   discord:
-    - discord.gg/ejqspbwqdd
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/ejqspbwqdd
   linkedin:
-    - linkedin.com/company/nirvana-labs-ai
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/nirvana-labs-ai
   blog:
-    - nirvanalabs.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/nirvana-labs/github_avatar.png
-  icon: https://media.lumenloop.com/projects/nirvana-labs/apple_touch.png
-  logo: https://media.lumenloop.com/projects/nirvana-labs/logo.svg
-  og_image: https://media.lumenloop.com/projects/nirvana-labs/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 36000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recqThJyLtDUGD1x2
-  total_paid_usd: 36000
-funding: []
-parts: []
-relations: []
+    - https://nirvanalabs.io/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 36000
+    link: https://lumenloop.com/projects/nirvana-labs

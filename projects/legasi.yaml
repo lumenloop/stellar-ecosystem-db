@@ -1,57 +1,36 @@
-title: Legasi
+slug: legasi
+name: Legasi
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Institutions
+  - Lending
+  - Real-World Assets
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/legasi
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Europe
 description: Credit platform that gives holders of digital assets fiat credit lines secured by those assets, through partner banks and its own on-chain credit layer.
+tagline: Crypto-backed fiat credit lines via partner banks
+page: https://lumenloop.com/projects/legasi
+logo: https://lumenloop.com/projects/legasi/logo
 links:
   website:
-    - legasi.io
+    - https://legasi.io
   x:
-    - legasi_xyz
+    - https://x.com/legasi_xyz
   github:
-    - github.com/legasicrypto
-  discord: []
+    - https://github.com/legasicrypto
   telegram:
-    - t.me/legasi_community
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/legasi_community
   linkedin:
-    - linkedin.com/company/legasi-io
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Institutions
-    - Lending
-    - Real-World Assets
-    - Smart Contracts
-  operating_region:
-    - Europe
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-c611-7153-9d82-c4baa8a4150f/logo/c2bea4a7e1c9c9a3/2026-12-06T08-59-54-940Z-982ed9840cebe031.png
-  og_image: https://media.lumenloop.com/projects/legasi/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 93660
-  submission_urls:
-    - communityfund.stellar.org/submissions/recJjxMzPmFzSS6v3
-  total_paid_usd: 93660
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/legasi-io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 93660
+    link: https://lumenloop.com/projects/legasi

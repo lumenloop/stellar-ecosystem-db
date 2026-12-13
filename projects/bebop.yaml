@@ -1,55 +1,32 @@
-title: Bebop
+slug: bebop
+name: Bebop
 type: project
+category: Applications
+tags:
+  - Payments
+  - Wallets
 status: shut_down
-page: lumenloop.com/projects/bebop
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Africa
 description: Bebop is an app focused on expanding Africa's access to the global economy by providing free, instant money transfers built on blockchain technology.
+tagline: Instant money transfer app for Africa
+page: https://lumenloop.com/projects/bebop
+logo: https://lumenloop.com/projects/bebop/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/christopherkarani/escrowcotract
+    - https://github.com/christopherkarani/escrowcotract
   discord:
-    - discord.gg/v7qstck5
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/v7qstck5
   linkedin:
-    - linkedin.com/company/bebopcash
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/bebopcash
   instagram:
-    - bebopcash
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Wallets
-  operating_region:
-    - Africa
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/bebop/apple_touch.png
-  logo: https://media.lumenloop.com/projects/bebop/logo.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 31
-  awarded_total: 148970
-  submission_urls:
-    - communityfund.stellar.org/submissions/recisU9Kvy1ORE0BX
-    - communityfund.stellar.org/submissions/rec4Ae95oRI0kTbVL
-  total_paid_usd: 148970
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/bebopcash
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #31'
+    amount_usd: 148970
+    link: https://lumenloop.com/projects/bebop

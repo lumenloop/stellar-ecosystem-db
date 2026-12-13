@@ -1,46 +1,25 @@
-title: Kale
+slug: kale
+name: Kale
 type: project
+category: Applications
+tags:
+  - Gaming
 status: operating
-page: lumenloop.com/projects/kale
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: $KALE is a proof-of-teamwork farming game on Stellar's Soroban smart contracts, where farmers collaborate to mine tokens with rewards distributed by individual contribution. Created by Tyler van der Hoeven (@kalepail) in November 2024, it became a major Stellar ecosystem phenomenon, stress-testing Soroban scalability and spawning composability projects like Kalefail and KALE Grab Rush.
+tagline: Proof-of-teamwork Soroban token farming game
+page: https://lumenloop.com/projects/kale
+logo: https://lumenloop.com/projects/kale/logo
 links:
   website:
-    - kalefarm.xyz
+    - https://kalefarm.xyz
   x:
-    - kaleonstellar
+    - https://x.com/kaleonstellar
   github:
-    - github.com/kalepail/kale-sc
+    - https://github.com/kalepail/kale-sc
   discord:
-    - discord.gg/yqgvjgxahr
+    - https://discord.gg/yqgvjgxahr
   telegram:
-    - t.me/kaleonstellar
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Gaming
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-e85e-7182-b932-37d9e13ed0f3/logo/53ccd0e6d1049d37/2026-12-06T07-45-34-749Z-037c2338a01afb94.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://t.me/kaleonstellar

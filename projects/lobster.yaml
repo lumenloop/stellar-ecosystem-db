@@ -1,61 +1,39 @@
-title: Lobster
+slug: lobster
+name: Lobster
 type: project
+category: Financial Protocols
+tags:
+  - Analytics
+  - Automation
+  - DeFi
+  - Trading
+  - Yield
 status: unknown
-page: lumenloop.com/projects/lobster
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Lobster is an automated liquidity management platform that runs strategies on exchange liquidity pools, rebalancing positions to earn fees and manage impermanent loss.
+tagline: Automated liquidity pool management and rebalancing
+page: https://lumenloop.com/projects/lobster
+logo: https://lumenloop.com/projects/lobster/logo
 links:
   website:
-    - lobster-protocol.com
+    - https://lobster-protocol.com
   x:
-    - lobsterprotocol
+    - https://x.com/lobsterprotocol
   github:
-    - github.com/lobster-protocol
+    - https://github.com/lobster-protocol
   discord:
-    - discord.gg/4zE6nyBCYA
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/4zE6nyBCYA
   linkedin:
-    - linkedin.com/company/lobster-protocol
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/lobster-protocol
   blog:
-    - medium.com/@lobster-protocol
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Analytics
-    - Automation
-    - DeFi
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: France
-images:
-  avatar: https://media.lumenloop.com/projects/lobster/github_avatar.png
-  icon: https://media.lumenloop.com/projects/lobster/apple_touch.png
-  logo: https://media.lumenloop.com/projects/lobster/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 36
-    - 42
-  awarded_total: 224000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recJ8JRD0fUAuiZn6
-    - communityfund.stellar.org/submissions/recO8Z0J0DohwPyBm
-  total_paid_usd: 225150
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@lobster-protocol
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #36'
+      - 'SCF #42'
+    amount_usd: 224000
+    link: https://lumenloop.com/projects/lobster

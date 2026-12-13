@@ -1,59 +1,33 @@
-title: SorobanHub
+slug: sorobanhub
+name: SorobanHub
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/sorobanhub
-other_names: null
-parent: Creit Tech
+based_in: Chile
+regions:
+  - Global
 description: Manage, monitor and interact with your deployed contracts from a single and free to use desktop app.
+tagline: Desktop app to manage and monitor Soroban contracts
+page: https://lumenloop.com/projects/sorobanhub
+logo: https://lumenloop.com/projects/sorobanhub/logo
 links:
   website:
-    - sorobanhub.com
+    - https://sorobanhub.com
   x:
-    - creittech_
+    - https://x.com/creittech_
   github:
-    - github.com/creit-tech/sorobanhub-app
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: Chile
-images:
-  avatar: https://media.lumenloop.com/projects/sorobanhub/github_avatar.png
-  icon: https://media.lumenloop.com/projects/sorobanhub/favicon.png
-  logo: https://media.lumenloop.com/projects/sorobanhub/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-    - 28
-  awarded_total: 78500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recxRNH1fR2fkoj4w
-    - communityfund.stellar.org/submissions/rec8xDnSJsXhggxFP
-  total_paid_usd: 78500
-funding: []
-parts: []
-relations:
+    - https://github.com/creit-tech/sorobanhub-app
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #25'
+      - 'SCF #28'
+    amount_usd: 78500
+    link: https://lumenloop.com/projects/sorobanhub
+related:
+  -
+    project: creit-tech
     relation: part_of
-    source_part: null
-    target: creit-tech
-    target_part: null

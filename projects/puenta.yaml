@@ -1,55 +1,32 @@
-title: Puenta
-type: project
-status: unknown
-page: lumenloop.com/projects/puenta
-other_names:
+slug: puenta
+name: Puenta
+also_known_as:
   - KometPay
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Remittances
+status: unknown
+based_in: United States
+regions:
+  - Latin America
+  - North America
 description: Mobile payments app helping Latino migrants send money and vouchers to their families abroad, powered by Stellar for competitive international transfer rates.
+tagline: Mobile remittance and voucher app for Latino migrants
+page: https://lumenloop.com/projects/puenta
 links:
   website:
-    - kometpay.com
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://kometpay.com
   linkedin:
-    - linkedin.com/company/kometpay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Remittances
-  operating_region:
-    - Latin America
-    - North America
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 14
-    - 18
-  awarded_total: 171294
-  submission_urls:
-    - communityfund.stellar.org/submissions/recuFZQfo6tloPz6e
-    - communityfund.stellar.org/submissions/recI9BE8VwhuHqyBp
-  total_paid_usd: 171294
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/kometpay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #14'
+      - 'SCF #18'
+    amount_usd: 171294
+    link: https://lumenloop.com/projects/puenta

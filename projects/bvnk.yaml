@@ -1,53 +1,29 @@
-title: BVNK
+slug: bvnk
+name: BVNK
 type: institution
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/bvnk
-other_names: null
-parent: Mastercard
+based_in: United Kingdom
+regions:
+  - Global
 description: Enterprise stablecoin payments infrastructure, now part of Mastercard. Build financial products, unlock new markets, and move money across 130+ countries.
+tagline: Enterprise stablecoin payments infrastructure
+page: https://lumenloop.com/projects/bvnk
+logo: https://lumenloop.com/projects/bvnk/logo
 links:
   website:
-    - bvnk.com
+    - https://bvnk.com
   x:
-    - bvnkfinance
+    - https://x.com/bvnkfinance
   github:
-    - github.com/bvnk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Payouts
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-188e-77a8-bc55-1707e6f136fc/logo/bdf1c3e0aa3322b3/2026-12-07T23-19-33-522Z-0ce8e996142d39c4.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://github.com/bvnk
+related:
   -
+    project: mastercard
     relation: part_of
-    source_part: null
-    target: mastercard
-    target_part: null

@@ -1,55 +1,34 @@
-title: Liquify
-type: project
-status: unknown
-page: lumenloop.com/projects/liquify
-other_names:
+slug: liquify
+name: Liquify
+also_known_as:
   - Infrastructure Support Liquify
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - RPC
+status: unknown
+based_in: United Kingdom
+regions:
+  - Global
 description: UK-based bare-metal blockchain infrastructure provider focused on performance, decentralisation, uptime, and security.
+tagline: UK-based bare-metal blockchain infrastructure provider
+page: https://lumenloop.com/projects/liquify
+logo: https://lumenloop.com/projects/liquify/logo
 links:
   website:
-    - liquify.com
+    - https://liquify.com
   x:
-    - liquify_ltd
+    - https://x.com/liquify_ltd
   github:
-    - github.com/liquify-validation
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/liquify-validation
   youtube:
-    - youtube.com/@liquifyltd
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://youtube.com/@liquifyltd
   blog:
-    - medium.com/@liquify
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - RPC
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/liquify/github_avatar.png
-  icon: https://media.lumenloop.com/projects/liquify/favicon.svg
-  logo: https://media.lumenloop.com/projects/liquify/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 12500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recwmnjnzr62St3sf
-  total_paid_usd: 12500
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@liquify
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 12500
+    link: https://lumenloop.com/projects/liquify

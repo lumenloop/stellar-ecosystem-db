@@ -1,60 +1,39 @@
-title: Abroad
+slug: abroad
+name: Abroad
 type: project
+category: Financial Protocols
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/abroad
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Latin America
 description: Payment Layer for Interoperability between Stellar Wallets and QR Fiat Payments.
+tagline: QR fiat payment rail for crypto wallets
+page: https://lumenloop.com/projects/abroad
+logo: https://lumenloop.com/projects/abroad/logo
 links:
   website:
-    - abroad.finance
+    - https://abroad.finance
   x:
-    - payabroad
+    - https://x.com/payabroad
   github:
-    - github.com/abroad-finance/abroad
+    - https://github.com/abroad-finance/abroad
   discord:
-    - discord.gg/NFHF37C2ka
+    - https://discord.gg/NFHF37C2ka
   telegram:
-    - t.me/abroad_latam
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/abroad_latam
   linkedin:
-    - linkedin.com/company/abroad-finance
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Wallet Infrastructure
-  operating_region:
-    - Latin America
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/abroad/favicon.png
-  og_image: https://media.lumenloop.com/projects/abroad/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 32
-    - 35
-  awarded_total: 149820
-  submission_urls:
-    - communityfund.stellar.org/submissions/recy3we2U8HQUaOR6
-    - communityfund.stellar.org/submissions/recG7gC1dwtWoJelE
-  total_paid_usd: 149820
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/abroad-finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #32'
+      - 'SCF #35'
+    amount_usd: 149820
+    link: https://lumenloop.com/projects/abroad

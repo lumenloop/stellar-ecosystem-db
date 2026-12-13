@@ -1,59 +1,40 @@
-title: Tricorn
-type: project
-status: shut_down
-page: lumenloop.com/projects/tricorn
-other_names:
+slug: tricorn
+name: Tricorn
+also_known_as:
   - Cross-Chain Stellar Bridging
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Bridges
+  - DeFi
+status: shut_down
+based_in: Ukraine
+regions:
+  - Global
 description: Tricorn is a cross-chain bridge solution that supports both EVM and Non-EVM chains, ready to integrate with the Stellar blockchain.
+tagline: Cross-chain bridge connecting EVM and non-EVM networks
+page: https://lumenloop.com/projects/tricorn
+logo: https://lumenloop.com/projects/tricorn/logo
 links:
   website:
-    - tricorn.network
+    - https://tricorn.network
   x:
-    - tricorn_network
+    - https://x.com/tricorn_network
   github:
-    - github.com/boostylabs
+    - https://github.com/boostylabs
   discord:
-    - discord.gg/hmVJNEJH2P
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/hmVJNEJH2P
   linkedin:
-    - linkedin.com/company/tricorn-network
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-    - DeFi
-  operating_region:
-    - Global
-  based_in: Ukraine
-images:
-  icon: https://media.lumenloop.com/projects/tricorn/favicon.svg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Soroban Source Code Audit - Tricorn Bridge
-      url: sorobansecurity.com/report/31
-      date: '2024-07-24'
-      auditor: Сoinspect
-is_scf: true
-scf:
-  awarded_round:
-    - 21
-  awarded_total: 44700
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec7xEbpvjIbAMnxo
-  total_paid_usd: 44700
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/tricorn-network
+audits:
+  -
+    auditor: Сoinspect
+    date: '2024-07-24'
+    url: https://sorobansecurity.com/report/31
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #21'
+    amount_usd: 44700
+    link: https://lumenloop.com/projects/tricorn

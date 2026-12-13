@@ -1,53 +1,31 @@
-title: Stellar Oracle Shield
+slug: stellar-oracle-shield
+name: Stellar Oracle Shield
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
+  - DeFi
+  - Oracles
+  - SDKs
 status: unknown
-page: lumenloop.com/projects/stellar-oracle-shield
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Global
 description: Stellar Oracle Shield is an oracle risk monitoring tool for DeFi protocols, built by Sun Zu Lab. Before an oracle-dependent action such as a swap, liquidation or mint, a protocol queries its smart contract for an asset pair's health score and a status of healthy, degraded or unsafe, then applies its own circuit-breaker rules.
+tagline: Oracle risk monitoring and health scoring for DeFi
+page: https://lumenloop.com/projects/stellar-oracle-shield
+logo: https://lumenloop.com/projects/stellar-oracle-shield/logo
 links:
   website:
-    - sunzulab.com
-  x: []
+    - https://sunzulab.com
   github:
-    - github.com/sunzu-lab/stellar-oracle-shield
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/sunzu-lab/stellar-oracle-shield
   linkedin:
-    - linkedin.com/company/sun-zu-lab
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-    - DeFi
-    - Oracles
-    - SDKs
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-07d2-7a40-8a78-cc645c5583a8/logo/0bafd9e5502d8b9a/2026-12-10T03-44-14-840Z-4b6b33f23855a94e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 120000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recQ4g4OKMNXnHQX4
-  total_paid_usd: 72000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/sun-zu-lab
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 120000
+    link: https://lumenloop.com/projects/stellar-oracle-shield

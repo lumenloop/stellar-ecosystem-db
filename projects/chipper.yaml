@@ -1,69 +1,37 @@
-title: Chipper
-type: project
-status: operating
-page: lumenloop.com/projects/chipper
-other_names:
+slug: chipper
+name: Chipper
+also_known_as:
   - Chipper Cash
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+status: operating
+based_in: Ghana
+regions:
+  - Africa
+  - North America
 description: Chipper Cash is a financial technology company offering free and low-cost cross-border payments, virtual cards, and investment services across Africa. Through integration with the Stellar network and MoneyGram, Chipper Cash enables users to seamlessly deposit and withdraw funds in real-time via MoneyGram's extensive agent network, enhancing financial accessibility and inclusion.
+tagline: African cross-border payments and virtual card app
+page: https://lumenloop.com/projects/chipper
+logo: https://lumenloop.com/projects/chipper/logo
 links:
   website:
-    - chippercash.com
+    - https://chippercash.com
   x:
-    - chippercashapp
+    - https://x.com/chippercashapp
   github:
-    - github.com/chippercash
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/chippercash
   youtube:
-    - youtube.com/channel/ucv8jsfe389tsrtuuxmzs6ww
+    - https://youtube.com/channel/ucv8jsfe389tsrtuuxmzs6ww
   linkedin:
-    - linkedin.com/company/chippercash
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/chippercash
   blog:
-    - chippercash.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-  operating_region:
-    - Africa
-    - North America
-  based_in: Ghana
-images:
-  avatar: https://media.lumenloop.com/projects/chipper/github_avatar.png
-  icon: https://media.lumenloop.com/projects/chipper/apple_touch.png
-  logo: https://media.lumenloop.com/projects/chipper/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://chippercash.com/blog
 funding:
   -
-    id: 01a26beb-ab5d-74cb-9332-5e0eb684b257
-    program: enterprise_fund
-    recipient: Chipper Cash
-    title: $5M Enterprise Fund Investment in Chipper Cash
-    summary: The Stellar Development Foundation invested $5 million through the Enterprise Fund in African payments platform Chipper Cash in Q4 2024 to support Stellar-powered cash-in and cash-out rails.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2024'
     amount_usd: 5000000
-    undisclosed: false
-    announced_on: '2024'
-    standing: active
-    acquirer: null
-    note: Named on the Q4 2024 quarterly review.
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
-parts: []
-relations: []
+    link: https://stellar.org/enterprise-fund/portfolio

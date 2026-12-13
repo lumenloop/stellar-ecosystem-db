@@ -1,52 +1,33 @@
-title: NEAR Intents
-type: project
-status: operating
-page: lumenloop.com/projects/near-intents
-other_names:
+slug: near-intents
+name: NEAR Intents
+also_known_as:
   - Defuse Protocol
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Bridges
+  - DeFi
+  - Trading
+status: operating
+regions:
+  - Global
 description: NEAR Intents is a cross-chain intent execution and liquidity protocol developed by Defuse Labs that settles atomic multi-chain swaps through the intents.near verifier contract on NEAR. Competing market makers bid to fulfill user intents across dozens of networks, accessible directly or through the 1Click Swap API. On Stellar, NEAR Intents launched in August 2025 with SEP-53 wallet signing support and routes native XLM and USDC via HOT Bridge.
+tagline: Cross-chain intent execution and atomic swap protocol
+page: https://lumenloop.com/projects/near-intents
+logo: https://lumenloop.com/projects/near-intents/logo
 links:
   website:
-    - intents.near.org
+    - https://intents.near.org
   x:
-    - near_intents
+    - https://x.com/near_intents
   github:
-    - github.com/near/intents
+    - https://github.com/near/intents
   discord:
-    - discord.gg/nearprotocol
+    - https://discord.gg/nearprotocol
   telegram:
-    - t.me/near_intents
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/near_intents
   docs:
-    - docs.near-intents.org
-  blog: []
+    - https://docs.near-intents.org
   other:
-    - explorer.near-intents.org
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Bridges
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a26622-4c57-7907-88dc-5d40dd94b999/logo/c0f259937466fafa/2026-12-11T17-24-25-680Z-b24d5f79f5e3208d.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://explorer.near-intents.org

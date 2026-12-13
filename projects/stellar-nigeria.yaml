@@ -1,49 +1,25 @@
-title: Stellar Nigeria
+slug: stellar-nigeria
+name: Stellar Nigeria
 type: chapter
+category: Education & Community
+tags:
+  - Community
 status: operating
-page: lumenloop.com/projects/stellar-nigeria
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: The Stellar Ambassador Program's chapter in Nigeria.
+tagline: Ambassador Program community chapter in Nigeria
+page: https://lumenloop.com/projects/stellar-nigeria
+logo: https://lumenloop.com/projects/stellar-nigeria/logo
 links:
-  website: []
   x:
-    - stellar_nigeria
-  github: []
-  discord: []
+    - https://x.com/stellar_nigeria
   telegram:
-    - t.me/stellarwestafrica
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
+    - https://t.me/stellarwestafrica
   other:
-    - luma.com/calendar/cal-fcgbd2fjsg5lbpa
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a247aa-dfd5-7eac-baf8-2d336d11b35e/logo/a1665aa53c95f4c0/2026-12-06T00-42-05-099Z-cb5f07c326a1dbc1.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://luma.com/calendar/cal-fcgbd2fjsg5lbpa
+related:
   -
+    project: stellar-ambassador-program
     relation: affiliated_with
-    source_part: null
-    target: stellar-ambassador-program
-    target_part: null

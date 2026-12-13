@@ -1,51 +1,29 @@
-title: Amulets
+slug: amulets
+name: Amulets
 type: project
+category: Applications
+tags:
+  - Payments
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/amulets
-other_names: null
-parent: null
+based_in: Brazil
+regions:
+  - Latin America
 description: Amulets is a stablecoin banking app for Latin American crypto users. It offers a dollar account to hold, send and swap stablecoins, plus a Visa card for everyday and travel spending, with cashback and referral rewards.
+tagline: Stablecoin banking app and Visa card for Latin America
+page: https://lumenloop.com/projects/amulets
+logo: https://lumenloop.com/projects/amulets/logo
 links:
   website:
-    - amulets.io
+    - https://amulets.io
   x:
-    - amuletslabs
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/amuletslabs
   linkedin:
-    - linkedin.com/company/amulets
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Brazil
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0bc7-7071-aeee-4df37e4ad00c/logo/d2f0b1e75df4572b/2026-12-06T09-07-29-241Z-716e0771d11b6a6c.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 110000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recL4xKNl5sGo9F7A
-  total_paid_usd: 33000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/amulets
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 110000
+    link: https://lumenloop.com/projects/amulets

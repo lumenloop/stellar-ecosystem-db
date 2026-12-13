@@ -1,66 +1,44 @@
-title: Alterscope
+slug: alterscope
+name: Alterscope
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Community
+  - DeFi
+  - Governance
+  - RPC
+  - Security
+  - Trading
 status: unknown
-page: lumenloop.com/projects/alterscope
-other_names: null
-parent: null
+based_in: Germany
+regions:
+  - Global
 description: Alterscope develops the community-driven platform unifying real-time risk processing and monitoring capabilities with zk-proofs to unlock verifiable liquidity management for protocol foundations, professional investors, and retail users.
+tagline: ZK-verified DeFi risk monitoring and liquidity platform
+page: https://lumenloop.com/projects/alterscope
+logo: https://lumenloop.com/projects/alterscope/logo
 links:
   website:
-    - alterscope.org
+    - https://alterscope.org
   x:
-    - alterscope
+    - https://x.com/alterscope
   github:
-    - github.com/solity-network
+    - https://github.com/solity-network
   discord:
-    - discord.gg/QpVxf742qx
+    - https://discord.gg/QpVxf742qx
   telegram:
-    - t.me/solitynetwork
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/solitynetwork
   linkedin:
-    - linkedin.com/company/alterscope
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/alterscope
   blog:
-    - alterscope.substack.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - Community
-    - DeFi
-    - Governance
-    - RPC
-    - Security
-    - Trading
-  operating_region:
-    - Global
-  based_in: Germany
-images:
-  avatar: https://media.lumenloop.com/projects/alterscope/github_avatar.png
-  icon: https://media.lumenloop.com/projects/alterscope/apple_touch.png
-  logo: https://media.lumenloop.com/projects/alterscope/logo.webp
-  og_image: https://media.lumenloop.com/projects/alterscope/og.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-    - 26
-  awarded_total: 137600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recam5gal7vWgPt9A
-    - communityfund.stellar.org/submissions/rec9bGg7CKnZUW3tG
-  total_paid_usd: 137600
-funding: []
-parts: []
-relations: []
+    - https://alterscope.substack.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+      - 'SCF #26'
+    amount_usd: 137600
+    link: https://lumenloop.com/projects/alterscope

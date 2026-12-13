@@ -1,54 +1,31 @@
-title: ART Club
+slug: art-club
+name: ART Club
 type: project
+category: Applications
+tags:
+  - Community
+  - Funding
+  - Governance
+  - NFTs
+  - Payments
+  - Tokenization
 status: shut_down
-page: lumenloop.com/projects/art-club
-other_names: null
-parent: null
+based_in: Sweden
+regions:
+  - Europe
 description: ART Club, sponsored by the Swedish Arts Committee, connects creators with funders and brings discounts to daily shopping.
+tagline: Creator funding community with daily shopping discounts
+page: https://lumenloop.com/projects/art-club
+logo: https://lumenloop.com/projects/art-club/logo
 links:
   website:
-    - artclubcard.com
-  x: []
+    - https://artclubcard.com
   github:
-    - github.com/grmarkkes/artcc
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Community
-    - Funding
-    - Governance
-    - NFTs
-    - Payments
-    - Tokenization
-  operating_region:
-    - Europe
-  based_in: Sweden
-images:
-  icon: https://media.lumenloop.com/projects/01a1da4c-1d6f-7502-94e1-67f4364271b8/icon/8614a57a0ef6a99b/2026-12-10T04-30-13-962Z-2f64693e9cdd80a1.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 40000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec9eqtn0a4eB7iGq
-  total_paid_usd: 40000
-funding: []
-parts: []
-relations: []
+    - https://github.com/grmarkkes/artcc
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 40000
+    link: https://lumenloop.com/projects/art-club

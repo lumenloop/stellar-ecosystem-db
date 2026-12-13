@@ -1,49 +1,30 @@
-title: Para
-type: project
-status: operating
-page: lumenloop.com/projects/para
-other_names:
+slug: para
+name: Para
+also_known_as:
   - Capsule
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - SDKs
+  - Wallet Infrastructure
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Para is a non-custodial embedded wallet and authentication SDK built on MPC and passkeys. Fintechs use it to add wallets, smart contract accounts, money movement and policy controls to their apps without seed phrases, across 100+ chains.
+tagline: MPC and passkey embedded wallet SDK
+page: https://lumenloop.com/projects/para
+logo: https://lumenloop.com/projects/para/logo
 links:
   website:
-    - getpara.com
+    - https://getpara.com
   x:
-    - get_para
+    - https://x.com/get_para
   github:
-    - github.com/getpara
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/getpara
   youtube:
-    - youtube.com/@getpara
+    - https://youtube.com/@getpara
   linkedin:
-    - linkedin.com/company/parahq
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/parahq
   blog:
-    - blog.getpara.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - SDKs
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-1164-7a26-b772-31692fe2b20d/logo/a638ce5328185238/2026-12-06T08-38-15-454Z-c3d43169a208344a.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.getpara.com

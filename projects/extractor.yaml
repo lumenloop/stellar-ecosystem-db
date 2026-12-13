@@ -1,52 +1,30 @@
-title: Extractor
-type: project
-status: unknown
-page: lumenloop.com/projects/extractor
-other_names:
+slug: extractor
+name: Extractor
+also_known_as:
   - Extractor - Soroban Security
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Security
+status: unknown
+based_in: Portugal
+regions:
+  - Global
 description: Extractor is a Post Deployment security solution that provides multi-level asset protection in smart contracts against exploitation.
+tagline: Post-deployment smart contract exploit protection
+page: https://lumenloop.com/projects/extractor
+logo: https://lumenloop.com/projects/extractor/logo
 links:
   website:
-    - extractor.live
+    - https://extractor.live
   x:
-    - hackenclub
+    - https://x.com/hackenclub
   github:
-    - github.com/haas-labs/extractor
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  icon: https://media.lumenloop.com/projects/extractor/apple_touch.jpg
-  og_image: https://media.lumenloop.com/projects/extractor/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 21
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUoH70iB9pNdgYR
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://github.com/haas-labs/extractor
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #21'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/extractor

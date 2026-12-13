@@ -1,51 +1,28 @@
-title: Providencia Onchain
+slug: providencia-onchain
+name: Providencia Onchain
 type: project
+category: Applications
+tags:
+  - Climate
+  - Payouts
+  - Security
 status: unknown
-page: lumenloop.com/projects/providencia-onchain
-other_names: null
-parent: null
+based_in: Colombia
+regions:
+  - Latin America
 description: Providencia Onchain is a public transparency dashboard for sponsor-funded conservation work on Providencia Island, Colombia, built by VIIO and Climate Future. Payments go out through the Stellar Disbursement Platform, and each line item is linked to its transaction so sponsors, auditors and residents can check where the money went.
+tagline: Public transparency dashboard for conservation funding
+page: https://lumenloop.com/projects/providencia-onchain
+logo: https://lumenloop.com/projects/providencia-onchain/logo
 links:
   website:
-    - viio.me
-  x: []
+    - https://viio.me
   github:
-    - github.com/itrmachines/viio_poc
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Climate
-    - Payouts
-    - Security
-  operating_region:
-    - Latin America
-  based_in: Colombia
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-072d-759d-9b28-1a82f9daae21/logo/17a81262e88ddfe7/2026-12-09T23-43-59-146Z-a2cc3ca4e69303a9.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 37500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5Ik60UdtpHvLfE
-  total_paid_usd: 37500
-funding: []
-parts: []
-relations: []
+    - https://github.com/itrmachines/viio_poc
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 37500
+    link: https://lumenloop.com/projects/providencia-onchain

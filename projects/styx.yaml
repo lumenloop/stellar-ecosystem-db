@@ -1,52 +1,33 @@
-title: Styx
-type: project
-status: unknown
-page: lumenloop.com/projects/styx
-other_names:
+slug: styx
+name: Styx
+also_known_as:
   - 'Styx: A Soroban-Cosmos Bridge'
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Bridges
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: A mint/burn bridge connecting Soroban to Cosmos and the larger Blockchain ecosystem.
+tagline: Mint-and-burn bridge connecting Soroban and Cosmos
+page: https://lumenloop.com/projects/styx
 links:
   website:
-    - figma.com/file/mcnoybwa8wsax0qu4lib1w/styx-design?type=design&node-id=0%3a1&mode=design&t=eqkackpzsphtbllr-1
+    - https://figma.com/file/mcnoybwa8wsax0qu4lib1w/styx-design?type=design&node-id=0%3a1&mode=design&t=eqkackpzsphtbllr-1
   x:
-    - figma
+    - https://x.com/figma
   github:
-    - github.com/jj7302/styx-bridge
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/jj7302/styx-bridge
   youtube:
-    - youtube.com/figmadesign
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://youtube.com/figmadesign
   instagram:
-    - figma
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Bridges
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-  awarded_total: 43000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reci8OPZVGDgt0ojE
-  total_paid_usd: 43000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/figma
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+    amount_usd: 43000
+    link: https://lumenloop.com/projects/styx

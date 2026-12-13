@@ -1,69 +1,37 @@
-title: Afriex
+slug: afriex
+name: Afriex
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Remittances
 status: operating
-page: lumenloop.com/projects/afriex
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Africa
+  - Asia Pacific
+  - Europe
+  - North America
 description: Afriex is a money transfer app enabling fast, low-cost transactions between the USA, UK, Canada, Europe, and African countries like Nigeria and Ghana. It offers competitive exchange rates and seamless international remittances.
+tagline: Low-cost remittance app between the West and Africa
+page: https://lumenloop.com/projects/afriex
+logo: https://lumenloop.com/projects/afriex/logo
 links:
   website:
-    - afriex.com
+    - https://afriex.com
   x:
-    - afriexapp
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/afriexapp
   youtube:
-    - youtube.com/channel/UCCbKQqwl2t08Qk6jK0uIk1Q
-    - youtube.com/channel/uccbkqqwl2t08qk6jk0uik1q
+    - https://youtube.com/channel/UCCbKQqwl2t08Qk6jK0uIk1Q
+    - https://youtube.com/channel/uccbkqqwl2t08qk6jk0uik1q
   linkedin:
-    - linkedin.com/company/afriex
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/afriex
   blog:
-    - afriex.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Remittances
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Europe
-    - North America
-  based_in: Spain
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-1c6d-7864-8273-a2c0a7ef8f9b/logo/591deee575d67690/2026-12-13T18-58-27-102Z-ec1defe5f4774327.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://afriex.com/blog
 funding:
   -
-    id: 01a26beb-9a01-7978-9037-0f3a4fe6e4db
-    program: enterprise_fund
-    recipient: Afriex
-    title: Matching Fund investment in Afriex
-    summary: The Stellar Development Foundation backed African remittance platform Afriex in March 2022 as one of the first four investments from its $30 million Enterprise Fund Matching Fund.
-    track: matching_fund
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2022-03-15'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2022-03-15'
-    standing: active
-    acquirer: null
-    note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
-      - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-launches-30-million-fund

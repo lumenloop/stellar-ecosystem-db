@@ -1,53 +1,31 @@
-title: Chainless
+slug: chainless
+name: Chainless
 type: project
+category: Applications
+tags:
+  - Ramps
+  - Savings
+  - Wallets
+  - Yield
 status: unknown
-page: lumenloop.com/projects/chainless
-other_names: null
-parent: null
+based_in: Brazil
+regions:
+  - Latin America
 description: Chainless is a self-custody investment app in Brazil. Users sign in with Google or Apple, move money in and out with Pix, and invest in crypto, tokenized assets, US stocks and ETFs, and dollar savings, with account recovery built in.
+tagline: Self-custody Brazilian investment app with Pix ramps
+page: https://lumenloop.com/projects/chainless
+logo: https://lumenloop.com/projects/chainless/logo
 links:
   website:
-    - chainless.finance
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://chainless.finance
   linkedin:
-    - linkedin.com/company/chainlessapp
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/chainlessapp
   blog:
-    - chainless.finance/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Ramps
-    - Savings
-    - Wallets
-    - Yield
-  operating_region:
-    - Latin America
-  based_in: Brazil
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0c0f-7cb5-904e-68d73e01196b/logo/fcce1f3658a6f16d/2026-12-06T09-07-48-837Z-a126889fb8826d55.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 125090
-  submission_urls:
-    - communityfund.stellar.org/submissions/recYAr3psNC1kUQnY
-  total_paid_usd: 75054
-funding: []
-parts: []
-relations: []
+    - https://chainless.finance/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 125090
+    link: https://lumenloop.com/projects/chainless

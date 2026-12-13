@@ -1,54 +1,32 @@
-title: For Yield
+slug: for-yield
+name: For Yield
 type: project
+category: Financial Protocols
+tags:
+  - Asset Management
+  - DeFi
+  - Institutions
+  - Smart Contracts
+  - Yield
 status: unknown
-page: lumenloop.com/projects/for-yield
-other_names: null
-parent: null
+based_in: France
+regions:
+  - Europe
 description: For Yield is a French firm preparing a crypto-asset portfolio management service with individualized yield strategies for experienced investors.
+tagline: Crypto portfolio management with custom yield strategies
+page: https://lumenloop.com/projects/for-yield
+logo: https://lumenloop.com/projects/for-yield/logo
 links:
   website:
-    - for-yield.com
-  x: []
+    - https://for-yield.com
   github:
-    - github.com/foryield
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/foryield
   linkedin:
-    - linkedin.com/company/foryield
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Asset Management
-    - DeFi
-    - Institutions
-    - Smart Contracts
-    - Yield
-  operating_region:
-    - Europe
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-1118-73a6-a118-5dcafaf6f4a9/logo/71e9d9b08647cf0b/2026-12-06T09-10-39-247Z-4748016f4707a244.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 144000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDqMIZnhmuWnq2f
-  total_paid_usd: 86400
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/foryield
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 144000
+    link: https://lumenloop.com/projects/for-yield

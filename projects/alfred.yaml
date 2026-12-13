@@ -1,78 +1,44 @@
-title: Alfred
+slug: alfred
+name: Alfred
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/alfred
-other_names: null
-parent: null
+based_in: Mexico
+regions:
+  - Latin America
+  - North America
 description: Alfred Pay is a financial technology company offering a payments platform built on stablecoins, simplifying cross-border transactions for businesses.
+tagline: Stablecoin cross-border payment platform for businesses
+page: https://lumenloop.com/projects/alfred
+logo: https://lumenloop.com/projects/alfred/logo
 links:
   website:
-    - alfredpay.io
+    - https://alfredpay.io
   x:
-    - alfredlatam
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/alfredlatam
   linkedin:
-    - linkedin.com/company/alfred-latam
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/alfred-latam
   blog:
-    - alfredramp.medium.com
-  other: []
+    - https://alfredramp.medium.com
   instagram:
-    - alfredpayapp
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Payments
-    - Ramps
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Latin America
-    - North America
-  based_in: Mexico
-images:
-  icon: https://media.lumenloop.com/projects/alfred/apple_touch.png
-  logo: https://media.lumenloop.com/projects/alfred/logo.svg
-  og_image: https://media.lumenloop.com/projects/alfred/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-    - 19
-  awarded_total: 335000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recGGvGWEBcaG43xj
-    - communityfund.stellar.org/submissions/recJEHkfUrrbLVcg8
-  total_paid_usd: 335000
+    - https://instagram.com/alfredpayapp
 funding:
   -
-    id: 01a26beb-e561-7345-9e95-407e432adc54
-    program: enterprise_fund
-    recipient: Alfred
-    title: $150K Matching Fund investment
-    summary: The Stellar Development Foundation invested $150,000 from its Matching Fund in Latin American payments startup Alfred during Q4 2024 to expand USDC on- and off-ramps across the region.
-    track: matching_fund
-    instrument: equity
+    program: SCF
+    rounds:
+      - 'SCF #9'
+      - 'SCF #19'
+    amount_usd: 335000
+    link: https://lumenloop.com/projects/alfred
+  -
+    program: Stellar Enterprise Fund
+    date: '2025-02-04'
     amount_usd: 150000
-    undisclosed: false
-    announced_on: '2025-02-04'
-    standing: active
-    acquirer: null
-    note: Named on the Q4 2024 quarterly review.
-    sources:
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
-parts: []
-relations: []
+    link: https://lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058

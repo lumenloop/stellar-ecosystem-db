@@ -1,50 +1,24 @@
-title: Coinme
+slug: coinme
+name: Coinme
 type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/coinme
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - North America
 description: Coinme is a licensed U.S. cryptocurrency cash exchange founded in 2014, enabling cash on/off-ramps via 21,000+ physical kiosk locations through Coinstar and MoneyGram partnerships. It powers USDC-based P2P payments and remittances on Stellar, and offers a B2B Crypto-as-a-Service API for financial institutions seeking white-label cash-to-crypto capabilities.
+tagline: U.S. cash-to-crypto kiosk network and B2B ramp API
+page: https://lumenloop.com/projects/coinme
+logo: https://lumenloop.com/projects/coinme/logo
 links:
   website:
-    - coinme.com
+    - https://coinme.com
   x:
-    - coinme
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/coinme/coinme-apple_touch-tgb2na.webp
-  logo: https://media.lumenloop.com/projects/coinme/coinme-logo-tgb2n8.svg
-  og_image: https://media.lumenloop.com/projects/coinme/coinme-og-tgb2n9.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/coinme

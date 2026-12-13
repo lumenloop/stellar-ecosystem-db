@@ -1,64 +1,40 @@
-title: Dogstar
+slug: dogstar
+name: Dogstar
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Education
+  - Gaming
+  - Trading
 status: unknown
-page: lumenloop.com/projects/dogstar
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Dogstar is a DeFi play & learn platform that gamifies your crypto experience.
+tagline: Gamified DeFi education and play-to-learn platform
+page: https://lumenloop.com/projects/dogstar
+logo: https://lumenloop.com/projects/dogstar/logo
 links:
   website:
-    - dogstarcoin.com
+    - https://dogstarcoin.com
   x:
-    - dogstarcoin
+    - https://x.com/dogstarcoin
   github:
-    - github.com/dogstarcoin
+    - https://github.com/dogstarcoin
   discord:
-    - discord.gg/aKubKHJw2B
+    - https://discord.gg/aKubKHJw2B
   telegram:
-    - t.me/dogstarcoin
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Education
-    - Gaming
-    - Trading
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  avatar: https://media.lumenloop.com/projects/dogstar/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/dogstar/favicon.png
-  logo: https://media.lumenloop.com/projects/dogstar/logo.svg
-  og_image: https://media.lumenloop.com/projects/dogstar/og.jpg
-mainnet:
-  tokens:
-    -
-      code: XTAR
-      issuer: GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4
-      decimals: 7
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-    - 24
-  awarded_total: 165408
-  submission_urls:
-    - communityfund.stellar.org/submissions/recmn1pHr7N7jqA9D
-    - communityfund.stellar.org/submissions/recOcOlGlsC6BUFmx
-  total_paid_usd: 165407.5
-funding: []
-parts: []
-relations: []
+    - https://t.me/dogstarcoin
+tokens:
+  -
+    code: XTAR
+    issuer: GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+      - 'SCF #24'
+    amount_usd: 165408
+    link: https://lumenloop.com/projects/dogstar

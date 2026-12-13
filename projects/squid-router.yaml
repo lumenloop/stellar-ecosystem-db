@@ -1,56 +1,35 @@
-title: Squid Router
-type: project
-status: operating
-page: lumenloop.com/projects/squid-router
-other_names:
+slug: squid-router
+name: Squid Router
+also_known_as:
   - Squid
   - 0xSquid
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Bridges
+  - DeFi
+  - Trading
+status: operating
+regions:
+  - Global
 description: Cross-chain liquidity router and intent-based swap protocol enabling single-transaction asset bridging and execution across 100+ blockchains, including Stellar.
+tagline: Cross-chain intent swap and liquidity protocol
+page: https://lumenloop.com/projects/squid-router
+logo: https://lumenloop.com/projects/squid-router/logo
 links:
   website:
-    - squidrouter.com
+    - https://www.squidrouter.com
   x:
-    - squidrouter
+    - https://x.com/squidrouter
   github:
-    - github.com/0xsquid
+    - https://github.com/0xsquid
   discord:
-    - discord.gg/squidrouter
+    - https://discord.gg/squidrouter
   telegram:
-    - t.me/squidrouter
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/squidrouter
   docs:
-    - docs.squidrouter.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Bridges
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a25cc7-382d-70d9-9855-fa463f381b89/logo/b1f2bdc1fe6c3709/2026-12-09T21-48-32-098Z-7ab4637f20b1ebb4.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://docs.squidrouter.com
+related:
   -
+    project: axelar
     relation: integrates_with
-    source_part: null
-    target: axelar
-    target_part: null

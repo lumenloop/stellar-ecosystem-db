@@ -1,55 +1,32 @@
-title: Blux
+slug: blux
+name: Blux
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Identity
+  - SDKs
 status: operating
-page: lumenloop.com/projects/blux
-other_names: null
-parent: null
+based_in: Türkiye
+regions:
+  - Global
 description: Connect kit for Stellar dApps supporting wallet, email, phone, and OAuth authentication, with customizable modals for seamless user onboarding.
+tagline: Wallet, email, and OAuth onboarding kit for dApps
+page: https://lumenloop.com/projects/blux
+logo: https://lumenloop.com/projects/blux/logo
 links:
   website:
-    - blux.cc
+    - https://blux.cc
   x:
-    - bluxofficial
+    - https://x.com/bluxofficial
   github:
-    - github.com/bluxcc
+    - https://github.com/bluxcc
   discord:
-    - discord.gg/PyDjPnWUYC
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Identity
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  avatar: https://media.lumenloop.com/projects/blux/github_avatar.png
-  icon: https://media.lumenloop.com/projects/blux/favicon.svg
-  logo: https://media.lumenloop.com/projects/blux/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 36
-  awarded_total: 81000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recrRO2RkVL70eG92
-  total_paid_usd: 81000
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/PyDjPnWUYC
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #36'
+    amount_usd: 81000
+    link: https://lumenloop.com/projects/blux

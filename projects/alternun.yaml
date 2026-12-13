@@ -1,59 +1,40 @@
-title: ALTERNUN
+slug: alternun
+name: ALTERNUN
 type: project
+category: Financial Protocols
+tags:
+  - Climate
+  - Real-World Assets
+  - Tokenization
 status: unknown
-page: lumenloop.com/projects/alternun
-other_names: null
-parent: null
+based_in: Colombia
+regions:
+  - Latin America
 description: Regenerates the environment using unmined gold reserves as collateral Increasing value production through digital exploitation.
+tagline: Environmental regeneration backed by unmined gold
+page: https://lumenloop.com/projects/alternun
+logo: https://lumenloop.com/projects/alternun/logo
 links:
   website:
-    - alternun.io
+    - https://alternun.io
   x:
-    - alternun_io
+    - https://x.com/alternun_io
   github:
-    - github.com/alternun-development
+    - https://github.com/alternun-development
   discord:
-    - discord.gg/k9qtxc6kxu
+    - https://discord.gg/k9qtxc6kxu
   telegram:
-    - t.me/+4dpolq3otke4njix
-  reddit: []
-  medium: []
+    - https://t.me/+4dpolq3otke4njix
   youtube:
-    - youtube.com/@alternun_io
+    - https://youtube.com/@alternun_io
   linkedin:
-    - linkedin.com/company/alternun
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/alternun
   instagram:
-    - alternun.io
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Climate
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Latin America
-  based_in: Colombia
-images:
-  avatar: https://media.lumenloop.com/projects/alternun/github_avatar.png
-  icon: https://media.lumenloop.com/projects/alternun/apple_touch.png
-  logo: https://media.lumenloop.com/projects/alternun/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 32000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recrYzhVM2zgQ76oy
-  total_paid_usd: 32000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/alternun.io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 32000
+    link: https://lumenloop.com/projects/alternun

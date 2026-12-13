@@ -1,57 +1,35 @@
-title: P'aid
-type: project
-status: shut_down
-page: lumenloop.com/projects/paid
-other_names:
+slug: paid
+name: P'aid
+also_known_as:
   - P'aid Payrolling
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Automation
+  - Cross-Border Payments
+  - Humanitarian Aid
+  - Identity
+  - Merchant Payments
+  - Payouts
+  - Security
+  - Stablecoins
+status: shut_down
+based_in: Netherlands
+regions:
+  - Global
 description: P'aid provides easy and affordable payroll solutions with blockchain technology seamlessly abstracted, simplifying global payments and payroll management.
+tagline: Global stablecoin payroll and payments platform
+page: https://lumenloop.com/projects/paid
 links:
   website:
-    - p-aid.world
-  x: []
+    - https://p-aid.world
   github:
-    - github.com/baseflow
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Automation
-    - Cross-Border Payments
-    - Humanitarian Aid
-    - Identity
-    - Merchant Payments
-    - Payouts
-    - Security
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: Netherlands
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec85TDjqVvWzY6oR
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://github.com/baseflow
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/paid

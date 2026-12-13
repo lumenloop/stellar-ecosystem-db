@@ -1,67 +1,42 @@
-title: Tansu
-type: project
-status: operating
-page: lumenloop.com/projects/tansu
-other_names:
+slug: tansu
+name: Tansu
+also_known_as:
   - Tansu - Soroban Versioning
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Governance
+  - Supply Chain
+status: operating
+based_in: Austria
+regions:
+  - Global
 description: Tansu is a decentralized governance platform built on a smart contract layer to facilitate on-chain project management and version control. It enables open-source communities to manage proposals, conduct transparent or private voting, and verify code integrity through immutable commit hashes and role-based badges.
+tagline: On-chain governance and code versioning for open source
+page: https://lumenloop.com/projects/tansu
+logo: https://lumenloop.com/projects/tansu/logo
 links:
   website:
-    - tansu.dev
+    - https://tansu.dev
   x:
-    - pamphileroy
+    - https://x.com/pamphileroy
   github:
-    - github.com/tupui
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/tupui
   linkedin:
-    - linkedin.com/in/tupui
-  farcaster: []
-  docs: []
+    - https://linkedin.com/in/tupui
   blog:
-    - tansu.dev/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Governance
-    - Supply Chain
-  operating_region:
-    - Global
-  based_in: Austria
-images:
-  icon: https://media.lumenloop.com/projects/tansu/favicon.svg
-  logo: https://media.lumenloop.com/projects/tansu/logo.svg
-  og_image: https://media.lumenloop.com/projects/tansu/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 30
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '26
-  awarded_total: 207480
-  submission_urls:
-    - communityfund.stellar.org/submissions/recheNDUSZjVVMowM
-    - communityfund.stellar.org/submissions/recSDU41kudJLzoXL
-    - communityfund.stellar.org/submissions/rec68zLMMEAY5wUcX
-    - communityfund.stellar.org/submissions/recQg6inHI2eiqvzT
-  total_paid_usd: 321720
-funding: []
-parts: []
-relations:
+    - https://tansu.dev/blog
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #30'
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '26
+    amount_usd: 207480
+    link: https://lumenloop.com/projects/tansu
+related:
+  -
+    project: aha-labs
     relation: affiliated_with
-    source_part: null
-    target: aha-labs
-    target_part: null

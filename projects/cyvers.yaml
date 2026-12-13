@@ -1,64 +1,42 @@
-title: CyVers
+slug: cyvers
+name: CyVers
 type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - APIs
+  - Analytics
+  - DeFi
+  - Ramps
+  - Security
+  - Stablecoins
+  - Tokenization
+  - Trading
 status: unknown
-page: lumenloop.com/projects/cyvers
-other_names: null
-parent: null
+based_in: Israel
+regions:
+  - Global
 description: Cyvers is a ML & AI based security solution that proactively mitigates and prevents asset-loss related exploits in real-time.
+tagline: AI security platform preventing on-chain exploits
+page: https://lumenloop.com/projects/cyvers
+logo: https://lumenloop.com/projects/cyvers/logo
 links:
   website:
-    - cyvers.ai
+    - https://cyvers.ai
   x:
-    - cyversalerts
+    - https://x.com/cyversalerts
   github:
-    - github.com/cyvers-ai
-  discord: []
+    - https://github.com/cyvers-ai
   telegram:
-    - t.me/cyversalertsofficial
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/cyversalertsofficial
   linkedin:
-    - linkedin.com/company/cyvers
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/cyvers
   blog:
-    - cyvers.ai/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - APIs
-    - Analytics
-    - DeFi
-    - Ramps
-    - Security
-    - Stablecoins
-    - Tokenization
-    - Trading
-  operating_region:
-    - Global
-  based_in: Israel
-images:
-  avatar: https://media.lumenloop.com/projects/cyvers/github_avatar.png
-  icon: https://media.lumenloop.com/projects/cyvers/apple_touch.png
-  logo: https://media.lumenloop.com/projects/cyvers/logo.svg
-  og_image: https://media.lumenloop.com/projects/cyvers/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 49996
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec06I0eNKQ4gWeOq
-  total_paid_usd: 49996
-funding: []
-parts: []
-relations: []
+    - https://cyvers.ai/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 49996
+    link: https://lumenloop.com/projects/cyvers

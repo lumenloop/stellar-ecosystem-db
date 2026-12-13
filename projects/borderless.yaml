@@ -1,56 +1,36 @@
-title: Borderless Payments
+slug: borderless
+name: Borderless Payments
 type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Institutions
+  - Payments
+  - Remittances
 status: unknown
-page: lumenloop.com/projects/borderless
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Borderless empowers migrant workers and financial institutions by using Stellar's blockchain and stablecoins to enable instant, low-cost, real-time remittances through an API that seamlessly connects local payment rails globally.
+tagline: Stablecoin remittance API linking local payment rails
+page: https://lumenloop.com/projects/borderless
+logo: https://lumenloop.com/projects/borderless/logo
 links:
   website:
-    - borderlesspayments.xyz
-  x: []
+    - https://borderlesspayments.xyz
   github:
-    - github.com/borderless-payments
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Institutions
-    - Payments
-    - Remittances
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-2c54-7eac-a1cf-1ecef3ad9960/logo/33514bec6b821bce/2026-12-06T08-50-02-668Z-501825d9048f01d4.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-    - 22
-  awarded_total: 125500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec32utFP3jR18fr7
-    - communityfund.stellar.org/submissions/recWsJsebcTT9zF3Q
-  total_paid_usd: 125500
-funding: []
-parts: []
-relations: []
+    - https://github.com/borderless-payments
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+      - 'SCF #22'
+    amount_usd: 125500
+    link: https://lumenloop.com/projects/borderless
+related:
+  -
+    project: clear
+    relation: has_part

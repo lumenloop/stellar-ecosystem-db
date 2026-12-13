@@ -1,55 +1,39 @@
-title: Bingtellar
+slug: bingtellar
+name: Bingtellar
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
 status: unknown
-page: lumenloop.com/projects/bingtellar
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Bingtellar offers cross-border payments for individuals and business in Africa using Stellar-native stablecoins for low fees.
+tagline: Low-fee stablecoin cross-border payments for Africa
+page: https://lumenloop.com/projects/bingtellar
+logo: https://lumenloop.com/projects/bingtellar/logo
 links:
   website:
-    - bingtellar.com
+    - https://bingtellar.com
   x:
-    - trybingtellar
+    - https://x.com/trybingtellar
   github:
-    - github.com/bingtellar
-  discord: []
+    - https://github.com/bingtellar
   telegram:
-    - t.me/bingtellarcommunity
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/bingtellarcommunity
   linkedin:
-    - linkedin.com/company/bingtellar
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bingtellar
   blog:
-    - bingtellar.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/bingtellar/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/bingtellar/github_avatar.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 30000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recG1A804BXcOc2ej
-  total_paid_usd: 30000
-funding: []
-parts: []
-relations: []
+    - https://bingtellar.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 30000
+    link: https://lumenloop.com/projects/bingtellar
+related:
+  -
+    project: blink
+    relation: has_part

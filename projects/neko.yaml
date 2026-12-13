@@ -1,62 +1,42 @@
-title: Neko
-type: project
-status: operating
-page: lumenloop.com/projects/neko
-other_names:
+slug: neko
+name: Neko
+also_known_as:
   - Neko Finance
   - Neko Protocol
-parent: null
+type: project
+category: Applications
+tags:
+  - DeFi
+  - Lending
+  - Ramps
+  - Real-World Assets
+  - Savings
+  - Stablecoins
+  - Tokenization
+  - Trading
+  - Yield
+status: operating
+based_in: Costa Rica
+regions:
+  - Global
+  - Latin America
 description: Neko is a capital routing layer for real-world assets and stablecoins. Users discover tokenized treasuries, private credit and other RWAs, buy, sell and swap them, use them as collateral, and earn yield on them through vaults, all in one app.
+tagline: RWA and stablecoin trading, collateral, and yield app
+page: https://lumenloop.com/projects/neko
+logo: https://lumenloop.com/projects/neko/logo
 links:
   website:
-    - tryneko.io
+    - https://tryneko.io
   x:
-    - nekofinance_
+    - https://x.com/nekofinance_
   github:
-    - github.com/neko-protocol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/neko-protocol
   linkedin:
-    - linkedin.com/company/neko-protocol
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Lending
-    - Ramps
-    - Real-World Assets
-    - Savings
-    - Stablecoins
-    - Tokenization
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-    - Latin America
-  based_in: Costa Rica
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-148e-7dd5-beff-6b3c77951672/logo/a8808022afae35fc/2026-12-06T09-15-32-495Z-754b1bef8a59a426.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 126710
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZ4Ex6JdJAe8pof
-  total_paid_usd: 38013
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/neko-protocol
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 126710
+    link: https://lumenloop.com/projects/neko

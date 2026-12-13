@@ -1,58 +1,36 @@
-title: Dobprotocol
+slug: dobprotocol
+name: Dobprotocol
 type: project
+category: Infrastructure & Services
+tags:
+  - Automation
+  - DeFi
+  - Payouts
+  - Real-World Assets
+  - Tokenization
+  - Yield
 status: operating
-page: lumenloop.com/projects/dobprotocol
-other_names: null
-parent: null
+based_in: Chile
+regions:
+  - Global
+  - Latin America
 description: Decentralized protocol automating Real World Asset revenue distribution, enabling transparent and programmable yield sharing on Stellar.
+tagline: Automated real-world asset revenue distribution protocol
+page: https://lumenloop.com/projects/dobprotocol
+logo: https://lumenloop.com/projects/dobprotocol/logo
 links:
   website:
-    - linktr.ee/dobprotocol
+    - https://linktr.ee/dobprotocol
   x:
-    - dobprotocol
+    - https://x.com/dobprotocol
   github:
-    - github.com/dobprotocol/stellar-distribution-contracts
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/dobprotocol/stellar-distribution-contracts
   linkedin:
-    - linkedin.com/company/dobprotocol
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Automation
-    - DeFi
-    - Payouts
-    - Real-World Assets
-    - Tokenization
-    - Yield
-  operating_region:
-    - Global
-    - Latin America
-  based_in: Chile
-images:
-  avatar: https://media.lumenloop.com/projects/dobprotocol/github_avatar.png
-  icon: https://media.lumenloop.com/projects/dobprotocol/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 37
-  awarded_total: 143330
-  submission_urls:
-    - communityfund.stellar.org/submissions/receknOibpqmOGkOH
-  total_paid_usd: 143330
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/dobprotocol
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #37'
+    amount_usd: 143330
+    link: https://lumenloop.com/projects/dobprotocol

@@ -1,68 +1,44 @@
-title: Stellar Security Portal
-type: project
-status: unknown
-page: lumenloop.com/projects/stellar-security-portal
-other_names:
+slug: stellar-security-portal
+name: Stellar Security Portal
+also_known_as:
   - Soroban Security Portal
-parent: Inferara
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Security
+status: unknown
+based_in: Japan
+regions:
+  - Global
 description: 'Soroban Security Portal is a go-to hub for all things secure in the world of Soroban - Soroban''s smart contract platform. Think of it as your safety compass: audit history, tools, tips and top-tier experts who''ve put Soroban projects through their paces.'
+tagline: Smart contract audit directory and security resource hub
+page: https://lumenloop.com/projects/stellar-security-portal
+logo: https://lumenloop.com/projects/stellar-security-portal/logo
 links:
   website:
-    - stellarsecurityportal.com
+    - https://stellarsecurityportal.com
   x:
-    - inferara_kk
+    - https://x.com/inferara_kk
   github:
-    - github.com/inferara/soroban-security-portal
+    - https://github.com/inferara/soroban-security-portal
   discord:
-    - discord.gg/NgWfmnmS5C
+    - https://discord.gg/NgWfmnmS5C
   telegram:
-    - t.me/inferara
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/inferara
   linkedin:
-    - linkedin.com/company/inferara
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Security
-  operating_region:
-    - Global
-  based_in: Japan
-images:
-  avatar: https://media.lumenloop.com/projects/soroban-security-portal/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/soroban-security-portal/favicon.ico
-  logo: https://media.lumenloop.com/projects/soroban-security-portal/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 36
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '26
-  awarded_total: 122190
-  submission_urls:
-    - communityfund.stellar.org/submissions/recCMHbBoE5aoMC58
-    - communityfund.stellar.org/submissions/recUvY0gGoq8hci7L
-    - communityfund.stellar.org/submissions/recCOAdzbWUxbKQeT
-    - communityfund.stellar.org/submissions/rectYwgMK01p8IGgm
-  total_paid_usd: 122190
-funding: []
-parts: []
-relations:
+    - https://linkedin.com/company/inferara
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #36'
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '26
+    amount_usd: 122190
+    link: https://lumenloop.com/projects/stellar-security-portal
+related:
+  -
+    project: inferera
     relation: part_of
-    source_part: null
-    target: inferera
-    target_part: null

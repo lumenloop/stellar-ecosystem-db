@@ -1,52 +1,28 @@
-title: Turbolong
+slug: turbolong
+name: Turbolong
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Trading
+  - Yield
 status: operating
-page: lumenloop.com/projects/turbolong
-other_names: null
-parent: null
+regions:
+  - Global
 description: Turbolong is a leveraged trading app built on Blend lending pools. Users open leveraged long positions in one click through recursive lending loops, see their liquidation risk at each step, and can compare leveraged yields across pools.
+tagline: One-click leveraged trading app built on Blend pools
+page: https://lumenloop.com/projects/turbolong
+logo: https://lumenloop.com/projects/turbolong/logo
 links:
   website:
-    - turbolong.com
-  x: []
+    - https://turbolong.com
   github:
-    - github.com/dgetsylver/turbolong
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Trading
-    - Yield
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-fa29-7313-9252-9c91583a2191/logo/9c42f3ae3bc47129/2026-12-06T08-47-02-922Z-2688e5e9eef02fa9.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 99000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec3XPXsjkWBdR107
-  total_paid_usd: 99000
-funding: []
-parts: []
-relations: []
+    - https://github.com/dgetsylver/turbolong
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 99000
+    link: https://lumenloop.com/projects/turbolong

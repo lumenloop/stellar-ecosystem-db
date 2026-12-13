@@ -1,46 +1,21 @@
-title: Stellar Index
+slug: stellar-index
+name: Stellar Index
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Developer Tools
+  - Indexing
 status: operating
-page: lumenloop.com/projects/stellar-index
-other_names: null
-parent: null
+regions:
+  - Global
 description: Stellar Index is an open-source protocol explorer, indexer, and pricing API for classic and Soroban activity. It tracks per-protocol contracts, events, trades, asset supply, and real-time VWAP prices across on-chain DEXes and major exchanges.
+tagline: Open-source protocol explorer, indexer, and pricing API
+page: https://lumenloop.com/projects/stellar-index
+logo: https://lumenloop.com/projects/stellar-index/logo
 links:
   website:
-    - stellarindex.io
-  x: []
+    - https://stellarindex.io
   github:
-    - github.com/stellar-index/stellarindex
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - Developer Tools
-    - Indexing
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a252b8-3687-7c52-919d-6145fbf7fe97/logo/a645430ab67829b7/2026-12-07T22-56-48-796Z-399b6813dab73538.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/stellar-index/stellarindex

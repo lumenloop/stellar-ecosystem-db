@@ -1,49 +1,25 @@
-title: Rain
+slug: rain
+name: Rain
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/rain
-other_names: null
-parent: null
+based_in: Bahrain
+regions:
+  - Global
 description: Stablecoin-linked Visa card provider. Enables companies on Stellar, Solana, and Tron to launch branded cards for real-world stablecoin spending.
+tagline: Branded Visa card platform for stablecoin spending
+page: https://lumenloop.com/projects/rain
+logo: https://lumenloop.com/projects/rain/logo
 links:
   website:
-    - rain.xyz
+    - https://rain.xyz
   x:
-    - raincards
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/raincards
   youtube:
-    - youtube.com/@raincardsxyz
+    - https://youtube.com/@raincardsxyz
   linkedin:
-    - linkedin.com/company/rainxyz
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: Bahrain
-images:
-  icon: https://media.lumenloop.com/projects/rain/favicon.svg
-  logo: https://media.lumenloop.com/projects/rain/logo.svg
-  og_image: https://media.lumenloop.com/projects/rain/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/rainxyz

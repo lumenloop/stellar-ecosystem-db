@@ -1,63 +1,42 @@
-title: Hoops
-type: project
-status: unknown
-page: lumenloop.com/projects/hoops
-other_names:
+slug: hoops
+name: Hoops
+also_known_as:
   - Hoops Finance
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Analytics
+  - Automation
+  - DeFi
+  - Indexing
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: Analytics and DeFi platform for risk-adjusted investment in Soroban liquidity pools.
+tagline: Analytics and DeFi platform for Soroban liquidity pools
+page: https://lumenloop.com/projects/hoops
+logo: https://lumenloop.com/projects/hoops/logo
 links:
   website:
-    - hoops.fi
+    - https://hoops.fi
   x:
-    - hoops_finance
+    - https://x.com/hoops_finance
   github:
-    - github.com/hoops-finance
+    - https://github.com/hoops-finance
   discord:
-    - discord.gg/3w3BwuUCM4
+    - https://discord.gg/3w3BwuUCM4
   telegram:
-    - t.me/+7gzxxzmpkiw2ntrh
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+7gzxxzmpkiw2ntrh
   linkedin:
-    - linkedin.com/company/hoops-finance-inc
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/hoops-finance-inc
   blog:
-    - hoops.fi/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Analytics
-    - Automation
-    - DeFi
-    - Indexing
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/hoops/github_avatar.png
-  icon: https://media.lumenloop.com/projects/hoops/apple_touch.png
-  logo: https://media.lumenloop.com/projects/hoops/logo.svg
-  og_image: https://media.lumenloop.com/projects/hoops/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-    - 30
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rechiZHwFanNF1nnI
-    - communityfund.stellar.org/submissions/recYojyYEHFK01KlM
-  total_paid_usd: 116666.67
-funding: []
-parts: []
-relations: []
+    - https://hoops.fi/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+      - 'SCF #30'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/hoops

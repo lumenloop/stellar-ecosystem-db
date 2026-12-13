@@ -1,59 +1,38 @@
-title: Rehoboth
-type: project
-status: unknown
-page: lumenloop.com/projects/rehoboth
-other_names:
+slug: rehoboth
+name: Rehoboth
+also_known_as:
   - Rehoboth Finance
-parent: null
+type: project
+category: Applications
+tags:
+  - Financial Inclusion
+  - Payments
+  - Savings
+  - Wallets
+  - Yield
+status: unknown
+based_in: Nigeria
+regions:
+  - Africa
 description: Crypto savings and payments wallet for the African market, built on Stellar.
+tagline: Crypto savings and payments wallet for Africa
+page: https://lumenloop.com/projects/rehoboth
+logo: https://lumenloop.com/projects/rehoboth/logo
 links:
   website:
-    - rehobothfinance.com
+    - https://rehobothfinance.com
   x:
-    - rehobothapp
+    - https://x.com/rehobothapp
   github:
-    - github.com/rehoboth-finance
-  discord: []
+    - https://github.com/rehoboth-finance
   telegram:
-    - t.me/rehobothfinance
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/rehobothfinance
   linkedin:
-    - linkedin.com/company/rehoboth-finance
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Financial Inclusion
-    - Payments
-    - Savings
-    - Wallets
-    - Yield
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/rehoboth/github_avatar.png
-  icon: https://media.lumenloop.com/projects/rehoboth/favicon.svg
-  logo: https://media.lumenloop.com/projects/rehoboth/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 23300
-  submission_urls:
-    - communityfund.stellar.org/submissions/recHJGfP4QX8paLWp
-  total_paid_usd: 23300
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/rehoboth-finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 23300
+    link: https://lumenloop.com/projects/rehoboth

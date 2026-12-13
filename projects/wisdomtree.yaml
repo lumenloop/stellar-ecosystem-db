@@ -1,52 +1,30 @@
-title: WisdomTree
-type: institution
-status: operating
-page: lumenloop.com/projects/wisdomtree
-other_names:
+slug: wisdomtree
+name: WisdomTree
+also_known_as:
   - WisdomTree Prime
-parent: null
+type: institution
+category: Financial Protocols
+tags:
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: United States
+regions:
+  - North America
 description: WisdomTree Prime is a retail financial app for investing in WisdomTree's tokenized digital funds and the WisdomTree Gold Token. The fund tokens are issued on several blockchains, including Stellar.
+tagline: Asset manager offering tokenized funds and gold
+page: https://lumenloop.com/projects/wisdomtree
+logo: https://lumenloop.com/projects/wisdomtree/logo
 links:
   website:
-    - wisdomtreeprime.com
+    - https://wisdomtreeprime.com
   x:
-    - wisdomtreenews
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/wisdomtreenews
   linkedin:
-    - linkedin.com/company/wisdomtree-inc
-    - linkedin.com/company/wisdomtree-prime
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/wisdomtree-inc
+    - https://linkedin.com/company/wisdomtree-prime
   blog:
-    - wisdomtree.com/onchain/insights/blog
-  other: []
+    - https://wisdomtree.com/onchain/insights/blog
   instagram:
-    - wisdomtreeprime
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/wisdomtree/apple_touch.svg
-  logo: https://media.lumenloop.com/projects/wisdomtree/logo.png
-  og_image: https://media.lumenloop.com/projects/wisdomtree/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/wisdomtreeprime

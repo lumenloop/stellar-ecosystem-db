@@ -1,64 +1,43 @@
-title: PayQin
-type: project
-status: unknown
-page: lumenloop.com/projects/payqin
-other_names:
+slug: payqin
+name: PayQin
+also_known_as:
   - 'PayQin: Blockchain made simple'
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Payments
+  - Ramps
+  - Wallets
+status: unknown
+based_in: Côte d’Ivoire
+regions:
+  - Africa
+  - Asia Pacific
+  - Europe
+  - Latin America
+  - North America
 description: Financial platform powered by USDC on Stellar, offering digital wallets, cross-border transfers, and bill payments for African users.
+tagline: USDC wallet, transfers, and bill payments for Africa
+page: https://lumenloop.com/projects/payqin
+logo: https://lumenloop.com/projects/payqin/logo
 links:
   website:
-    - payqin.com
+    - https://payqin.com
   x:
-    - payqinn
+    - https://x.com/payqinn
   github:
-    - github.com/alinkon0207/payqin_stellar-web
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/alinkon0207/payqin_stellar-web
   linkedin:
-    - linkedin.com/company/payqin
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/payqin
   instagram:
-    - payqin
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Payments
-    - Ramps
-    - Wallets
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Europe
-    - Latin America
-    - North America
-  based_in: Côte d’Ivoire
-images:
-  icon: https://media.lumenloop.com/projects/payqin/favicon.ico
-  logo: https://media.lumenloop.com/projects/payqin/logo.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-    - 31
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recb1pvaETRZUJFAz
-    - communityfund.stellar.org/submissions/recQjC4JOmJ9hfjD9
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/payqin
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+      - 'SCF #31'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/payqin

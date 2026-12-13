@@ -1,49 +1,26 @@
-title: PAYGO Crypto
+slug: paygo-crypto
+name: PAYGO Crypto
 type: project
+category: Applications
+tags:
+  - Financial Inclusion
+  - Payments
 status: unknown
-page: lumenloop.com/projects/paygo-crypto
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Empowering PAYGO distributors, the platform removes barriers for the unbanked. Aids both small and large-scale businesses.
+tagline: Payments platform for pay-as-you-go distributors
+page: https://lumenloop.com/projects/paygo-crypto
 links:
   website:
-    - paygocrypto.io
+    - https://paygocrypto.io
   x:
-    - paygocrypto
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Financial Inclusion
-    - Payments
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-  awarded_total: 16700
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckZmrJK4MDVG3lE
-  total_paid_usd: 16700
-funding: []
-parts: []
-relations: []
+    - https://x.com/paygocrypto
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+    amount_usd: 16700
+    link: https://lumenloop.com/projects/paygo-crypto

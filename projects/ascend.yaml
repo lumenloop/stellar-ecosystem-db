@@ -1,65 +1,32 @@
-title: Ascend
-type: project
-status: operating
-page: lumenloop.com/projects/ascend
-other_names:
+slug: ascend
+name: Ascend
+also_known_as:
   - Ascend Markets
   - Ascend Protocol
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Institutions
+  - Lending
+  - Real-World Assets
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Ascend builds onchain credit market infrastructure for regulated securities, built on the ERC-3643 standard and using Chainlink CRE. It is built by the team at PSG Digital Labs. On October 23, 2026 Ascend said it completed the first institutional repo on Stellar mainnet, financing the USDM1 sovereign bond against USDC with hourly rolls over three days.
+tagline: On-chain credit and repo infrastructure for securities
+page: https://lumenloop.com/projects/ascend
+logo: https://lumenloop.com/projects/ascend/logo
 links:
   website:
-    - ascend.gl
+    - https://ascend.gl
   x:
-    - ascendfi
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://x.com/ascendfi
   blog:
-    - ascend.gl/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Institutions
-    - Lending
-    - Real-World Assets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a23096-ed14-703e-86ea-9db8f81b0ad4/logo/c8441bfe183bca8b/2026-12-06T07-45-00-870Z-f1d446d9573b057b.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://ascend.gl/blog
 funding:
   -
-    id: 01a26beb-d379-7918-bbe0-fd6f9a1ea9d3
-    program: enterprise_fund
-    recipient: Ascend
-    title: $1M Strategic Investment in Ascend for Compliant RWA Credit
-    summary: The Stellar Development Foundation made a $1 million direct strategic investment in Ascend, built by PSG Digital Labs, to deploy compliant ERC-3643 credit infrastructure for tokenized real-world assets on Stellar.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2026-05
     amount_usd: 1000000
-    undisclosed: false
-    announced_on: 2026-05
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-makes-strategic-investment
-      - lumenloop.com/media/stellar-april-monthly-recap-jayrome-raph?t=2076
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-makes-strategic-investment

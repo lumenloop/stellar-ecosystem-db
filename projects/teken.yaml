@@ -1,51 +1,29 @@
-title: Teken
-type: project
-status: unknown
-page: lumenloop.com/projects/teken
-other_names:
+slug: teken
+name: Teken
+also_known_as:
   - Teken - Easy Multi-Signatures
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Custody
+  - Security
+status: unknown
+based_in: Germany
+regions:
+  - Global
 description: 'Teken’s mission: an easy-to-use multi-signature app for Stellar, enhancing security and collaboration via Soroban smart contracts.'
+tagline: Multi-signature wallet app built with Soroban contracts
+page: https://lumenloop.com/projects/teken
 links:
-  website: []
-  x: []
   github:
-    - github.com/moonbite-gmbh
-    - github.com/moonbite-gmbh/multisig-ui
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/moonbite-gmbh
+    - https://github.com/moonbite-gmbh/multisig-ui
   linkedin:
-    - linkedin.com/company/moonbite-gmbh
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Custody
-    - Security
-  operating_region:
-    - Global
-  based_in: Germany
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-  awarded_total: 29500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recL7dgmOKB1HHEOo
-  total_paid_usd: 29500
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/moonbite-gmbh
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+    amount_usd: 29500
+    link: https://lumenloop.com/projects/teken

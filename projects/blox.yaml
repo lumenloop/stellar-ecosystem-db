@@ -1,56 +1,35 @@
-title: Blox
-type: project
-status: unknown
-page: lumenloop.com/projects/blox
-other_names:
+slug: blox
+name: Blox
+also_known_as:
   - Bank2Bit
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: Developing a user-friendly fiat-to-crypto platform for seamless converting between LATAM fiat and stellar listed assets.
+tagline: Fiat-to-crypto conversion platform for Latin America
+page: https://lumenloop.com/projects/blox
+logo: https://lumenloop.com/projects/blox/logo
 links:
   website:
-    - blox.global
+    - https://blox.global
   x:
-    - blox_globe
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/blox_globe
   linkedin:
-    - linkedin.com/company/bloxglobal
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/bloxglobal
   instagram:
-    - blox.global
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/blox/apple_touch.png
-  logo: https://media.lumenloop.com/projects/blox/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-  awarded_total: 48000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZRSwovS4aApiHA
-  total_paid_usd: 48000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/blox.global
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+    amount_usd: 48000
+    link: https://lumenloop.com/projects/blox

@@ -1,52 +1,30 @@
-title: Flipside
+slug: flipside
+name: Flipside
 type: project
+category: Infrastructure & Services
+tags:
+  - Analytics
+  - Community
 status: unknown
-page: lumenloop.com/projects/flipside
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Flipside orchestrates blockchain growth through a powerful mix of data science, community activation, and measurable strategies that drive market cap.
+tagline: Blockchain data science and community growth platform
+page: https://lumenloop.com/projects/flipside
+logo: https://lumenloop.com/projects/flipside/logo
 links:
   website:
-    - flipsidecrypto.xyz
+    - https://flipsidecrypto.xyz
   x:
-    - flipsidecrypto
+    - https://x.com/flipsidecrypto
   github:
-    - github.com/flipsidecrypto
+    - https://github.com/flipsidecrypto
   discord:
-    - discord.gg/flipside
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/flipside
   youtube:
-    - youtube.com/flipsidecrypto
+    - https://youtube.com/flipsidecrypto
   linkedin:
-    - linkedin.com/company/flipside-crypto
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/flipside-crypto
   blog:
-    - blog.flipsidecrypto.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Analytics
-    - Community
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/flipside/github_avatar.png
-  icon: https://media.lumenloop.com/projects/flipside/favicon.png
-  logo: https://media.lumenloop.com/projects/flipside/logo.svg
-  og_image: https://media.lumenloop.com/projects/flipside/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.flipsidecrypto.com

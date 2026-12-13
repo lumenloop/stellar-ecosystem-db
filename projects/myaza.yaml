@@ -1,61 +1,40 @@
-title: Myaza
-type: project
-status: operating
-page: lumenloop.com/projects/myaza
-other_names:
+slug: myaza
+name: Myaza
+also_known_as:
   - Myaza | Transact Across Africa
   - 'Myaza Business: Instant Global Payments for African Merchants on Stellar'
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Remittances
+status: operating
+based_in: Nigeria
+regions:
+  - Africa
 description: Myaza enables Africans to seamlessly send, receive, save, spend, and swap foreign currencies without borders.
+tagline: Multi-currency payments and savings app for Africa
+page: https://lumenloop.com/projects/myaza
+logo: https://lumenloop.com/projects/myaza/logo
 links:
   website:
-    - myaza.co
+    - https://myaza.co
   x:
-    - myazahq
+    - https://x.com/myazahq
   github:
-    - github.com/myazahq
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/myazahq
   linkedin:
-    - linkedin.com/company/myazahq
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/myazahq
   blog:
-    - myaza.co/blog
-  other: []
+    - https://myaza.co/blog
   instagram:
-    - myazahq
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Remittances
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/myaza/github_avatar.png
-  icon: https://media.lumenloop.com/projects/myaza/favicon.ico
-  og_image: https://media.lumenloop.com/projects/myaza/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-    - 32
-  awarded_total: 146371
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec7so7Dp8MsWFhTS
-    - communityfund.stellar.org/submissions/rec3sQBgctMIdAhJ7
-  total_paid_usd: 146371
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/myazahq
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+      - 'SCF #32'
+    amount_usd: 146371
+    link: https://lumenloop.com/projects/myaza

@@ -1,49 +1,26 @@
-title: Stellars Finance
+slug: stellars-finance
+name: Stellars Finance
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
 status: unknown
-page: lumenloop.com/projects/stellars-finance
-other_names: null
-parent: null
+based_in: Germany
+regions:
+  - Global
 description: Perpetual futures exchange for leveraged trading on synthetic markets, with a shared liquidity pool and prices drawn from several oracles.
+tagline: Perpetual futures DEX for synthetic leveraged trading
+page: https://lumenloop.com/projects/stellars-finance
 links:
-  website: []
   x:
-    - stellarsfinance
+    - https://x.com/stellarsfinance
   github:
-    - github.com/stellarsfinance
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Germany
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 119300
-  submission_urls:
-    - communityfund.stellar.org/submissions/reczPDg8Pju5sFGLB
-  total_paid_usd: 79533.33
-funding: []
-parts: []
-relations: []
+    - https://github.com/stellarsfinance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 119300
+    link: https://lumenloop.com/projects/stellars-finance

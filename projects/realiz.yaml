@@ -1,49 +1,26 @@
-title: Realiz
-type: project
-status: operating
-page: lumenloop.com/projects/realiz
-other_names:
+slug: realiz
+name: Realiz
+also_known_as:
   - Realiz Digital Assets Fund
   - Realiz Management Company
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Asset Management
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: Luxembourg
+regions:
+  - Europe
+  - Global
 description: Luxembourg digital securitization fund operated by Realiz Management Company SARL that structures EUR 5 million to EUR 500 million tokenized debt offerings for SMEs. Its offerings for non-US professional and well-informed investors settle on the Stellar network, including the $500 million VuMe Bond 2030 (TPT30).
+tagline: Luxembourg fund for tokenized SME debt offerings
+page: https://lumenloop.com/projects/realiz
+logo: https://lumenloop.com/projects/realiz/logo
 links:
   website:
-    - realiz.io
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://realiz.io
   linkedin:
-    - linkedin.com/company/realiz-io
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Asset Management
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Europe
-    - Global
-  based_in: Luxembourg
-images:
-  logo: https://media.lumenloop.com/projects/01a26d35-b3dc-7034-952e-4553d7ea3033/logo/e1c4a607d4fb22dc/2026-12-13T02-23-10-483Z-d0cce46615cbf3a8.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/realiz-io

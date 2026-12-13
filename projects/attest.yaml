@@ -1,63 +1,42 @@
-title: Attest
-type: project
-status: unknown
-page: lumenloop.com/projects/attest
-other_names:
+slug: attest
+name: Attest
+also_known_as:
   - Stellar Attestation Service
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Automation
+  - Developer Tools
+  - Governance
+  - Identity
+  - SDKs
+  - Tokenization
+status: unknown
+based_in: United Kingdom
+regions:
+  - Global
 description: Soroban framework for attesting to digital interactions on the Stellar network.
+tagline: Soroban framework for verifying digital interactions
+page: https://lumenloop.com/projects/attest
+logo: https://lumenloop.com/projects/attest/logo
 links:
   website:
-    - attestprotocol.org
+    - https://attestprotocol.org
   x:
-    - attestprotocol
+    - https://x.com/attestprotocol
   github:
-    - github.com/daccred/attestprotocol
+    - https://github.com/daccred/attestprotocol
   discord:
-    - discord.gg/7kvur5ja5m
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/7kvur5ja5m
   linkedin:
-    - linkedin.com/company/attestprotocol
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - Automation
-    - Developer Tools
-    - Governance
-    - Identity
-    - SDKs
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/attest/github_avatar.png
-  icon: https://media.lumenloop.com/projects/attest/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-    - 32
-  awarded_total: 120550
-  submission_urls:
-    - communityfund.stellar.org/submissions/recF8AbyncoxdFYvk
-    - communityfund.stellar.org/submissions/recIHN98Ja7MMb4DX
-  total_paid_usd: 120550
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/attestprotocol
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+      - 'SCF #32'
+    amount_usd: 120550
+    link: https://lumenloop.com/projects/attest

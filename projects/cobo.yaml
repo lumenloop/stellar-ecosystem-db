@@ -1,63 +1,41 @@
-title: Cobo
-type: project
-status: unknown
-page: lumenloop.com/projects/cobo
-other_names:
+slug: cobo
+name: Cobo
+also_known_as:
   - Cobo Custody Integration for Institution
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Bridges
+  - Custody
+  - Institutions
+  - Payments
+  - SDKs
+  - Security
+  - Trading
+status: unknown
+based_in: Singapore
+regions:
+  - Global
 description: Institutional-grade digital asset custody and wallet infrastructure with MPC security, supporting Stellar asset management for organizations.
+tagline: Institutional MPC digital asset custody and wallets
+page: https://lumenloop.com/projects/cobo
+logo: https://lumenloop.com/projects/cobo/logo
 links:
   website:
-    - cobo.com
+    - https://cobo.com
   x:
-    - cobo_global
+    - https://x.com/cobo_global
   github:
-    - github.com/coboglobal
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/coboglobal
   youtube:
-    - youtube.com/@coboglobal
+    - https://youtube.com/@coboglobal
   linkedin:
-    - linkedin.com/company/cobo-official
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Bridges
-    - Custody
-    - Institutions
-    - Payments
-    - SDKs
-    - Security
-    - Trading
-  operating_region:
-    - Global
-  based_in: Singapore
-images:
-  avatar: https://media.lumenloop.com/projects/cobo/github_avatar.png
-  icon: https://media.lumenloop.com/projects/cobo/favicon.ico
-  logo: https://media.lumenloop.com/projects/cobo/logo.svg
-  og_image: https://media.lumenloop.com/projects/cobo/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 35
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDbAjVQndiN5ReW
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/cobo-official
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #35'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/cobo

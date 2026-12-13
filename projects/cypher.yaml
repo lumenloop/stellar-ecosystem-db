@@ -1,45 +1,22 @@
-title: Cypher
+slug: cypher
+name: Cypher
 type: project
+category: Applications
+tags:
+  - Payments
+  - Wallets
 status: acquired
-page: lumenloop.com/projects/cypher
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Cypher is a crypto card and non-custodial wallet that lets users spend their crypto like cash anywhere in the world, with zero-fee USDC loading, global acceptance, and rewards on every transaction.
+tagline: Non-custodial crypto wallet and global payment card
+page: https://lumenloop.com/projects/cypher
+logo: https://lumenloop.com/projects/cypher/logo
 links:
   website:
-    - cypherhq.io
+    - https://cypherhq.io
   x:
-    - cypher_hq_
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://x.com/cypher_hq_
   blog:
-    - cypherhq.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/cypher/cypher-logo-tfrp7d.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://cypherhq.io/blog

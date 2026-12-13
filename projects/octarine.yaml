@@ -1,59 +1,37 @@
-title: Octarine
+slug: octarine
+name: Octarine
 type: project
+category: Financial Protocols
+tags:
+  - Automation
+  - DeFi
+  - Real-World Assets
+  - Trading
 status: unknown
-page: lumenloop.com/projects/octarine
-other_names: null
-parent: Mystic
+based_in: Portugal
+regions:
+  - Global
 description: Octarine is an RFQ marketplace for instantly selling tokenized real-world assets such as tokenized funds and T-bills. Holders list an asset and trading firms bid a discount per day of the issuer's redemption time, the winning bid settles in a single atomic transaction for stablecoins, and lending markets can plug it in as a fallback liquidator for tokenized collateral.
+tagline: Atomic RFQ marketplace for tokenized RWAs and T-bills
+page: https://lumenloop.com/projects/octarine
+logo: https://lumenloop.com/projects/octarine/logo
 links:
   website:
-    - octarine.finance
+    - https://octarine.finance
   x:
-    - octarinefi
+    - https://x.com/octarinefi
   github:
-    - github.com/mystic-finance/stellar-rfq
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/mystic-finance/stellar-rfq
   docs:
-    - docs.octarine.finance/
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Automation
-    - DeFi
-    - Real-World Assets
-    - Trading
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0ea4-78e0-b773-34673a5538ed/logo/cd94b3acddd36869/2026-12-06T09-15-34-509Z-1a7845cf0706429b.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 129700
-  submission_urls:
-    - communityfund.stellar.org/submissions/recbRpXosPJ3lhhgr
-  total_paid_usd: 38910
-funding: []
-parts: []
-relations:
+    - https://docs.octarine.finance/
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 129700
+    link: https://lumenloop.com/projects/octarine
+related:
+  -
+    project: mystic
     relation: part_of
-    source_part: null
-    target: mystic
-    target_part: null

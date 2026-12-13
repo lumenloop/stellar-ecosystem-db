@@ -1,62 +1,44 @@
-title: SubQuery
-type: project
-status: unknown
-page: lumenloop.com/projects/subquery
-other_names:
+slug: subquery
+name: SubQuery
+also_known_as:
   - SubQuery Network
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Indexing
+status: unknown
+based_in: New Zealand
+regions:
+  - Global
 description: SubQuery is a leading blockchain data indexer that provides developers with fast, flexible, universal, and decentralized APIs for web3 projects, supporting over 200 ecosystems including Stellar, Ethereum, and Polkadot.
+tagline: Multi-chain blockchain data indexer and query API
+page: https://lumenloop.com/projects/subquery
+logo: https://lumenloop.com/projects/subquery/logo
 links:
   website:
-    - subquery.network
+    - https://subquery.network
   x:
-    - subquerynetwork
+    - https://x.com/subquerynetwork
   github:
-    - github.com/subquery
-    - github.com/subquery/subql-stellar
+    - https://github.com/subquery
+    - https://github.com/subquery/subql-stellar
   discord:
-    - discord.gg/subquery
+    - https://discord.gg/subquery
   telegram:
-    - t.me/subquerynetwork
-  reddit: []
-  medium: []
+    - https://t.me/subquerynetwork
   youtube:
-    - youtube.com/c/SubQueryNetwork
+    - https://youtube.com/c/SubQueryNetwork
   linkedin:
-    - linkedin.com/company/subquery
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/subquery
   blog:
-    - blog.subquery.network
-  other: []
-  instagram: []
-  tiktok: []
+    - https://blog.subquery.network
   linktree:
-    - subquerynetwork
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Indexing
-  operating_region:
-    - Global
-  based_in: New Zealand
-images:
-  avatar: https://media.lumenloop.com/projects/subquery/github_avatar.png
-  icon: https://media.lumenloop.com/projects/subquery/favicon.png
-  logo: https://media.lumenloop.com/projects/subquery/logo.svg
-  og_image: https://media.lumenloop.com/projects/subquery/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-  awarded_total: 98640
-  submission_urls:
-    - communityfund.stellar.org/submissions/recv7q71W4I8LcYAw
-  total_paid_usd: 98640
-funding: []
-parts: []
-relations: []
+    - https://linktr.ee/subquerynetwork
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #18'
+    amount_usd: 98640
+    link: https://lumenloop.com/projects/subquery

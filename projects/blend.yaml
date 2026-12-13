@@ -1,98 +1,74 @@
-title: Blend Capital
-type: project
-status: operating
-page: lumenloop.com/projects/blend
-other_names:
+slug: blend
+name: Blend Capital
+also_known_as:
   - Blend
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Blend is a decentralized finance (DeFi) protocol built on Stellar's Soroban smart contract platform, enabling users, DAOs, and institutions to create and manage lending pools with customizable assets and specifications. It offers permissionless deployment of isolated lending pools, ensuring security and capital efficiency without the need for centralized governance.
+tagline: Lending protocol with isolated pools
+page: https://lumenloop.com/projects/blend
+logo: https://lumenloop.com/projects/blend/logo
 links:
   website:
-    - blend.capital
+    - https://blend.capital
   x:
-    - blend_capital
+    - https://x.com/blend_capital
   github:
-    - github.com/blend-capital
+    - https://github.com/blend-capital
   discord:
-    - discord.gg/a6CDBQQcjW
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/a6CDBQQcjW
   youtube:
-    - youtube.com/@blend_capital
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-2a9f-79c0-979d-cccff5faf1af/logo/b907d84184159779/2026-12-06T08-06-04-485Z-255df493fb2696a7.png
-mainnet:
-  tokens:
-    -
-      code: BLND
-      issuer: GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY
-      decimals: 7
-  audits:
-    -
-      name: Blend Security Assessment Report
-      url: sorobansecurity.com/report/9
-      date: '2023-12-31'
-      auditor: certora
-    -
-      name: Blend Capital Security Assessment
-      url: sorobansecurity.com/report/1
-      date: '2024-02-28'
-      auditor: OtterSec
-    -
-      name: Blend-Contract Formal Verification Report
-      url: sorobansecurity.com/report/10
-      date: '2025-01-14'
-      auditor: certora
-    -
-      name: Blend v2 - Formal Verification Draft v2 Report
-      url: sorobansecurity.com/report/51
-      date: '2025-05-31'
-      auditor: certora
-    -
-      name: Blend Smart Contract Security Assessment
-      url: sorobansecurity.com/report/38
-      date: '2025-08-12'
-      auditor: Code4rena
-    -
-      name: Security Assessment DRAFT v3 Report Blend v2
-      url: sorobansecurity.com/report/40
-      date: '2025-08-13'
-      auditor: certora
-is_scf: true
-scf:
-  awarded_round:
-    - Liquidity Award - '24 Q1
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recRSgNDEycVg2xG8
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations:
+    - https://youtube.com/@blend_capital
+tokens:
   -
-    relation: affiliated_with
-    source_part: null
-    target: script3
-    target_part: null
+    code: BLND
+    issuer: GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY
+audits:
   -
+    auditor: certora
+    date: '2023-12-31'
+    url: https://sorobansecurity.com/report/9
+  -
+    auditor: OtterSec
+    date: '2024-02-28'
+    url: https://sorobansecurity.com/report/1
+  -
+    auditor: certora
+    date: '2025-01-14'
+    url: https://sorobansecurity.com/report/10
+  -
+    auditor: certora
+    date: '2025-05-31'
+    url: https://sorobansecurity.com/report/51
+  -
+    auditor: Code4rena
+    date: '2025-08-12'
+    url: https://sorobansecurity.com/report/38
+  -
+    auditor: certora
+    date: '2025-08-13'
+    url: https://sorobansecurity.com/report/40
+funding:
+  -
+    program: SCF
+    rounds:
+      - Liquidity Award - '24 Q1
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/blend
+related:
+  -
+    project: blnt-protocol
+    relation: has_fork
+  -
+    project: script3
     relation: affiliated_with
-    source_part: null
-    target: zenith-protocols
-    target_part: null
+  -
+    project: zenith-protocols
+    relation: affiliated_with

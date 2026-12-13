@@ -1,44 +1,19 @@
-title: Halborn
+slug: halborn
+name: Halborn
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
 status: operating
-page: lumenloop.com/projects/halborn
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Blockchain security firm offering smart contract audits, penetration testing, and advisory services for digital assets.
+tagline: Blockchain security audits and penetration testing
+page: https://lumenloop.com/projects/halborn
+logo: https://lumenloop.com/projects/halborn/logo
 links:
   website:
-    - halborn.com
+    - https://halborn.com
   x:
-    - halbornsecurity
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/halborn/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/halborn/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/halbornsecurity

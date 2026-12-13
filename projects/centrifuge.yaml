@@ -1,48 +1,28 @@
-title: Centrifuge
+slug: centrifuge
+name: Centrifuge
 type: project
+category: Financial Protocols
+tags:
+  - Real-World Assets
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/centrifuge
-other_names: null
-parent: null
+based_in: Italy
+regions:
+  - Global
 description: Centrifuge is the platform for tokenized real-world assets, providing the infrastructure and ecosystem to tokenize, manage, and invest into RWAs.
+tagline: Tokenization platform for real-world assets
+page: https://lumenloop.com/projects/centrifuge
+logo: https://lumenloop.com/projects/centrifuge/logo
 links:
   website:
-    - centrifuge.io
+    - https://centrifuge.io
   x:
-    - centrifuge
+    - https://x.com/centrifuge
   github:
-    - github.com/centrifuge
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/centrifuge
   docs:
-    - docs.centrifuge.io
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Italy
-images:
-  icon: https://media.lumenloop.com/projects/centrifuge/centrifuge-apple_touch-tgb2n5.webp
-  logo: https://media.lumenloop.com/projects/centrifuge/centrifuge-logo-tgb2n3.svg
-  og_image: https://media.lumenloop.com/projects/centrifuge/centrifuge-og-tgb2n4.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.centrifuge.io
+related:
+  -
+    project: janus-henderson
+    relation: partner_of

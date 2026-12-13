@@ -1,52 +1,37 @@
-title: Script3
+slug: script3
+name: Script3
 type: studio
+category: Financial Protocols
+tags:
+  - DeFi
+  - Governance
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/script3
-other_names: null
-parent: null
+regions:
+  - Global
 description: DeFi development studio focused on open-source smart contract protocols, governance frameworks, and liquidity infrastructure.
+tagline: Open-source DeFi protocol and governance studio
+page: https://lumenloop.com/projects/script3
+logo: https://lumenloop.com/projects/script3/logo
 links:
   website:
-    - script3.io
+    - https://script3.io
   x:
-    - script3official
+    - https://x.com/script3official
   github:
-    - github.com/script3
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://github.com/script3
   blog:
-    - medium.com/script3
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Governance
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a25143-766e-7a2e-a414-f5de2bf497fb/logo/dbd5617042beb30e/2026-12-07T16-10-06-052Z-4f6155c0c7a2b0d8.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://medium.com/script3
+related:
   -
+    project: blend
     relation: affiliated_with
-    source_part: null
-    target: reflector
-    target_part: null
+  -
+    project: reflector
+    relation: affiliated_with
+  -
+    project: soroban-governor
+    relation: has_part
+  -
+    project: yieldblox
+    relation: affiliated_with

@@ -1,51 +1,29 @@
-title: ProofBridge
+slug: proofbridge
+name: ProofBridge
 type: project
+category: Financial Protocols
+tags:
+  - Bridges
 status: unknown
-page: lumenloop.com/projects/proofbridge
-other_names: null
-parent: null
+regions:
+  - Global
 description: ProofBridge is a peer-to-peer cross-chain bridge where makers and users trade directly. Funds are held in escrow on each chain and released only after a zero-knowledge proof confirms the matching deposit.
+tagline: Peer-to-peer cross-chain bridge with ZK escrow
+page: https://lumenloop.com/projects/proofbridge
+logo: https://lumenloop.com/projects/proofbridge/logo
 links:
   website:
-    - pfbridge.xyz
+    - https://pfbridge.xyz
   x:
-    - proof_bridge
+    - https://x.com/proof_bridge
   github:
-    - github.com/explore-beyond-innovations
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/explore-beyond-innovations
   docs:
-    - docs.pfbridge.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Bridges
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-032e-745b-a0cc-f73a6a0e2f76/logo/11ef6531c7f643a5/2026-12-06T09-15-38-381Z-1936360a10f4bc3c.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recyW18iHmhRMXzBu
-  total_paid_usd: 90000
-funding: []
-parts: []
-relations: []
+    - https://docs.pfbridge.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/proofbridge

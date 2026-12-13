@@ -2,47 +2,44 @@
 
 This file is generated from the export wire Zod schemas in `@lumenloop/contracts`. Do not edit it by hand.
 
-## Whole-tree manifest
+## Files
 
-The complete desired tree contains this `SCHEMA.md`, `README.md`, `CONTRIBUTING.md`, zero or more `projects/<slug>.yaml` files, zero or more `contracts/<slug>.yaml` files, one `funding/<program>.yaml` file for each program beyond SCF that has a standing record, and `report.md`. Networks are not exported: no network entry, part, token, contract or report row is published. A relation or `parent` whose surviving endpoint is a network or its part is omitted. An existing target `networks/` root is removed by the publisher; it is never accepted in a desired manifest. Other paths absent from the desired managed tree are removed by omission, without per-path action entries. Unmanaged roots are preserved.
+The repository holds this `SCHEMA.md`, `README.md`, `CONTRIBUTING.md`, `report.md`, one `projects/<slug>.yaml` file per listed project and one `contracts/<slug>.yaml` file per listed project with Soroban contracts. Every export rewrites the whole tree, and a path it no longer writes is removed.
 
-## Public stored values
+Each file names its project by slug, the file name without `.yaml`. Files refer to a project, and to a part of one, only by slug.
 
-Hidden and test entries are excluded even when they hold SCF awards, along with their parts, tokens and contracts. Hidden relation targets are omitted. Public fields carry the stored values shown by the directory, with links and report addresses in the form their descriptions below give: an open disagreement does not blank a description, link, category, tag, country, alias, type or operating region. Hidden links and links owned by a part are excluded from the entity's fields. Unapplied claims never supply exported values; the conflict queue remains unchanged.
+A key with no value is left out: there are no empty lists, empty strings or nulls, except `amount_usd`, which is null when the amount is undisclosed.
 
-## Entity types
+## What is listed
 
-Every exported entry has a top-level `type` immediately after `title`: its active terminal `entity_type` taxonomy slug, including a subtype such as `foundation`, rather than a display name or category. The vocabulary is described in the project schema below. An entry with no assigned type exports `project`, matching the directory kind rule without writing that default back to the database. An unavailable assigned type remains `null`; it is never relabelled as a project. Tokens and contracts remain nested or owner-keyed records, not independently typed directory entries.
+Every project listed on Lumen Loop, except networks. Hidden and test entries are left out, with their parts, tokens and contracts. A relation to a project that is not listed is left out.
 
-## Status and page
+## Projects
 
-`status` is the project's operating status as its team or Lumen Loop staff stated it: one of `operating`, `paused`, `shut_down`, `acquired`, `became_another`, `unknown`; a project whose status no one has stated is `unknown`. Both follow `type`. `page` is its page on Lumen Loop, without the scheme.
+`status` is the project's operating status as its team or Lumen Loop staff stated it: one of `operating`, `paused`, `shut_down`, `acquired`, `became_another`, `unknown`. A project whose status no one has stated is `unknown`. `page` is its page on Lumen Loop, and `logo` is its logo's stable address there, present when it has a logo. Links are full URLs.
 
 ## Funding
 
-`scf` carries a project's Stellar Community Fund awards, as before. Funding from every other program is a funding record: a project's `funding` list holds the records linked to it, and `funding/<program>.yaml` holds every standing record of that program, linked or not, each with the `projects` it is linked to. No SCF award appears in `funding`, so the two never count the same money twice. A record names its `recipient` as its sources do, and a recipient the directory does not list has `projects: []`. An undisclosed amount is `amount_usd: null` with `undisclosed: true`, never 0. A record's `summary` is the one or two sentences Lumen Loop's lists show, or null; its full text is read from Lumen Loop and not carried here. The records are the ones Lumen Loop's funding search shows anyone, with the same fields except the body; their `sources` are the public addresses of their citations, so a citation with no public page is left out.
+A project's `funding` starts with one entry for its Stellar Community Fund awards: program `SCF`, the rounds it was awarded in, the total awarded, and a link to its Lumen Loop page, which lists each award. Every other entry is one award from another program, with the date it was announced, its amount and one public source, newest first. The programs are SCF, Stellar Enterprise Fund, SDF grant, SDF operational treasury, SDF Assets and Liquidity.
 
-| Program | Name | Tracks |
-|---------|------|--------|
-| `enterprise_fund` | Stellar Enterprise Fund | `core` (Core), `matching_fund` (Matching Fund) |
-| `sdf_grant` | SDF grant | `rnd` (Research and development) |
-| `sdf_treasury` | SDF operational treasury | none |
-| `sdf_assets_liquidity` | SDF Assets and Liquidity | none |
+## Relations
 
-Instruments: `grant` (Grant), `equity` (Equity), `convertible` (Convertible), `debt` (Debt), `fund_lp` (Fund LP stake), `asset_allocation` (Asset allocation). Standings: `active` (Active), `exited` (Exited), `wound_down` (Wound down).
+`related` lists a project's relations to listed projects, its own parts' relations to each other included. Both sides of a pair list the relation, each read from its own side: when a wallet is `part_of` a company, the company's file lists the wallet as `has_part`. `part` names the part of this project the relation is about, and `project_part` the part of the related project.
 
-## Project images
+| Relation | Read from the other project | Meaning |
+|---|---|---|
+| `part_of` | `has_part` | Part of: structurally owned by the other project: an in-house product, SDK or internal program, or an outright acquisition; the other project is its parent. |
+| `operated_by` | `operates` | Operated by: run by the other project without being owned by it: delegated or third-party operation, such as an Ambassador Chapter run by its Lead Org, or an independent DAO or protocol run by an outside team; the other project is not its parent. |
+| `built_on` | `foundation_for` | Built on: runs on the other project's technology as its foundation. |
+| `uses` | `used_by` | Uses: uses the other project's product or service without being built on it. |
+| `integrates_with` | `integrates_with` | Integrates with: works together with the other project's product through an integration; the relation is two-way. |
+| `fork_of` | `has_fork` | Fork of: started from a copy of the other project's code. |
+| `partner_of` | `partner_of` | Partner of: works with the other project under a stated partnership. |
+| `affiliated_with` | `affiliated_with` | Affiliated with: has a stated tie to the other project that no other relation names. |
 
-The image wire keys are `icon`, `logo`, `og_image`, `avatar`. Every value is an absolute HTTPS URL on the pinned CDN host `media.lumenloop.com` for an approved CDN-backed winner. A public CDN key is relative ASCII whose slash-delimited segments start with an alphanumeric, underscore, or hyphen and otherwise contain only alphanumerics, dot, underscore, or hyphen. A malformed candidate is excluded from the winner competition, so the next valid candidate wins. Individual keys may be absent when no publishable candidate exists; when every key is unavailable, `images` is null.
+## Parts
 
-- `icon`: winner of storage slot `icon`.
-- `logo`: winner of storage slot `logo`.
-- `og_image`: derived winner of storage slot `og`.
-- `avatar`: derived winner of storage slot `icon` restricted to exact source `github_avatar`.
-
-`apple_touch` is retired as a wire key; its storage-era value folds into `icon`.
-
-The public, timestamp-free `report.md` records only the bare `dropped_wire_keys: N` count. Per-key `slug`/`wireKey`/`imageId` identity remains private in the `projects.export` capability result and structured warning.
+A part is a product, service, program, team, initiative or event series within a project. A part that has shut down has `status: shut_down`; a part without `status` is operating.
 
 ## `projects/<slug>.yaml`
 
@@ -51,15 +48,36 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
-    "title": {
+    "slug": {
+      "type": "string",
+      "description": "The file name and the key other files use for this project."
+    },
+    "name": {
       "type": "string"
     },
+    "also_known_as": {
+      "description": "Other names it goes by.",
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "type": {
-      "description": "The active terminal entity_type taxonomy slug. An entry with no assigned type exports project; an unavailable assigned type is null. The directory roots are project, organisation, network, with sub-types below exactly one root. Networks and their sub-types are not exported.",
-      "type": [
-        "string",
-        "null"
-      ]
+      "description": "Its entity type slug. The roots are project, organisation, with sub-types below exactly one root. An entry with no assigned type is a project; one whose assigned type is no longer active has no type.",
+      "type": "string"
+    },
+    "category": {
+      "description": "Its category name.",
+      "type": "string"
+    },
+    "tags": {
+      "description": "Topic names, sorted.",
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "status": {
       "type": "string",
@@ -73,419 +91,215 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
       ],
       "description": "Its operating status as its team or Lumen Loop staff stated it; unknown until someone states one."
     },
-    "page": {
-      "type": "string",
-      "description": "Its page on Lumen Loop, without the scheme."
+    "based_in": {
+      "description": "The name of the country it is based in.",
+      "type": "string"
     },
-    "other_names": {
-      "anyOf": [
-        {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        {
-          "type": "null"
-        }
-      ]
-    },
-    "parent": {
-      "description": "The title of the exported entity this one is structurally part of, or null: the target of its part_of relation, whose slug `relations` lists. A network target is omitted. With two, the one with the lowest slug.",
-      "type": [
-        "string",
-        "null"
-      ]
+    "regions": {
+      "description": "Names of the regions it serves, sorted.",
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "description": {
       "type": "string"
     },
+    "tagline": {
+      "description": "What it is in plain words, at most 60 characters.",
+      "type": "string"
+    },
+    "page": {
+      "type": "string",
+      "description": "Its page on Lumen Loop."
+    },
+    "logo": {
+      "description": "Its logo's stable address on Lumen Loop, which serves the current logo.",
+      "type": "string"
+    },
     "links": {
+      "description": "Full URLs, by kind; a kind with no link is left out. instagram, tiktok and linktree hold the links on those hosts; other holds the rest.",
       "type": "object",
       "properties": {
         "website": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "x": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "github": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "discord": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "telegram": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "reddit": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "medium": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "youtube": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "linkedin": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "farcaster": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "docs": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "blog": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "other": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "instagram": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "tiktok": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         },
         "linktree": {
+          "minItems": 1,
           "type": "array",
           "items": {
             "type": "string"
           }
         }
       },
-      "required": [
-        "website",
-        "x",
-        "github",
-        "discord",
-        "telegram",
-        "reddit",
-        "medium",
-        "youtube",
-        "linkedin",
-        "farcaster",
-        "docs",
-        "blog",
-        "other",
-        "instagram",
-        "tiktok",
-        "linktree"
-      ],
-      "additionalProperties": false,
-      "description": "Each value without its scheme or a leading www. An x, instagram, tiktok or linktree value is the bare handle and a reddit value r/<community> or u/<user> when the link is just that profile or community. instagram, tiktok and linktree hold the links on those hosts; other holds the rest."
-    },
-    "attributes": {
-      "type": "object",
-      "properties": {
-        "category": {
-          "description": "The category name.",
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "tags": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "Topic names, sorted."
-        },
-        "operating_region": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "description": "Names of the regions it serves, sorted."
-        },
-        "based_in": {
-          "description": "The name of the country it is based in.",
-          "type": [
-            "string",
-            "null"
-          ]
-        }
-      },
-      "required": [
-        "category",
-        "tags",
-        "operating_region",
-        "based_in"
-      ],
       "additionalProperties": false
     },
-    "images": {
-      "anyOf": [
-        {
-          "type": "object",
-          "properties": {
-            "icon": {
-              "type": "string",
-              "pattern": "^https:\\/\\/media\\.lumenloop\\.com\\/[A-Za-z0-9_-][A-Za-z0-9._-]*(\\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$",
-              "description": "Absolute HTTPS URL on the approved directory-image CDN host media.lumenloop.com."
-            },
-            "logo": {
-              "type": "string",
-              "pattern": "^https:\\/\\/media\\.lumenloop\\.com\\/[A-Za-z0-9_-][A-Za-z0-9._-]*(\\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$",
-              "description": "Absolute HTTPS URL on the approved directory-image CDN host media.lumenloop.com."
-            },
-            "og_image": {
-              "type": "string",
-              "pattern": "^https:\\/\\/media\\.lumenloop\\.com\\/[A-Za-z0-9_-][A-Za-z0-9._-]*(\\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$",
-              "description": "Absolute HTTPS URL on the approved directory-image CDN host media.lumenloop.com."
-            },
-            "avatar": {
-              "type": "string",
-              "pattern": "^https:\\/\\/media\\.lumenloop\\.com\\/[A-Za-z0-9_-][A-Za-z0-9._-]*(\\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$",
-              "description": "Absolute HTTPS URL on the approved directory-image CDN host media.lumenloop.com."
-            }
-          },
-          "additionalProperties": false
-        },
-        {
-          "type": "null"
-        }
-      ],
-      "description": "Approved CDN-backed image winners. An unavailable key is omitted, never null."
-    },
-    "mainnet": {
-      "type": "object",
-      "properties": {
-        "tokens": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "code": {
-                "type": "string"
-              },
-              "issuer": {
-                "type": "string"
-              },
-              "decimals": {
-                "type": "integer",
-                "minimum": 0,
-                "maximum": 9007199254740991
-              }
-            },
-            "required": [
-              "code",
-              "issuer",
-              "decimals"
-            ],
-            "additionalProperties": false
-          }
-        },
-        "audits": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "name": {
-                "type": "string"
-              },
-              "url": {
-                "description": "The report address without its scheme or a leading www.",
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              "date": {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              },
-              "auditor": {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
-            },
-            "required": [
-              "name",
-              "url",
-              "date",
-              "auditor"
-            ],
-            "additionalProperties": false
-          }
-        }
-      },
-      "required": [
-        "tokens",
-        "audits"
-      ],
-      "additionalProperties": false
-    },
-    "is_scf": {
-      "type": "boolean"
-    },
-    "scf": {
-      "anyOf": [
-        {
-          "type": "object",
-          "properties": {
-            "awarded_round": {
-              "type": "array",
-              "items": {
-                "anyOf": [
-                  {
-                    "type": "integer",
-                    "minimum": -9007199254740991,
-                    "maximum": 9007199254740991
-                  },
-                  {
-                    "type": "string"
-                  }
-                ]
-              },
-              "description": "One entry per qualifying SCF award with a round: numeric rounds ascending, then the labels of awards with no numeric round, bytewise sorted. A round with two awards appears twice. Entry i pairs with submission_urls entry i."
-            },
-            "awarded_total": {
-              "anyOf": [
-                {
-                  "type": "integer",
-                  "exclusiveMinimum": 0,
-                  "maximum": 9007199254740991
-                },
-                {
-                  "type": "null"
-                }
-              ],
-              "description": "The approved SCF award in whole USD: each qualifying award its budget, or the amount paid when it has none; null when zero."
-            },
-            "submission_urls": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "description": "The public submission page of each awarded_round entry, at the same index, without a scheme like every link here; non-awarded and name-only links are excluded."
-            },
-            "total_paid_usd": {
-              "type": "number",
-              "description": "The amount SCF has paid out so far, in USD."
-            }
-          },
-          "required": [
-            "awarded_round",
-            "awarded_total",
-            "submission_urls",
-            "total_paid_usd"
-          ],
-          "additionalProperties": false
-        },
-        {
-          "type": "null"
-        }
-      ]
-    },
-    "funding": {
+    "tokens": {
+      "minItems": 1,
       "type": "array",
       "items": {
         "type": "object",
         "properties": {
-          "id": {
-            "type": "string",
-            "description": "The record id, the same in every file and on Lumen Loop."
-          },
-          "program": {
-            "type": "string",
-            "enum": [
-              "enterprise_fund",
-              "sdf_grant",
-              "sdf_treasury",
-              "sdf_assets_liquidity"
-            ]
-          },
-          "recipient": {
-            "type": "string",
-            "description": "Who received it, as its sources name them."
-          },
-          "title": {
+          "code": {
             "type": "string"
           },
-          "summary": {
-            "description": "One or two sentences on what it was; null until one is written.",
-            "type": [
-              "string",
-              "null"
-            ]
+          "issuer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "issuer"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "audits": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "auditor": {
+            "type": "string"
           },
-          "track": {
-            "description": "The track within the program, or null.",
-            "type": [
-              "string",
-              "null"
-            ]
+          "date": {
+            "description": "When the report was published, YYYY-MM-DD.",
+            "type": "string"
           },
-          "instrument": {
-            "anyOf": [
-              {
-                "type": "string",
-                "enum": [
-                  "grant",
-                  "equity",
-                  "convertible",
-                  "debt",
-                  "fund_lp",
-                  "asset_allocation"
-                ]
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "description": "What the money bought; null when not disclosed."
+          "url": {
+            "description": "The report.",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "funding": {
+      "description": "SCF first, then every other program, newest first.",
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "program": {
+            "type": "string",
+            "description": "The program's name: SCF for the Stellar Community Fund."
+          },
+          "rounds": {
+            "description": "SCF only: the rounds the project was awarded in.",
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "date": {
+            "description": "Every other program: when it was announced, YYYY, YYYY-MM or YYYY-MM-DD.",
+            "type": "string"
           },
           "amount_usd": {
             "anyOf": [
@@ -497,74 +311,22 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
                 "type": "null"
               }
             ],
-            "description": "The amount in US dollars at announcement; null when undisclosed, never 0."
+            "description": "In US dollars. SCF: the total awarded. Every other program: the amount at announcement. Null when undisclosed, never 0."
           },
-          "undisclosed": {
-            "type": "boolean",
-            "description": "True when the amount was not disclosed."
-          },
-          "announced_on": {
-            "anyOf": [
-              {
-                "type": "string",
-                "description": "When it was announced, to the precision its sources give: a year, a month or a day."
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "description": "When it was announced, as precisely as its sources say: YYYY, YYYY-MM or YYYY-MM-DD."
-          },
-          "standing": {
-            "type": "string",
-            "enum": [
-              "active",
-              "exited",
-              "wound_down"
-            ]
-          },
-          "acquirer": {
-            "description": "Who acquired the recipient; named only on an exited record.",
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "note": {
-            "type": [
-              "string",
-              "null"
-            ]
-          },
-          "sources": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "description": "Its public sources without their scheme: a link as cited, a Lumen Loop document as its page, with ?t=<seconds> for a moment in a recording. A source that is not public is left out."
+          "link": {
+            "description": "SCF: the project's Lumen Loop page, which lists each award. Every other program: one public source.",
+            "type": "string"
           }
         },
         "required": [
-          "id",
           "program",
-          "recipient",
-          "title",
-          "summary",
-          "track",
-          "instrument",
-          "amount_usd",
-          "undisclosed",
-          "announced_on",
-          "standing",
-          "acquirer",
-          "note",
-          "sources"
+          "amount_usd"
         ],
         "additionalProperties": false
-      },
-      "description": "Its funding records beyond SCF, newest announcement first, then by id; SCF awards are in scf alone. funding/<program>.yaml holds every record of each program, the ones linked to no exported project included."
+      }
     },
     "parts": {
+      "minItems": 1,
       "type": "array",
       "items": {
         "type": "object",
@@ -573,7 +335,7 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
             "type": "string",
             "maxLength": 80,
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-            "description": "The part slug, unique within its entity."
+            "description": "The part slug, unique within its project."
           },
           "name": {
             "type": "string"
@@ -590,122 +352,202 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
             ]
           },
           "status": {
+            "description": "Present only when the part has shut down; a part without it is operating.",
             "type": "string",
-            "enum": [
-              "active",
-              "sunset",
-              "retired"
-            ]
+            "const": "shut_down"
           },
-          "one_liner": {
-            "type": [
-              "string",
-              "null"
-            ]
+          "tagline": {
+            "description": "What the part is in plain words, at most 60 characters.",
+            "type": "string"
           },
           "parent_part": {
-            "anyOf": [
-              {
-                "type": "string",
-                "maxLength": 80,
-                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            "description": "The slug of the part this one sits under in the same project.",
+            "type": "string",
+            "maxLength": 80,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "links": {
+            "type": "object",
+            "properties": {
+              "website": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
               },
-              {
-                "type": "null"
+              "x": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "github": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "discord": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "telegram": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "reddit": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "medium": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "youtube": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "linkedin": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "farcaster": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "docs": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "blog": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "other": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "instagram": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "tiktok": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "linktree": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
               }
-            ],
-            "description": "The slug of the part this one sits under in the same entity, or null."
+            },
+            "additionalProperties": false
           }
         },
         "required": [
           "slug",
           "name",
-          "kind",
-          "status",
-          "one_liner",
-          "parent_part"
+          "kind"
         ],
         "additionalProperties": false
-      },
-      "description": "The entity's live parts, in slug order; a merged or promoted part is not listed."
+      }
     },
-    "relations": {
+    "related": {
+      "description": "Its relations to other listed projects, read from this project: both files of a pair list it, each in its own direction.",
+      "minItems": 1,
       "type": "array",
       "items": {
         "type": "object",
         "properties": {
+          "project": {
+            "type": "string",
+            "description": "The slug of the related project."
+          },
           "relation": {
             "type": "string",
             "enum": [
               "part_of",
+              "has_part",
               "operated_by",
+              "operates",
               "built_on",
+              "foundation_for",
               "uses",
+              "used_by",
               "integrates_with",
               "fork_of",
+              "has_fork",
               "partner_of",
               "affiliated_with"
             ]
           },
-          "source_part": {
-            "anyOf": [
-              {
-                "type": "string",
-                "maxLength": 80,
-                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "description": "The part of this entity the relation starts at, or null for the entity itself."
-          },
-          "target": {
+          "part": {
+            "description": "The part of this project the relation is about, when it is one part.",
             "type": "string",
-            "description": "The slug of the related entity."
+            "maxLength": 80,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           },
-          "target_part": {
-            "anyOf": [
-              {
-                "type": "string",
-                "maxLength": 80,
-                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "description": "The part of the related entity the relation ends at, or null for the entity itself."
+          "project_part": {
+            "description": "The part of the related project the relation is about, when it is one part.",
+            "type": "string",
+            "maxLength": 80,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           }
         },
         "required": [
-          "relation",
-          "source_part",
-          "target",
-          "target_part"
+          "project",
+          "relation"
         ],
         "additionalProperties": false
-      },
-      "description": "The relations this entity holds, each listed once, on this file, and read as: this entity (or its `source_part`) <relation> `target` (or its `target_part`). A merged or promoted endpoint is followed to its surviving entity or part; a relation whose surviving target is hidden, a test entry or a network (including its parts) is not exported."
+      }
     }
   },
   "required": [
-    "title",
-    "type",
+    "slug",
+    "name",
     "status",
-    "page",
-    "other_names",
-    "parent",
-    "description",
-    "links",
-    "attributes",
-    "images",
-    "mainnet",
-    "is_scf",
-    "scf",
-    "funding",
-    "parts",
-    "relations"
+    "page"
   ],
   "additionalProperties": false
 }
@@ -713,192 +555,39 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
 
 ## `contracts/<slug>.yaml`
 
-Each contract file is an array with this schema:
-
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "type": "array",
-  "items": {
-    "type": "object",
-    "properties": {
-      "id": {
-        "type": "string"
-      },
-      "label": {
-        "type": [
-          "string",
-          "null"
-        ]
-      },
-      "is_pool": {
-        "type": "boolean"
-      },
-      "tags": {
-        "type": "array",
-        "items": {
-          "type": "string"
-        }
-      }
+  "type": "object",
+  "properties": {
+    "project": {
+      "type": "string",
+      "description": "The slug of the project the contracts belong to."
     },
-    "required": [
-      "id",
-      "label",
-      "is_pool",
-      "tags"
-    ],
-    "additionalProperties": false
-  }
-}
-```
-
-## `funding/<program>.yaml`
-
-Each funding file is an array with this schema:
-
-```json
-{
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "type": "array",
-  "items": {
-    "type": "object",
-    "properties": {
-      "id": {
-        "type": "string",
-        "description": "The record id, the same in every file and on Lumen Loop."
-      },
-      "program": {
-        "type": "string",
-        "enum": [
-          "enterprise_fund",
-          "sdf_grant",
-          "sdf_treasury",
-          "sdf_assets_liquidity"
-        ]
-      },
-      "recipient": {
-        "type": "string",
-        "description": "Who received it, as its sources name them."
-      },
-      "title": {
-        "type": "string"
-      },
-      "summary": {
-        "description": "One or two sentences on what it was; null until one is written.",
-        "type": [
-          "string",
-          "null"
-        ]
-      },
-      "track": {
-        "description": "The track within the program, or null.",
-        "type": [
-          "string",
-          "null"
-        ]
-      },
-      "instrument": {
-        "anyOf": [
-          {
-            "type": "string",
-            "enum": [
-              "grant",
-              "equity",
-              "convertible",
-              "debt",
-              "fund_lp",
-              "asset_allocation"
-            ]
+    "contracts": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "address": {
+            "type": "string"
           },
-          {
-            "type": "null"
+          "label": {
+            "type": "string"
           }
-        ],
-        "description": "What the money bought; null when not disclosed."
-      },
-      "amount_usd": {
-        "anyOf": [
-          {
-            "type": "number",
-            "exclusiveMinimum": 0
-          },
-          {
-            "type": "null"
-          }
-        ],
-        "description": "The amount in US dollars at announcement; null when undisclosed, never 0."
-      },
-      "undisclosed": {
-        "type": "boolean",
-        "description": "True when the amount was not disclosed."
-      },
-      "announced_on": {
-        "anyOf": [
-          {
-            "type": "string",
-            "description": "When it was announced, to the precision its sources give: a year, a month or a day."
-          },
-          {
-            "type": "null"
-          }
-        ],
-        "description": "When it was announced, as precisely as its sources say: YYYY, YYYY-MM or YYYY-MM-DD."
-      },
-      "standing": {
-        "type": "string",
-        "enum": [
-          "active",
-          "exited",
-          "wound_down"
-        ]
-      },
-      "acquirer": {
-        "description": "Who acquired the recipient; named only on an exited record.",
-        "type": [
-          "string",
-          "null"
-        ]
-      },
-      "note": {
-        "type": [
-          "string",
-          "null"
-        ]
-      },
-      "sources": {
-        "type": "array",
-        "items": {
-          "type": "string"
         },
-        "description": "Its public sources without their scheme: a link as cited, a Lumen Loop document as its page, with ?t=<seconds> for a moment in a recording. A source that is not public is left out."
-      },
-      "projects": {
-        "type": "array",
-        "items": {
-          "type": "string"
-        },
-        "description": "The slugs of the exported projects it is linked to, sorted; empty for a recipient the directory does not list."
+        "required": [
+          "address"
+        ],
+        "additionalProperties": false
       }
-    },
-    "required": [
-      "id",
-      "program",
-      "recipient",
-      "title",
-      "summary",
-      "track",
-      "instrument",
-      "amount_usd",
-      "undisclosed",
-      "announced_on",
-      "standing",
-      "acquirer",
-      "note",
-      "sources",
-      "projects"
-    ],
-    "additionalProperties": false
+    }
   },
-  "description": "Every standing record of one program, newest announcement first, then by id."
+  "required": [
+    "project",
+    "contracts"
+  ],
+  "additionalProperties": false
 }
 ```

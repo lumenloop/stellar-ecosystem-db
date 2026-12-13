@@ -1,52 +1,31 @@
-title: LumAgg
+slug: lumagg
+name: LumAgg
 type: project
+category: Applications
+tags:
+  - Trading
 status: operating
-page: lumenloop.com/projects/lumagg
-other_names: null
-parent: null
+regions:
+  - Global
 description: LumAgg is an open-source DEX aggregator. It compares prices across Soroban AMMs and the classic order book, splits orders across venues when that gives a better price, and returns a transaction for the user to sign in their own wallet. Developers can use its API or self-host the full stack.
+tagline: Open-source DEX aggregator for Soroban and order book
+page: https://lumenloop.com/projects/lumagg
+logo: https://lumenloop.com/projects/lumagg/logo
 links:
   website:
-    - lumagg.xyz
+    - https://lumagg.xyz
   x:
-    - lum_agg
+    - https://x.com/lum_agg
   github:
-    - github.com/lum-agg/stellar-dex-agg
+    - https://github.com/lum-agg/stellar-dex-agg
   discord:
-    - discord.gg/wJDuj6tTCp
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/wJDuj6tTCp
   docs:
-    - lumagg.gitbook.io/lumagg
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0b11-7aa5-9363-2c153368d6b6/logo/ab27bacc4653c06a/2026-12-10T03-44-07-781Z-f8f68e576dffc81e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 90000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFRG56TbGtuXbMt
-  total_paid_usd: 90000
-funding: []
-parts: []
-relations: []
+    - https://lumagg.gitbook.io/lumagg
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 90000
+    link: https://lumenloop.com/projects/lumagg

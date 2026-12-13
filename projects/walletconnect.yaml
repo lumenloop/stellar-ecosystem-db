@@ -1,51 +1,34 @@
-title: WalletConnect
-type: project
-status: operating
-page: lumenloop.com/projects/walletconnect
-other_names:
+slug: walletconnect
+name: WalletConnect
+also_known_as:
   - WalletConnect Network
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - SDKs
+  - Wallet Infrastructure
+status: operating
+based_in: Switzerland
+regions:
+  - Global
 description: WalletConnect is a connectivity network that links wallets and apps across blockchains. Its Wallet SDK supports Stellar through JSON-RPC methods for stellar:pubnet and stellar:testnet, including transaction, auth-entry and message signing.
+tagline: Protocol and SDK connecting wallets to apps
+page: https://lumenloop.com/projects/walletconnect
+logo: https://lumenloop.com/projects/walletconnect/logo
 links:
   website:
-    - walletconnect.com
+    - https://walletconnect.com
   x:
-    - walletconnect
+    - https://x.com/walletconnect
   github:
-    - github.com/walletconnect
+    - https://github.com/walletconnect
   discord:
-    - discord.gg/walletconnectnetwork
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/walletconnectnetwork
   youtube:
-    - youtube.com/@walletconnectofficial
+    - https://youtube.com/@walletconnectofficial
   linkedin:
-    - linkedin.com/company/walletconnect
-  farcaster: []
+    - https://linkedin.com/company/walletconnect
   docs:
-    - docs.walletconnect.com
+    - https://docs.walletconnect.com
   blog:
-    - walletconnect.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - SDKs
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  logo: https://media.lumenloop.com/projects/01a23096-e2f5-7d96-815c-6fee78f18446/logo/cf06d1ff8f62b16e/2026-12-06T08-11-19-608Z-392670a0fae1935c.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://walletconnect.com/blog

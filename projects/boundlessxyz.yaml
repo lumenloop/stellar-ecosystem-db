@@ -1,51 +1,31 @@
-title: Boundless
-type: project
-status: operating
-page: lumenloop.com/projects/boundlessxyz
-other_names:
+slug: boundlessxyz
+name: Boundless
+also_known_as:
   - Risc0
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Privacy
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Boundless is a universal verifiable compute layer designed to offload heavy blockchain computations to an off-chain network of provers. It uses the RISC Zero zkVM to generate zero-knowledge proofs that are verified on-chain, allowing developers to scale applications across networks like Stellar and Ethereum.
+tagline: Zero-knowledge verifiable compute network on RISC Zero
+page: https://lumenloop.com/projects/boundlessxyz
+logo: https://lumenloop.com/projects/boundlessxyz/logo
 links:
   website:
-    - boundless.network
+    - https://boundless.network
   x:
-    - boundless_xyz
+    - https://x.com/boundless_xyz
   github:
-    - github.com/boundless-xyz
+    - https://github.com/boundless-xyz
   discord:
-    - discord.gg/boundlessxyz
+    - https://discord.gg/boundlessxyz
   telegram:
-    - t.me/+85-aipvvj9y0n2e0
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+85-aipvvj9y0n2e0
   linkedin:
-    - linkedin.com/company/boundless-networks
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/boundless-networks
   blog:
-    - boundless.network/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Privacy
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/boundlessxyz/github_avatar.png
-  icon: https://media.lumenloop.com/projects/boundlessxyz/favicon.svg
-  logo: https://media.lumenloop.com/projects/boundlessxyz/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://boundless.network/blog

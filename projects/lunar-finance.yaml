@@ -1,53 +1,31 @@
-title: Lunar Finance
+slug: lunar-finance
+name: Lunar Finance
 type: project
+category: Applications
+tags:
+  - Bridges
+  - DeFi
+  - Trading
 status: operating
-page: lumenloop.com/projects/lunar-finance
-other_names: null
-parent: null
+regions:
+  - Global
 description: Lunar Finance is a cross-chain trading and liquidity aggregator that routes swaps, bridges, limit orders, gas refuels and DCA across chains for the best price and lowest slippage.
+tagline: Cross-chain swap, bridge, limit order, and DCA router
+page: https://lumenloop.com/projects/lunar-finance
+logo: https://lumenloop.com/projects/lunar-finance/logo
 links:
   website:
-    - lunarfinance.io
+    - https://lunarfinance.io
   x:
-    - lunar_finance
+    - https://x.com/lunar_finance
   github:
-    - github.com/lunarfi-eclipse
+    - https://github.com/lunarfi-eclipse
   discord:
-    - discord.gg/lunarfinance
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Bridges
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-12ad-7bed-91e7-253930fc2184/logo/d920f7ac6c6bdf7b/2026-12-10T03-08-34-541Z-77c53cbbf5e5885e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 118000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recbbnNKmVzGS3rn6
-  total_paid_usd: 118000
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/lunarfinance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 118000
+    link: https://lumenloop.com/projects/lunar-finance

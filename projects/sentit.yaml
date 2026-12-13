@@ -1,55 +1,36 @@
-title: Sentit
+slug: sentit
+name: Sentit
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Remittances
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/sentit
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Global
 description: Sentit is a non-custodial blockchain wallet emphasizing cross-border payments, offering a straightforward solution for transferring money via email through the Stellar blockchain.
+tagline: Non-custodial wallet for cross-border email transfers
+page: https://lumenloop.com/projects/sentit
 links:
   website:
-    - sentit.io
+    - https://sentit.io
   x:
-    - sentit_official
-  github: []
+    - https://x.com/sentit_official
   discord:
-    - discord.gg/pjwygbm2
+    - https://discord.gg/pjwygbm2
   telegram:
-    - t.me/sentit_wallet
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/sentit_wallet
   linkedin:
-    - linkedin.com/company/sentit-official
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/sentit-official
   blog:
-    - sentit.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Remittances
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Nigeria
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-  awarded_total: 55000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec54XD3QmAUoMA1r
-  total_paid_usd: 55000
-funding: []
-parts: []
-relations: []
+    - https://sentit.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+    amount_usd: 55000
+    link: https://lumenloop.com/projects/sentit

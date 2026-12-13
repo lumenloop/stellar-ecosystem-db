@@ -1,45 +1,21 @@
-title: Myosin
+slug: myosin
+name: Myosin
 type: service-provider
+category: Education & Community
+tags:
+  - AI
+  - Community
+  - Partnerships
 status: operating
-page: lumenloop.com/projects/myosin
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Myosin is a go-to-market and growth agency serving web3 ecosystems and technology companies. It embeds growth engineers and marketing teams to run ecosystem campaigns, events, and revenue systems.
+tagline: Web3 go-to-market, events, and ecosystem growth agency
+page: https://lumenloop.com/projects/myosin
+logo: https://lumenloop.com/projects/myosin/logo
 links:
   website:
-    - myosin.xyz
+    - https://myosin.xyz
   x:
-    - myosin_xyz
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - AI
-    - Community
-    - Partnerships
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a252c0-50ae-7d86-998e-10df8f56719e/logo/5efa2b6ce76cf3bb/2026-12-07T23-05-18-586Z-66c7db8f9ce059a4.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/myosin_xyz

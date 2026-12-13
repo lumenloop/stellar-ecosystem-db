@@ -1,64 +1,47 @@
-title: Litemint
-type: project
-status: operating
-page: lumenloop.com/projects/litemint
-other_names:
+slug: litemint
+name: Litemint
+also_known_as:
   - LITEMINT LLC
-parent: null
+type: project
+category: Applications
+tags:
+  - Gaming
+  - NFTs
+status: operating
+based_in: South Korea
+regions:
+  - Global
 description: Litemint is an NFT marketplace on the Stellar network that integrates Soroban smart contracts for royalties and auctions.
+tagline: NFT marketplace with Soroban royalties and auctions
+page: https://lumenloop.com/projects/litemint
+logo: https://lumenloop.com/projects/litemint/logo
 links:
   website:
-    - litemint.com
+    - https://litemint.com
   x:
-    - liteminthq
+    - https://x.com/liteminthq
   github:
-    - github.com/litemint
+    - https://github.com/litemint
   discord:
-    - litemint.gg
-  telegram: []
-  reddit: []
-  medium: []
+    - https://litemint.gg
   youtube:
-    - youtube.com/@litemint
+    - https://youtube.com/@litemint
   linkedin:
-    - linkedin.com/company/litemint
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/litemint
   blog:
-    - blog.litemint.com
-  other: []
+    - https://blog.litemint.com
   instagram:
-    - litemint.store
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Gaming
-    - NFTs
-  operating_region:
-    - Global
-  based_in: South Korea
-images:
-  avatar: https://media.lumenloop.com/projects/litemint/github_avatar.png
-  icon: https://media.lumenloop.com/projects/litemint/favicon.ico
-  logo: https://media.lumenloop.com/projects/litemint/logo.svg
-  og_image: https://media.lumenloop.com/projects/litemint/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 3
-    - 7
-    - 19
-  awarded_total: 402120
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTdRTrjdI0eg1BW
-    - communityfund.stellar.org/submissions/recNYpfzGg7h2uLau
-    - communityfund.stellar.org/submissions/recpYqqIa55PTnKF3
-  total_paid_usd: 402119.8
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/litemint.store
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #3'
+      - 'SCF #7'
+      - 'SCF #19'
+    amount_usd: 402120
+    link: https://lumenloop.com/projects/litemint
+related:
+  -
+    project: cyberbrawl
+    relation: has_part

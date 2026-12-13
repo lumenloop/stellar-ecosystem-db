@@ -1,55 +1,34 @@
-title: Answerly
+slug: answerly
+name: Answerly
 type: project
+category: Applications
+tags:
+  - Creators
 status: unknown
-page: lumenloop.com/projects/answerly
-other_names: null
-parent: null
+based_in: Pakistan
+regions:
+  - Global
 description: Answerly is a blockchain-based Q&A platform that gives contributors content ownership, optional anonymity, and crypto rewards for high-quality answers.
+tagline: Blockchain Q&A platform with crypto rewards for answers
+page: https://lumenloop.com/projects/answerly
+logo: https://lumenloop.com/projects/answerly/logo
 links:
   website:
-    - answerly.app
+    - https://answerly.app
   x:
-    - answerlyapp
+    - https://x.com/answerlyapp
   github:
-    - github.com/answerly-app
-  discord: []
+    - https://github.com/answerly-app
   telegram:
-    - t.me/answerlyofficial
-  reddit: []
-  medium: []
+    - https://t.me/answerlyofficial
   youtube:
-    - youtube.com/c/answerlyapp
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://youtube.com/c/answerlyapp
   blog:
-    - imrazarizvi.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Creators
-  operating_region:
-    - Global
-  based_in: Pakistan
-images:
-  avatar: https://media.lumenloop.com/projects/answerly/github_avatar.png
-  icon: https://media.lumenloop.com/projects/answerly/favicon.png
-  logo: https://media.lumenloop.com/projects/answerly/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recP1Xp2YnSfxoXHE
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://imrazarizvi.medium.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #9'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/answerly

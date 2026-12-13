@@ -1,63 +1,48 @@
-title: PagFinance
-type: project
-status: operating
-page: lumenloop.com/projects/pagfinance
-other_names:
+slug: pagfinance
+name: PagFinance
+also_known_as:
   - Regulated BRL Settlement for FX and Institutional Payments on Stellar
   - Regulated BRL Settlement on Stellar
   - PagCrypto
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Cross-Border Payments
+  - Institutions
+  - Payments
+  - Stablecoins
+status: operating
+based_in: Brazil
+regions:
+  - Latin America
 description: PagFinance is a Brazilian crypto-to-fiat payments and BRL settlement platform. Users can pay PIX and boletos directly from a crypto wallet, while institutional partners use BRLP for regulated BRL settlement and reconciliation.
+tagline: Brazilian crypto-to-PIX payments and BRL settlement
+page: https://lumenloop.com/projects/pagfinance
+logo: https://lumenloop.com/projects/pagfinance/logo
 links:
   website:
-    - pag.finance
+    - https://pag.finance
   x:
-    - pagfinance
+    - https://x.com/pagfinance
   github:
-    - github.com/pagcrypto
+    - https://github.com/pagcrypto
   discord:
-    - discord.gg/vhvXnKuARg
+    - https://discord.gg/vhvXnKuARg
   telegram:
-    - t.me/pagcrypto_finance
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/pagcrypto_finance
   linkedin:
-    - linkedin.com/company/pagfinance
-  farcaster: []
+    - https://linkedin.com/company/pagfinance
   docs:
-    - docs.pag.finance
+    - https://docs.pag.finance
   blog:
-    - blog.pag.finance
+    - https://blog.pag.finance
   other:
-    - brlp.money
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Compliance
-    - Cross-Border Payments
-    - Institutions
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Brazil
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-ef00-7c09-b708-6b4874f6e21d/logo/05de9fef713ff290/2026-12-06T09-15-36-103Z-5f55683c63c979a8.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 96000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recae8dUGgqW0mQbN
-  total_paid_usd: 96000
-funding: []
-parts: []
-relations: []
+    - https://brlp.money
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 96000
+    link: https://lumenloop.com/projects/pagfinance

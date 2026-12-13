@@ -1,67 +1,33 @@
-title: Puntored
-type: project
-status: operating
-page: lumenloop.com/projects/puntored
-other_names:
+slug: puntored
+name: Puntored
+also_known_as:
   - Punto Red
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Payments
+  - Remittances
+status: operating
+based_in: Colombia
+regions:
+  - Colombia
+  - Latin America
+  - Mexico
+  - Puerto Rico
 description: Colombian fintech and payment network providing digital financial services, bulk payouts, and banking correspondent infrastructure across Latin America. Backed by a $2 million Stellar Enterprise Fund investment in September 2024 to integrate Stellar for cross-border remittances and credit services.
+tagline: Colombian payment network for LATAM remittances
+page: https://lumenloop.com/projects/puntored
+logo: https://lumenloop.com/projects/puntored/logo
 links:
   website:
-    - puntored.co
+    - https://puntored.co
   x:
-    - puntored_co
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Payments
-    - Remittances
-  operating_region:
-    - Colombia
-    - Latin America
-    - Mexico
-    - Puerto Rico
-  based_in: Colombia
-images:
-  icon: https://media.lumenloop.com/projects/01a26b62-be28-701a-b668-ab80b65e3934/icon/f190b684a9277ab8/2026-12-12T17-53-45-321Z-8e34e595ef33e6b2.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/puntored_co
 funding:
   -
-    id: 01a26c95-b609-7566-ac20-1fa6b6311a67
-    program: enterprise_fund
-    recipient: Puntored
-    title: $3.75M Enterprise Fund investment
-    summary: The Stellar Development Foundation invested in Colombian payment network Puntored from its Enterprise Fund in 2024 ($3.75 million in SDF's Q2 2024 report; $2 million reported in September 2024 press) to add Stellar cross-border remittances.
-    track: core
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2024-07-31'
     amount_usd: 3750000
-    undisclosed: false
-    announced_on: '2024-07-31'
-    standing: active
-    acquirer: null
-    note: SDF's Q2 2024 review gives $3.75M, matching that quarter's $7.8M total; press reported $2M.
-    sources:
-      - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
-      - lumenloop.com/news/puntored-raises-2m-stellar-development-foundation
-parts: []
-relations: []
+    link: https://lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093

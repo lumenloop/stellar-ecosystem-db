@@ -1,55 +1,36 @@
-title: DevTrak
-type: project
-status: unknown
-page: lumenloop.com/projects/devtrak
-other_names:
+slug: devtrak
+name: DevTrak
+also_known_as:
   - DevTrak - Developer Onboarding
-parent: null
+type: project
+category: Applications
+tags:
+  - Education
+status: unknown
+based_in: Ghana
+regions:
+  - Africa
 description: DevTrak is a gamified developer platform in Africa where builders learn smart contract development, build projects, and earn rewards.
+tagline: Gamified smart contract learning platform for Africa
+page: https://lumenloop.com/projects/devtrak
+logo: https://lumenloop.com/projects/devtrak/logo
 links:
   website:
-    - mowblox.com
+    - https://mowblox.com
   x:
-    - mowblox
+    - https://x.com/mowblox
   github:
-    - github.com/mowblox
-  discord: []
+    - https://github.com/mowblox
   telegram:
-    - t.me/mowblox
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/mowblox
   linkedin:
-    - linkedin.com/company/mowblox
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/mowblox
   blog:
-    - mowblox.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Education
-  operating_region:
-    - Africa
-  based_in: Ghana
-images:
-  icon: https://media.lumenloop.com/projects/devtrak/favicon.ico
-  og_image: https://media.lumenloop.com/projects/devtrak/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-  awarded_total: 14000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reczkFN5xjflJPlb8
-  total_paid_usd: 14000
-funding: []
-parts: []
-relations: []
+    - https://mowblox.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #25'
+    amount_usd: 14000
+    link: https://lumenloop.com/projects/devtrak

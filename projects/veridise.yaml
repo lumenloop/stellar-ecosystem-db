@@ -1,47 +1,25 @@
-title: Veridise
+slug: veridise
+name: Veridise
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
 status: unknown
-page: lumenloop.com/projects/veridise
-other_names: null
-parent: null
+based_in: Hong Kong SAR China
+regions:
+  - Global
 description: Smart contract audits and blockchain security tools using formal methods and automated analysis.
+tagline: Smart contract audits using formal verification
+page: https://lumenloop.com/projects/veridise
+logo: https://lumenloop.com/projects/veridise/logo
 links:
   website:
-    - veridise.com
+    - https://veridise.com
   x:
-    - veridiseinc
+    - https://x.com/veridiseinc
   github:
-    - github.com/veridise
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/veridise
   youtube:
-    - youtube.com/@veridise
+    - https://youtube.com/@veridise
   linkedin:
-    - linkedin.com/company/veridise
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: Hong Kong SAR China
-images:
-  avatar: https://media.lumenloop.com/projects/veridise/github_avatar.png
-  icon: https://media.lumenloop.com/projects/veridise/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/veridise

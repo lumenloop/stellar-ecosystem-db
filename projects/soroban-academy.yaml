@@ -1,48 +1,23 @@
-title: Soroban Academy
+slug: soroban-academy
+name: Soroban Academy
 type: project
+category: Education & Community
+tags:
+  - Education
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/soroban-academy
-other_names: null
-parent: Creit Tech
+based_in: Chile
+regions:
+  - Global
 description: Soroban Academy is an online platform offering courses on developing smart contracts using Soroban, Stellar's smart contract platform. Created by the team behind projects like xBull Wallet and SorobanDomains, it provides resources for both beginners and experienced developers to master Soroban's capabilities.
+tagline: Online courses for smart contract developers
+page: https://lumenloop.com/projects/soroban-academy
 links:
   website:
-    - soroban-academy.creit.tech
+    - https://soroban-academy.creit.tech
   x:
-    - creittech_
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Education
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Chile
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://x.com/creittech_
+related:
   -
+    project: creit-tech
     relation: part_of
-    source_part: null
-    target: creit-tech
-    target_part: null

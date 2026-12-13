@@ -1,60 +1,41 @@
-title: MugglePay
-type: project
-status: unknown
-page: lumenloop.com/projects/mugglepay
-other_names:
+slug: mugglepay
+name: MugglePay
+also_known_as:
   - 'MugglePay: Stripe for Stellar'
-parent: null
+type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
+  - SDKs
+status: unknown
+based_in: Singapore
+regions:
+  - Global
 description: Help merchants accept crypto on Stellar through autoswap smarts contract built on Soroban. (e.g. pay-in XLM, pay-out USDC).
+tagline: Merchant crypto checkout with Soroban autoswap contracts
+page: https://lumenloop.com/projects/mugglepay
+logo: https://lumenloop.com/projects/mugglepay/logo
 links:
   website:
-    - mugglepay.com
+    - https://mugglepay.com
   x:
-    - paymuggle
+    - https://x.com/paymuggle
   github:
-    - github.com/mugglepay
-    - github.com/mugglepay/stellar-pay
-  discord: []
+    - https://github.com/mugglepay
+    - https://github.com/mugglepay/stellar-pay
   telegram:
-    - t.me/yutonl
-  reddit: []
-  medium: []
+    - https://t.me/yutonl
   youtube:
-    - youtube.com/@mugglepay9366
+    - https://youtube.com/@mugglepay9366
   linkedin:
-    - linkedin.com/company/mugglepay
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/mugglepay
   blog:
-    - blog.mugglepay.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Singapore
-images:
-  avatar: https://media.lumenloop.com/projects/mugglepay/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/mugglepay/apple_touch.jpg
-  logo: https://media.lumenloop.com/projects/mugglepay/logo.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 30
-  awarded_total: 28000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recdpGqD8HIslsaOT
-  total_paid_usd: 28000
-funding: []
-parts: []
-relations: []
+    - https://blog.mugglepay.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #30'
+    amount_usd: 28000
+    link: https://lumenloop.com/projects/mugglepay

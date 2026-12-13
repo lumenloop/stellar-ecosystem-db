@@ -1,66 +1,44 @@
-title: Volta
-type: project
-status: operating
-page: lumenloop.com/projects/volta
-other_names:
+slug: volta
+name: Volta
+also_known_as:
   - Volta Circuit
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Automation
+  - Custody
+  - Governance
+  - Wallet Infrastructure
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Non-custodial smart contract multi-sig wallet and digital asset control panel for enterprises. Enables configurable governance, risk management, and treasury operations across any blockchain with zero counterparty risk.
+tagline: Enterprise non-custodial multisig and treasury platform
+page: https://lumenloop.com/projects/volta
+logo: https://lumenloop.com/projects/volta/logo
 links:
   website:
-    - voltacircuit.com
+    - https://voltacircuit.com
   x:
-    - voltacircuit
+    - https://x.com/voltacircuit
   github:
-    - github.com/voltahq
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/voltahq
   linkedin:
-    - linkedin.com/company/volta-wallet
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Automation
-    - Custody
-    - Governance
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/volta/volta-favicon-tgjt3x.webp
-  logo: https://media.lumenloop.com/projects/volta/volta-logo-tgjt3w.webp
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Volta Wallet - Zellic Audit Report
-      url: sorobansecurity.com/report/76
-      date: '2026-01-30'
-      auditor: Zellic
-    -
-      name: Volta Soroban Smart Contract
-      url: sorobansecurity.com/report/84
-      date: '2026-10-20'
-      auditor: Oak Security
-is_scf: true
-scf:
-  awarded_round:
-    - 35
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXYqqyG4JF1Rrp3
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/volta-wallet
+audits:
+  -
+    auditor: Zellic
+    date: '2026-01-30'
+    url: https://sorobansecurity.com/report/76
+  -
+    auditor: Oak Security
+    date: '2026-10-20'
+    url: https://sorobansecurity.com/report/84
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #35'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/volta

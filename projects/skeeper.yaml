@@ -1,47 +1,22 @@
-title: Skeeper
-type: project
-status: unknown
-page: lumenloop.com/projects/skeeper
-other_names:
+slug: skeeper
+name: Skeeper
+also_known_as:
   - Skeeper - a keeper platform
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Automation
+status: unknown
+based_in: Georgia
+regions:
+  - Global
 description: Skeeper provides smart-contract execution and automation tools and infrastructure for the Soroban ecosystem.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Automation
-  operating_region:
-    - Global
-  based_in: Georgia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-  awarded_total: 37500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recx1FddyJA3dibUN
-  total_paid_usd: 37500
-funding: []
-parts: []
-relations: []
+tagline: Smart contract execution and automation tools for Soroban
+page: https://lumenloop.com/projects/skeeper
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+    amount_usd: 37500
+    link: https://lumenloop.com/projects/skeeper

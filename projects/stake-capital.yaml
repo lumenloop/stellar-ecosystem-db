@@ -1,54 +1,32 @@
-title: Stake Capital
-type: service-provider
-status: operating
-page: lumenloop.com/projects/stake-capital
-other_names:
+slug: stake-capital
+name: Stake Capital
+also_known_as:
   - Stake Capital Group
-parent: null
+type: service-provider
+category: Financial Protocols
+tags:
+  - Asset Management
+  - DeFi
+  - Institutions
+  - Yield
+status: operating
+based_in: Switzerland
+regions:
+  - Global
 description: Institutional DeFi and staking services group providing validator infrastructure, liquidity strategies, and curated yield vault management, including co-curation of Upshift vaults on Stellar.
+tagline: Institutional DeFi, validator, and yield vault curator
+page: https://lumenloop.com/projects/stake-capital
+logo: https://lumenloop.com/projects/stake-capital/logo
 links:
   website:
-    - stake.capital
+    - https://www.stake.capital
   x:
-    - stakecapital
+    - https://x.com/stakecapital
   github:
-    - github.com/stake-capital
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/stake-capital
   linkedin:
-    - linkedin.com/company/stake-capital
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Asset Management
-    - DeFi
-    - Institutions
-    - Yield
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  logo: https://media.lumenloop.com/projects/01a25d04-6fa8-7249-baa9-9eba8260483f/logo/502d89ff1903ce97/2026-12-09T22-56-21-679Z-b6a2547400588243.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://linkedin.com/company/stake-capital
+related:
   -
+    project: upshift
     relation: uses
-    source_part: null
-    target: upshift
-    target_part: null

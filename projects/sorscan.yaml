@@ -1,47 +1,22 @@
-title: Sorscan
+slug: sorscan
+name: Sorscan
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
 status: shut_down
-page: lumenloop.com/projects/sorscan
-other_names: null
-parent: null
+regions:
+  - Global
 description: Empowering Soroban Network Exploration and Analytics.
+tagline: Soroban network explorer and analytics tool
+page: https://lumenloop.com/projects/sorscan
 links:
   website:
-    - sorscan.org
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-  operating_region:
-    - Global
-  based_in: null
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-  awarded_total: 33500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec7zAshryot9zFyx
-  total_paid_usd: 33500
-funding: []
-parts: []
-relations: []
+    - https://sorscan.org
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+    amount_usd: 33500
+    link: https://lumenloop.com/projects/sorscan

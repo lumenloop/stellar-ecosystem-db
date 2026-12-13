@@ -1,57 +1,35 @@
-title: OCTO
-type: project
-status: unknown
-page: lumenloop.com/projects/octo
-other_names:
+slug: octo
+name: OCTO
+also_known_as:
   - OCTO ultimate SocioFi NFT hub
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Analytics
+  - Automation
+  - Community
+  - NFTs
+  - Payments
+status: unknown
+based_in: Vietnam
+regions:
+  - Global
 description: OCTO is a super dApp that revolves around NFT and digital assets with a strong emphasis on creators and their communities.
+tagline: NFT and digital asset app for creators and communities
+page: https://lumenloop.com/projects/octo
+logo: https://lumenloop.com/projects/octo/logo
 links:
-  website: []
   x:
-    - octoplace
-  github: []
+    - https://x.com/octoplace
   discord:
-    - discord.gg/73ru5xup2x
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://discord.gg/73ru5xup2x
   blog:
-    - medium.com/@octo_press
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Analytics
-    - Automation
-    - Community
-    - NFTs
-    - Payments
-  operating_region:
-    - Global
-  based_in: Vietnam
-images:
-  avatar: https://media.lumenloop.com/projects/octo/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/octo/github_avatar.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-  awarded_total: 40500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec59dhu7lEcLfHwR
-  total_paid_usd: 40500
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@octo_press
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+    amount_usd: 40500
+    link: https://lumenloop.com/projects/octo

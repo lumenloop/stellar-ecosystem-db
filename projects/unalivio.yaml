@@ -1,59 +1,34 @@
-title: Unalivio
+slug: unalivio
+name: Unalivio
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Remittances
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/unalivio
-other_names: null
-parent: null
+based_in: Venezuela
+regions:
+  - Latin America
 description: Unalivio is a payments method that allows migrants to pay families’ bills from abroad with stablecoins, increasing sales for SMEs.
+tagline: Cross-border family bill payments using stablecoins
+page: https://lumenloop.com/projects/unalivio
+logo: https://lumenloop.com/projects/unalivio/logo
 links:
   website:
-    - unalivio.com
+    - https://unalivio.com
   x:
-    - somosunalivio
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/somosunalivio
   linkedin:
-    - linkedin.com/company/unalivio
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Venezuela
-images:
-  icon: https://media.lumenloop.com/projects/unalivio/favicon.ico
-  logo: https://media.lumenloop.com/projects/unalivio/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-    - 29
-    - 32
-  awarded_total: 150165
-  submission_urls:
-    - communityfund.stellar.org/submissions/recf9SxVKM35hZWQj
-    - communityfund.stellar.org/submissions/rec4s8vcXcD1RHTSl
-    - communityfund.stellar.org/submissions/recr8lMAr4tFTrfDt
-  total_paid_usd: 150165
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/unalivio
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+      - 'SCF #29'
+      - 'SCF #32'
+    amount_usd: 150165
+    link: https://lumenloop.com/projects/unalivio

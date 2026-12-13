@@ -1,48 +1,25 @@
-title: Cross platform Soroban RPC SDK
-type: project
-status: unknown
-page: lumenloop.com/projects/cross-platform-soroban-rpc-sdk
-other_names:
+slug: cross-platform-soroban-rpc-sdk
+name: Cross platform Soroban RPC SDK
+also_known_as:
   - Soroban RPC SDK
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - SDKs
+status: unknown
+based_in: Czechia
+regions:
+  - Global
 description: A Soroban RPC SDK for native cross platform development.
+tagline: Native multi-platform client library for RPC apps
+page: https://lumenloop.com/projects/cross-platform-soroban-rpc-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/frankszendzielarz/sorobanrpcsdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Czechia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 32
-  awarded_total: 19000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recl8E9u3mHSyWh5z
-  total_paid_usd: 19000
-funding: []
-parts: []
-relations: []
+    - https://github.com/frankszendzielarz/sorobanrpcsdk
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #32'
+    amount_usd: 19000
+    link: https://lumenloop.com/projects/cross-platform-soroban-rpc-sdk

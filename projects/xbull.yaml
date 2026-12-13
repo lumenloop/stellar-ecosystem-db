@@ -1,74 +1,54 @@
-title: xBull
+slug: xbull
+name: xBull
 type: project
+category: Applications
+tags:
+  - Privacy
+  - Trading
+  - Wallets
 status: operating
-page: lumenloop.com/projects/xbull
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: xBull Wallet is an open-source, non-custodial wallet for Stellar assets, available as a web app and browser extension, with sending, receiving and swapping built in. Its Android and iOS apps are no longer listed in the app stores.
+tagline: Open-source non-custodial web and extension wallet
+page: https://lumenloop.com/projects/xbull
+logo: https://lumenloop.com/projects/xbull/logo
 links:
   website:
-    - xbull.app
+    - https://xbull.app
   x:
-    - xbullcorp
+    - https://x.com/xbullcorp
   github:
-    - github.com/creit-tech/xbull-wallet
-    - github.com/xbullcorp
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Privacy
-    - Trading
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  icon: https://media.lumenloop.com/projects/xbull/apple_touch.png
-  logo: https://media.lumenloop.com/projects/xbull/logo.png
-  og_image: https://media.lumenloop.com/projects/xbull/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-  awarded_total: 56200
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFqkCcGL7ABiF7G
-  total_paid_usd: 52340.82
-funding: []
+    - https://github.com/creit-tech/xbull-wallet
+    - https://github.com/xbullcorp
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #9'
+    amount_usd: 56200
+    link: https://lumenloop.com/projects/xbull
 parts:
   -
     slug: xbull-mixer
     name: xBull Mixer
     kind: product
-    status: active
-    one_liner: Compliant fixed-denomination privacy pools on Stellar testnet using Protocol 25 Poseidon2 and UltraHonk proofs with operator KYT tracing.
-    parent_part: null
+    tagline: Fixed-denomination ZK privacy pools with KYT tracing
+    links:
+      website:
+        - https://mixer.xbull.io
   -
     slug: xbull-swap
     name: xBull Swap
     kind: product
-    status: active
-    one_liner: Token swap router and SDK aggregating liquidity across smart-contract pools.
-    parent_part: null
-relations:
+    tagline: Token swap router and SDK aggregating Soroban liquidity
+    links:
+      website:
+        - https://swap.xbull.io
+      github:
+        - https://github.com/xbullcorp/swap-kit
+related:
   -
+    project: creit-tech
     relation: affiliated_with
-    source_part: null
-    target: creit-tech
-    target_part: null

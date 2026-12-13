@@ -1,55 +1,32 @@
-title: Crossmint
+slug: crossmint
+name: Crossmint
 type: project
+category: Infrastructure & Services
+tags:
+  - Payments
+  - Stablecoins
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/crossmint
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Infrastructure platform enabling companies and AI agents to integrate stablecoin wallets, payments, and tokenization tools.
+tagline: Stablecoin wallet, payment, and tokenization APIs
+page: https://lumenloop.com/projects/crossmint
+logo: https://lumenloop.com/projects/crossmint/logo
 links:
   website:
-    - crossmint.com
+    - https://crossmint.com
   x:
-    - crossmint
+    - https://x.com/crossmint
   github:
-    - github.com/crossmint
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/crossmint
   youtube:
-    - youtube.com/channel/UCVTP_Pdjx1hJujWtY_zdPBQ
+    - https://youtube.com/channel/UCVTP_Pdjx1hJujWtY_zdPBQ
   linkedin:
-    - linkedin.com/company/crossmint-io
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Payments
-    - Stablecoins
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/crossmint/github_avatar.png
-  icon: https://media.lumenloop.com/projects/crossmint/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/crossmint/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Non-Custodial Signer Solution - Crossmint
-      url: sorobansecurity.com/report/62
-      date: '2025-10-21'
-      auditor: Halborn
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/crossmint-io
+audits:
+  -
+    auditor: Halborn
+    date: '2025-10-21'
+    url: https://sorobansecurity.com/report/62

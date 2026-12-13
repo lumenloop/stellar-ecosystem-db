@@ -1,52 +1,30 @@
-title: Orion
+slug: orion
+name: Orion
 type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - DeFi
 status: operating
-page: lumenloop.com/projects/orion
-other_names: null
-parent: null
+regions:
+  - Global
 description: Orion is an API that returns a wallet's DeFi positions across Soroban protocols such as Blend, Aquarius and Soroswap in a single response. It includes a developer console and a free plan.
+tagline: API aggregating wallet DeFi positions across Soroban
+page: https://lumenloop.com/projects/orion
+logo: https://lumenloop.com/projects/orion/logo
 links:
   website:
-    - orionhq.run
-  x: []
+    - https://orionhq.run
   github:
-    - github.com/lightgatehq
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/lightgatehq
   docs:
-    - orionhq.run/docs
+    - https://orionhq.run/docs
   blog:
-    - orionhq.run/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - DeFi
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/01a1da4c-f87e-7afb-bc03-49c76de1f140/icon/85420df8636ead5f/2026-12-10T03-19-19-363Z-db4c5e7eb6f6cc14.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 122221
-  submission_urls:
-    - communityfund.stellar.org/submissions/recPt6cTMzx8XmiNj
-  total_paid_usd: 73332.6
-funding: []
-parts: []
-relations: []
+    - https://orionhq.run/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 122221
+    link: https://lumenloop.com/projects/orion

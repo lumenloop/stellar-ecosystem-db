@@ -1,49 +1,25 @@
-title: StellarAuth
+slug: stellarauth
+name: StellarAuth
 type: project
+category: Developer Tooling
+tags:
+  - Identity
+  - SDKs
+  - Security
 status: unknown
-page: lumenloop.com/projects/stellarauth
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Stellar authentication and transaction management SDK for app developers.
+tagline: Authentication and transaction management SDK for apps
+page: https://lumenloop.com/projects/stellarauth
 links:
-  website: []
-  x: []
   github:
-    - github.com/kalepail/stellarauth-serverless
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Identity
-    - SDKs
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 2
-  awarded_total: 27608
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUupl1g4dKZ18Fq
-  total_paid_usd: 27608.18
-funding: []
-parts: []
-relations: []
+    - https://github.com/kalepail/stellarauth-serverless
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #2'
+    amount_usd: 27608
+    link: https://lumenloop.com/projects/stellarauth

@@ -1,56 +1,35 @@
-title: Basilic
+slug: basilic
+name: Basilic
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/basilic
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Latin America
+  - North America
 description: Basilic is a payments platform for businesses and people moving money between the US and Latin America. It handles collecting payments from abroad, paying suppliers and freelancers, and converting between local currency and stablecoins.
+tagline: Stablecoin and supplier payments for U.S. and LATAM
+page: https://lumenloop.com/projects/basilic
+logo: https://lumenloop.com/projects/basilic/logo
 links:
   website:
-    - getbasilic.com
+    - https://getbasilic.com
   x:
-    - getbasilic
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/getbasilic
   linkedin:
-    - linkedin.com/company/get-basilic
-  farcaster: []
+    - https://linkedin.com/company/get-basilic
   docs:
-    - docs.getbasilic.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Payouts
-    - Stablecoins
-  operating_region:
-    - Latin America
-    - North America
-  based_in: Argentina
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0ca0-7c37-8b67-42f44ae699c2/logo/43ebf3fb1a6339fc/2026-12-06T08-39-59-737Z-0d3485423f2c2fdf.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 100000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recBuXZtPYjOQNSWn
-  total_paid_usd: 60000
-funding: []
-parts: []
-relations: []
+    - https://docs.getbasilic.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 100000
+    link: https://lumenloop.com/projects/basilic

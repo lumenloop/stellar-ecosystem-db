@@ -1,56 +1,37 @@
-title: Microvault
-type: project
-status: operating
-page: lumenloop.com/projects/microvault
-other_names:
+slug: microvault
+name: Microvault
+also_known_as:
   - Shamba Records
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Financial Inclusion
+  - Lending
+  - Tokenization
+status: operating
+based_in: Kenya
+regions:
+  - Africa
 description: Microvault is a lending platform from Shamba Records that pools capital in tokenized vaults to fund small loans for farmers and small businesses in East Africa. Borrowers request loans by USSD or SMS and receive them in local currency.
+tagline: Tokenized lending vaults for East African farmers
+page: https://lumenloop.com/projects/microvault
+logo: https://lumenloop.com/projects/microvault/logo
 links:
   website:
-    - microvault.shambarecords.com
+    - https://microvault.shambarecords.com
   x:
-    - recordsshamba
+    - https://x.com/recordsshamba
   github:
-    - github.com/shamba-records-limited/microvault
+    - https://github.com/shamba-records-limited/microvault
   discord:
-    - discord.gg/CrmpMc2Mjw
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/CrmpMc2Mjw
   linkedin:
-    - linkedin.com/company/shamba-records
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Financial Inclusion
-    - Lending
-    - Tokenization
-  operating_region:
-    - Africa
-  based_in: Kenya
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f71c-713e-9647-9bbc67eec80d/logo/541824af3b399084/2026-12-06T07-56-59-296Z-97309873a325b84a.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 80000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recvNshb1L59hprMV
-  total_paid_usd: 48000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/shamba-records
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 80000
+    link: https://lumenloop.com/projects/microvault

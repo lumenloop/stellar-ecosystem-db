@@ -1,53 +1,29 @@
-title: Janus Henderson
-type: institution
-status: operating
-page: lumenloop.com/projects/janus-henderson
-other_names:
+slug: janus-henderson
+name: Janus Henderson
+also_known_as:
   - Janus Henderson Investors
   - Janus Henderson Group
-parent: null
+type: institution
+category: Financial Protocols
+tags:
+  - Asset Management
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: United Kingdom
+regions:
+  - Global
 description: Global active asset manager offering institutional investment strategies across fixed income, equities, and multi-asset funds, including blockchain-native tokenized funds deployed with Centrifuge.
+tagline: Global asset manager offering tokenized funds
+page: https://lumenloop.com/projects/janus-henderson
+logo: https://lumenloop.com/projects/janus-henderson/logo
 links:
   website:
-    - janushenderson.com
+    - https://janushenderson.com
   x:
-    - janushenderson
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Asset Management
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  logo: https://media.lumenloop.com/projects/01a24e21-b293-727a-8cf8-ee703a36ffe6/logo/8dd08d32f86c18d7/2026-12-07T01-33-38-673Z-820c2fb63c37cc9c.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://x.com/janushenderson
+related:
   -
+    project: centrifuge
     relation: partner_of
-    source_part: null
-    target: centrifuge
-    target_part: null

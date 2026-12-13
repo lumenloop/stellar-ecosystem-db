@@ -1,53 +1,31 @@
-title: Prophe
+slug: prophe
+name: Prophe
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/prophe
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Global
 description: Prophe is a blockchain-focused toolset that makes project management a breeze.
+tagline: Blockchain project management and analytics toolset
+page: https://lumenloop.com/projects/prophe
+logo: https://lumenloop.com/projects/prophe/logo
 links:
   website:
-    - prophe.xyz
+    - https://prophe.xyz
   x:
-    - prophehq
+    - https://x.com/prophehq
   github:
-    - github.com/seunsanyaa/prophe
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/seunsanyaa/prophe
   linkedin:
-    - linkedin.com/company/prophe
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/prophe/favicon.ico
-  logo: https://media.lumenloop.com/projects/prophe/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-  awarded_total: 42000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reczynrU3JHEYcAEw
-  total_paid_usd: 42000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/prophe
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+    amount_usd: 42000
+    link: https://lumenloop.com/projects/prophe

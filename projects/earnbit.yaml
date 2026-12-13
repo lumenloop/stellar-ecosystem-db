@@ -1,53 +1,32 @@
-title: EarnBIT
+slug: earnbit
+name: EarnBIT
 type: project
+category: Developer Tooling
+tags:
+  - Token Launches
 status: unknown
-page: lumenloop.com/projects/earnbit
-other_names: null
-parent: null
+based_in: United Arab Emirates
+regions:
+  - Global
 description: EU licensed CEX with dedicated Launchpad on Stellar, followed by video streaming service.
+tagline: EU-licensed exchange with a dedicated token launchpad
+page: https://lumenloop.com/projects/earnbit
+logo: https://lumenloop.com/projects/earnbit/logo
 links:
   website:
-    - earnbit.com
+    - https://earnbit.com
   x:
-    - earnbit2
-  github: []
-  discord: []
+    - https://x.com/earnbit2
   telegram:
-    - t.me/earnbit_official_eng
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/earnbit_official_eng
   linkedin:
-    - linkedin.com/company/earnbit
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/earnbit
   blog:
-    - medium.com/@earnbit1
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Token Launches
-  operating_region:
-    - Global
-  based_in: United Arab Emirates
-images:
-  icon: https://media.lumenloop.com/projects/earnbit/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/earnbit/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 47293
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec0xYw97aaoZa9lA
-  total_paid_usd: 47293
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@earnbit1
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 47293
+    link: https://lumenloop.com/projects/earnbit

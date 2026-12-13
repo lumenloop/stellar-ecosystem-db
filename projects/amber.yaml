@@ -1,60 +1,41 @@
-title: Amber
-type: project
-status: unknown
-page: lumenloop.com/projects/amber
-other_names:
+slug: amber
+name: Amber
+also_known_as:
   - RWA Tokenization on Stellar
   - Amber - RWA Tokenization on Stellar
   - ZET
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Real-World Assets
+  - Tokenization
+status: unknown
+based_in: Singapore
+regions:
+  - Global
 description: Amber aims to launch a protocol to tokenize real world assets on Stellar network.
+tagline: Protocol for tokenizing real-world assets
+page: https://lumenloop.com/projects/amber
+logo: https://lumenloop.com/projects/amber/logo
 links:
   website:
-    - ambergroup.io
+    - https://ambergroup.io
   x:
-    - ambergroup_io
+    - https://x.com/ambergroup_io
   github:
-    - github.com/ambergroup-io
+    - https://github.com/ambergroup-io
   discord:
-    - discord.gg/v7tyzqjv
+    - https://discord.gg/v7tyzqjv
   telegram:
-    - t.me/ambergroupen
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/ambergroupen
   linkedin:
-    - linkedin.com/company/amberbtc
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/amberbtc
   blog:
-    - ambergroup.io/news
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Singapore
-images:
-  icon: https://media.lumenloop.com/projects/amber/favicon.png
-  logo: https://media.lumenloop.com/projects/amber/logo.png
-  og_image: https://media.lumenloop.com/projects/amber/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 20
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXjFURUH3LkyzQA
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://ambergroup.io/news
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #20'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/amber

@@ -1,64 +1,51 @@
-title: Trustless Work
+slug: trustless-work
+name: Trustless Work
 type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Payments
+  - SDKs
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/trustless-work
-other_names: null
-parent: null
+based_in: Costa Rica
+regions:
+  - Global
 description: Trustless Work provides non-custodial, milestone-based escrow for stablecoin payments. Platforms integrate it through a REST API, a React SDK and UI blocks without writing their own smart contracts.
+tagline: Non-custodial milestone escrow API for stablecoins
+page: https://lumenloop.com/projects/trustless-work
+logo: https://lumenloop.com/projects/trustless-work/logo
 links:
   website:
-    - trustlesswork.com
+    - https://trustlesswork.com
   x:
-    - trustlesswork
+    - https://x.com/trustlesswork
   github:
-    - github.com/trustless-work
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/trustless-work
   linkedin:
-    - linkedin.com/company/trustlesswork
-  farcaster: []
+    - https://linkedin.com/company/trustlesswork
   docs:
-    - docs.trustlesswork.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Payments
-    - SDKs
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Costa Rica
-images:
-  avatar: https://media.lumenloop.com/projects/trustless-work/github_avatar.png
-  icon: https://media.lumenloop.com/projects/trustless-work/favicon.ico
-  logo: https://media.lumenloop.com/projects/trustless-work/logo.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Trustless Work Smart Escrow Platform
-      url: sorobansecurity.com/report/64
-      date: '2025-09-12'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-    - 41
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNs5mLS2K2GFKVu
-    - communityfund.stellar.org/submissions/rectq5U666PxPloNn
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://docs.trustlesswork.com
+audits:
+  -
+    auditor: Runtime Verification
+    date: '2025-09-12'
+    url: https://sorobansecurity.com/report/64
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #31'
+      - 'SCF #41'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/trustless-work
+related:
+  -
+    project: boundless
+    relation: used_by
+  -
+    project: grantfox
+    relation: used_by
+  -
+    project: offer-hub
+    relation: used_by

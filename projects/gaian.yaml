@@ -1,53 +1,31 @@
-title: Gaian
+slug: gaian
+name: Gaian
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Merchant Payments
+  - Payments
 status: operating
-page: lumenloop.com/projects/gaian
-other_names: null
-parent: null
+based_in: Vietnam
+regions:
+  - Asia Pacific
+  - Latin America
 description: Gaian is a stablecoin payments platform and API for wallets, fintechs, and global founders. Users pay local merchant bank QR codes with USDC, settling in local currency to the merchant's bank account.
+tagline: Stablecoin-to-merchant QR payments platform and API
+page: https://lumenloop.com/projects/gaian
+logo: https://lumenloop.com/projects/gaian/logo
 links:
   website:
-    - gaian.network
+    - https://gaian.network
   x:
-    - gaian_hq
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://x.com/gaian_hq
   docs:
-    - developer.gaian.network
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Asia Pacific
-    - Latin America
-  based_in: Vietnam
-images:
-  logo: https://media.lumenloop.com/projects/01a232ba-0252-791c-b940-204e2867ca1f/logo/077b9584ab9c0005/2026-12-06T08-46-56-620Z-a7972c1aac5ed691.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 46
-  awarded_total: 57600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recvAxXVNGAJn9ZXv
-  total_paid_usd: 0
-funding: []
-parts: []
-relations: []
+    - https://developer.gaian.network
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 57600
+    link: https://lumenloop.com/projects/gaian

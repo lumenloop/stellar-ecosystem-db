@@ -1,45 +1,20 @@
-title: Privy
+slug: privy
+name: Privy
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Wallet Infrastructure
 status: operating
-page: lumenloop.com/projects/privy
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Wallet infrastructure platform providing low-level APIs for onboarding, authentication, and asset management. Privy powers 120M+ accounts with embedded wallets and multi-chain support — including Stellar Tier 2 — enabling developers to build seamless onchain payment and user management experiences.
+tagline: Embedded wallet and authentication API platform
+page: https://lumenloop.com/projects/privy
+logo: https://lumenloop.com/projects/privy/logo
 links:
   website:
-    - privy.io
+    - https://privy.io
   x:
-    - privy_io
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/privy/privy-favicon-tgb2o3.webp
-  og_image: https://media.lumenloop.com/projects/privy/privy-og-tgb2o2.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/privy_io

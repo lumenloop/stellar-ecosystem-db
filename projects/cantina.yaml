@@ -1,49 +1,27 @@
-title: Cantina
+slug: cantina
+name: Cantina
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
 status: unknown
-page: lumenloop.com/projects/cantina
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Web3 security platform providing smart contract audits, bug bounties, security competitions, and managed detection services.
+tagline: Web3 security audits, bug bounties, and competitions
+page: https://lumenloop.com/projects/cantina
+logo: https://lumenloop.com/projects/cantina/logo
 links:
   website:
-    - cantina.security
+    - https://cantina.security
   x:
-    - cantinaxyz
-  github: []
+    - https://x.com/cantinaxyz
   discord:
-    - discord.cantina.xyz
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.cantina.xyz
   youtube:
-    - youtube.com/@cantina-xyz
+    - https://youtube.com/@cantina-xyz
   linkedin:
-    - linkedin.com/company/cantinasecurity
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/cantinasecurity
   blog:
-    - cantina.security/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/cantina/apple_touch.png
-  logo: https://media.lumenloop.com/projects/cantina/logo.svg
-  og_image: https://media.lumenloop.com/projects/cantina/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://cantina.security/blog

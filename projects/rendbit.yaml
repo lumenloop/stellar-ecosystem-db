@@ -1,59 +1,37 @@
-title: RendBit
+slug: rendbit
+name: RendBit
 type: project
+category: Financial Protocols
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Savings
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/rendbit
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Mobile wallet app for sending, receiving and converting money across African currencies, with KYC-verified accounts and funding by bank transfer, card or mobile money.
+tagline: African multi-currency transfers and mobile wallet app
+page: https://lumenloop.com/projects/rendbit
+logo: https://lumenloop.com/projects/rendbit/logo
 links:
   website:
-    - rendbit.com
+    - https://rendbit.com
   x:
-    - rendbit_
+    - https://x.com/rendbit_
   github:
-    - github.com/rendbit
-  discord: []
+    - https://github.com/rendbit
   telegram:
-    - t.me/rendbit
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/rendbit
   linkedin:
-    - linkedin.com/company/rendbit
-  farcaster: []
+    - https://linkedin.com/company/rendbit
   docs:
-    - docs.rendbit.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Savings
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/rendbit/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/rendbit/apple_touch.png
-  logo: https://media.lumenloop.com/projects/rendbit/logo.svg
-  og_image: https://media.lumenloop.com/projects/rendbit/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 39
-  awarded_total: 120000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recucmZUeUFb5R9X0
-  total_paid_usd: 120000
-funding: []
-parts: []
-relations: []
+    - https://docs.rendbit.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #39'
+    amount_usd: 120000
+    link: https://lumenloop.com/projects/rendbit

@@ -1,59 +1,34 @@
-title: Stellarcarbon
+slug: stellarcarbon
+name: Stellarcarbon
 type: project
+category: Applications
+tags:
+  - Climate
 status: unknown
-page: lumenloop.com/projects/stellarcarbon
-other_names: null
-parent: null
+based_in: Netherlands
+regions:
+  - Global
 description: Stellarcarbon offers transparent, nature-based carbon offsetting by registering offsets on both the Stellar blockchain and the Verra Registry, enabling users to voluntarily offset their carbon footprint through on-chain and off-chain records.
+tagline: Verra-registered nature-based carbon offsetting platform
+page: https://lumenloop.com/projects/stellarcarbon
+logo: https://lumenloop.com/projects/stellarcarbon/logo
 links:
   website:
-    - stellarcarbon.io
+    - https://stellarcarbon.io
   x:
-    - stellarcarbon
+    - https://x.com/stellarcarbon
   github:
-    - github.com/stellarcarbon
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Climate
-  operating_region:
-    - Global
-  based_in: Netherlands
-images:
-  avatar: https://media.lumenloop.com/projects/stellarcarbon/github_avatar.png
-  icon: https://media.lumenloop.com/projects/stellarcarbon/favicon.ico
-mainnet:
-  tokens:
-    -
-      code: CARBON
-      issuer: GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON
-      decimals: 3
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 11
-    - 25
-    - 33
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recLcwrhYkZd6qH2o
-    - communityfund.stellar.org/submissions/recenP9txM5nrDzjs
-    - communityfund.stellar.org/submissions/recv1OdCUKlERWHLi
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://github.com/stellarcarbon
+tokens:
+  -
+    code: CARBON
+    issuer: GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #11'
+      - 'SCF #25'
+      - 'SCF #33'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/stellarcarbon

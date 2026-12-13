@@ -1,60 +1,39 @@
-title: CodeLnPay
+slug: codelnpay
+name: CodeLnPay
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/codelnpay
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: CodeLnPay offers cross-border salary payments to help African-based remote workers seamlessly collect their income.
+tagline: Cross-border salary payouts for African remote workers
+page: https://lumenloop.com/projects/codelnpay
+logo: https://lumenloop.com/projects/codelnpay/logo
 links:
   website:
-    - pay.codeln.com
+    - https://pay.codeln.com
   x:
-    - codeln_spaces
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/codeln_spaces
   youtube:
-    - youtube.com/channel/UCJc8rd10wkhX2c1Htg4aF0Q
+    - https://youtube.com/channel/UCJc8rd10wkhX2c1Htg4aF0Q
   linkedin:
-    - linkedin.com/company/codeln
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/codeln
   blog:
-    - medium.com/codeln
-  other: []
+    - https://medium.com/codeln
   instagram:
-    - codeln_spaces
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  icon: https://media.lumenloop.com/projects/codelnpay/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 25
-    - 33
-    - 42
-  awarded_total: 147223
-  submission_urls:
-    - communityfund.stellar.org/submissions/reco3cXFlyDt53B0u
-    - communityfund.stellar.org/submissions/rec5hY727ovjmxujE
-    - communityfund.stellar.org/submissions/recizcXIHuujAo1nU
-  total_paid_usd: 147223
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/codeln_spaces
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #25'
+      - 'SCF #33'
+      - 'SCF #42'
+    amount_usd: 147223
+    link: https://lumenloop.com/projects/codelnpay

@@ -1,57 +1,37 @@
-title: NOWNodes
+slug: nownodes
+name: NOWNodes
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - RPC
 status: unknown
-page: lumenloop.com/projects/nownodes
-other_names: null
-parent: null
+based_in: Poland
+regions:
+  - Global
 description: Soroban Project Soroban x NOWNodes project is an extensive set of tools developed for builders and crypto enterprises to work with smart contracts on Soroban.
+tagline: RPC and API infrastructure tools for Soroban contracts
+page: https://lumenloop.com/projects/nownodes
+logo: https://lumenloop.com/projects/nownodes/logo
 links:
   website:
-    - nownodes.io
+    - https://nownodes.io
   x:
-    - nownodes
+    - https://x.com/nownodes
   github:
-    - github.com/nownodes
+    - https://github.com/nownodes
   discord:
-    - discord.gg/cP54Dfxh9A
+    - https://discord.gg/cP54Dfxh9A
   telegram:
-    - t.me/nownodes
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/nownodes
   linkedin:
-    - linkedin.com/company/nownodesio
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/nownodesio
   blog:
-    - medium.com/@nownodes
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - RPC
-  operating_region:
-    - Global
-  based_in: Poland
-images:
-  avatar: https://media.lumenloop.com/projects/nownodes/github_avatar.png
-  icon: https://media.lumenloop.com/projects/nownodes/favicon.svg
-  logo: https://media.lumenloop.com/projects/nownodes/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 19
-  awarded_total: 28090
-  submission_urls:
-    - communityfund.stellar.org/submissions/recd8vP3BvCKs2zqY
-  total_paid_usd: 28090
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@nownodes
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #19'
+    amount_usd: 28090
+    link: https://lumenloop.com/projects/nownodes

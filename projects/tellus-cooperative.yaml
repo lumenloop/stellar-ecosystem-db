@@ -1,61 +1,47 @@
-title: Tellus Cooperative
+slug: tellus-cooperative
+name: Tellus Cooperative
 type: service-provider
+category: Education & Community
+tags:
+  - Community
+  - Education
 status: operating
-page: lumenloop.com/projects/tellus-cooperative
-other_names: null
-parent: null
+based_in: Chile
+regions:
+  - Latin America
 description: Advocates for sustainable finance in LATAM with open source software, educational materials, and solutions for everyday people.
+tagline: LATAM sustainable finance advocacy and open tools
+page: https://lumenloop.com/projects/tellus-cooperative
+logo: https://lumenloop.com/projects/tellus-cooperative/logo
 links:
   website:
-    - telluscoop.com
+    - https://telluscoop.com
   x:
-    - telluscoop
+    - https://x.com/telluscoop
   github:
-    - github.com/tellus-cooperative
+    - https://github.com/tellus-cooperative
   discord:
-    - discord.gg/V4eSGWA3PK
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/V4eSGWA3PK
   youtube:
-    - youtube.com/@telluscoop
+    - https://youtube.com/@telluscoop
   linkedin:
-    - linkedin.com/company/tellus-cooperative
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/tellus-cooperative
   blog:
-    - blog.telluscoop.com
-  other: []
+    - https://blog.telluscoop.com
   instagram:
-    - telluscoop
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-    - Education
-  operating_region:
-    - Latin America
-  based_in: Chile
-images:
-  avatar: https://media.lumenloop.com/projects/tellus-cooperative/github_avatar.png
-  icon: https://media.lumenloop.com/projects/tellus-cooperative/apple_touch.jpg
-  logo: https://media.lumenloop.com/projects/tellus-cooperative/logo.png
-  og_image: https://media.lumenloop.com/projects/tellus-cooperative/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 8
-    - 13
-  awarded_total: 114733
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNO4RNaF9ack4Kq
-    - communityfund.stellar.org/submissions/recxS5yNLj2xXzQiO
-  total_paid_usd: 114732.96
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/telluscoop
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #8'
+      - 'SCF #13'
+    amount_usd: 114733
+    link: https://lumenloop.com/projects/tellus-cooperative
+related:
+  -
+    project: stellar-chile
+    relation: operates
+  -
+    project: stellar-passport
+    relation: affiliated_with

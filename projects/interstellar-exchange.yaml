@@ -1,58 +1,37 @@
-title: Interstellar Exchange
-type: project
-status: unknown
-page: lumenloop.com/projects/interstellar-exchange
-other_names:
+slug: interstellar-exchange
+name: Interstellar Exchange
+also_known_as:
   - Interstellar
   - The Interstellar Platform
-parent: null
+type: project
+category: Applications
+tags:
+  - Tokenization
+  - Trading
+  - Wallets
+status: unknown
+based_in: Nigeria
+regions:
+  - Global
 description: Interstellar is a non-custodial wallet and decentralized exchange.
+tagline: Non-custodial wallet and decentralized exchange
+page: https://lumenloop.com/projects/interstellar-exchange
+logo: https://lumenloop.com/projects/interstellar-exchange/logo
 links:
   website:
-    - interstellar.exchange
-  x: []
+    - https://interstellar.exchange
   github:
-    - github.com/interstellartech
-  discord: []
+    - https://github.com/interstellartech
   telegram:
-    - t.me/interstellardex
-  reddit: []
-  medium: []
+    - https://t.me/interstellardex
   youtube:
-    - youtube.com/channel/ucvqdng5ppp8wccqy2-hoc7w/videos
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://youtube.com/channel/ucvqdng5ppp8wccqy2-hoc7w/videos
   blog:
-    - medium.com/@fintechcm
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Tokenization
-    - Trading
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/interstellar/github_avatar.png
-  icon: https://media.lumenloop.com/projects/interstellar/apple_touch.png
-  logo: https://media.lumenloop.com/projects/interstellar/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 5
-  awarded_total: 44868
-  submission_urls:
-    - communityfund.stellar.org/submissions/recxPA89AEpKyJpcP
-  total_paid_usd: 44868.2
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@fintechcm
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #5'
+    amount_usd: 44868
+    link: https://lumenloop.com/projects/interstellar-exchange

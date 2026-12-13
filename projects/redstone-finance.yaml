@@ -1,59 +1,39 @@
-title: Redstone Finance
-type: project
-status: operating
-page: lumenloop.com/projects/redstone-finance
-other_names:
+slug: redstone-finance
+name: Redstone Finance
+also_known_as:
   - Redstone
   - RedStone
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Oracles
+status: operating
+based_in: United Kingdom
+regions:
+  - Global
 description: Modular oracle infrastructure providing secure, real-time data feeds for on-chain finance protocols and institutions.
+tagline: Modular oracle for real-time on-chain data feeds
+page: https://lumenloop.com/projects/redstone-finance
+logo: https://lumenloop.com/projects/redstone-finance/logo
 links:
   website:
-    - redstone.finance
+    - https://redstone.finance
   x:
-    - redstone_defi
+    - https://x.com/redstone_defi
   github:
-    - github.com/redstone-finance
+    - https://github.com/redstone-finance
   discord:
-    - discord.gg/redstonedefi
+    - https://discord.gg/redstonedefi
   telegram:
-    - t.me/redstonefinance
-  reddit: []
-  medium: []
+    - https://t.me/redstonefinance
   youtube:
-    - youtube.com/@redstone_defi
+    - https://youtube.com/@redstone_defi
   linkedin:
-    - linkedin.com/company/redstone-finance
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/redstone-finance
   blog:
-    - blog.redstone.finance
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Oracles
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/redstone-finance/github_avatar.png
-  icon: https://media.lumenloop.com/projects/redstone-finance/apple_touch.png
-  logo: https://media.lumenloop.com/projects/redstone-finance/logo.svg
-  og_image: https://media.lumenloop.com/projects/redstone-finance/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: 'RedStone: Stellar Connector'
-      url: sorobansecurity.com/report/68
-      date: '2025-10-26'
-      auditor: Veridise
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.redstone.finance
+audits:
+  -
+    auditor: Veridise
+    date: '2025-10-26'
+    url: https://sorobansecurity.com/report/68

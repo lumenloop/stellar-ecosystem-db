@@ -1,80 +1,76 @@
-title: Reflector
+slug: reflector
+name: Reflector
 type: project
+category: Infrastructure & Services
+tags:
+  - Oracles
 status: operating
-page: lumenloop.com/projects/reflector
-other_names: null
-parent: null
+based_in: Portugal
+regions:
+  - Global
 description: Decentralized price feed oracle for Stellar DeFi smart contracts to support derivatives, lending, and asset management.
+tagline: Decentralized price feed oracle for Soroban DeFi
+page: https://lumenloop.com/projects/reflector
+logo: https://lumenloop.com/projects/reflector/logo
 links:
   website:
-    - reflector.network
+    - https://reflector.network
   x:
-    - in_reflector
+    - https://x.com/in_reflector
   github:
-    - github.com/reflector-network
+    - https://github.com/reflector-network
   discord:
-    - discord.gg/v2ggfDty2d
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/v2ggfDty2d
   docs:
-    - reflector.network/docs
+    - https://reflector.network/docs
   blog:
-    - medium.com/@reflector-network
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Oracles
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  avatar: https://media.lumenloop.com/projects/reflector/github_avatar.png
-  icon: https://media.lumenloop.com/projects/reflector/apple_touch.png
-  logo: https://media.lumenloop.com/projects/reflector/logo.svg
-mainnet:
-  tokens:
-    -
-      code: XRF
-      issuer: GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF
-      decimals: 7
-  audits:
-    -
-      name: Reflector Audit
-      url: sorobansecurity.com/report/22
-      date: '2024-01-24'
-      auditor: OtterSec
-    -
-      name: Reflector Security Assessment v1
-      url: sorobansecurity.com/report/23
-      date: '2024-10-09'
-      auditor: certora
-    -
-      name: Reflector V3 Audit by Code 4rena (C4)
-      url: sorobansecurity.com/report/69
-      date: '2025-11-11'
-      auditor: Code4rena
-is_scf: true
-scf:
-  awarded_round:
-    - 15
-    - 20
-    - 26
-    - 29
-  awarded_total: 444840
-  submission_urls:
-    - communityfund.stellar.org/submissions/recWtqpdZ2UzVkfhe
-    - communityfund.stellar.org/submissions/recfrasfvgSGAXEZD
-    - communityfund.stellar.org/submissions/rec6KwJXq7HNQpjAb
-    - communityfund.stellar.org/submissions/receZeLlUlVSruadg
-  total_paid_usd: 444840
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@reflector-network
+tokens:
+  -
+    code: XRF
+    issuer: GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF
+audits:
+  -
+    auditor: OtterSec
+    date: '2024-01-24'
+    url: https://sorobansecurity.com/report/22
+  -
+    auditor: certora
+    date: '2024-10-09'
+    url: https://sorobansecurity.com/report/23
+  -
+    auditor: Code4rena
+    date: '2025-11-11'
+    url: https://sorobansecurity.com/report/69
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #15'
+      - 'SCF #20'
+      - 'SCF #26'
+      - 'SCF #29'
+    amount_usd: 444840
+    link: https://lumenloop.com/projects/reflector
+related:
+  -
+    project: creit-tech
+    relation: affiliated_with
+  -
+    project: lightsail
+    relation: affiliated_with
+  -
+    project: public-node
+    relation: affiliated_with
+  -
+    project: script3
+    relation: affiliated_with
+  -
+    project: stellar-expert
+    relation: affiliated_with
+  -
+    project: ultra-stellar
+    relation: affiliated_with
+  -
+    project: xycloo-labs
+    relation: affiliated_with

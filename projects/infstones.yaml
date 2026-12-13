@@ -1,59 +1,39 @@
-title: InfStones
+slug: infstones
+name: InfStones
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - RPC
 status: unknown
-page: lumenloop.com/projects/infstones
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Provide Horizon and Soroban API developer access via an auto-scaling cluster with a freemium endpoint and support structure.
+tagline: Auto-scaling Horizon and Soroban RPC API endpoints
+page: https://lumenloop.com/projects/infstones
+logo: https://lumenloop.com/projects/infstones/logo
 links:
   website:
-    - infstones.com
+    - https://infstones.com
   x:
-    - infstones
+    - https://x.com/infstones
   github:
-    - github.com/infstones-com
+    - https://github.com/infstones-com
   discord:
-    - discord.gg/infstones
+    - https://discord.gg/infstones
   telegram:
-    - t.me/infstones
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/infstones
   linkedin:
-    - linkedin.com/company/infstones
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/infstones
   blog:
-    - infstones.com/blog/all
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/infstones/github_avatar.png
-  icon: https://media.lumenloop.com/projects/infstones/infstones-favicon-tdm8b8.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-    - 29
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rectOzAPw9WZwU8ec
-    - communityfund.stellar.org/submissions/rec14mcRMcEixJXEg
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://infstones.com/blog/all
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+      - 'SCF #29'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/infstones

@@ -1,56 +1,34 @@
-title: Genie AI
-type: project
-status: unknown
-page: lumenloop.com/projects/genie-ai
-other_names:
+slug: genie-ai
+name: Genie AI
+also_known_as:
   - Stellar Time Machine
-parent: null
+type: project
+category: Applications
+tags:
+  - AI
+  - Analytics
+  - Institutions
+status: unknown
+based_in: United Kingdom
+regions:
+  - Global
 description: GenieAI is pioneering agentic workflows for investment operations, enabling leading traditional and alternative asset managers, hedge funds, and allocators to automate complex middle- and back-office manual processes with autonomous AI agents.
+tagline: Autonomous AI agents for investment operations workflows
+page: https://lumenloop.com/projects/genie-ai
+logo: https://lumenloop.com/projects/genie-ai/logo
 links:
   website:
-    - genieai.tech
+    - https://genieai.tech
   x:
-    - genieai
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/genieai
   youtube:
-    - youtube.com/@genieai
+    - https://youtube.com/@genieai
   linkedin:
-    - linkedin.com/company/genieaitech
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - Analytics
-    - Institutions
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/genie-ai/apple_touch.png
-  logo: https://media.lumenloop.com/projects/genie-ai/logo.svg
-  og_image: https://media.lumenloop.com/projects/genie-ai/og.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-  awarded_total: 47000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec76fMEhXJsMmUWD
-  total_paid_usd: 47000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/genieaitech
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+    amount_usd: 47000
+    link: https://lumenloop.com/projects/genie-ai

@@ -1,65 +1,39 @@
-title: Excellar
+slug: excellar
+name: Excellar
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Real-World Assets
+  - Tokenization
+  - Yield
 status: operating
-page: lumenloop.com/projects/excellar
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: Excellar is bringing regulated yield-bearing crypto denominated liquid yield tokens to Stellar.
+tagline: Regulated crypto-denominated liquid yield tokens
+page: https://lumenloop.com/projects/excellar
+logo: https://lumenloop.com/projects/excellar/logo
 links:
   website:
-    - excellar.finance
+    - https://excellar.finance
   x:
-    - excellarfinance
+    - https://x.com/excellarfinance
   github:
-    - github.com/excellar-labs/excellar-contracts
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Real-World Assets
-    - Tokenization
-    - Yield
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/excellar/github_avatar.png
-  icon: https://media.lumenloop.com/projects/excellar/favicon.ico
-  logo: https://media.lumenloop.com/projects/excellar/logo.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Excellar Audit
-      url: sorobansecurity.com/report/17
-      date: '2024-04-29'
-      auditor: CoinFabrik
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-    - 26
-    - Liquidity Award - '24 Q1
-  awarded_total: 238750
-  submission_urls:
-    - communityfund.stellar.org/submissions/recDCdserATw05JGr
-    - communityfund.stellar.org/submissions/recNUN3okJAGoV8i9
-    - communityfund.stellar.org/submissions/reciIMJ1Qou160HSg
-  total_paid_usd: 238750
-funding: []
-parts: []
-relations: []
+    - https://github.com/excellar-labs/excellar-contracts
+audits:
+  -
+    auditor: CoinFabrik
+    date: '2024-04-29'
+    url: https://sorobansecurity.com/report/17
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+      - 'SCF #26'
+      - Liquidity Award - '24 Q1
+    amount_usd: 238750
+    link: https://lumenloop.com/projects/excellar

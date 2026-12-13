@@ -1,49 +1,27 @@
-title: Sushi
-type: project
-status: operating
-page: lumenloop.com/projects/sushi
-other_names:
+slug: sushi
+name: Sushi
+also_known_as:
   - SushiSwap
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
+status: operating
+based_in: Japan
+regions:
+  - Global
 description: Sushi (formerly SushiSwap) is a multi-chain DeFi super app offering AMM-based token swaps, perpetuals trading, and liquidity provision. One of the most established DeFi protocols in the space, Sushi is now live on Stellar, bringing battle-tested decentralized exchange infrastructure with 5-second finality and sub-cent transaction fees.
+tagline: Multi-chain AMM for token swaps and perpetuals
+page: https://lumenloop.com/projects/sushi
+logo: https://lumenloop.com/projects/sushi/logo
 links:
   website:
-    - sushi.com
+    - https://sushi.com
   x:
-    - sushiswap
+    - https://x.com/sushiswap
   github:
-    - github.com/sushi-labs/sushi
-    - github.com/sushiswap
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/sushi-labs/sushi
+    - https://github.com/sushiswap
   docs:
-    - docs.sushi.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Japan
-images:
-  avatar: https://media.lumenloop.com/projects/sushi/sushi-github_avatar-tgb1j2.webp
-  icon: https://media.lumenloop.com/projects/sushi/sushi-github_avatar-tgb1j2.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.sushi.com

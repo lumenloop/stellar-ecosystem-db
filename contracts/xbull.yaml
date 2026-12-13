@@ -1,12 +1,8 @@
-- id: CB3JAPDEIMA3OOSALUHLYRGM2QTXGVD3EASALPFMVEU2POLLULJBT2XN
-  label: xBull Router
-  is_pool: false
-  tags:
-    - defi
-    - infra
-- id: CCKXBE5GKJOCE7IKL64HLYKW3IJSUPVOLC4CS77GQT5QQHDZLDYV3DFT
-  label: xBullSwap
-  is_pool: false
-  tags:
-    - application
-    - defi
+project: xbull
+contracts:
+  -
+    address: CB3JAPDEIMA3OOSALUHLYRGM2QTXGVD3EASALPFMVEU2POLLULJBT2XN
+    label: xBull Router
+  -
+    address: CCKXBE5GKJOCE7IKL64HLYKW3IJSUPVOLC4CS77GQT5QQHDZLDYV3DFT
+    label: xBullSwap

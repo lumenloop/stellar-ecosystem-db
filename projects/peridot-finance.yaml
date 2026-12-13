@@ -1,65 +1,44 @@
-title: Peridot Finance
+slug: peridot-finance
+name: Peridot Finance
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
+  - Trading
 status: operating
-page: lumenloop.com/projects/peridot-finance
-other_names: null
-parent: null
+based_in: Germany
+regions:
+  - Global
 description: Lending and borrowing app across several networks, where people supply crypto to earn interest and borrow against it from one account, with margin trading and an open toolkit for AI agents.
+tagline: Cross-chain lending, margin trading, and AI toolkit
+page: https://lumenloop.com/projects/peridot-finance
+logo: https://lumenloop.com/projects/peridot-finance/logo
 links:
   website:
-    - peridot.finance
+    - https://peridot.finance
   x:
-    - peridotprotocol
+    - https://x.com/peridotprotocol
   github:
-    - github.com/peridotfinance/peridot-soroban
-  discord: []
+    - https://github.com/peridotfinance/peridot-soroban
   telegram:
-    - t.me/peridotlabs
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/peridotlabs
   linkedin:
-    - linkedin.com/company/peridotlabs
-  farcaster: []
+    - https://linkedin.com/company/peridotlabs
   docs:
-    - peridot-finance.gitbook.io/peridot-protocol
+    - https://peridot-finance.gitbook.io/peridot-protocol
   blog:
-    - peridot.finance/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-    - Trading
-  operating_region:
-    - Global
-  based_in: Germany
-images:
-  icon: https://media.lumenloop.com/projects/peridot-finance/apple_touch.ico
-  logo: https://media.lumenloop.com/projects/peridot-finance/logo.svg
-  og_image: https://media.lumenloop.com/projects/peridot-finance/og.webp
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Smart Contract Assessment - Peridot Protocol
-      url: sorobansecurity.com/report/83
-      date: '2026-03-09'
-      auditor: Halborn
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-    - Liquidity Award - '26 Q2
-  awarded_total: 141750
-  submission_urls:
-    - communityfund.stellar.org/submissions/recAvz5NtVxVvLcMo
-    - communityfund.stellar.org/submissions/rec4zDv11iL69Rb4Z
-  total_paid_usd: 141750
-funding: []
-parts: []
-relations: []
+    - https://peridot.finance/blog
+audits:
+  -
+    auditor: Halborn
+    date: '2026-03-09'
+    url: https://sorobansecurity.com/report/83
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+      - Liquidity Award - '26 Q2
+    amount_usd: 141750
+    link: https://lumenloop.com/projects/peridot-finance

@@ -1,53 +1,32 @@
-title: AgTrail
+slug: agtrail
+name: AgTrail
 type: project
+category: Applications
+tags:
+  - Payments
+  - Payouts
+  - Supply Chain
 status: unknown
-page: lumenloop.com/projects/agtrail
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Food traceability platform for African agriculture where farmers, processors and exporters record crop and product histories for certification and export, and anyone can check a product record or document against fingerprints anchored on a blockchain, including deforestation-risk checks.
+tagline: Blockchain food traceability platform for Africa
+page: https://lumenloop.com/projects/agtrail
+logo: https://lumenloop.com/projects/agtrail/logo
 links:
   website:
-    - agrolinking.com
+    - https://agrolinking.com
   x:
-    - agrolinking
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/agrolinking
   linkedin:
-    - linkedin.com/company/agrolinking
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/agrolinking
   blog:
-    - agrolinking.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Payouts
-    - Supply Chain
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-bc53-7791-ac4c-a7bcda96c957/logo/f569467818eaa36a/2026-12-06T08-36-12-082Z-1b438d44ac341510.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recvFr3Uq68lHb8Br
-  total_paid_usd: 60000
-funding: []
-parts: []
-relations: []
+    - https://agrolinking.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/agtrail

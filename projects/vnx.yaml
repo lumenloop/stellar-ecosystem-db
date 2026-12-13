@@ -1,67 +1,36 @@
-title: VNX
-type: project
-status: operating
-page: lumenloop.com/projects/vnx
-other_names:
+slug: vnx
+name: VNX
+also_known_as:
   - VNX Commodities
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Real-World Assets
+  - Stablecoins
+  - Tokenization
+status: operating
+based_in: Liechtenstein
+regions:
+  - Bermuda
+  - Europe
+  - Global
 description: Bermuda-licensed digital asset issuer (VNX Global Ltd., BMA Class M license) bringing regulated fiat-backed stablecoins including VNX Swiss Franc (VCHF) on Stellar and VGBP onchain, with 100% segregated reserves and at-par institutional redemption. Listed in the Stellar Enterprise Fund portfolio.
+tagline: Regulated issuer of VCHF and VGBP fiat stablecoins
+page: https://lumenloop.com/projects/vnx
+logo: https://lumenloop.com/projects/vnx/logo
 links:
   website:
-    - vnx.io
+    - https://vnx.io
   x:
-    - vnx_global
+    - https://x.com/vnx_global
   github:
-    - github.com/vnx
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/vnx
   docs:
-    - vnx.gitbook.io/vnx-global
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Compliance
-    - Real-World Assets
-    - Stablecoins
-    - Tokenization
-  operating_region:
-    - Bermuda
-    - Europe
-    - Global
-  based_in: Liechtenstein
-images:
-  icon: https://media.lumenloop.com/projects/01a26b62-c041-7c1b-a29f-77e3e3f3880f/icon/32d2ca6b865d88f6/2026-12-12T17-53-52-047Z-927ce30cc3a7d94a.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://vnx.gitbook.io/vnx-global
 funding:
   -
-    id: 01a26beb-bcf9-793b-b834-6edd25000285
-    program: enterprise_fund
-    recipient: VNX
-    title: Enterprise Fund Investment in VNX
-    summary: The Stellar Development Foundation invested an undisclosed amount in regulated stablecoin and precious-metals issuer VNX through the Enterprise Fund in Q2 2025.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2025'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2025'
-    standing: active
-    acquirer: null
-    note: On the Enterprise Fund portfolio page (#38).
-    sources:
-      - stellar.org/enterprise-fund/portfolio
-parts: []
-relations: []
+    link: https://stellar.org/enterprise-fund/portfolio

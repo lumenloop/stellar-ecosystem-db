@@ -1,66 +1,46 @@
-title: Zynta
-type: project
-status: unknown
-page: lumenloop.com/projects/zynta
-other_names:
+slug: zynta
+name: Zynta
+also_known_as:
   - Globachain
   - Globachain Payment Ecosystem
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Compliance
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
+status: unknown
+based_in: United Kingdom
+regions:
+  - Africa
+  - Europe
 description: Stablecoin payment infrastructure for Africa and Europe, offering on and off ramps, virtual accounts, compliance tooling, and international business settlements via API.
+tagline: Stablecoin payment API and ramps for Africa and Europe
+page: https://lumenloop.com/projects/zynta
+logo: https://lumenloop.com/projects/zynta/logo
 links:
   website:
-    - zynta.com
+    - https://zynta.com
   x:
-    - zyntafinance
+    - https://x.com/zyntafinance
   github:
-    - github.com/globachain
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/globachain
   linkedin:
-    - linkedin.com/company/zyntafinance
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/zyntafinance
   blog:
-    - zynta.com/articles
-  other: []
+    - https://zynta.com/articles
   instagram:
-    - zynta_finance
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Compliance
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Ramps
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Africa
-    - Europe
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/globachain/apple_touch.png
-  logo: https://media.lumenloop.com/projects/globachain/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-    - 36
-  awarded_total: 138500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recuYdA4IXkFUtuLI
-    - communityfund.stellar.org/submissions/recFXRB2XM6kLXBFU
-  total_paid_usd: 138500
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/zynta_finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+      - 'SCF #36'
+    amount_usd: 138500
+    link: https://lumenloop.com/projects/zynta

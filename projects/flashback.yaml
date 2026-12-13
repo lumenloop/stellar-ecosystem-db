@@ -1,59 +1,38 @@
-title: Flashback
+slug: flashback
+name: Flashback
 type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - APIs
+  - Creators
+  - SDKs
+  - Security
 status: unknown
-page: lumenloop.com/projects/flashback
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Flashback is the world's first multi-cloud storage platform that enables companies to diversify and orchestrate their data storage with Agentic AI recommendations and smart contracts across both centralized (AWS, Google Cloud, etc.) and DePIN cloud (Filecoin, Siacoin, etc.) providers.
+tagline: AI-orchestrated multi-cloud and DePIN storage platform
+page: https://lumenloop.com/projects/flashback
+logo: https://lumenloop.com/projects/flashback/logo
 links:
   website:
-    - flashback.tech
+    - https://flashback.tech
   x:
-    - flashbacksocial
+    - https://x.com/flashbacksocial
   github:
-    - github.com/flashbacknetwork/flashonstellar
+    - https://github.com/flashbacknetwork/flashonstellar
   discord:
-    - discord.gg/yy8kyM5qFB
+    - https://discord.gg/yy8kyM5qFB
   telegram:
-    - t.me/+aemugd1hlgrjmge8
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+aemugd1hlgrjmge8
   linkedin:
-    - linkedin.com/company/flashback-network
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - APIs
-    - Creators
-    - SDKs
-    - Security
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  avatar: https://media.lumenloop.com/projects/flashback/github_avatar.png
-  icon: https://media.lumenloop.com/projects/flashback/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/flashback/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 120000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recLymXBt11HiJMI5
-  total_paid_usd: 122350
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/flashback-network
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 120000
+    link: https://lumenloop.com/projects/flashback

@@ -1,58 +1,36 @@
-title: Autify
-type: project
-status: unknown
-page: lumenloop.com/projects/autify
-other_names:
+slug: autify
+name: Autify
+also_known_as:
   - Autify Network
-parent: null
+type: project
+category: Applications
+tags:
+  - AI
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Supply Chain
+status: unknown
+based_in: India
+regions:
+  - Asia Pacific
 description: Autify Network is a supply chain management platform that leverages blockchain and AI technologies to enhance transparency, traceability, and trust across global supply chains.
+tagline: AI and blockchain supply chain traceability platform
+page: https://lumenloop.com/projects/autify
+logo: https://lumenloop.com/projects/autify/logo
 links:
   website:
-    - autifynetwork.com
+    - https://autifynetwork.com
   x:
-    - autifynetwork
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/autifynetwork
   linkedin:
-    - linkedin.com/company/autify-network
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/autify-network
   blog:
-    - autifynetwork.com/the-blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - AI
-    - Cross-Border Payments
-    - Payments
-    - Ramps
-    - Supply Chain
-  operating_region:
-    - Asia Pacific
-  based_in: India
-images:
-  icon: https://media.lumenloop.com/projects/autify/apple_touch.png
-  logo: https://media.lumenloop.com/projects/autify/logo.png
-  og_image: https://media.lumenloop.com/projects/autify/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 14
-  awarded_total: 15000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTAiDefI9ZNxR9E
-  total_paid_usd: 15000
-funding: []
-parts: []
-relations: []
+    - https://autifynetwork.com/the-blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #14'
+    amount_usd: 15000
+    link: https://lumenloop.com/projects/autify

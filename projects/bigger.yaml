@@ -1,59 +1,38 @@
-title: Bigger
-type: service-provider
-status: unknown
-page: lumenloop.com/projects/bigger
-other_names:
+slug: bigger
+name: Bigger
+also_known_as:
   - BiGGER - Startup Camp 2.0
-parent: null
+type: service-provider
+category: Education & Community
+tags:
+  - Community
+  - Education
+status: unknown
+based_in: Australia
+regions:
+  - Global
 description: Bigger is a software development company and official Stellar partner specializing in building blockchain solutions like smart contracts and decentralized applications. They help businesses leverage Stellar’s capabilities for projects such as cross-border payment systems and custom fintech applications. Bigger has also been helping organizing the Stellar Kickstart program.
+tagline: Blockchain software studio for dApps and fintech
+page: https://lumenloop.com/projects/bigger
+logo: https://lumenloop.com/projects/bigger/logo
 links:
   website:
-    - biggertech.co
+    - https://biggertech.co
   x:
-    - biggertechco
+    - https://x.com/biggertechco
   github:
-    - github.com/bigger-tech
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/bigger-tech
   linkedin:
-    - linkedin.com/company/biggertech
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/biggertech
   blog:
-    - biggertech.co/blog
-  other: []
+    - https://biggertech.co/blog
   instagram:
-    - biggertech.co
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-    - Education
-  operating_region:
-    - Global
-  based_in: Australia
-images:
-  avatar: https://media.lumenloop.com/projects/bigger/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bigger/github_avatar.png
-  og_image: https://media.lumenloop.com/projects/bigger/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 23
-    - 28
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recLcRUIYogQT6DHs
-    - communityfund.stellar.org/submissions/recGWdH8UVAhNcaxx
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/biggertech.co
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #23'
+      - 'SCF #28'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/bigger

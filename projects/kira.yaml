@@ -1,73 +1,36 @@
-title: Kira
+slug: kira
+name: Kira
 type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - APIs
+  - Compliance
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/kira
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Asia Pacific
+  - Latin America
+  - United States
 description: Kira is an embedded financial infrastructure platform that combines enterprise APIs, virtual U.S. dollar accounts, stablecoin rails, and AI operations agents for businesses moving money on behalf of their customers. Companies use Kira to embed cross-border payments, stablecoin conversions, compliance verification, and global supplier payouts across emerging markets and international corridors.
+tagline: Embedded stablecoin rails and API for global payouts
+page: https://lumenloop.com/projects/kira
+logo: https://lumenloop.com/projects/kira/logo
 links:
   website:
-    - kirafin.ai
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://kirafin.ai
   linkedin:
-    - linkedin.com/company/kirafinai
-  farcaster: []
+    - https://linkedin.com/company/kirafinai
   docs:
-    - docs.kirafin.ai
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - APIs
-    - Compliance
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Asia Pacific
-    - Latin America
-    - United States
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a26f52-ed98-7b5e-8a03-3b16e2e2cc39/logo/41e8984b1225aa0f/2026-12-13T17-42-21-998Z-bb9fcff5837a2b84.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://docs.kirafin.ai
 funding:
   -
-    id: 01a26f4b-9928-7f12-9eea-2442247fc34b
-    program: enterprise_fund
-    recipient: Kira
-    title: Seed round participation in Latin American embedded payments platform
-    summary: The Stellar Development Foundation's Enterprise Fund participated in Miami-based payments startup Kira's $6.7 million seed round in August 2025 to expand stablecoin-powered embedded financial infrastructure across Latin America.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2025-08-26'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2025-08-26'
-    standing: active
-    acquirer: null
-    note: Part of Kira's $6.7M seed round; listed as Ares/Kira (legal entity Ares Financial Technology, Inc.) in SDF's Q3 2025 report.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
-      - prnewswire.com/news-releases/kira-raises-6-7m-to-help-companies-launch-embedded-ai-fintech-products-302538874.html
-      - refreshmiami.com/news/from-stealth-to-6-7m-seed-kira-sets-sights-on-latin-americas-fintech-future/
-      - kirafin.ai/terms-conditions
-      - kirafin.ai/
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf

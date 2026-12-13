@@ -1,59 +1,40 @@
-title: ChimpDAO
-type: project
-status: operating
-page: lumenloop.com/projects/chimpdao
-other_names:
+slug: chimpdao
+name: ChimpDAO
+also_known_as:
   - Chimp
-parent: null
+type: project
+category: Applications
+tags:
+  - Community
+  - Governance
+  - NFTs
+  - Security
+status: operating
+based_in: France
+regions:
+  - Global
 description: ChimpDAO makes Chimp, a non-custodial iOS wallet where an NFC card is the wallet. The card's chip holds the private key and signs each transaction with a tap, and users can add a passkey as another signer. Each card is also an NFT.
+tagline: NFC card hardware wallet for iOS with tap signing
+page: https://lumenloop.com/projects/chimpdao
+logo: https://lumenloop.com/projects/chimpdao/logo
 links:
   website:
-    - chimpdao.xyz
+    - https://chimpdao.xyz
   x:
-    - chi_m_p
+    - https://x.com/chi_m_p
   github:
-    - github.com/consulting-manao/chimpdao-contracts
+    - https://github.com/consulting-manao/chimpdao-contracts
   discord:
-    - discord.gg/Uvvk2kMtJw
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/Uvvk2kMtJw
   linkedin:
-    - linkedin.com/company/chimpdao
-  farcaster: []
+    - https://linkedin.com/company/chimpdao
   docs:
-    - chimpdao.xyz/docs/
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Community
-    - Governance
-    - NFTs
-    - Security
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-d757-79f8-a12a-53eccd20090b/logo/3b3955959fb46fea/2026-12-06T07-51-11-196Z-7f7ffe3a14c7376e.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-    - 44
-  awarded_total: 215000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rece7XluClIM1t7EL
-    - communityfund.stellar.org/submissions/recXeMtBHrhDbdtm7
-  total_paid_usd: 172050
-funding: []
-parts: []
-relations: []
+    - https://chimpdao.xyz/docs/
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+      - 'SCF #44'
+    amount_usd: 215000
+    link: https://lumenloop.com/projects/chimpdao

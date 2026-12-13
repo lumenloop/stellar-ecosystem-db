@@ -1,6 +1,5 @@
-- id: CDEXKHTLZ24O7OIKNCUMA6I4KFINHOQQAHZ3RNYUH3THVKAFDLOGAXIS
-  label: AXIS DEX
-  is_pool: false
-  tags:
-    - defi
-    - exchange
+project: axis
+contracts:
+  -
+    address: CDEXKHTLZ24O7OIKNCUMA6I4KFINHOQQAHZ3RNYUH3THVKAFDLOGAXIS
+    label: AXIS DEX

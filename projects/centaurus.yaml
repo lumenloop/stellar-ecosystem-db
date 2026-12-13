@@ -1,50 +1,24 @@
-title: Centaurus
+slug: centaurus
+name: Centaurus
 type: project
+category: Infrastructure & Services
+tags:
+  - Payments
+  - Trading
 status: unknown
-page: lumenloop.com/projects/centaurus
-other_names: null
-parent: null
+regions:
+  - Global
 description: Centaurus is a second-layer solution for the Stellar network that enables instant, fee-free token transfers and trades within a decentralized, high-throughput cluster secured by a multisignature vault account.
+tagline: Layer-2 network for fee-free token transfers and trades
+page: https://lumenloop.com/projects/centaurus
+logo: https://lumenloop.com/projects/centaurus/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/centaurus-project
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Payments
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  avatar: https://media.lumenloop.com/projects/centaurus/github_avatar.png
-  icon: https://media.lumenloop.com/projects/centaurus/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 2
-  awarded_total: 32410
-  submission_urls:
-    - communityfund.stellar.org/submissions/recg4KmfUXrrNOHbG
-  total_paid_usd: 32409.68
-funding: []
-parts: []
-relations: []
+    - https://github.com/centaurus-project
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #2'
+    amount_usd: 32410
+    link: https://lumenloop.com/projects/centaurus

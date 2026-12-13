@@ -1,52 +1,28 @@
-title: StellarGuard
+slug: stellarguard
+name: StellarGuard
 type: project
+category: Applications
+tags:
+  - Custody
+  - Security
 status: unknown
-page: lumenloop.com/projects/stellarguard
-other_names: null
-parent: null
+regions:
+  - Global
 description: Multisig security service protecting Stellar accounts with two-factor authentication, requiring transaction authorization before signing and submitting to the network.
+tagline: Multisig security service with two-factor authentication
+page: https://lumenloop.com/projects/stellarguard
+logo: https://lumenloop.com/projects/stellarguard/logo
 links:
   website:
-    - stellarguard.me
-  x: []
+    - https://stellarguard.me
   github:
-    - github.com/stellarguard/stellarguard
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://github.com/stellarguard/stellarguard
   blog:
-    - medium.com/@stellarguard
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Custody
-    - Security
-  operating_region:
-    - Global
-  based_in: null
-images:
-  avatar: https://media.lumenloop.com/projects/stellarguard/stellarguard-github_avatar-tdm8fe.webp
-  icon: https://media.lumenloop.com/projects/stellarguard/stellarguard-github_avatar-tdm8fe.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 1
-  awarded_total: 53825
-  submission_urls:
-    - communityfund.stellar.org/submissions/recCm1a3tDKd0Whro
-  total_paid_usd: 53824.92
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@stellarguard
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #1'
+    amount_usd: 53825
+    link: https://lumenloop.com/projects/stellarguard

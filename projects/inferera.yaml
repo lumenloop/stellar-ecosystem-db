@@ -1,60 +1,44 @@
-title: Inferara
+slug: inferera
+name: Inferara
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Security
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/inferera
-other_names: null
-parent: null
+based_in: Japan
+regions:
+  - Global
 description: Inferara builds formal verification and security tools for smart contracts. Its work includes the Inference programming language, a Soroban contract reverse-engineering tool and the Stellar Security Portal.
+tagline: Formal verification and smart contract security tools
+page: https://lumenloop.com/projects/inferera
+logo: https://lumenloop.com/projects/inferera/logo
 links:
   website:
-    - inferara.com
+    - https://inferara.com
   x:
-    - inferara_kk
+    - https://x.com/inferara_kk
   github:
-    - github.com/inferara
+    - https://github.com/inferara
   discord:
-    - discord.gg/NgWfmnmS5C
+    - https://discord.gg/NgWfmnmS5C
   telegram:
-    - t.me/inferara
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/inferara
   linkedin:
-    - linkedin.com/company/inferara
-  farcaster: []
-  docs: []
-  blog: []
+    - https://linkedin.com/company/inferara
   other:
-    - stellarsecurityportal.com
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Security
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Japan
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-cbd7-7477-9325-ce454f54da11/logo/da756c2bba6b0afc/2026-12-06T08-16-22-999Z-3a51f5e7b8e636cd.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 39
-    - 41
-    - SCF Public Goods - Q4 '26
-  awarded_total: 259730
-  submission_urls:
-    - communityfund.stellar.org/submissions/recXo2i8gaESnXd2Y
-    - communityfund.stellar.org/submissions/recNoycw142XsaEvq
-    - communityfund.stellar.org/submissions/recxnqTTSyKakLFtu
-  total_paid_usd: 259730
-funding: []
-parts: []
-relations: []
+    - https://stellarsecurityportal.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #39'
+      - 'SCF #41'
+      - SCF Public Goods - Q4 '26
+    amount_usd: 259730
+    link: https://lumenloop.com/projects/inferera
+related:
+  -
+    project: stellar-security-portal
+    relation: has_part

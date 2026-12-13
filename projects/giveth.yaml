@@ -1,59 +1,39 @@
-title: Giveth
+slug: giveth
+name: Giveth
 type: project
+category: Applications
+tags:
+  - Humanitarian Aid
+  - Payments
 status: operating
-page: lumenloop.com/projects/giveth
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Giveth is a community-driven platform that leverages blockchain technology to facilitate zero-fee cryptocurrency donations to vetted projects, nonprofits, and charities.
+tagline: Zero-fee crypto donation platform for nonprofits
+page: https://lumenloop.com/projects/giveth
+logo: https://lumenloop.com/projects/giveth/logo
 links:
   website:
-    - giveth.io
+    - https://giveth.io
   x:
-    - giveth
+    - https://x.com/giveth
   github:
-    - github.com/giveth
+    - https://github.com/giveth
   discord:
-    - discord.giveth.io
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.giveth.io
   youtube:
-    - youtube.com/givethio
-  linkedin: []
-  farcaster: []
+    - https://youtube.com/givethio
   docs:
-    - docs.giveth.io
+    - https://docs.giveth.io
   blog:
-    - blog.giveth.io
-  other: []
+    - https://blog.giveth.io
   instagram:
-    - giveth.io
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Humanitarian Aid
-    - Payments
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  avatar: https://media.lumenloop.com/projects/giveth/github_avatar.png
-  icon: https://media.lumenloop.com/projects/giveth/favicon.svg
-  logo: https://media.lumenloop.com/projects/giveth/logo.svg
-  og_image: https://media.lumenloop.com/projects/giveth/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 28
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rechcT1UmtJlod9ec
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/giveth.io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #28'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/giveth

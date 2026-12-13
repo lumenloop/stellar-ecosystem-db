@@ -1,48 +1,28 @@
-title: Rabet
+slug: rabet
+name: Rabet
 type: project
+category: Applications
+tags:
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/rabet
-other_names: null
-parent: null
+regions:
+  - Global
 description: Open-source non-custodial browser extension wallet and dApp connector built for the Stellar network.
+tagline: Open-source browser extension wallet and dApp connector
+page: https://lumenloop.com/projects/rabet
+logo: https://lumenloop.com/projects/rabet/logo
 links:
   website:
-    - rabet.io
+    - https://rabet.io
   x:
-    - rabetofficial
+    - https://x.com/rabetofficial
   github:
-    - github.com/rabetofficial
+    - https://github.com/rabetofficial
   discord:
-    - discord.gg/VkYdnRKUtZ
+    - https://discord.gg/VkYdnRKUtZ
   telegram:
-    - t.me/rabet_announcement
-  reddit: []
+    - https://t.me/rabet_announcement
   medium:
-    - medium.com/rabetofficial
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://medium.com/rabetofficial
   docs:
-    - docs.rabet.io
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Wallets
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a25cee-88c7-72bb-9785-e3d3ef995bec/logo/b94db58d82adb578/2026-12-09T22-31-31-945Z-3574256fb0384ed8.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.rabet.io

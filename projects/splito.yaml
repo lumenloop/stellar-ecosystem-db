@@ -1,56 +1,35 @@
-title: Splito
+slug: splito
+name: Splito
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
 status: operating
-page: lumenloop.com/projects/splito
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: Splito lets people request money with a shareable link or QR code and receive USDC or XLM. The payer can pay from assets they already hold without creating an account, and a dashboard shows which requests are open, partly paid or settled, including requests split across a group.
+tagline: Link and QR payment requests for USDC and XLM
+page: https://lumenloop.com/projects/splito
+logo: https://lumenloop.com/projects/splito/logo
 links:
   website:
-    - splito.io
+    - https://splito.io
   x:
-    - splitodotio
+    - https://x.com/splitodotio
   github:
-    - github.com/splitoio
+    - https://github.com/splitoio
   discord:
-    - discord.gg/GGGB6kyQbE
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/GGGB6kyQbE
   linkedin:
-    - linkedin.com/company/splitoio
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/splitoio
   blog:
-    - splito.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/splito/github_avatar.png
-  icon: https://media.lumenloop.com/projects/splito/favicon.ico
-  logo: https://media.lumenloop.com/projects/splito/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFc615rakzpRySu
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://splito.io/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/splito

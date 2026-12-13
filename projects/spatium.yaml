@@ -1,55 +1,35 @@
-title: Spatium
-type: project
-status: shut_down
-page: lumenloop.com/projects/spatium
-other_names:
+slug: spatium
+name: Spatium
+also_known_as:
   - Spatium Wallet
-parent: null
+type: project
+category: Applications
+tags:
+  - Wallet Infrastructure
+  - Wallets
+status: shut_down
+based_in: Kazakhstan
+regions:
+  - Global
 description: Spatium offers an open-source Web3 Wallet Builder for businesses which allows to break barriers for mass adoption.
+tagline: Open-source Web3 wallet builder for businesses
+page: https://lumenloop.com/projects/spatium
 links:
-  website: []
   x:
-    - spatium_news
-  github: []
+    - https://x.com/spatium_news
   discord:
-    - discord.gg/24tucz5rfc
+    - https://discord.gg/24tucz5rfc
   telegram:
-    - t.me/spatiumwallet_bot
-  reddit: []
-  medium: []
+    - https://t.me/spatiumwallet_bot
   youtube:
-    - youtube.com/channel/uciw3jqd5-v3ib12zajv-hea
+    - https://youtube.com/channel/uciw3jqd5-v3ib12zajv-hea
   linkedin:
-    - linkedin.com/company/spatium-capital
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Wallet Infrastructure
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Kazakhstan
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 13
-    - 22
-  awarded_total: 183200
-  submission_urls:
-    - communityfund.stellar.org/submissions/recKUYCRQLT6Vq3Pj
-    - communityfund.stellar.org/submissions/recZ46kabInkWZT9Q
-  total_paid_usd: 183200
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/spatium-capital
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #13'
+      - 'SCF #22'
+    amount_usd: 183200
+    link: https://lumenloop.com/projects/spatium

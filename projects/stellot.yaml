@@ -1,48 +1,25 @@
-title: Stellot
+slug: stellot
+name: Stellot
 type: project
+category: Applications
+tags:
+  - Privacy
 status: unknown
-page: lumenloop.com/projects/stellot
-other_names: null
-parent: null
+based_in: Poland
+regions:
+  - Global
 description: Privacy-first voting platform powered by the Stellar blockchain, providing transparent, verifiable, and anonymous online voting solutions.
+tagline: Privacy-first verifiable anonymous voting platform
+page: https://lumenloop.com/projects/stellot
 links:
   website:
-    - stellot.com
-  x: []
+    - https://stellot.com
   github:
-    - github.com/stanbar/stellot
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Privacy
-  operating_region:
-    - Global
-  based_in: Poland
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 4
-  awarded_total: 26478
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4OC7H7Ywe9d5gN
-  total_paid_usd: 26477.72
-funding: []
-parts: []
-relations: []
+    - https://github.com/stanbar/stellot
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #4'
+    amount_usd: 26478
+    link: https://lumenloop.com/projects/stellot

@@ -1,54 +1,33 @@
-title: Lendoor
+slug: lendoor
+name: Lendoor
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Financial Inclusion
+  - Lending
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/lendoor
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Latin America
 description: Lendoor is uncollateralized credit infrastructure for Latin American wallets and fintechs. Their users get USDC microloans without collateral, and on-time repayment builds a portable on-chain credit score and a higher limit. Lendoor supplies the risk model, vault capital and collections.
+tagline: Uncollateralized USDC credit infrastructure for LatAm
+page: https://lumenloop.com/projects/lendoor
+logo: https://lumenloop.com/projects/lendoor/logo
 links:
   website:
-    - lendoor.xyz
+    - https://lendoor.xyz
   x:
-    - lendoorprotocol
+    - https://x.com/lendoorprotocol
   github:
-    - github.com/lucholeonel/lendoor-stellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
+    - https://github.com/lucholeonel/lendoor-stellar
   other:
-    - stellar.lendoor.xyz
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Financial Inclusion
-    - Lending
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Argentina
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-119c-770a-ad83-a3a2a4e7262f/logo/640ee3784e5a2fb3/2026-12-06T09-13-36-019Z-3f693274110a8f36.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 85000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec3TJmAPmo6HOPve
-  total_paid_usd: 51000
-funding: []
-parts: []
-relations: []
+    - https://stellar.lendoor.xyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 85000
+    link: https://lumenloop.com/projects/lendoor

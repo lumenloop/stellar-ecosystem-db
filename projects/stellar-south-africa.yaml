@@ -1,45 +1,17 @@
-title: Stellar South Africa
+slug: stellar-south-africa
+name: Stellar South Africa
 type: chapter
+category: Education & Community
+tags:
+  - Community
 status: unknown
-page: lumenloop.com/projects/stellar-south-africa
-other_names: null
-parent: null
+based_in: South Africa
+regions:
+  - Africa
 description: The Stellar Ambassador Program's chapter in South Africa.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Community
-  operating_region:
-    - Africa
-  based_in: South Africa
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+tagline: Ambassador Program chapter in South Africa
+page: https://lumenloop.com/projects/stellar-south-africa
+related:
   -
+    project: stellar-ambassador-program
     relation: affiliated_with
-    source_part: null
-    target: stellar-ambassador-program
-    target_part: null

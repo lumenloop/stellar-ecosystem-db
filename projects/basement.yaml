@@ -1,53 +1,31 @@
-title: Basement
+slug: basement
+name: Basement
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Indexing
 status: shut_down
-page: lumenloop.com/projects/basement
-other_names: null
-parent: null
+based_in: Netherlands
+regions:
+  - Global
 description: Basement is the easiest way to access onchain data from Soroban. Our SQL and GraphQL API give you access to data such as events and transfers.
+tagline: SQL and GraphQL API for indexed Soroban onchain data
+page: https://lumenloop.com/projects/basement
+logo: https://lumenloop.com/projects/basement/logo
 links:
-  website: []
   x:
-    - basementapp_xyz
+    - https://x.com/basementapp_xyz
   github:
-    - github.com/basementdev
+    - https://github.com/basementdev
   discord:
-    - discord.gg/rr5R7UYvGC
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/rr5R7UYvGC
   linkedin:
-    - linkedin.com/company/82955478
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Indexing
-  operating_region:
-    - Global
-  based_in: Netherlands
-images:
-  avatar: https://media.lumenloop.com/projects/basement/github_avatar.png
-  icon: https://media.lumenloop.com/projects/basement/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 17
-  awarded_total: 12130
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckUpTGpkrfpxLT0
-  total_paid_usd: 12130
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/82955478
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #17'
+    amount_usd: 12130
+    link: https://lumenloop.com/projects/basement

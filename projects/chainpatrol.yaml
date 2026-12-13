@@ -1,57 +1,36 @@
-title: ChainPatrol
+slug: chainpatrol
+name: ChainPatrol
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
 status: operating
-page: lumenloop.com/projects/chainpatrol
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: ChainPatrol is a brand protection service that finds and takes down phishing sites, fake social accounts and impersonators targeting crypto projects. Confirmed threats are flagged in wallet and browser blocklists while takedowns run, and projects get reporting bots and a public page where users can report suspicious links.
+tagline: Anti-phishing and brand protection service for Web3
+page: https://lumenloop.com/projects/chainpatrol
+logo: https://lumenloop.com/projects/chainpatrol/logo
 links:
   website:
-    - chainpatrol.com
+    - https://chainpatrol.com
   x:
-    - chainpatrol
+    - https://x.com/chainpatrol
   github:
-    - github.com/chainpatrol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/chainpatrol
   youtube:
-    - chainpatrol.com/youtube
+    - https://chainpatrol.com/youtube
   linkedin:
-    - linkedin.com/company/chainpatrol
-  farcaster: []
+    - https://linkedin.com/company/chainpatrol
   docs:
-    - chainpatrol.com/docs
+    - https://chainpatrol.com/docs
   blog:
-    - chainpatrol.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  avatar: https://media.lumenloop.com/projects/chainpatrol/github_avatar.png
-  icon: https://media.lumenloop.com/projects/chainpatrol/favicon.svg
-  logo: https://media.lumenloop.com/projects/chainpatrol/logo.png
-  og_image: https://media.lumenloop.com/projects/chainpatrol/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 100000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recGj2BC55ILI1FNz
-  total_paid_usd: 66666.67
-funding: []
-parts: []
-relations: []
+    - https://chainpatrol.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 100000
+    link: https://lumenloop.com/projects/chainpatrol

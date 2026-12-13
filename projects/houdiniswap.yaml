@@ -1,62 +1,40 @@
-title: Houdini
-type: project
-status: operating
-page: lumenloop.com/projects/houdiniswap
-other_names:
+slug: houdiniswap
+name: Houdini
+also_known_as:
   - Houdini Swap
   - Houdiniswap
-parent: null
+type: project
+category: Applications
+tags:
+  - Bridges
+  - Trading
+status: operating
+based_in: Canada
+regions:
+  - Global
 description: Swap aggregator that routes trades between tokens on many networks through exchange partners and on-chain DEXs and bridges, with an option for private swaps.
+tagline: Cross-chain swap aggregator with private swap mode
+page: https://lumenloop.com/projects/houdiniswap
+logo: https://lumenloop.com/projects/houdiniswap/logo
 links:
   website:
-    - houdini.com
+    - https://houdini.com
   x:
-    - houdiniswap
-  github: []
-  discord: []
+    - https://x.com/houdiniswap
   telegram:
-    - t.me/houdiniswap
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://t.me/houdiniswap
   docs:
-    - docs.houdini.com
+    - https://docs.houdini.com
   blog:
-    - houdini.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Bridges
-    - Trading
-  operating_region:
-    - Global
-  based_in: Canada
-images:
-  icon: https://media.lumenloop.com/projects/houdiniswap/apple_touch.png
-  logo: https://media.lumenloop.com/projects/houdiniswap/logo.svg
-  og_image: https://media.lumenloop.com/projects/houdiniswap/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 115000
-  submission_urls:
-    - communityfund.stellar.org/submissions/receuKn9NfRQgjMNY
-  total_paid_usd: 115000
-funding: []
-parts: []
-relations:
+    - https://houdini.com/blog
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 115000
+    link: https://lumenloop.com/projects/houdiniswap
+related:
+  -
+    project: sodax
     relation: uses
-    source_part: null
-    target: sodax
-    target_part: null

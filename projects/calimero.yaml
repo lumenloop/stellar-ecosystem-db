@@ -1,57 +1,38 @@
-title: Calimero
-type: project
-status: unknown
-page: lumenloop.com/projects/calimero
-other_names:
+slug: calimero
+name: Calimero
+also_known_as:
   - Calimero Network
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Payments
+  - SDKs
+  - Security
+status: unknown
+based_in: Croatia
+regions:
+  - Global
 description: Calimero Network is an innovative framework for building Self-Sovereign Application protocols and private data sharing.
+tagline: Framework for self-sovereign apps and private data
+page: https://lumenloop.com/projects/calimero
+logo: https://lumenloop.com/projects/calimero/logo
 links:
   website:
-    - calimero.network
+    - https://calimero.network
   x:
-    - calimeronetwork
+    - https://x.com/calimeronetwork
   github:
-    - github.com/calimero-network
+    - https://github.com/calimero-network
   discord:
-    - discord.gg/wZRC73DVpU
+    - https://discord.gg/wZRC73DVpU
   telegram:
-    - t.me/calimeroofficial
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/calimeroofficial
   linkedin:
-    - linkedin.com/company/calimero-network
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Payments
-    - SDKs
-    - Security
-  operating_region:
-    - Global
-  based_in: Croatia
-images:
-  avatar: https://media.lumenloop.com/projects/calimero/github_avatar.png
-  icon: https://media.lumenloop.com/projects/calimero/apple_touch.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-  awarded_total: 25000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recoBk1kfi1SixVph
-  total_paid_usd: 25000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/calimero-network
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+    amount_usd: 25000
+    link: https://lumenloop.com/projects/calimero

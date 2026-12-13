@@ -1,49 +1,26 @@
-title: Storehouse Gold
-type: project
-status: shut_down
-page: lumenloop.com/projects/storehouse-gold
-other_names:
+slug: storehouse-gold
+name: Storehouse Gold
+also_known_as:
   - Storehouse Gold to Stellar
-parent: null
+type: project
+category: Applications
+tags:
+  - Real-World Assets
+  - Tokenization
+status: shut_down
+based_in: United States
+regions:
+  - Global
 description: Storehouse is a redeemable token platform giving access to individuals around the world to the protection and stability of gold.
+tagline: Redeemable tokenized gold platform for global users
+page: https://lumenloop.com/projects/storehouse-gold
 links:
   website:
-    - storehouse.gold
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recfvoyPLkwH0dEX8
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://storehouse.gold
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/storehouse-gold

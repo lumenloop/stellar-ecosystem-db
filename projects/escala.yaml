@@ -1,59 +1,35 @@
-title: Escala
+slug: escala
+name: Escala
 type: project
+category: Applications
+tags:
+  - Governance
+  - Institutions
+  - Payments
+  - Payouts
+  - Ramps
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/escala
-other_names: null
-parent: null
+based_in: Dominican Republic
+regions:
+  - Global
 description: Escala is a B2B platform for building agentic software with embedded financial capabilities. It gives NGOs, cooperatives, and enterprises tools for collective investment contracts, fiat-to-USDC on-ramps, and milestone-based disbursements.
+tagline: B2B agentic software platform with USDC disbursements
+page: https://lumenloop.com/projects/escala
+logo: https://lumenloop.com/projects/escala/logo
 links:
   website:
-    - escalahq.com
-  x: []
+    - https://escalahq.com
   github:
-    - github.com/escala-dev
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Governance
-    - Institutions
-    - Payments
-    - Payouts
-    - Ramps
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Dominican Republic
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-17c0-743e-90bf-1bd15eb635b6/logo/7e0e1aff2fcf4e36/2026-12-06T09-10-34-740Z-fa7353959dffbfc7.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 70000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTLN53hfYLoLT78
-  total_paid_usd: 21000
-funding: []
-parts: []
-relations:
+    - https://github.com/escala-dev
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 70000
+    link: https://lumenloop.com/projects/escala
+related:
+  -
+    project: amero
     relation: affiliated_with
-    source_part: null
-    target: amero
-    target_part: null

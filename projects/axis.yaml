@@ -1,53 +1,33 @@
-title: AXIS
-type: project
-status: operating
-page: lumenloop.com/projects/axis
-other_names:
+slug: axis
+name: AXIS
+also_known_as:
   - AXIS DEX
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
+status: operating
+based_in: Portugal
+regions:
+  - Global
 description: AXIS is an orderbook exchange that combines off-chain order matching with on-chain settlement. Orders are allowance-based, so funds stay in users' accounts until a trade executes, and the contract is open source and non-upgradeable.
+tagline: Hybrid orderbook exchange with on-chain settlement
+page: https://lumenloop.com/projects/axis
+logo: https://lumenloop.com/projects/axis/logo
 links:
   website:
-    - axis.markets
+    - https://axis.markets
   x:
-    - axis_dex
+    - https://x.com/axis_dex
   github:
-    - github.com/axis-markets
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/axis-markets
   docs:
-    - axis.markets/docs/
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: Portugal
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f06c-71e4-9572-90a9cbee3d90/logo/f89962952ed64679/2026-12-06T08-27-07-450Z-1fd17e6b2502ddfe.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 136000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec10o81wqy41cfli
-  total_paid_usd: 81600
-funding: []
-parts: []
-relations: []
+    - https://axis.markets/docs/
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 136000
+    link: https://lumenloop.com/projects/axis

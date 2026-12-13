@@ -1,84 +1,36 @@
-title: Tribal
-type: project
-status: acquired
-page: lumenloop.com/projects/tribal
-other_names:
+slug: tribal
+name: Tribal
+also_known_as:
   - Tribal Credit
-parent: null
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+status: acquired
+based_in: United States
+regions:
+  - Latin America
+  - North America
 description: Tribal Credit is a fintech company offering integrated financial solutions, including corporate credit cards and financing, tailored for startups and SMEs in emerging markets. In collaboration with the Stellar Development Foundation and Bitso, Tribal facilitates faster and more affordable cross-border B2B payments between Mexico and the U.S. by leveraging blockchain technology and digital assets.
+tagline: Corporate cards and B2B payments for emerging markets
+page: https://lumenloop.com/projects/tribal
+logo: https://lumenloop.com/projects/tribal/logo
 links:
-  website: []
   x:
-    - tribalcredit
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/tribalcredit
   youtube:
-    - youtube.com/@tribalcredit
+    - https://youtube.com/@tribalcredit
   linkedin:
-    - linkedin.com/company/tribalcredit
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-  operating_region:
-    - Latin America
-    - North America
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-a84b-7de3-95fa-b1c2170b50da/logo/90b4cad1dbeb5918/2026-12-13T18-58-25-673Z-088917c2fd0ea57c.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://linkedin.com/company/tribalcredit
 funding:
   -
-    id: 01a26f4b-3d9d-74ad-90a3-397b1245fb3d
-    program: sdf_assets_liquidity
-    recipient: Tribal Credit
-    title: $20M Stellar USDC Debt Fund loan
-    summary: Tribal Credit received a $20 million Stellar USDC loan from the Stellar Development Foundation's $150 million USDC Debt Fund as half of a $40 million hybrid debt round to expand emerging-market SMB credit and cross-border B2B payments.
-    track: null
-    instrument: debt
+    program: SDF Assets and Liquidity
+    date: '2022-01-06'
     amount_usd: 20000000
-    undisclosed: false
-    announced_on: '2022-01-06'
-    standing: active
-    acquirer: null
-    note: First loan from SDF's $150M USDC Debt Fund, matching $20M in fiat debt from Partners for Growth in a $40M hybrid debt round; distinct from SDF's Apr 2021 $3M Enterprise Fund equity investment.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/a84978b245903ba09e5339eefa58241efb7597db.pdf
-      - lumenloop.com/news/b2b-payments-platform-tribal-raises-debt-round-including
-      - lumenloop.com/news/leveraging-chain-assets-support-stellar-ecosystem
-      - lumenloop.com/news/tribal-credit-raises-60-million-softbank-led-series-b-round
-      - latamlist.com/mexican-neobank-klar-acquires-tribal/
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/a84978b245903ba09e5339eefa58241efb7597db.pdf
   -
-    id: 01a26beb-a416-7bd5-a22b-a34bf8c570fa
-    program: enterprise_fund
-    recipient: Tribal Credit
-    title: $3M Enterprise Fund Series A investment in Tribal Credit
-    summary: The Stellar Development Foundation invested $3 million from its Enterprise Fund in Tribal Credit in April 2021 to fund Stellar-based B2B cross-border payment products for Latin American SMBs; Mexican neobank Klar acquired Tribal's assets in December 2024.
-    track: core
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2021-04-21'
     amount_usd: 3000000
-    undisclosed: false
-    announced_on: '2021-04-21'
-    standing: active
-    acquirer: null
-    note: null
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-invests-3-million-tribal
-      - lumenloop.com/media/stellar-development-foundation-q2-2021-review?t=77
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-invests-3-million-tribal

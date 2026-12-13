@@ -1,117 +1,105 @@
-title: Obsrvr
+slug: obsrvr
+name: Obsrvr
 type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Automation
+  - Developer Tools
+  - Indexing
+  - RPC
+  - SDKs
 status: operating
-page: lumenloop.com/projects/obsrvr
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: 'Obsrvr provides data infrastructure for developers: Prism, a block explorer that decodes transactions and contract events; data APIs and pipelines; Radar, a validator network explorer; and validator operations.'
+tagline: Block explorer, data APIs, and validator infrastructure
+page: https://lumenloop.com/projects/obsrvr
+logo: https://lumenloop.com/projects/obsrvr/logo
 links:
   website:
-    - withobsrvr.com
+    - https://withobsrvr.com
   x:
-    - withobsrvr
+    - https://x.com/withobsrvr
   github:
-    - github.com/withobsrvr
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/withobsrvr
   linkedin:
-    - linkedin.com/company/obsrvr
-  farcaster: []
+    - https://linkedin.com/company/obsrvr
   docs:
-    - docs.withobsrvr.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Analytics
-    - Automation
-    - Developer Tools
-    - Indexing
-    - RPC
-    - SDKs
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/obsrvr/github_avatar.png
-  icon: https://media.lumenloop.com/projects/obsrvr/github_avatar.png
-  logo: https://media.lumenloop.com/projects/obsrvr/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 11
-    - 13
-    - 35
-    - 41
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '26
-  awarded_total: 262499
-  submission_urls:
-    - communityfund.stellar.org/submissions/recekYNQEoPjP1Did
-    - communityfund.stellar.org/submissions/recYP22jRMBNgKhaU
-    - communityfund.stellar.org/submissions/recC5hC2vie4iOctB
-    - communityfund.stellar.org/submissions/rec9LrTdf5QkebmWt
-    - communityfund.stellar.org/submissions/recIq2Bw2qTFRqVVA
-    - communityfund.stellar.org/submissions/recflERuJPfc0UOvu
-  total_paid_usd: 166499.7
-funding: []
+    - https://docs.withobsrvr.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #11'
+      - 'SCF #13'
+      - 'SCF #35'
+      - 'SCF #41'
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '26
+    amount_usd: 262499
+    link: https://lumenloop.com/projects/obsrvr
 parts:
   -
     slug: nebu
     name: nebu
     kind: product
-    status: active
-    one_liner: Open-source CLI and composable processor runtime that streams decoded ledger data as JSON.
-    parent_part: null
+    tagline: Open-source CLI streaming decoded ledger data as JSON
+    links:
+      website:
+        - https://nebu.withobsrvr.com
+      github:
+        - https://github.com/withobsrvr/nebu
   -
     slug: obsrvr-flow
     name: Obsrvr Flow
     kind: service
-    status: active
-    one_liner: Managed custom ledger data pipelines built from composable processors and sinks.
-    parent_part: null
+    tagline: Managed ledger data pipelines with composable processors
+    links:
+      github:
+        - https://github.com/withobsrvr/flowctl
+      docs:
+        - https://docs.withobsrvr.com/docs/flow/overview
   -
     slug: obsrvr-gateway
     name: Obsrvr Gateway
     kind: service
-    status: active
-    one_liner: Unified authenticated API endpoint for Horizon, Soroban RPC, and Lake queries.
-    parent_part: null
+    tagline: Unified API endpoint for Horizon, RPC, and Lake queries
+    links:
+      docs:
+        - https://docs.withobsrvr.com/docs/gateway/overview
   -
     slug: obsrvr-lake
     name: Obsrvr Lake
     kind: product
-    status: active
-    one_liner: Medallion-architecture data warehouse with decoded bronze, silver, and gold tables for accounts, transfers, and contracts.
-    parent_part: null
+    tagline: Medallion data warehouse with decoded ledger tables
+    links:
+      docs:
+        - https://docs.withobsrvr.com/docs/lake/overview
   -
     slug: prism
     name: Prism
     kind: product
-    status: active
-    one_liner: Soroban-first block explorer that decodes transactions, contract events, and ledger activity.
-    parent_part: null
+    tagline: Soroban block explorer decoding contracts and events
+    links:
+      website:
+        - https://prism.withobsrvr.com
+      github:
+        - https://github.com/withobsrvr/prism
   -
     slug: radar
     name: Radar
     kind: product
-    status: active
-    one_liner: Validator and network topology explorer tracking quorum sets, nodes, and history archives.
-    parent_part: null
-relations:
+    tagline: Validator and network topology explorer for quorum sets
+    links:
+      website:
+        - https://radar.withobsrvr.com
+      github:
+        - https://github.com/withobsrvr/stellarbeat
+related:
   -
+    project: stellarbeat
     relation: fork_of
-    source_part: radar
-    target: stellarbeat
-    target_part: null
+    part: radar

@@ -1,54 +1,34 @@
-title: Nebula
+slug: nebula
+name: Nebula
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Governance
+  - Smart Contracts
 status: shut_down
-page: lumenloop.com/projects/nebula
-other_names: null
-parent: null
+based_in: Finland
+regions:
+  - Global
 description: A Soroban smart contract library and no-code wizard UI built by Eiger, providing reusable modules and templates for auctions, payment splitters, and governance on Stellar.
+tagline: Soroban smart contract library and no-code wizard UI
+page: https://lumenloop.com/projects/nebula
+logo: https://lumenloop.com/projects/nebula/logo
 links:
   website:
-    - eiger.co
+    - https://eiger.co
   x:
-    - eiger_co
+    - https://x.com/eiger_co
   github:
-    - github.com/eigerco/nebula
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/eigerco/nebula
   linkedin:
-    - linkedin.com/company/eigerco
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/eigerco
   blog:
-    - eiger.co/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - Governance
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Finland
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-6c44-71f8-8afe-2c0edb5aeca0/logo/5df639c17096cb68/2026-12-10T04-15-08-152Z-014135814265f0dc.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 18
-  awarded_total: 149458
-  submission_urls:
-    - communityfund.stellar.org/submissions/recYkjDsD5FKqcfy0
-  total_paid_usd: 149458
-funding: []
-parts: []
-relations: []
+    - https://eiger.co/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #18'
+    amount_usd: 149458
+    link: https://lumenloop.com/projects/nebula

@@ -1,46 +1,25 @@
-title: Mozart Pay
+slug: mozart-pay
+name: Mozart Pay
 type: project
+category: Applications
+tags:
+  - Merchant Payments
+  - Payments
 status: unknown
-page: lumenloop.com/projects/mozart-pay
-other_names: null
-parent: null
+based_in: Austria
+regions:
+  - Global
 description: MozartPay is a digital payment platform that offers online businesses, e-commerce stores, and marketplaces a suite of tools for seamless transactions.
+tagline: Digital payment tools for e-commerce and marketplaces
+page: https://lumenloop.com/projects/mozart-pay
 links:
   website:
-    - mozartpay.com
+    - https://mozartpay.com
   x:
-    - mozartpay
+    - https://x.com/mozartpay
   github:
-    - github.com/mozartpay
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/mozartpay
   linkedin:
-    - linkedin.com/company/mozartpay
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/mozartpay
   blog:
-    - mozartpay.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Global
-  based_in: Austria
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://mozartpay.com/blog

@@ -1,49 +1,34 @@
-title: BlockScience
-type: service-provider
-status: operating
-page: lumenloop.com/projects/blockscience
-other_names:
+slug: blockscience
+name: BlockScience
+also_known_as:
   - Block Science
   - Dynamical Systems Group
-parent: null
+type: service-provider
+category: Infrastructure & Services
+tags:
+  - Governance
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Complex systems engineering and R&D firm (also operating as Dynamical Systems Group) that co-designed Neural Quorum Governance for the Stellar Community Fund and built the Soroban Governance Modules Library.
+tagline: Systems engineering firm for governance R&D
+page: https://lumenloop.com/projects/blockscience
+logo: https://lumenloop.com/projects/blockscience/logo
 links:
   website:
-    - block.science
+    - https://block.science
   x:
-    - dynamicalsg
+    - https://x.com/dynamicalsg
   github:
-    - github.com/blockscience
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/blockscience
   youtube:
-    - youtube.com/channel/UCPePNv3dJN--aKhFGOa0Rjg
+    - https://youtube.com/channel/UCPePNv3dJN--aKhFGOa0Rjg
   linkedin:
-    - linkedin.com/company/blockscience
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/blockscience
   blog:
-    - blog.block.science
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Governance
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a253d7-40d3-7e8e-94bf-7d51a76fea30/logo/50cbb153eaa4501a/2026-12-08T04-09-26-630Z-676985903013abbc.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://blog.block.science
+related:
+  -
+    project: governance-modules-library
+    relation: has_part

@@ -1,85 +1,51 @@
-title: Normal Finance
-type: project
-status: operating
-page: lumenloop.com/projects/normal-finance
-other_names:
+slug: normal-finance
+name: Normal Finance
+also_known_as:
   - Normal
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
+status: operating
+based_in: United States
+regions:
+  - Global
 description: A self-custody multi-asset crypto wallet with biometric sign-in, USDC yield savings, and cash deposits and withdrawals for everyday users.
+tagline: Self-custody wallet with USDC yield and cash ramps
+page: https://lumenloop.com/projects/normal-finance
+logo: https://lumenloop.com/projects/normal-finance/logo
 links:
   website:
-    - normalfinance.io
+    - https://normalfinance.io
   x:
-    - normalfi
+    - https://x.com/normalfi
   github:
-    - github.com/normalfinance
+    - https://github.com/normalfinance
   discord:
-    - discord.gg/xQMvceZjeS
+    - https://discord.gg/xQMvceZjeS
   telegram:
-    - t.me/normalfinance
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/normalfinance
   linkedin:
-    - linkedin.com/company/normalfi
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/normalfi
   blog:
-    - normalfi.substack.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/normal-finance/github_avatar.png
-  icon: https://media.lumenloop.com/projects/normal-finance/favicon.ico
-  logo: https://media.lumenloop.com/projects/normal-finance/logo.svg
-  og_image: https://media.lumenloop.com/projects/normal-finance/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Stellar AMM - Normal Finance
-      url: sorobansecurity.com/report/48
-      date: '2025-08-14'
-      auditor: Halborn
-is_scf: true
-scf:
-  awarded_round:
-    - 31
-    - 35
-    - Liquidity Award - '25 Q4
-  awarded_total: 200000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec1aqc0VAiLYnxnM
-    - communityfund.stellar.org/submissions/rec0UnKSTGMPPkCYJ
-    - communityfund.stellar.org/submissions/recmkinSEoCU712Jo
-  total_paid_usd: 200000
+    - https://normalfi.substack.com
+audits:
+  -
+    auditor: Halborn
+    date: '2025-08-14'
+    url: https://sorobansecurity.com/report/48
 funding:
   -
-    id: 01a26beb-cc1b-7536-bfc4-911454326271
-    program: enterprise_fund
-    recipient: Normal Finance
-    title: Strategic Investment in Normal Finance
-    summary: The Stellar Development Foundation co-led an undisclosed strategic investment in Normal Finance at a $4 million valuation through the Enterprise Fund to scale its self-custodial investing and savings app on Stellar.
-    track: null
-    instrument: null
+    program: SCF
+    rounds:
+      - 'SCF #31'
+      - 'SCF #35'
+      - Liquidity Award - '25 Q4
+    amount_usd: 200000
+    link: https://lumenloop.com/projects/normal-finance
+  -
+    program: Stellar Enterprise Fund
+    date: 2026-04
     amount_usd: null
-    undisclosed: true
-    announced_on: 2026-04
-    standing: active
-    acquirer: null
-    note: SDF co-led a strategic round at a $4M valuation.
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-leads-strategic-investment
-      - lumenloop.com/media/state-stellar-q1-2026-beyond?t=1679
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-leads-strategic-investment

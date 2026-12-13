@@ -1,55 +1,34 @@
-title: Velo
+slug: velo
+name: Velo
 type: project
+category: Financial Protocols
+tags:
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Real-World Assets
+  - Remittances
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/velo
-other_names: null
-parent: null
+based_in: Thailand
+regions:
+  - Asia Pacific
+  - Europe
+  - Latin America
 description: Velo is a Web3 financial protocol built on the Stellar network that bridges traditional finance and decentralized infrastructure. It operates the Federated Credit Exchange (FCX) for digital credit issuance, issues the USDV stablecoin backed by tokenized U.S. Treasury Bills, and enables cross-border payments, remittances, and merchant crypto acceptance through its Orbit platform.
+tagline: Digital credit, USDV stablecoin, and payments protocol
+page: https://lumenloop.com/projects/velo
+logo: https://lumenloop.com/projects/velo/logo
 links:
   website:
-    - velo.org
+    - https://velo.org
   x:
-    - veloprotocol
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Real-World Assets
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Asia Pacific
-    - Europe
-    - Latin America
-  based_in: Thailand
-images:
-  icon: https://media.lumenloop.com/projects/velo/velo-apple_touch-tgb2og.webp
-  logo: https://media.lumenloop.com/projects/velo/velo-logo-tgb2og.svg
-mainnet:
-  tokens:
-    -
-      code: VELO
-      issuer: GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M
-      decimals: 7
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/veloprotocol
+tokens:
+  -
+    code: VELO
+    issuer: GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M
+related:
+  -
+    project: lightyear
+    relation: has_part

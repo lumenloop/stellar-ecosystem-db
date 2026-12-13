@@ -1,51 +1,29 @@
-title: NYALA
-type: project
-status: operating
-page: lumenloop.com/projects/nyala
-other_names:
+slug: nyala
+name: NYALA
+also_known_as:
   - NYALA Digital Asset AG
   - Smart Registry
   - Smart Registry GmbH
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - Compliance
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: Germany
+regions:
+  - Europe
+  - Global
 description: Berlin-based tokenization infrastructure provider operating a BaFin-supervised crypto securities register under Germany's eWpG through its subsidiary Smart Registry GmbH. NYALA supports Stellar and EVM networks for issuing and settling regulated electronic securities, including Cometum's tokenized pre-IPO bonds.
+tagline: BaFin-supervised crypto securities tokenization platform
+page: https://lumenloop.com/projects/nyala
+logo: https://lumenloop.com/projects/nyala/logo
 links:
   website:
-    - nyala.de
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://www.nyala.de
   linkedin:
-    - linkedin.com/company/nyalade
-  farcaster: []
+    - https://linkedin.com/company/nyalade
   docs:
-    - developer.nyala.de/
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Compliance
-    - Institutions
-    - Real-World Assets
-    - Tokenization
-  operating_region:
-    - Europe
-    - Global
-  based_in: Germany
-images:
-  logo: https://media.lumenloop.com/projects/01a26d35-b321-79be-bd9b-315047d07239/logo/926436f8a5b74968/2026-12-13T02-23-04-852Z-df85fd31e9706841.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://developer.nyala.de/

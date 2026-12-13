@@ -1,60 +1,41 @@
-title: Lumenswap
+slug: lumenswap
+name: Lumenswap
 type: project
+category: Financial Protocols
+tags:
+  - Trading
 status: shut_down
-page: lumenloop.com/projects/lumenswap
-other_names: null
-parent: null
+regions:
+  - Global
 description: Lumenswap is a decentralized exchange built on the Stellar network, enabling users to swap and trade assets through a user-friendly interface. It leverages Stellar's scalability and low fees to provide fast, cost-effective transactions, and supports popular wallets like Rabet, Freighter, and Albedo for seamless accessibility.
+tagline: Decentralized exchange for asset swaps and trading
+page: https://lumenloop.com/projects/lumenswap
+logo: https://lumenloop.com/projects/lumenswap/logo
 links:
   website:
-    - lumenswap.io
+    - https://lumenswap.io
   x:
-    - lumenswap
+    - https://x.com/lumenswap
   github:
-    - github.com/lumenswap
+    - https://github.com/lumenswap
   discord:
-    - discord.gg/98pkKef9wa
+    - https://discord.gg/98pkKef9wa
   telegram:
-    - t.me/lumemefans
-  reddit: []
-  medium: []
+    - https://t.me/lumemefans
   youtube:
-    - youtube.com/channel/UCxyo1M9bSvsjXVu8nOakwTg
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://youtube.com/channel/UCxyo1M9bSvsjXVu8nOakwTg
   blog:
-    - medium.com/lumenswap
-  other: []
+    - https://medium.com/lumenswap
   instagram:
-    - lumenswapofficial
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Trading
-  operating_region:
-    - Global
-  based_in: null
-images:
-  avatar: https://media.lumenloop.com/projects/lumenswap/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/lumenswap/github_avatar.jpg
-mainnet:
-  tokens:
-    -
-      code: LSP
-      issuer: GAB7STHVD5BDH3EEYXPI3OM7PCS4V443PYB5FNT6CFGJVPDLMKDM24WK
-      decimals: 7
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 6
-  awarded_total: 6787
-  submission_urls:
-    - communityfund.stellar.org/submissions/recu69dUtviRW6oC7
-  total_paid_usd: 6786.63
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/lumenswapofficial
+tokens:
+  -
+    code: LSP
+    issuer: GAB7STHVD5BDH3EEYXPI3OM7PCS4V443PYB5FNT6CFGJVPDLMKDM24WK
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #6'
+    amount_usd: 6787
+    link: https://lumenloop.com/projects/lumenswap

@@ -1,57 +1,32 @@
-title: StellarBroker
+slug: stellarbroker
+name: StellarBroker
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Trading
 status: unknown
-page: lumenloop.com/projects/stellarbroker
-other_names: null
-parent: null
+based_in: United Kingdom
+regions:
+  - Global
 description: Multi-source liquidity swap router for Stellar, providing access to AMMs like SoroSwap and Aquarius, Stellar DEX, and Stellar Classic AMMs.
+tagline: Multi-source liquidity swap router across AMMs and SDEX
+page: https://lumenloop.com/projects/stellarbroker
+logo: https://lumenloop.com/projects/stellarbroker/logo
 links:
   website:
-    - stellar.broker
-  x: []
+    - https://stellar.broker
   github:
-    - github.com/stellar-broker
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Trading
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  avatar: https://media.lumenloop.com/projects/stellarbroker/github_avatar.png
-  icon: https://media.lumenloop.com/projects/stellarbroker/apple_touch.png
-  logo: https://media.lumenloop.com/projects/stellarbroker/logo.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Security Audit Report for StellarBroker
-      url: sorobansecurity.com/report/46
-      date: '2025-04-27'
-      auditor: Runtime Verification
-is_scf: true
-scf:
-  awarded_round:
-    - 33
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recqlL2RWYaGrPOPj
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://github.com/stellar-broker
+audits:
+  -
+    auditor: Runtime Verification
+    date: '2025-04-27'
+    url: https://sorobansecurity.com/report/46
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #33'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/stellarbroker

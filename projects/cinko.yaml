@@ -1,49 +1,25 @@
-title: Cinko
+slug: cinko
+name: Cinko
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Stablecoins
 status: unknown
-page: lumenloop.com/projects/cinko
-other_names: null
-parent: null
+based_in: Colombia
+regions:
+  - Latin America
 description: Platform that facilitates secure cross-border transactions, efficient payout distributions, and seamless payment processing through traditional financial systems and stablecoins.
+tagline: Cross-border payments and payouts using stablecoins
+page: https://lumenloop.com/projects/cinko
+logo: https://lumenloop.com/projects/cinko/logo
 links:
   website:
-    - cinko.io
+    - https://cinko.io
   x:
-    - cinkoio
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://x.com/cinkoio
   youtube:
-    - youtube.com/@cinkoio
+    - https://youtube.com/@cinkoio
   linkedin:
-    - linkedin.com/company/cinkoio/about
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Stablecoins
-  operating_region:
-    - Latin America
-  based_in: Colombia
-images:
-  icon: https://media.lumenloop.com/projects/cinko/apple_touch.png
-  logo: https://media.lumenloop.com/projects/cinko/logo.svg
-  og_image: https://media.lumenloop.com/projects/cinko/og.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/cinkoio/about

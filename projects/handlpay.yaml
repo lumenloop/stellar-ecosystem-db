@@ -1,57 +1,37 @@
-title: HandlPay
-type: project
-status: unknown
-page: lumenloop.com/projects/handlpay
-other_names:
+slug: handlpay
+name: HandlPay
+also_known_as:
   - TransferMole
   - HANDL
   - Connecting Stellar ramps to social username payment directory
-parent: null
+type: project
+category: Applications
+tags:
+  - Payments
+status: unknown
+based_in: Switzerland
+regions:
+  - Global
 description: |-
   HandlPay is a peer-to-peer payments platform that turns social media usernames and WhatsApp numbers into private payment handles. It allows users to send and receive stablecoins using familiar identifiers, without sharing wallet addresses, exposing transaction history, or dealing with cross-chain complexity.
 
   The experience is simple: if you can message someone, you can pay them.
+tagline: P2P stablecoin payments via social and WhatsApp handles
+page: https://lumenloop.com/projects/handlpay
+logo: https://lumenloop.com/projects/handlpay/logo
 links:
   website:
-    - handlpay.com
+    - https://handlpay.com
   x:
-    - handlpay
+    - https://x.com/handlpay
   github:
-    - github.com/handlpay
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/handlpay
   linkedin:
-    - linkedin.com/company/handlpay
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f8c1-7500-aa91-af8f21186d2d/logo/0c937215ab5f8767/2026-12-06T09-12-34-005Z-0a13dbd99a2a0233.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 30
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFc20CibJqREDyr
-  total_paid_usd: 60000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/handlpay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #30'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/handlpay

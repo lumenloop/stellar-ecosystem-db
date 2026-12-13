@@ -1,53 +1,31 @@
-title: ApiCharge
+slug: apicharge
+name: ApiCharge
 type: project
+category: Infrastructure & Services
+tags:
+  - AI
+  - APIs
+  - Payments
+  - RPC
 status: unknown
-page: lumenloop.com/projects/apicharge
-other_names: null
-parent: null
+based_in: Czechia
+regions:
+  - Global
 description: Desktop app and server software that turn an API or machine-learning model into a paid endpoint, with customers paying per call in stablecoins straight to the owner's wallet.
+tagline: Pay-per-call stablecoin monetization for APIs and ML
+page: https://lumenloop.com/projects/apicharge
+logo: https://lumenloop.com/projects/apicharge/logo
 links:
   website:
-    - apicharge.com
+    - https://apicharge.com
   x:
-    - apicharge
+    - https://x.com/apicharge
   github:
-    - github.com/streamcharge/apicharge
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - AI
-    - APIs
-    - Payments
-    - RPC
-  operating_region:
-    - Global
-  based_in: Czechia
-images:
-  logo: https://media.lumenloop.com/projects/apicharge/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 79000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recaRJgrsYwJUGSxZ
-  total_paid_usd: 79000
-funding: []
-parts: []
-relations: []
+    - https://github.com/streamcharge/apicharge
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 79000
+    link: https://lumenloop.com/projects/apicharge

@@ -1,49 +1,26 @@
-title: Stellar Transaction Visualizer
+slug: stellar-transaction-visualizer
+name: Stellar Transaction Visualizer
 type: project
+category: Developer Tooling
+tags:
+  - Analytics
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/stellar-transaction-visualizer
-other_names: null
-parent: null
+based_in: Egypt
+regions:
+  - Global
 description: Professional-grade tool for visualizing and analyzing Stellar transaction flows, helping developers and auditors understand complex multi-operation transactions.
+tagline: Developer and auditor tool for transaction flow analysis
+page: https://lumenloop.com/projects/stellar-transaction-visualizer
 links:
   website:
-    - stellarvisualizer.vercel.app
-  x: []
+    - https://stellarvisualizer.vercel.app
   github:
-    - github.com/nibrasd/stellar-transaction-visualizer
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: Egypt
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 37
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recsNbuj56ko8dhE6
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://github.com/nibrasd/stellar-transaction-visualizer
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #37'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/stellar-transaction-visualizer

@@ -1,53 +1,30 @@
-title: Hypernative
+slug: hypernative
+name: Hypernative
 type: project
+category: Developer Tooling
+tags:
+  - Security
 status: unknown
-page: lumenloop.com/projects/hypernative
-other_names: null
-parent: null
+based_in: Israel
+regions:
+  - Global
 description: Market leader in hack prevention and real time monitoring detecting and preventing attacks on smart contracts before they happen.
+tagline: Real-time smart contract threat detection and defense
+page: https://lumenloop.com/projects/hypernative
+logo: https://lumenloop.com/projects/hypernative/logo
 links:
   website:
-    - hypernative.io
+    - https://hypernative.io
   x:
-    - hypernativelabs
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/hypernativelabs
   linkedin:
-    - linkedin.com/company/hypernative
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/hypernative
   blog:
-    - hypernative.io/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: Israel
-images:
-  icon: https://media.lumenloop.com/projects/hypernative/apple_touch.png
-  logo: https://media.lumenloop.com/projects/hypernative/logo.svg
-  og_image: https://media.lumenloop.com/projects/hypernative/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recwaqts19fQ3ZIU3
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://hypernative.io/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/hypernative

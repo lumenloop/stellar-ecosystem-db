@@ -1,50 +1,25 @@
-title: Cosmic.vote
+slug: cosmic-vote
+name: Cosmic.vote
 type: project
+category: Infrastructure & Services
+tags:
+  - Governance
 status: unknown
-page: lumenloop.com/projects/cosmic-vote
-other_names: null
-parent: null
+regions:
+  - Global
 description: CosmicVote is a platform aimed at enabling decentralized decision-making for organizations, leveraging Stellar to facilitate secure, transparent, and efficient voting processes.
+tagline: Decentralized on-chain voting platform for organizations
+page: https://lumenloop.com/projects/cosmic-vote
+logo: https://lumenloop.com/projects/cosmic-vote/logo
 links:
   website:
-    - cosmic.vote
-  x: []
+    - https://cosmic.vote
   github:
-    - github.com/cosmic-plus/https-cosmic-vote
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Governance
-  operating_region:
-    - Global
-  based_in: null
-images:
-  avatar: https://media.lumenloop.com/projects/cosmic-vote/github_avatar.png
-  icon: https://media.lumenloop.com/projects/cosmic-vote/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 5
-  awarded_total: 17947
-  submission_urls:
-    - communityfund.stellar.org/submissions/recFHsO8eBVbiOIAg
-  total_paid_usd: 17947.28
-funding: []
-parts: []
-relations: []
+    - https://github.com/cosmic-plus/https-cosmic-vote
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #5'
+    amount_usd: 17947
+    link: https://lumenloop.com/projects/cosmic-vote

@@ -1,53 +1,28 @@
-title: Constellation
-type: project
-status: unknown
-page: lumenloop.com/projects/constellation
-other_names:
+slug: constellation
+name: Constellation
+also_known_as:
   - Constellation Protocol
-parent: null
+type: project
+category: Infrastructure & Services
+tags:
+  - DeFi
+  - Tokenization
+status: unknown
+based_in: United States
+regions:
+  - Global
 description: A protocol for creating and managing tokenized indexes on Stellar.
+tagline: Protocol for creating and managing tokenized indexes
+page: https://lumenloop.com/projects/constellation
+logo: https://lumenloop.com/projects/constellation/logo
 links:
-  website: []
-  x: []
   github:
-    - github.com/constellation-protocol
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - DeFi
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/constellation/github_avatar.png
-  icon: https://media.lumenloop.com/projects/constellation/github_avatar.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 19
-    - 23
-  awarded_total: 210000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recaIeMYytTyQmjRu
-    - communityfund.stellar.org/submissions/recL80NY0OnJCAbHG
-  total_paid_usd: 210000
-funding: []
-parts: []
-relations: []
+    - https://github.com/constellation-protocol
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #19'
+      - 'SCF #23'
+    amount_usd: 210000
+    link: https://lumenloop.com/projects/constellation

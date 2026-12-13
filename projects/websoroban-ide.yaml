@@ -1,55 +1,32 @@
-title: WebSoroban IDE
+slug: websoroban-ide
+name: WebSoroban IDE
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Developer Tools
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/websoroban-ide
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: Browser-based IDE with an AI copilot that writes, compiles and deploys Soroban smart contracts without a local setup, plus SDKs for charging per request over x402 and for non-custodial USDC subscriptions.
+tagline: Browser IDE with AI copilot for Soroban contracts
+page: https://lumenloop.com/projects/websoroban-ide
+logo: https://lumenloop.com/projects/websoroban-ide/logo
 links:
   website:
-    - websoroban.in
+    - https://websoroban.in
   x:
-    - websoroban
+    - https://x.com/websoroban
   github:
-    - github.com/websoroban
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/websoroban
   docs:
-    - websoroban.in/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Developer Tools
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: India
-images:
-  avatar: https://media.lumenloop.com/projects/websoroban-ide/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/websoroban-ide/favicon.png
-  logo: https://media.lumenloop.com/projects/websoroban-ide/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-  awarded_total: 60000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec7FPAs1C5nLt8K7
-  total_paid_usd: 100000
-funding: []
-parts: []
-relations: []
+    - https://websoroban.in/docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+    amount_usd: 60000
+    link: https://lumenloop.com/projects/websoroban-ide

@@ -1,61 +1,40 @@
-title: Lightecho
-type: project
-status: unknown
-page: lumenloop.com/projects/lightecho
-other_names:
+slug: lightecho
+name: Lightecho
+also_known_as:
   - Lightecho Stellar Oracle
-parent: BP Ventures
+type: project
+category: Infrastructure & Services
+tags:
+  - Oracles
+status: unknown
+based_in: Brazil
+regions:
+  - Global
 description: Reliable and Trustworthy Emerging markets and XLM Volatility price feed for Soroban.
+tagline: Emerging-market and XLM volatility oracle for Soroban
+page: https://lumenloop.com/projects/lightecho
+logo: https://lumenloop.com/projects/lightecho/logo
 links:
   website:
-    - lightecho.io
+    - https://lightecho.io
   x:
-    - lightechoi
+    - https://x.com/lightechoi
   github:
-    - github.com/bp-ventures/lightecho-stellar-oracle
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/bp-ventures/lightecho-stellar-oracle
   youtube:
-    - youtube.com/@lightecho5266
+    - https://youtube.com/@lightecho5266
   linkedin:
-    - linkedin.com/company/bpventures
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bpventures
   blog:
-    - blog.lightecho.io
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Oracles
-  operating_region:
-    - Global
-  based_in: Brazil
-images:
-  avatar: https://media.lumenloop.com/projects/lightecho/github_avatar.png
-  icon: https://media.lumenloop.com/projects/lightecho/apple_touch.png
-  logo: https://media.lumenloop.com/projects/lightecho/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 16
-  awarded_total: 93110
-  submission_urls:
-    - communityfund.stellar.org/submissions/recLl0Y8hNXWZttmc
-  total_paid_usd: 93110
-funding: []
-parts: []
-relations:
+    - https://blog.lightecho.io
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #16'
+    amount_usd: 93110
+    link: https://lumenloop.com/projects/lightecho
+related:
+  -
+    project: bp-ventures
     relation: part_of
-    source_part: null
-    target: bp-ventures
-    target_part: null

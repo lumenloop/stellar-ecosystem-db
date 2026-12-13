@@ -1,43 +1,19 @@
-title: StellarFolio
+slug: stellarfolio
+name: StellarFolio
 type: project
+category: Applications
+tags:
+  - Analytics
 status: unknown
-page: lumenloop.com/projects/stellarfolio
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: StellarFolio is a web application designed to help users manage their Stellar accounts and assets. It provides features such as portfolio tracking, transaction history, and real-time balance updates, enabling users to efficiently monitor and manage their holdings on the Stellar network.
+tagline: Web portfolio tracker and account management dashboard
+page: https://lumenloop.com/projects/stellarfolio
+logo: https://lumenloop.com/projects/stellarfolio/logo
 links:
   website:
-    - stellarfolio.app
+    - https://stellarfolio.app
   x:
-    - stellarfolio
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Analytics
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/stellarfolio/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/stellarfolio

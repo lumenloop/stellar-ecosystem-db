@@ -1,48 +1,25 @@
-title: InstantDAO
+slug: instantdao
+name: InstantDAO
 type: project
+category: Applications
+tags:
+  - Governance
 status: unknown
-page: lumenloop.com/projects/instantdao
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Enables Stellar asset issuers to quickly turn their asset into a governance token with built-in DAO voting and proposal management.
+tagline: DAO voting and governance tooling for asset issuers
+page: https://lumenloop.com/projects/instantdao
 links:
   website:
-    - instantdao.io
+    - https://instantdao.io
   x:
-    - instantdao
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Governance
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 8
-  awarded_total: 50000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recxPZW5xXAdnBNSq
-  total_paid_usd: 50000
-funding: []
-parts: []
-relations: []
+    - https://x.com/instantdao
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #8'
+    amount_usd: 50000
+    link: https://lumenloop.com/projects/instantdao

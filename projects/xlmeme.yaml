@@ -1,54 +1,27 @@
-title: Xlmeme
-type: project
-status: unknown
-page: lumenloop.com/projects/xlmeme
-other_names:
+slug: xlmeme
+name: Xlmeme
+also_known_as:
   - XL
-parent: null
+type: project
+category: Applications
+tags:
+  - Token Launches
+status: unknown
+regions:
+  - Global
 description: XL is a multichain memepad platform that enables users to launch meme coins across multiple blockchains, including Base, Ethereum, Solana, Monad, Stellar, and Ripple.
+tagline: Multichain platform for launching meme coins
+page: https://lumenloop.com/projects/xlmeme
+logo: https://lumenloop.com/projects/xlmeme/logo
 links:
   website:
-    - xlmeme.com
+    - https://xlmeme.com
   x:
-    - xldotfun
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Token Launches
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/xlmeme/favicon.png
-  logo: https://media.lumenloop.com/projects/xlmeme/logo.png
-  og_image: https://media.lumenloop.com/projects/xlmeme/og.jpg
-mainnet:
-  tokens:
-    -
-      code: STROOPY
-      issuer: GBZ3SMMNNSOLVV6LGNDBDWRVD2N56VUZZ6LVB6VGOOJGSMWI7ISLOJEC
-      decimals: 7
-    -
-      code: ZOMB
-      issuer: GBGMZVSIHG7QPMD2I7DYLNTYN3KSFEP47E32C7YCDGCWV4X5NLYVM3M7
-      decimals: 7
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/xldotfun
+tokens:
+  -
+    code: STROOPY
+    issuer: GBZ3SMMNNSOLVV6LGNDBDWRVD2N56VUZZ6LVB6VGOOJGSMWI7ISLOJEC
+  -
+    code: ZOMB
+    issuer: GBGMZVSIHG7QPMD2I7DYLNTYN3KSFEP47E32C7YCDGCWV4X5NLYVM3M7

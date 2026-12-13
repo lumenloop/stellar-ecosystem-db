@@ -1,47 +1,23 @@
-title: involt
-type: project
-status: unknown
-page: lumenloop.com/projects/involt
-other_names:
+slug: involt
+name: involt
+also_known_as:
   - Ping
-parent: null
+type: project
+category: Applications
+tags:
+  - Freelance
+  - Payments
+status: unknown
+based_in: Argentina
+regions:
+  - Global
 description: Ping is a global neo-bank designed for contractors and freelancers, offering free U.S. dollar accounts, invoicing capabilities, and the option to receive payments in both fiat and cryptocurrencies.
+page: https://lumenloop.com/projects/involt
+logo: https://lumenloop.com/projects/involt/logo
 links:
   website:
-    - getinvolt.com
+    - https://getinvolt.com
   x:
-    - holapinglatam
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/holapinglatam
   linkedin:
-    - linkedin.com/instagram.com/pinglatam
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Freelance
-    - Payments
-  operating_region:
-    - Global
-  based_in: Argentina
-images:
-  icon: https://media.lumenloop.com/projects/involt/apple_touch.png
-  og_image: https://media.lumenloop.com/projects/involt/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/instagram.com/pinglatam

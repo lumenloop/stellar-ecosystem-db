@@ -1,51 +1,28 @@
-title: QuillTip
+slug: quilltip
+name: QuillTip
 type: project
+category: Applications
+tags:
+  - Analytics
+  - Creators
+  - NFTs
+  - Payments
 status: unknown
-page: lumenloop.com/projects/quilltip
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: Publishing platform where readers can tip a highlighted passage or a whole article, with tips going to the writer's own crypto wallet.
+tagline: Publishing platform with direct crypto reader tipping
+page: https://lumenloop.com/projects/quilltip
 links:
   website:
-    - quilltip.me
-  x: []
+    - https://quilltip.me
   github:
-    - github.com/pragya-shar/quilltip
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Analytics
-    - Creators
-    - NFTs
-    - Payments
-  operating_region:
-    - Global
-  based_in: India
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 39
-  awarded_total: 37200
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckPFhE8GyZuqJHo
-  total_paid_usd: 24800
-funding: []
-parts: []
-relations: []
+    - https://github.com/pragya-shar/quilltip
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #39'
+    amount_usd: 37200
+    link: https://lumenloop.com/projects/quilltip

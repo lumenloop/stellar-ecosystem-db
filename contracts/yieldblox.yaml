@@ -1,11 +1,8 @@
-- id: CANSYFVMIP7JVYEZQ463Y2I2VLEVNLDJJ4QNZTDBGLOOGKURPTW4A6FQ
-  label: YieldBlox DAO
-  is_pool: false
-  tags:
-    - application
-    - defi
-- id: CBBM3WOKTRG7VRDZKDDZOSCQDPKFFTUIQWX5WD6UZ66XV7UFH2OSU2LM
-  label: YieldBlox DAO
-  is_pool: false
-  tags:
-    - defi
+project: yieldblox
+contracts:
+  -
+    address: CANSYFVMIP7JVYEZQ463Y2I2VLEVNLDJJ4QNZTDBGLOOGKURPTW4A6FQ
+    label: YieldBlox DAO
+  -
+    address: CBBM3WOKTRG7VRDZKDDZOSCQDPKFFTUIQWX5WD6UZ66XV7UFH2OSU2LM
+    label: YieldBlox DAO

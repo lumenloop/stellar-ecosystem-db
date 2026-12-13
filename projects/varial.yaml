@@ -1,54 +1,32 @@
-title: Varial
-type: project
-status: operating
-page: lumenloop.com/projects/varial
-other_names:
+slug: varial
+name: Varial
+also_known_as:
   - Freighter
-parent: Stellar Development Foundation
+type: project
+category: Applications
+tags:
+  - Wallets
+status: operating
+based_in: United States
+regions:
+  - Global
 description: Varial is a non-custodial wallet from the Stellar Development Foundation, available as a browser extension and mobile app. Users send and swap tokens, track prices, manage NFTs, and find and connect to apps through its Discover directory.
+tagline: Non-custodial browser and mobile wallet by SDF
+page: https://lumenloop.com/projects/varial
+logo: https://lumenloop.com/projects/varial/logo
 links:
   website:
-    - varialwallet.com
+    - https://varialwallet.com
   x:
-    - varialwallet
+    - https://x.com/varialwallet
   github:
-    - github.com/stellar/freighter
-    - github.com/stellar/freighter-mobile
+    - https://github.com/stellar/freighter
+    - https://github.com/stellar/freighter-mobile
   discord:
-    - discord.gg/stellar-global-761985725453303838
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/stellar-global-761985725453303838
   docs:
-    - docs.varialwallet.com
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-4c58-798a-a287-07c6a252a88d/logo/0543cfb52fdb8aeb/2026-12-06T08-57-02-253Z-041cc221559b7c34.png
-  og_image: https://media.lumenloop.com/projects/01a1da4c-4c58-798a-a287-07c6a252a88d/og/8b545e465f42fc1c/2026-12-06T17-29-39-274Z-c09dedadc67aac9c.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations:
+    - https://docs.varialwallet.com
+related:
   -
+    project: stellar-development-foundation
     relation: part_of
-    source_part: null
-    target: stellar-development-foundation
-    target_part: null

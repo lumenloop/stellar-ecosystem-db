@@ -1,66 +1,34 @@
-title: Flutter Wallet SDK
+slug: flutter-wallet-sdk
+name: Flutter Wallet SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: operating
-page: lumenloop.com/projects/flutter-wallet-sdk
-other_names: null
-parent: Soneso
+based_in: Spain
+regions:
+  - Global
 description: With the Flutter Wallet SDK, building a Stellar-enabled wallet or application is faster and easier than ever.
+tagline: Cross-platform library for building wallets and apps
+page: https://lumenloop.com/projects/flutter-wallet-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/soneso/stellar_wallet_flutter_sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 22
-    - 24
-    - SCF Public Goods - Q1 '26
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q4 '26
-  awarded_total: 135500
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec6KM9NQ4ajoMHTW
-    - communityfund.stellar.org/submissions/recxj2LCnWfaNjDRt
-    - communityfund.stellar.org/submissions/rec3m6c82oelsvEKa
-    - communityfund.stellar.org/submissions/recmg8AydymwjV5FX
-    - communityfund.stellar.org/submissions/recKuTUK7ENa0fLpP
-    - communityfund.stellar.org/submissions/recORjWrjTft23Ml0
-    - communityfund.stellar.org/submissions/recuSWipoOPnUWtcx
-    - communityfund.stellar.org/submissions/recCrgE5dvQ9M7EUd
-  total_paid_usd: 135500
-funding: []
-parts: []
-relations:
+    - https://github.com/soneso/stellar_wallet_flutter_sdk
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #22'
+      - 'SCF #24'
+      - SCF Public Goods - Q1 '26
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '25
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '25
+      - SCF Public Goods - Q4 '26
+    amount_usd: 135500
+    link: https://lumenloop.com/projects/flutter-wallet-sdk
+related:
+  -
+    project: soneso
     relation: part_of
-    source_part: null
-    target: soneso
-    target_part: null

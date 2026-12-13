@@ -1,58 +1,35 @@
-title: Credible
+slug: credible
+name: Credible
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Remittances
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/credible
-other_names: null
-parent: null
+regions:
+  - Global
 description: Credible is a payment orchestration platform for businesses and fintechs that collect and pay out funds in emerging markets. It handles local-currency collections and payouts and uses stablecoins for settlement and payment financing.
+tagline: Emerging-market payment orchestration with stablecoins
+page: https://lumenloop.com/projects/credible
+logo: https://lumenloop.com/projects/credible/logo
 links:
   website:
-    - credible.finance
+    - https://credible.finance
   x:
-    - crediblefin
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://x.com/crediblefin
   linkedin:
-    - linkedin.com/company/crediblefin
-  farcaster: []
+    - https://linkedin.com/company/crediblefin
   docs:
-    - docs.credible.finance
+    - https://docs.credible.finance
   blog:
-    - blog.credible.finance
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Remittances
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/credible/credible-apple_touch-tgb2nf.svg
-  logo: https://media.lumenloop.com/projects/credible/credible-logo-tgb2nc.svg
-  og_image: https://media.lumenloop.com/projects/credible/credible-og-tgb2nd.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recz1A6LHrPvwAEdr
-  total_paid_usd: 15000
-funding: []
-parts: []
-relations: []
+    - https://blog.credible.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/credible

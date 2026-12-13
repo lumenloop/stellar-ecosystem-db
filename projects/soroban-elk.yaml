@@ -1,53 +1,32 @@
-title: Soroban ELK
-type: project
-status: unknown
-page: lumenloop.com/projects/soroban-elk
-other_names:
+slug: soroban-elk
+name: Soroban ELK
+also_known_as:
   - Stellar Command Insights
   - Soroban Command Insights
   - Stellar Command Insights (SCI)
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - Analytics
+  - Developer Tools
+status: unknown
+based_in: Türkiye
+regions:
+  - Global
 description: A real-time monitoring and visualization system for Soroban CLI commands on the Stellar network, powered by the ELK stack.
+tagline: Real-time ELK stack monitoring for Soroban CLI commands
+page: https://lumenloop.com/projects/soroban-elk
 links:
   website:
-    - voluble-fairy-844611.netlify.app
-  x: []
+    - https://voluble-fairy-844611.netlify.app
   github:
-    - github.com/bytemaster333/soroban-elk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/bytemaster333/soroban-elk
   youtube:
-    - youtube.com/watch?v=evTh0tBnGLs
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Analytics
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: Türkiye
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 29
-  awarded_total: 35000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recR4ULg6RudZEquX
-  total_paid_usd: 35000
-funding: []
-parts: []
-relations: []
+    - https://youtube.com/watch?v=evTh0tBnGLs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #29'
+    amount_usd: 35000
+    link: https://lumenloop.com/projects/soroban-elk

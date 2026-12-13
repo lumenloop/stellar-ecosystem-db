@@ -1,69 +1,33 @@
-title: Baubap
+slug: baubap
+name: Baubap
 type: project
+category: Applications
+tags:
+  - Financial Inclusion
+  - Lending
+  - Payments
+  - Real-World Assets
+  - Yield
 status: operating
-page: lumenloop.com/projects/baubap
-other_names: null
-parent: null
+based_in: Mexico
+regions:
+  - Mexico
 description: Baubap is a Mexican mobile microlending platform operated by Baubap, S.A.P.I. de C.V., SOFOM E.N.R. that offers personal loans to underbanked borrowers without requiring traditional credit bureau histories. It uses alternative data and proprietary risk models to underwrite loans, and holds customer reward balances in tokenized Mexican CETES through Etherfuse's Stellar-supported USD and MXN corridor.
+tagline: Mexican mobile microlending app for underbanked users
+page: https://lumenloop.com/projects/baubap
+logo: https://lumenloop.com/projects/baubap/logo
 links:
   website:
-    - baubap.com
+    - https://www.baubap.com
   x:
-    - baubapmx
+    - https://x.com/baubapmx
   github:
-    - github.com/baubap
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/baubap
   linkedin:
-    - linkedin.com/company/baubap
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Financial Inclusion
-    - Lending
-    - Payments
-    - Real-World Assets
-    - Yield
-  operating_region:
-    - Mexico
-  based_in: Mexico
-images:
-  logo: https://media.lumenloop.com/projects/01a26f52-efdf-79cc-bc5a-de5484fee957/logo/a8b5c57656c6ecec/2026-12-13T17-42-17-198Z-8695eb4cb681e33e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://linkedin.com/company/baubap
 funding:
   -
-    id: 01a26f4b-9b49-7c6a-bd4d-33be37f4b30b
-    program: enterprise_fund
-    recipient: Baubap
-    title: Enterprise Fund investment in Mexican digital microlender
-    summary: Mexican digital microlending company Baubap (listed as BBP Baubap) received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2025.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: 2025-08
     amount_usd: null
-    undisclosed: true
-    announced_on: 2025-08
-    standing: active
-    acquirer: null
-    note: Listed as BBP Baubap in SDF's Q2 2025 Quarterly Report (April to June 2025 distribution); individual check size undisclosed.
-    sources:
-      - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
-      - baubap.com/
-      - etherfuse.com/products/fx
-      - financialit.net/news/fundraising-news/mexico-based-microlending-start-baubap-secures-120m-debt-financing
-      - latamlist.com/baubap-secures-23m-credit-facility-from-bbva-spark-and-sixpoint-capital/
-parts: []
-relations: []
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf

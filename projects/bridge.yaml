@@ -1,47 +1,21 @@
-title: Bridge
+slug: bridge
+name: Bridge
 type: institution
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/bridge
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Bridge is a stablecoin infrastructure platform providing APIs for developers and businesses to accept, store, convert, issue, and spend stablecoins. It enables cross-border payments, stablecoin card programs, dollar-backed savings accounts, and global money movement.
+tagline: Stablecoin payment, issuance, and card API platform
+page: https://lumenloop.com/projects/bridge
+logo: https://lumenloop.com/projects/bridge/logo
 links:
   website:
-    - bridge.xyz
+    - https://bridge.xyz
   x:
-    - stablecoin
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/bridge/bridge-apple_touch-tgb2n2.webp
-  logo: https://media.lumenloop.com/projects/bridge/bridge-logo-tgb2n0.svg
-  og_image: https://media.lumenloop.com/projects/bridge/bridge-og-tgb2n1.webp
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://x.com/stablecoin

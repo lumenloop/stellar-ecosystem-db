@@ -1,52 +1,29 @@
-title: Nouns
+slug: nouns
+name: Nouns
 type: project
+category: Applications
+tags:
+  - Governance
+  - NFTs
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/nouns
-other_names: null
-parent: null
+regions:
+  - Global
 description: A Soroban-native DAO launchpad bringing the Nounish model to Stellar. Communities deploy DAOs with NFT-style governance tokens via recurring auctions (SEP-50), manage on-chain treasuries, and vote on proposals through token-weighted governance — all built on modular Soroban smart contracts.
+tagline: Soroban DAO launchpad with recurring NFT token auctions
+page: https://lumenloop.com/projects/nouns
+logo: https://lumenloop.com/projects/nouns/logo
 links:
   website:
-    - nouns.build
+    - https://nouns.build
   x:
-    - nounsbuilder
+    - https://x.com/nounsbuilder
   github:
-    - github.com/buildeross
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Governance
-    - NFTs
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-1753-798c-9417-563e15f9e142/logo/821732ffbadbc87d/2026-12-10T03-08-37-408Z-33edf8e03ee3c4d1.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 140500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recinNIkq2DGjZ8Hq
-  total_paid_usd: 42150
-funding: []
-parts: []
-relations: []
+    - https://github.com/buildeross
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 140500
+    link: https://lumenloop.com/projects/nouns

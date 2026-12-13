@@ -1,50 +1,30 @@
-title: Tago Cash
+slug: tago-cash
+name: Tago Cash
 type: project
+category: Applications
+tags:
+  - Payments
+  - Wallets
 status: unknown
-page: lumenloop.com/projects/tago-cash
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: TagoCash is a digital wallet platform developed by TagoBits, Inc., enabling users to store, spend, save, pay, or send money globally with ease.
+tagline: Global digital wallet for saving, spending, and transfers
+page: https://lumenloop.com/projects/tago-cash
+logo: https://lumenloop.com/projects/tago-cash/logo
 links:
   website:
-    - tago.cash
+    - https://tago.cash
   x:
-    - tagocash1
-  github: []
-  discord: []
+    - https://x.com/tagocash1
   telegram:
-    - t.me/tagocash
-  reddit: []
-  medium: []
+    - https://t.me/tagocash
   youtube:
-    - youtube.com/@TagoCash
+    - https://youtube.com/@TagoCash
   linkedin:
-    - linkedin.com/company/tagobits
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/tagobits
   blog:
-    - tago.cash/blog
-  other: []
+    - https://tago.cash/blog
   instagram:
-    - tagocash
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-    - Wallets
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/tago-cash/favicon.svg
-  logo: https://media.lumenloop.com/projects/tago-cash/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/tagocash

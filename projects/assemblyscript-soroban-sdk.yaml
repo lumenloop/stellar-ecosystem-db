@@ -1,58 +1,30 @@
-title: AssemblyScript Soroban SDK
+slug: assemblyscript-soroban-sdk
+name: AssemblyScript Soroban SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: unknown
-page: lumenloop.com/projects/assemblyscript-soroban-sdk
-other_names: null
-parent: Soneso
+based_in: Spain
+regions:
+  - Global
 description: The AssemblyScript Soroban SDK is an open source SDK that supports writing contracts for Soroban by using AssemblyScript.
+tagline: Open-source SDK for Soroban smart contracts
+page: https://lumenloop.com/projects/assemblyscript-soroban-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/soneso/as-soroban-sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-    - 14
-    - 18
-    - 28
-  awarded_total: 158460
-  submission_urls:
-    - communityfund.stellar.org/submissions/rechLNmH8fN9cBMQM
-    - communityfund.stellar.org/submissions/rec2ypZv4xeGu177p
-    - communityfund.stellar.org/submissions/rect2OQxgI4OYMgTd
-    - communityfund.stellar.org/submissions/rec6BPjqE2tB48RQX
-  total_paid_usd: 158460
-funding: []
-parts: []
-relations:
+    - https://github.com/soneso/as-soroban-sdk
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+      - 'SCF #14'
+      - 'SCF #18'
+      - 'SCF #28'
+    amount_usd: 158460
+    link: https://lumenloop.com/projects/assemblyscript-soroban-sdk
+related:
+  -
+    project: soneso
     relation: part_of
-    source_part: null
-    target: soneso
-    target_part: null

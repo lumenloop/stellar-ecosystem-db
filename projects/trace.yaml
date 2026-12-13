@@ -1,68 +1,33 @@
-title: Trace
-type: project
-status: unknown
-page: lumenloop.com/projects/trace
-other_names:
+slug: trace
+name: Trace
+also_known_as:
   - Trace Finance
-parent: null
+type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Payments
+status: unknown
+based_in: United States
+regions:
+  - Latin America
 description: Trace Finance is a fintech company that provides cross-border payment infrastructure for high-volume businesses, enabling secure and efficient local and international transactions through APIs for PIX, boleto, and TED.
+tagline: Cross-border payment APIs for PIX, boleto, and TED
+page: https://lumenloop.com/projects/trace
+logo: https://lumenloop.com/projects/trace/logo
 links:
   website:
-    - tracefinance.com
+    - https://tracefinance.com
   x:
-    - financetrace
+    - https://x.com/financetrace
   github:
-    - github.com/tracefinance
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/tracefinance
   linkedin:
-    - linkedin.com/company/tracefinance
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Payments
-  operating_region:
-    - Latin America
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/trace/github_avatar.png
-  icon: https://media.lumenloop.com/projects/trace/apple_touch.png
-  logo: https://media.lumenloop.com/projects/trace/logo.svg
-  og_image: https://media.lumenloop.com/projects/trace/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://linkedin.com/company/tracefinance
 funding:
   -
-    id: 01a26beb-9773-7435-9dbb-0aa7bb9442a5
-    program: enterprise_fund
-    recipient: Trace Finance
-    title: Matching Fund investment ($4.3M seed round)
-    summary: The Stellar Development Foundation invested in Brazilian cross-border payments startup Trace Finance in March 2022 as part of the inaugural Matching Fund cohort and Trace's $4.3 million seed round.
-    track: matching_fund
-    instrument: equity
+    program: Stellar Enterprise Fund
+    date: '2022-03-15'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2022-03-15'
-    standing: active
-    acquirer: null
-    note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
-    sources:
-      - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
-      - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
-parts: []
-relations: []
+    link: https://lumenloop.com/news/stellar-development-foundation-launches-30-million-fund

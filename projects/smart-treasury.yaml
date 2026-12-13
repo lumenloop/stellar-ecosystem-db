@@ -1,55 +1,33 @@
-title: Smart Treasury
-type: project
-status: operating
-page: lumenloop.com/projects/smart-treasury
-other_names:
+slug: smart-treasury
+name: Smart Treasury
+also_known_as:
   - Smart Treasury Account
   - STA
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - Automation
+  - Custody
+  - Payouts
+  - Stablecoins
+status: operating
+regions:
+  - Global
 description: Smart Treasury is a programmable treasury account for teams, protocols and platforms that hold stablecoins. It lets organizations run payroll, vendor payments and payouts under shared approval rules, with scheduled payments and recovery controls built in.
+tagline: Programmable stablecoin treasury account for organizations
+page: https://lumenloop.com/projects/smart-treasury
+logo: https://lumenloop.com/projects/smart-treasury/logo
 links:
   website:
-    - smarttreasury.io
-  x: []
+    - https://smarttreasury.io
   github:
-    - github.com/smart-treasury-account-sta
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/smart-treasury-account-sta
   docs:
-    - smarttreasury.io/docs
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Automation
-    - Custody
-    - Payouts
-    - Stablecoins
-  operating_region:
-    - Global
-  based_in: null
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0d66-7a24-8ede-5519ac51722d/logo/1e0308522b2ff098/2026-12-10T03-19-00-042Z-4dc6a65a58e9d0f5.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 127500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recmj5cqlrqKyd1Bc
-  total_paid_usd: 128775
-funding: []
-parts: []
-relations: []
+    - https://smarttreasury.io/docs
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 127500
+    link: https://lumenloop.com/projects/smart-treasury

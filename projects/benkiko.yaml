@@ -1,65 +1,47 @@
-title: Benkiko
-type: project
-status: shut_down
-page: lumenloop.com/projects/benkiko
-other_names:
+slug: benkiko
+name: Benkiko
+also_known_as:
   - Benkiko Finance
   - Benkiko REST APIs
-parent: null
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Creators
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Merchant Payments
+  - Payments
+  - SDKs
+  - Tokenization
+status: shut_down
+based_in: Kenya
+regions:
+  - Africa
 description: A community scaling micropayment protocol for projects and digital native communities.
+tagline: Micropayment protocol for digital-native communities
+page: https://lumenloop.com/projects/benkiko
+logo: https://lumenloop.com/projects/benkiko/logo
 links:
   website:
-    - benkiko.xyz
+    - https://benkiko.xyz
   x:
-    - benkikodao
+    - https://x.com/benkikodao
   github:
-    - github.com/benkikodao
-    - github.com/benkikodao/benkiko-api
+    - https://github.com/benkikodao
+    - https://github.com/benkikodao/benkiko-api
   discord:
-    - discord.gg/ucdnm7jdv3
+    - https://discord.gg/ucdnm7jdv3
   telegram:
-    - t.me/+ofx5dupqlre4ytm0
-  reddit: []
-  medium: []
+    - https://t.me/+ofx5dupqlre4ytm0
   youtube:
-    - youtube.com/channel/ucddjsrsde1bjfr2gqutq9jq
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://youtube.com/channel/ucddjsrsde1bjfr2gqutq9jq
   blog:
-    - benkiko.substack.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - Creators
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Merchant Payments
-    - Payments
-    - SDKs
-    - Tokenization
-  operating_region:
-    - Africa
-  based_in: Kenya
-images:
-  avatar: https://media.lumenloop.com/projects/benkiko/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/benkiko/github_avatar.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-  awarded_total: 40000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recgkswpYe1ft72DP
-  total_paid_usd: 38348.96
-funding: []
-parts: []
-relations: []
+    - https://benkiko.substack.com
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #9'
+    amount_usd: 40000
+    link: https://lumenloop.com/projects/benkiko

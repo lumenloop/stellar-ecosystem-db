@@ -1,52 +1,31 @@
-title: Komunitin
+slug: komunitin
+name: Komunitin
 type: project
+category: Applications
+tags:
+  - Community
+  - Payments
 status: unknown
-page: lumenloop.com/projects/komunitin
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Komunitin provides a payments system and marketplace for existing local currency exchange communities.
+tagline: Payments and marketplace for local currency communities
+page: https://lumenloop.com/projects/komunitin
+logo: https://lumenloop.com/projects/komunitin/logo
 links:
   website:
-    - komunitin.org
+    - https://komunitin.org
   x:
-    - komunitin
+    - https://x.com/komunitin
   github:
-    - github.com/community-exchange-network/komunitin
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/community-exchange-network/komunitin
   linkedin:
-    - linkedin.com/in/esteve-badia-orive
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Community
-    - Payments
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  icon: https://media.lumenloop.com/projects/komunitin/apple_touch.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 44850
-  submission_urls:
-    - communityfund.stellar.org/submissions/recNOhqg2m5UV2Eb8
-  total_paid_usd: 44850
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/in/esteve-badia-orive
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 44850
+    link: https://lumenloop.com/projects/komunitin

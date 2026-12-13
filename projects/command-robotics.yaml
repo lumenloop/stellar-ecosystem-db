@@ -1,49 +1,26 @@
-title: Command Robotics
+slug: command-robotics
+name: Command Robotics
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Automation
 status: unknown
-page: lumenloop.com/projects/command-robotics
-other_names: null
-parent: null
+based_in: Canada
+regions:
+  - Global
 description: Command Robotics integrates the Stellar blockchain into its platform to enhance secure and transparent coordination of robotic fleets.
+tagline: Blockchain-coordinated robotic fleet management platform
+page: https://lumenloop.com/projects/command-robotics
 links:
   website:
-    - adaptive-goal-management.herokuapp.com
-  x: []
+    - https://adaptive-goal-management.herokuapp.com
   github:
-    - github.com/mukmalone/adaptivegoalmanagement
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Automation
-  operating_region:
-    - Global
-  based_in: Canada
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-  awarded_total: 5000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recyGPuk4TiBasCLl
-  total_paid_usd: 4656.48
-funding: []
-parts: []
-relations: []
+    - https://github.com/mukmalone/adaptivegoalmanagement
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #9'
+    amount_usd: 5000
+    link: https://lumenloop.com/projects/command-robotics

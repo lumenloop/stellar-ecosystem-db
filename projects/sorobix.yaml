@@ -1,49 +1,27 @@
-title: Sorobix
+slug: sorobix
+name: Sorobix
 type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
 status: unknown
-page: lumenloop.com/projects/sorobix
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: An online IDE to compile, deploy, invoke and debug Soroban Smart Contracts on-the-fly using a browser without any local setup!.
+tagline: Browser IDE to compile, deploy, and debug Soroban code
+page: https://lumenloop.com/projects/sorobix
 links:
   website:
-    - sorobix.xyz
+    - https://sorobix.xyz
   x:
-    - sorobix_ide
+    - https://x.com/sorobix_ide
   github:
-    - github.com/sorobix
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-  operating_region:
-    - Global
-  based_in: India
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 13
-  awarded_total: 40000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recgHtdnSOVB0qjp0
-  total_paid_usd: 40000
-funding: []
-parts: []
-relations: []
+    - https://github.com/sorobix
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #13'
+    amount_usd: 40000
+    link: https://lumenloop.com/projects/sorobix

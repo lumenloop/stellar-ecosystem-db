@@ -1,63 +1,50 @@
-title: Lightsail
+slug: lightsail
+name: Lightsail
 type: studio
+category: Infrastructure & Services
+tags:
+  - RPC
+  - SDKs
 status: operating
-page: lumenloop.com/projects/lightsail
-other_names: null
-parent: null
+based_in: China
+regions:
+  - Global
 description: Lightsail Network builds and maintains open-source infrastructure for Stellar developers and users, including SDKs, the Stellar apps for Ledger and Trezor hardware wallets, a public RPC endpoint and validators.
+tagline: Open-source SDKs, hardware wallet apps, and RPC nodes
+page: https://lumenloop.com/projects/lightsail
+logo: https://lumenloop.com/projects/lightsail/logo
 links:
   website:
-    - lightsail.network
-  x: []
+    - https://lightsail.network
   github:
-    - github.com/lightsail-network
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - RPC
-    - SDKs
-  operating_region:
-    - Global
-  based_in: China
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-05f4-77ba-b600-fafd9c8bc821/logo/8d8266b542b71ec6/2026-12-06T08-27-01-763Z-1c6291bd207fb995.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - SCF Public Goods - Q1 '26
-    - SCF Public Goods - Q2 '26
-    - SCF Public Goods - Q3 '25
-    - SCF Public Goods - Q4 '25
-    - SCF Public Goods - Q4 '26
-  awarded_total: 67500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recmX2g2E8VOh4uV8
-    - communityfund.stellar.org/submissions/rec6tBwJZZIdfQGPx
-    - communityfund.stellar.org/submissions/recWDML3Fn2qfXJvu
-    - communityfund.stellar.org/submissions/rec26GYDnlt7ynMS8
-    - communityfund.stellar.org/submissions/recuXNaVQvVk9xA0Y
-  total_paid_usd: 67500
-funding: []
-parts: []
-relations:
+    - https://github.com/lightsail-network
+funding:
   -
+    program: SCF
+    rounds:
+      - SCF Public Goods - Q1 '26
+      - SCF Public Goods - Q2 '26
+      - SCF Public Goods - Q3 '25
+      - SCF Public Goods - Q4 '25
+      - SCF Public Goods - Q4 '26
+    amount_usd: 67500
+    link: https://lumenloop.com/projects/lightsail
+related:
+  -
+    project: java-stellar-sdk
+    relation: has_part
+  -
+    project: manatee-wallet
+    relation: has_part
+  -
+    project: python-stellar-sdk
+    relation: has_part
+  -
+    project: reflector
     relation: affiliated_with
-    source_part: null
-    target: reflector
-    target_part: null
+  -
+    project: stellar-c-sdk
+    relation: has_part
+  -
+    project: xlm-sh
+    relation: has_part

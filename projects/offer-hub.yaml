@@ -1,58 +1,37 @@
-title: Offer Hub
+slug: offer-hub
+name: Offer Hub
 type: project
+category: Applications
+tags:
+  - Freelance
+  - Payments
 status: operating
-page: lumenloop.com/projects/offer-hub
-other_names: null
-parent: null
+based_in: Costa Rica
+regions:
+  - Global
 description: Offer Hub is a decentralized freelance marketplace connecting clients and freelancers across design, engineering, writing, and consulting, using smart contract escrow and crypto payments.
+tagline: Freelance marketplace with smart contract escrow
+page: https://lumenloop.com/projects/offer-hub
+logo: https://lumenloop.com/projects/offer-hub/logo
 links:
   website:
-    - offer-hub.org
+    - https://offer-hub.org
   x:
-    - offerhub_
+    - https://x.com/offerhub_
   github:
-    - github.com/offer-hub
+    - https://github.com/offer-hub
   discord:
-    - discord.gg/nfabhwue
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/nfabhwue
   linkedin:
-    - linkedin.com/in/offer-hub-bb797a389
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Freelance
-    - Payments
-  operating_region:
-    - Global
-  based_in: Costa Rica
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0f10-7ace-888d-63734323aa37/logo/0016dd53d600171c/2026-12-06T08-35-58-940Z-c69c9038965bfb10.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 74000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recQJGuWgzvNmv2sM
-  total_paid_usd: 74000
-funding: []
-parts: []
-relations:
+    - https://linkedin.com/in/offer-hub-bb797a389
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 74000
+    link: https://lumenloop.com/projects/offer-hub
+related:
+  -
+    project: trustless-work
     relation: uses
-    source_part: null
-    target: trustless-work
-    target_part: null

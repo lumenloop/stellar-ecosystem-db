@@ -1,55 +1,34 @@
-title: Lumexo
-type: project
-status: unknown
-page: lumenloop.com/projects/lumexo
-other_names:
+slug: lumexo
+name: Lumexo
+also_known_as:
   - Lumexo Android & iOS App
-parent: null
+type: project
+category: Applications
+tags:
+  - Asset Management
+  - DeFi
+  - Lending
+  - Trading
+  - Wallets
+status: unknown
+based_in: Romania
+regions:
+  - Global
 description: Lumexo is a non-custodial web wallet and DeFi interface for trading, managing assets, and earning yield. It supports SDEX swaps and order-book trading, liquidity pools, Blend lending, and fiat on-ramps.
+tagline: Non-custodial web wallet for SDEX trading and DeFi
+page: https://lumenloop.com/projects/lumexo
+logo: https://lumenloop.com/projects/lumexo/logo
 links:
   website:
-    - lumexo.io
+    - https://lumexo.io
   x:
-    - lumexodapp
-  github: []
+    - https://x.com/lumexodapp
   discord:
-    - discord.gg/lumexodapp
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Asset Management
-    - DeFi
-    - Lending
-    - Trading
-    - Wallets
-  operating_region:
-    - Global
-  based_in: Romania
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f14d-7fa4-b855-51d9d79b90b0/logo/437107dbc0ab3bb5/2026-12-06T08-59-55-769Z-9fc149b9872a6b62.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 140000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recEHSCEKUrvHarUu
-  total_paid_usd: 140000
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/lumexodapp
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 140000
+    link: https://lumenloop.com/projects/lumexo

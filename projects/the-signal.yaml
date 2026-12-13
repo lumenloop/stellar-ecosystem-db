@@ -1,49 +1,26 @@
-title: The Signal
-type: project
-status: unknown
-page: lumenloop.com/projects/the-signal
-other_names:
+slug: the-signal
+name: The Signal
+also_known_as:
   - B2B Marketplace Payments on Stellar
-parent: null
+type: project
+category: Applications
+tags:
+  - Payments
+status: unknown
+based_in: France
+regions:
+  - Global
 description: The Signal is a marketplace and directory connecting AI and digital asset teams with verified service providers across security, infrastructure, engineering, and marketing, with curated deals and milestone-based ServiceFi escrow.
+tagline: Service provider marketplace with milestone escrow
+page: https://lumenloop.com/projects/the-signal
+logo: https://lumenloop.com/projects/the-signal/logo
 links:
   website:
-    - thesignal.directory
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Payments
-  operating_region:
-    - Global
-  based_in: France
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4c-f559-7894-9ee7-9c2d97c8f6e8/logo/05f0ab0224e71c94/2026-12-06T09-20-20-488Z-694f0ab4d458c99b.jpg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 42
-  awarded_total: 121001
-  submission_urls:
-    - communityfund.stellar.org/submissions/rectX3fTREh9Zt2zX
-  total_paid_usd: 121001
-funding: []
-parts: []
-relations: []
+    - https://thesignal.directory
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #42'
+    amount_usd: 121001
+    link: https://lumenloop.com/projects/the-signal

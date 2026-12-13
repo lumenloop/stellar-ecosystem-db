@@ -1,48 +1,23 @@
-title: Kunst21
-type: project
-status: shut_down
-page: lumenloop.com/projects/kunst21
-other_names:
+slug: kunst21
+name: Kunst21
+also_known_as:
   - Kunst21.com
-parent: null
+type: project
+category: Applications
+tags:
+  - Creators
+  - Tokenization
+status: shut_down
+based_in: Germany
+regions:
+  - Global
 description: Kunst21.com is a crowdinvesting platform to allow everyone to invest in art and collectibles, by connecting aspiring and consolidated artists with retail and professional investors from the whole world.
-links:
-  website: []
-  x: []
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Creators
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Germany
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-  awarded_total: 111600
-  submission_urls:
-    - communityfund.stellar.org/submissions/recuF7Hw0AKUPuzrU
-  total_paid_usd: 111600
-funding: []
-parts: []
-relations: []
+tagline: Crowdinvesting platform for art and collectibles
+page: https://lumenloop.com/projects/kunst21
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #9'
+    amount_usd: 111600
+    link: https://lumenloop.com/projects/kunst21

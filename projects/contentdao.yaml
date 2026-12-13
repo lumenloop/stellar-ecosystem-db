@@ -1,61 +1,40 @@
-title: Content DAO
-type: project
-status: unknown
-page: lumenloop.com/projects/contentdao
-other_names:
+slug: contentdao
+name: Content DAO
+also_known_as:
   - 'B4B.app '
   - Content DAO
   - B4B
-parent: null
+type: project
+category: Education & Community
+tags:
+  - Creators
+  - Payments
+status: unknown
+based_in: Singapore
+regions:
+  - Global
 description: Web3 influencer KOLs protocol brings transparency, escrow USDC payments, and on-chain history for all socials.
+tagline: Escrow USDC payment protocol for Web3 influencers
+page: https://lumenloop.com/projects/contentdao
+logo: https://lumenloop.com/projects/contentdao/logo
 links:
   website:
-    - contentdao.app
+    - https://contentdao.app
   x:
-    - contentdaoapp
+    - https://x.com/contentdaoapp
   github:
-    - github.com/contentdao
+    - https://github.com/contentdao
   discord:
-    - discord.gg/cx6xndbz
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/cx6xndbz
   linkedin:
-    - linkedin.com/company/contentdao
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/contentdao
   blog:
-    - medium.com/@b4b.world
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Education & Community
-  tags:
-    - Creators
-    - Payments
-  operating_region:
-    - Global
-  based_in: Singapore
-images:
-  avatar: https://media.lumenloop.com/projects/contentdao/github_avatar.png
-  icon: https://media.lumenloop.com/projects/contentdao/apple_touch.png
-  logo: https://media.lumenloop.com/projects/contentdao/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 27
-    - 31
-  awarded_total: 130000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recUJPxEC1NhY3hU8
-    - communityfund.stellar.org/submissions/recCKZxVBYc2jgue4
-  total_paid_usd: 136666.67
-funding: []
-parts: []
-relations: []
+    - https://medium.com/@b4b.world
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #27'
+      - 'SCF #31'
+    amount_usd: 130000
+    link: https://lumenloop.com/projects/contentdao

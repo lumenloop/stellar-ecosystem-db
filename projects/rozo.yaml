@@ -1,68 +1,47 @@
-title: Rozo
+slug: rozo
+name: Rozo
 type: project
+category: Financial Protocols
+tags:
+  - AI
+  - APIs
+  - Automation
+  - Bridges
+  - Merchant Payments
+  - Payments
 status: operating
-page: lumenloop.com/projects/rozo
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: ROZO is a crypto payments service that lets people pay for AI services, domains and hosting with the stablecoins and crypto they already hold. It also offers a cross-chain USDC bridge, a checkout SDK and phone POS for merchants, and payment tools for AI agents.
+tagline: Stablecoin checkout, bridge, and AI agent payment tools
+page: https://lumenloop.com/projects/rozo
+logo: https://lumenloop.com/projects/rozo/logo
 links:
   website:
-    - rozo.ai
+    - https://rozo.ai
   x:
-    - rozoai
+    - https://x.com/rozoai
   github:
-    - github.com/rozoai
+    - https://github.com/rozoai
   discord:
-    - discord.gg/EfWejgTbuU
-  telegram: []
-  reddit: []
-  medium: []
+    - https://discord.gg/EfWejgTbuU
   youtube:
-    - youtube.com/@rozoai
+    - https://youtube.com/@rozoai
   linkedin:
-    - linkedin.com/company/rozoweb3
-  farcaster: []
+    - https://linkedin.com/company/rozoweb3
   docs:
-    - docs.rozo.ai
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - AI
-    - APIs
-    - Automation
-    - Bridges
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  avatar: https://media.lumenloop.com/projects/rozo/github_avatar.png
-  icon: https://media.lumenloop.com/projects/rozo/apple_touch.png
-  logo: https://media.lumenloop.com/projects/rozo/logo.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Smart Contract Code Review and Security Analysis Report for Rozo
-      url: sorobansecurity.com/report/74
-      date: '2026-03-30'
-      auditor: Hacken
-is_scf: true
-scf:
-  awarded_round:
-    - 38
-    - 44
-  awarded_total: 248000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec5Y2MKyAzTJ6flK
-    - communityfund.stellar.org/submissions/recgILHYysr76AfCt
-  total_paid_usd: 248000
-funding: []
-parts: []
-relations: []
+    - https://docs.rozo.ai
+audits:
+  -
+    auditor: Hacken
+    date: '2026-03-30'
+    url: https://sorobansecurity.com/report/74
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #38'
+      - 'SCF #44'
+    amount_usd: 248000
+    link: https://lumenloop.com/projects/rozo

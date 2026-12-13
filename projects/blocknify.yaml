@@ -1,49 +1,24 @@
-title: Blocknify
+slug: blocknify
+name: Blocknify
 type: project
+category: Applications
+tags:
+  - Privacy
 status: shut_down
-page: lumenloop.com/projects/blocknify
-other_names: null
-parent: null
+based_in: Czechia
+regions:
+  - Global
 description: Blocknify allows users to add a legally binding e-signature to any Stellar transaction with privacy and trust built-in.
+tagline: Private, legally binding e-signatures for transactions
+page: https://lumenloop.com/projects/blocknify
 links:
-  website: []
-  x: []
   github:
-    - github.com/blocknify
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Privacy
-  operating_region:
-    - Global
-  based_in: Czechia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 6
-    - 7
-  awarded_total: 136517
-  submission_urls:
-    - communityfund.stellar.org/submissions/recmPFaKMX2it9tRt
-    - communityfund.stellar.org/submissions/reca8IhnJRD2KYwxp
-  total_paid_usd: 136517.12
-funding: []
-parts: []
-relations: []
+    - https://github.com/blocknify
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #6'
+      - 'SCF #7'
+    amount_usd: 136517
+    link: https://lumenloop.com/projects/blocknify

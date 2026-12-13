@@ -1,60 +1,42 @@
-title: Slimepay
-type: project
-status: operating
-page: lumenloop.com/projects/slimepay
-other_names:
+slug: slimepay
+name: Slimepay
+also_known_as:
   - Slimepay Finance
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Stablecoins
+status: operating
+based_in: Nigeria
+regions:
+  - Africa
 description: Slimepay converts crypto to naira and pays it straight into Nigerian bank accounts, supporting coins across 15 networks. Its Merchant SDK lets businesses accept crypto payments in their apps with instant naira settlement.
+tagline: Crypto-to-naira payouts and merchant SDK for Nigeria
+page: https://lumenloop.com/projects/slimepay
+logo: https://lumenloop.com/projects/slimepay/logo
 links:
   website:
-    - slimepay.com
+    - https://slimepay.com
   x:
-    - slimepay__
+    - https://x.com/slimepay__
   github:
-    - github.com/slimepay
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/slimepay
   youtube:
-    - youtube.com/@Slimepay
+    - https://youtube.com/@Slimepay
   linkedin:
-    - linkedin.com/company/slimepay-finance
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
+    - https://linkedin.com/company/slimepay-finance
   instagram:
-    - slimepayfinance
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-13dd-7a31-b1df-f1047bfe9d73/logo/0361216825c8a08a/2026-12-06T09-17-36-439Z-7829ce20f0ef1484.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 35000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recTBPJz9WSvB1Gmc
-  total_paid_usd: 10500
-funding: []
-parts: []
-relations: []
+    - https://www.instagram.com/slimepayfinance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 35000
+    link: https://lumenloop.com/projects/slimepay

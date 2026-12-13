@@ -1,48 +1,27 @@
-title: QuickNode
+slug: quicknode
+name: QuickNode
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Developer Tools
+  - RPC
 status: operating
-page: lumenloop.com/projects/quicknode
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Blockchain infrastructure provider offering unified Stellar Soroban RPC, Horizon API, and real-time data streams and webhooks for developers and enterprises.
+tagline: Managed Soroban RPC, Horizon API, and data streams
+page: https://lumenloop.com/projects/quicknode
+logo: https://lumenloop.com/projects/quicknode/logo
 links:
   website:
-    - quicknode.com
+    - https://www.quicknode.com
   x:
-    - quicknode
+    - https://x.com/quicknode
   github:
-    - github.com/quiknode-labs
+    - https://github.com/quiknode-labs
   discord:
-    - discord.gg/quicknode
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://discord.gg/quicknode
   docs:
-    - quicknode.com/docs/stellar
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Developer Tools
-    - RPC
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a25cff-2aac-7964-a9c0-900990be440c/logo/dcf4d11888741d4e/2026-12-09T22-50-03-873Z-5622ffcbe364d305.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://www.quicknode.com/docs/stellar

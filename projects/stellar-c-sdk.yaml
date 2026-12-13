@@ -1,52 +1,27 @@
-title: Stellar C SDK
+slug: stellar-c-sdk
+name: Stellar C SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: unknown
-page: lumenloop.com/projects/stellar-c-sdk
-other_names: null
-parent: Lightsail
+based_in: China
+regions:
+  - Global
 description: The lowest-level Stellar helper library implemented in the C language.
+tagline: Low-level C helper library for developers
+page: https://lumenloop.com/projects/stellar-c-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/lightsail-network/libstellar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: China
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 9
-  awarded_total: 48000
-  submission_urls:
-    - communityfund.stellar.org/submissions/reccyvj0bBSK9Ty7O
-  total_paid_usd: 48000
-funding: []
-parts: []
-relations:
+    - https://github.com/lightsail-network/libstellar
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #9'
+    amount_usd: 48000
+    link: https://lumenloop.com/projects/stellar-c-sdk
+related:
+  -
+    project: lightsail
     relation: part_of
-    source_part: null
-    target: lightsail
-    target_part: null

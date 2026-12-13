@@ -1,54 +1,33 @@
-title: Canary Protocol
+slug: canary-protocol
+name: Canary Protocol
 type: project
+category: Infrastructure & Services
+tags:
+  - Bridges
+  - Institutions
+  - Real-World Assets
+  - Security
 status: operating
-page: lumenloop.com/projects/canary-protocol
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Canary Protocol is a hardware-enclave verification layer and LayerZero Decentralized Verifier Network (DVN) for cross-chain messaging and tokenized asset transfers. It verifies mints, cross-chain transfers, and redemptions before settlement.
+tagline: Enclave verifier and DVN for cross-chain transfers
+page: https://lumenloop.com/projects/canary-protocol
+logo: https://lumenloop.com/projects/canary-protocol/logo
 links:
   website:
-    - canaryprotocol.com
+    - https://canaryprotocol.com
   x:
-    - canary_proto
+    - https://x.com/canary_proto
   github:
-    - github.com/canary-x
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
+    - https://github.com/canary-x
   docs:
-    - canary-1.gitbook.io/canary
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Bridges
-    - Institutions
-    - Real-World Assets
-    - Security
-  operating_region:
-    - Global
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a252a7-286c-7eb8-9982-409dd3f86144/logo/7155546dff32481f/2026-12-07T22-39-29-879Z-e7839f11788ac2ff.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 45
-  awarded_total: 120000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recWpaGxjOgPEE3Qt
-  total_paid_usd: 12000
-funding: []
-parts: []
-relations: []
+    - https://canary-1.gitbook.io/canary
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #45'
+    amount_usd: 120000
+    link: https://lumenloop.com/projects/canary-protocol

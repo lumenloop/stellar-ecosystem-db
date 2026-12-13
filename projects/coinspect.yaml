@@ -1,49 +1,25 @@
-title: Coinspect
+slug: coinspect
+name: Coinspect
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - Security
 status: operating
-page: lumenloop.com/projects/coinspect
-other_names: null
-parent: null
+based_in: Argentina
+regions:
+  - Global
 description: 'Since 2014 protecting critical decentralized systems: L1 nodes, smart contracts audits, wallets, web3 dApps, exchanges, bridges.'
+tagline: Blockchain security firm auditing contracts and nodes
+page: https://lumenloop.com/projects/coinspect
+logo: https://lumenloop.com/projects/coinspect/logo
 links:
   website:
-    - coinspect.com
+    - https://coinspect.com
   x:
-    - coinspect
+    - https://x.com/coinspect
   github:
-    - github.com/coinspect
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/coinspect
   linkedin:
-    - linkedin.com/company/coinspect
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/coinspect
   blog:
-    - coinspect.medium.com
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Security
-  operating_region:
-    - Global
-  based_in: Argentina
-images:
-  avatar: https://media.lumenloop.com/projects/coinspect/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/coinspect/apple_touch.png
-  logo: https://media.lumenloop.com/projects/coinspect/logo.svg
-  og_image: https://media.lumenloop.com/projects/coinspect/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://coinspect.medium.com

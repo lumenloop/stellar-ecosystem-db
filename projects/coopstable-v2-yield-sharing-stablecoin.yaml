@@ -1,48 +1,25 @@
-title: CoopStable v2 - Yield sharing stablecoin
+slug: coopstable-v2-yield-sharing-stablecoin
+name: CoopStable v2 - Yield sharing stablecoin
 type: project
+category: Applications
+tags:
+  - DeFi
+  - Stablecoins
+  - Yield
 status: unknown
-page: lumenloop.com/projects/coopstable-v2-yield-sharing-stablecoin
-other_names: null
-parent: null
+regions:
+  - Global
 description: Yield-sharing stablecoin protocol on Stellar that distributes DeFi returns to holders through a cooperative model, funding solidarity-based community initiatives.
+tagline: Cooperative DeFi protocol funding community initiatives
+page: https://lumenloop.com/projects/coopstable-v2-yield-sharing-stablecoin
+logo: https://lumenloop.com/projects/coopstable-v2-yield-sharing-stablecoin/logo
 links:
   website:
-    - coopstable.app/#mint
+    - https://coopstable.app/#mint
   x:
-    - coopstable
+    - https://x.com/coopstable
   github:
-    - github.com/breadchaincoop/coopstable-client
-    - github.com/breadchaincoop/coopstable-contracts
+    - https://github.com/breadchaincoop/coopstable-client
+    - https://github.com/breadchaincoop/coopstable-contracts
   discord:
-    - discord.gg/cuQTfZ5v
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - DeFi
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Global
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/coopstable-v2-yield-sharing-stablecoin/favicon.ico
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://discord.gg/cuQTfZ5v

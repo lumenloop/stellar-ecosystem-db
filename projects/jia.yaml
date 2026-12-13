@@ -1,66 +1,30 @@
-title: Jia
+slug: jia
+name: Jia
 type: project
+category: Financial Protocols
+tags:
+  - Financial Inclusion
+  - Lending
+  - Payments
+  - Real-World Assets
 status: operating
-page: lumenloop.com/projects/jia
-other_names: null
-parent: null
+regions:
+  - Africa
+  - Asia Pacific
+  - Kenya
+  - Philippines
 description: Blockchain-powered working capital and invoice financing platform for small and medium-sized businesses in emerging markets including the Philippines and Kenya. Backed by the Stellar Development Foundation alongside Coinbase Ventures and A100x in a May 2026 funding round.
+tagline: Emerging-market SME working capital and invoice finance
+page: https://lumenloop.com/projects/jia
+logo: https://lumenloop.com/projects/jia/logo
 links:
   website:
-    - jia.xyz
+    - https://jia.xyz
   x:
-    - jia_defi
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Financial Inclusion
-    - Lending
-    - Payments
-    - Real-World Assets
-  operating_region:
-    - Africa
-    - Asia Pacific
-    - Kenya
-    - Philippines
-  based_in: null
-images:
-  icon: https://media.lumenloop.com/projects/01a26be9-9824-71e0-b997-522a57b23338/icon/ee10165de36e5982/2026-12-12T20-20-13-835Z-d8dc54c1854397d6.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
+    - https://x.com/jia_defi
 funding:
   -
-    id: 01a26f4b-905d-7038-a7da-d187d99f1a2a
-    program: enterprise_fund
-    recipient: Jia
-    title: Seed round participation in emerging-market SME lending platform
-    summary: The Stellar Development Foundation participated alongside Coinbase Ventures and A100x in a $3 million seed round for Jia in May 2026 to expand working capital and business banking tools for emerging-market SMEs.
-    track: null
-    instrument: null
+    program: Stellar Enterprise Fund
+    date: '2026-05-21'
     amount_usd: null
-    undisclosed: true
-    announced_on: '2026-05-21'
-    standing: active
-    acquirer: null
-    note: Part of Jia's $3M seed funding round with Coinbase Ventures and A100x; SDF's individual check size undisclosed.
-    sources:
-      - webwire.com/ViewPressRel.asp?aId=355028
-      - jia.xyz/
-parts: []
-relations: []
+    link: https://www.webwire.com/ViewPressRel.asp?aId=355028

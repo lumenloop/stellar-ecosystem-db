@@ -1,62 +1,41 @@
-title: SwiftEx
+slug: swiftex
+name: SwiftEx
 type: project
+category: Applications
+tags:
+  - APIs
+  - Bridges
+  - Payments
+  - Ramps
+  - Trading
 status: operating
-page: lumenloop.com/projects/swiftex
-other_names: null
-parent: null
+based_in: India
+regions:
+  - Global
 description: SwiftEx is a non-custodial multi-chain wallet and trading app for web, iOS and Android. Users trade on decentralized order books and AMM pools, set limit orders, bridge assets between networks, track profit and loss, and deposit or withdraw local currency through anchors.
+tagline: Non-custodial multi-chain trading and wallet app
+page: https://lumenloop.com/projects/swiftex
+logo: https://lumenloop.com/projects/swiftex/logo
 links:
   website:
-    - swiftexchange.io
+    - https://swiftexchange.io
   x:
-    - swiftex_wallet
+    - https://x.com/swiftex_wallet
   github:
-    - github.com/swiftexwallet/swiftex
+    - https://github.com/swiftexwallet/swiftex
   discord:
-    - discord.gg/TkZrnv97MV
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/TkZrnv97MV
   linkedin:
-    - linkedin.com/company/swiftexwallet
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/swiftexwallet
   blog:
-    - swiftexchange.io/blog
-  other: []
+    - https://swiftexchange.io/blog
   instagram:
-    - swiftex_wallet
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Bridges
-    - Payments
-    - Ramps
-    - Trading
-  operating_region:
-    - Global
-  based_in: India
-images:
-  icon: https://media.lumenloop.com/projects/swiftex/favicon.ico
-  logo: https://media.lumenloop.com/projects/swiftex/logo.avif
-  og_image: https://media.lumenloop.com/projects/swiftex/og.avif
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 35
-    - 45
-  awarded_total: 119500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recS2MHb4MAcMjZNj
-    - communityfund.stellar.org/submissions/recB5uX6fVjfC52ye
-  total_paid_usd: 81350
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/swiftex_wallet
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #35'
+      - 'SCF #45'
+    amount_usd: 119500
+    link: https://lumenloop.com/projects/swiftex

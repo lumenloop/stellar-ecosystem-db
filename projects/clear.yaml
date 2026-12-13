@@ -1,58 +1,34 @@
-title: Clear
+slug: clear
+name: Clear
 type: project
+category: Financial Protocols
+tags:
+  - Cross-Border Payments
+  - DeFi
+  - Institutions
+  - Lending
+  - Payments
+  - Smart Contracts
 status: unknown
-page: lumenloop.com/projects/clear
-other_names: null
-parent: Borderless Payments
+based_in: Spain
+regions:
+  - Global
 description: A smart contract solution connecting payment companies to instant liquidity from individual guarantors for their daily operations.
+tagline: Smart contract liquidity network for payment companies
+page: https://lumenloop.com/projects/clear
 links:
   website:
-    - borderlesspayments.xyz/clear
-  x: []
+    - https://borderlesspayments.xyz/clear
   github:
-    - github.com/borderless-payments/clear-liquidity-pool-contract
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Cross-Border Payments
-    - DeFi
-    - Institutions
-    - Lending
-    - Payments
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 26
-  awarded_total: 45000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recZI6G0tdDrevSQz
-  total_paid_usd: 45000
-funding: []
-parts: []
-relations:
+    - https://github.com/borderless-payments/clear-liquidity-pool-contract
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #26'
+    amount_usd: 45000
+    link: https://lumenloop.com/projects/clear
+related:
+  -
+    project: borderless
     relation: part_of
-    source_part: null
-    target: borderless
-    target_part: null

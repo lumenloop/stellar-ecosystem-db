@@ -1,56 +1,33 @@
-title: Synced
-type: project
-status: unknown
-page: lumenloop.com/projects/synced
-other_names:
+slug: synced
+name: Synced
+also_known_as:
   - Synced Geo-Bounties
-parent: null
+type: project
+category: Applications
+tags:
+  - Climate
+  - Community
+  - Payments
+status: unknown
+based_in: United Kingdom
+regions:
+  - Global
 description: Citizen-science app and map dashboards where people record places and observations, and organisations post data requests with USDC bounties for the contributors who collect it.
+tagline: Citizen-science mapping app with USDC data bounties
+page: https://lumenloop.com/projects/synced
+logo: https://lumenloop.com/projects/synced/logo
 links:
   website:
-    - geo.ai
+    - https://geo.ai
   x:
-    - syncedto
-  github: []
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
+    - https://x.com/syncedto
   blog:
-    - blog.geo.ai
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Climate
-    - Community
-    - Payments
-  operating_region:
-    - Global
-  based_in: United Kingdom
-images:
-  icon: https://media.lumenloop.com/projects/synced/apple_touch.png
-  logo: https://media.lumenloop.com/projects/synced/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-    - 39
-  awarded_total: 128375
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckgIzUF9nRueLhU
-    - communityfund.stellar.org/submissions/recL1sSvlyjuSVJxK
-  total_paid_usd: 76125
-funding: []
-parts: []
-relations: []
+    - https://blog.geo.ai
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+      - 'SCF #39'
+    amount_usd: 128375
+    link: https://lumenloop.com/projects/synced

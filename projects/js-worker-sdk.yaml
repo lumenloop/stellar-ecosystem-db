@@ -1,50 +1,25 @@
-title: JS Worker SDK
+slug: js-worker-sdk
+name: JS Worker SDK
 type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - SDKs
 status: unknown
-page: lumenloop.com/projects/js-worker-sdk
-other_names: null
-parent: null
+based_in: Colombia
+regions:
+  - Global
 description: The JS Worker SDK is a modern simple JavaScript SDK with a light <10kB footprint that gives easy access to the Horizon API.
+tagline: Lightweight JavaScript SDK for the Horizon API
+page: https://lumenloop.com/projects/js-worker-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/cloudouble/stellar-js-worker-sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - APIs
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Colombia
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-    - 27
-  awarded_total: 47500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recaEiyFpgJEc9TN2
-    - communityfund.stellar.org/submissions/recCOibVGJQ9sVgan
-  total_paid_usd: 47500
-funding: []
-parts: []
-relations: []
+    - https://github.com/cloudouble/stellar-js-worker-sdk
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+      - 'SCF #27'
+    amount_usd: 47500
+    link: https://lumenloop.com/projects/js-worker-sdk

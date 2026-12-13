@@ -1,49 +1,28 @@
-title: Validation Cloud
+slug: validation-cloud
+name: Validation Cloud
 type: service-provider
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Developer Tools
+  - Institutions
+  - RPC
 status: operating
-page: lumenloop.com/projects/validation-cloud
-other_names: null
-parent: null
+based_in: Switzerland
+regions:
+  - Global
 description: Enterprise Web3 infrastructure provider offering Stellar Soroban RPC, full-history archive RPC, and Horizon API endpoints for developers and institutions.
+tagline: Enterprise Soroban RPC, archive, and Horizon APIs
+page: https://lumenloop.com/projects/validation-cloud
+logo: https://lumenloop.com/projects/validation-cloud/logo
 links:
   website:
-    - validationcloud.io
+    - https://www.validationcloud.io
   x:
-    - validationcloud
+    - https://x.com/validationcloud
   github:
-    - github.com/validationcloud
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://github.com/validationcloud
   linkedin:
-    - linkedin.com/company/validationcloud
-  farcaster: []
+    - https://linkedin.com/company/validationcloud
   docs:
-    - docs.validationcloud.io/v1/about/node-api
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - APIs
-    - Developer Tools
-    - Institutions
-    - RPC
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  logo: https://media.lumenloop.com/projects/01a25cfc-e303-7aca-a48a-0ff96b19bc7f/logo/54c9eaab2fd44d52/2026-12-09T22-47-23-748Z-e189897915b66ef5.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://docs.validationcloud.io/v1/about/node-api

@@ -1,45 +1,43 @@
-title: Soneso
+slug: soneso
+name: Soneso
 type: studio
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - SDKs
+  - Smart Contracts
 status: operating
-page: lumenloop.com/projects/soneso
-other_names: null
-parent: null
+based_in: Spain
+regions:
+  - Global
 description: Open-source developer SDK suite providing native libraries for iOS, macOS, Flutter, PHP, and Kotlin Multiplatform applications, with full smart contract support.
+tagline: Open-source native SDKs for mobile, PHP, and Kotlin
+page: https://lumenloop.com/projects/soneso
+logo: https://lumenloop.com/projects/soneso/logo
 links:
   website:
-    - soneso.com
-  x: []
+    - https://soneso.com
   github:
-    - github.com/soneso
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - Developer Tools
-    - SDKs
-    - Smart Contracts
-  operating_region:
-    - Global
-  based_in: Spain
-images:
-  logo: https://media.lumenloop.com/projects/01a25147-c754-7fe7-b27a-f784f07e892b/logo/54ce1922ea329015/2026-12-07T16-13-38-764Z-5d4800334b1830ba.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://github.com/soneso
+related:
+  -
+    project: arcturus
+    relation: has_part
+  -
+    project: assemblyscript-soroban-sdk
+    relation: has_part
+  -
+    project: flutter-wallet-sdk
+    relation: has_part
+  -
+    project: ios-mac-stellar-sdk
+    relation: has_part
+  -
+    project: kmp-stellar-sdk
+    relation: has_part
+  -
+    project: stellar-php-sdk
+    relation: has_part
+  -
+    project: swift-wallet-sdk
+    relation: has_part

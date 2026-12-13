@@ -1,59 +1,36 @@
-title: Alula
+slug: alula
+name: Alula
 type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Lending
 status: operating
-page: lumenloop.com/projects/alula
-other_names: null
-parent: null
+based_in: Switzerland
+regions:
+  - Global
 description: Alula is a lending protocol with looping functionality on Stellar. It relies on the network's low-cost transactions and efficient Soroban platform to deliver best-in-class service to its users, diversifying the DeFi ecosystem.
+tagline: Soroban lending protocol with looping strategies
+page: https://lumenloop.com/projects/alula
+logo: https://lumenloop.com/projects/alula/logo
 links:
   website:
-    - alula.finance
+    - https://alula.finance
   x:
-    - alulafinance
-  github: []
+    - https://x.com/alulafinance
   discord:
-    - discord.gg/6kk32snYNu
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/6kk32snYNu
   linkedin:
-    - linkedin.com/in/alex-a-ray
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Lending
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  icon: https://media.lumenloop.com/projects/alula/favicon.svg
-  logo: https://media.lumenloop.com/projects/alula/logo.svg
-  og_image: https://media.lumenloop.com/projects/alula/og.png
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Smart Contracts - Alula Finance
-      url: sorobansecurity.com/report/70
-      date: '2026-04-06'
-      auditor: Halborn
-is_scf: true
-scf:
-  awarded_round:
-    - 34
-  awarded_total: 145000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec4psH9A8FOTGwcv
-  total_paid_usd: 145000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/in/alex-a-ray
+audits:
+  -
+    auditor: Halborn
+    date: '2026-04-06'
+    url: https://sorobansecurity.com/report/70
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #34'
+    amount_usd: 145000
+    link: https://lumenloop.com/projects/alula

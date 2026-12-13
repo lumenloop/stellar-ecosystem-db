@@ -1,63 +1,46 @@
-title: BP Ventures
-type: service-provider
-status: operating
-page: lumenloop.com/projects/bp-ventures
-other_names:
+slug: bp-ventures
+name: BP Ventures
+also_known_as:
   - BPV StellarMesh Anchor
-parent: null
+type: service-provider
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Financial Inclusion
+  - Payments
+  - Ramps
+  - Remittances
+  - Wallet Infrastructure
+status: operating
+based_in: France
+regions:
+  - Global
 description: BP Ventures provides consulting and development services for blockchain solutions, focusing on financial inclusion and decentralized applications, specializing in leveraging the Stellar blockchain.
+tagline: Blockchain consulting and financial inclusion studio
+page: https://lumenloop.com/projects/bp-ventures
+logo: https://lumenloop.com/projects/bp-ventures/logo
 links:
   website:
-    - bpventures.us
+    - https://bpventures.us
   x:
-    - bpv_us
+    - https://x.com/bpv_us
   github:
-    - github.com/bp-ventures
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/bp-ventures
   youtube:
-    - youtube.com/@bpventures
+    - https://youtube.com/@bpventures
   linkedin:
-    - linkedin.com/company/bpventures
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/bpventures
   blog:
-    - bpventures.us/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Cross-Border Payments
-    - Financial Inclusion
-    - Payments
-    - Ramps
-    - Remittances
-    - Wallet Infrastructure
-  operating_region:
-    - Global
-  based_in: France
-images:
-  avatar: https://media.lumenloop.com/projects/bp-ventures/github_avatar.png
-  icon: https://media.lumenloop.com/projects/bp-ventures/favicon.png
-  logo: https://media.lumenloop.com/projects/bp-ventures/logo.svg
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 10
-    - 40
-  awarded_total: 150000
-  submission_urls:
-    - communityfund.stellar.org/submissions/rec1UP0te2eVEQ6o0
-    - communityfund.stellar.org/submissions/rec1oC3f0yk8fuDkl
-  total_paid_usd: 150000
-funding: []
-parts: []
-relations: []
+    - https://bpventures.us/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #10'
+      - 'SCF #40'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/bp-ventures
+related:
+  -
+    project: lightecho
+    relation: has_part

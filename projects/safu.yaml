@@ -1,58 +1,39 @@
-title: SAFU
-type: project
-status: operating
-page: lumenloop.com/projects/safu
-other_names:
+slug: safu
+name: SAFU
+also_known_as:
   - SAFU Staking
   - SAFU Protocol
-parent: null
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Security
+  - Stablecoins
+  - Yield
+status: operating
+based_in: Türkiye
+regions:
+  - Global
 description: SAFU is a shared USDC pool that pays out when crypto is stolen. Members stake $1–$10 and register wallets on Ethereum, Solana or Stellar; if one is drained through phishing, a bad approval or a stolen key, or a loan in it is liquidated at a false price, an oracle-checked claim pays automatically, up to 15x the stake and never more than the loss.
+tagline: Shared USDC protection pool against wallet theft
+page: https://lumenloop.com/projects/safu
+logo: https://lumenloop.com/projects/safu/logo
 links:
   website:
-    - safustaking.com
+    - https://safustaking.com
   x:
-    - safu_staking
+    - https://x.com/safu_staking
   github:
-    - github.com/mrkanchwala/safu-soroban
-    - github.com/mrkanchwala/safu_multichain
-  discord: []
+    - https://github.com/mrkanchwala/safu-soroban
+    - https://github.com/mrkanchwala/safu_multichain
   telegram:
-    - t.me/+sza3oozmzzjlnzk0
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/+sza3oozmzzjlnzk0
   linkedin:
-    - linkedin.com/company/130804154
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - DeFi
-    - Security
-    - Stablecoins
-    - Yield
-  operating_region:
-    - Global
-  based_in: Türkiye
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-1055-7037-b8db-fecb236aa1f9/logo/395601730b74f145/2026-12-06T08-11-42-183Z-2e0b26cb1d3731ff.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 30000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recn7V3oVzIqoijf2
-  total_paid_usd: 30000
-funding: []
-parts: []
-relations: []
+    - https://linkedin.com/company/130804154
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 30000
+    link: https://lumenloop.com/projects/safu

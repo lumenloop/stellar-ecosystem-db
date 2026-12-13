@@ -1,56 +1,33 @@
-title: InveStar
+slug: investar
+name: InveStar
 type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Custody
+  - Payments
+  - Payouts
+  - Ramps
+  - Remittances
 status: unknown
-page: lumenloop.com/projects/investar
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Asia Pacific
+  - Middle East
+  - North America
 description: InveStar is a remittance-to-investment mobile app connecting cross-border USDC transfers with brokerage accounts for the Bangladesh diaspora. Users can send money home and route funds into local or US equities.
+tagline: Remittance-to-investment app for the Bangladesh diaspora
+page: https://lumenloop.com/projects/investar
+logo: https://lumenloop.com/projects/investar/logo
 links:
   website:
-    - investarbd.com
-  x: []
+    - https://investarbd.com
   github:
-    - github.com/farihanrahman/investar
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Cross-Border Payments
-    - Custody
-    - Payments
-    - Payouts
-    - Ramps
-    - Remittances
-  operating_region:
-    - Asia Pacific
-    - Middle East
-    - North America
-  based_in: United States
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-01f0-7f1e-a678-fa6a8e153225/logo/0bba1849d713f303/2026-12-10T03-18-57-636Z-dbcf508a926c3a48.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 43
-  awarded_total: 141325
-  submission_urls:
-    - communityfund.stellar.org/submissions/recIJ6oxiU1Oy1fxn
-  total_paid_usd: 84795
-funding: []
-parts: []
-relations: []
+    - https://github.com/farihanrahman/investar
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #43'
+    amount_usd: 141325
+    link: https://lumenloop.com/projects/investar

@@ -1,56 +1,29 @@
-title: KMP Stellar SDK
+slug: kmp-stellar-sdk
+name: KMP Stellar SDK
 type: project
+category: Developer Tooling
+tags:
+  - SDKs
 status: operating
-page: lumenloop.com/projects/kmp-stellar-sdk
-other_names: null
-parent: Soneso
+based_in: Spain
+regions:
+  - Global
 description: The KMP Stellar SDK is a Kotlin Multiplatform library for writing a Stellar integration once in Kotlin and running it on Android, JVM servers, iOS, macOS and the web. It covers transaction building, Horizon, Soroban RPC, contract calls, several SEPs and smart accounts.
+tagline: Kotlin Multiplatform library for mobile, JVM, and web
+page: https://lumenloop.com/projects/kmp-stellar-sdk
 links:
-  website: []
-  x: []
   github:
-    - github.com/soneso/kmp-stellar-sdk
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - SDKs
-  operating_region:
-    - Global
-  based_in: Spain
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 41
-    - SCF Public Goods - Q3 '26
-    - SCF Public Goods - Q4 '26
-  awarded_total: 36500
-  submission_urls:
-    - communityfund.stellar.org/submissions/recj2Qhuxdci3iGk1
-    - communityfund.stellar.org/submissions/rec0MbJIuuvMSMAQf
-    - communityfund.stellar.org/submissions/recOG6b4532iQG8cO
-  total_paid_usd: 36500
-funding: []
-parts: []
-relations:
+    - https://github.com/soneso/kmp-stellar-sdk
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #41'
+      - SCF Public Goods - Q3 '26
+      - SCF Public Goods - Q4 '26
+    amount_usd: 36500
+    link: https://lumenloop.com/projects/kmp-stellar-sdk
+related:
+  -
+    project: soneso
     relation: part_of
-    source_part: null
-    target: soneso
-    target_part: null

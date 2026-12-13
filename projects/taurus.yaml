@@ -1,51 +1,29 @@
-title: Taurus
+slug: taurus
+name: Taurus
 type: institution
+category: Infrastructure & Services
+tags:
+  - Custody
+  - Institutions
+  - Tokenization
 status: operating
-page: lumenloop.com/projects/taurus
-other_names: null
-parent: null
+based_in: Switzerland
+regions:
+  - Global
 description: Taurus is a European leader in digital asset infrastructure, providing enterprise-grade solutions for custody, tokenization, and management of cryptocurrencies, tokenized assets, and digital currencies.Their platform enables financial institutions to securely issue, book, transfer, and trade digital assets, integrating seamlessly with existing banking systems.
+tagline: Enterprise custody and tokenization for institutions
+page: https://lumenloop.com/projects/taurus
+logo: https://lumenloop.com/projects/taurus/logo
 links:
   website:
-    - taurushq.com
+    - https://taurushq.com
   x:
-    - taurus_hq
+    - https://x.com/taurus_hq
   github:
-    - github.com/taurushq-io
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/taurushq-io
   youtube:
-    - youtube.com/channel/ucr2zjp7do4glgor-wei6psw
+    - https://youtube.com/channel/ucr2zjp7do4glgor-wei6psw
   linkedin:
-    - linkedin.com/company/taurus-sa
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/taurus-sa
   blog:
-    - taurushq.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Infrastructure & Services
-  tags:
-    - Custody
-    - Institutions
-    - Tokenization
-  operating_region:
-    - Global
-  based_in: Switzerland
-images:
-  avatar: https://media.lumenloop.com/projects/taurus/github_avatar.jpg
-  icon: https://media.lumenloop.com/projects/taurus/github_avatar.jpg
-  logo: https://media.lumenloop.com/projects/taurus/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: false
-scf: null
-funding: []
-parts: []
-relations: []
+    - https://taurushq.com/blog

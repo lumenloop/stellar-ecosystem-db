@@ -1,66 +1,48 @@
-title: ElementPay
+slug: elementpay
+name: ElementPay
 type: project
+category: Financial Protocols
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Payouts
+  - Ramps
+  - Stablecoins
 status: operating
-page: lumenloop.com/projects/elementpay
-other_names: null
-parent: null
+based_in: Kenya
+regions:
+  - Africa
 description: ElementPay is a cross-border payments platform for businesses in Africa. Companies use it to collect, pay out, convert and hold money across mobile money, bank accounts and stablecoins.
+tagline: African business payments across banks and stablecoins
+page: https://lumenloop.com/projects/elementpay
+logo: https://lumenloop.com/projects/elementpay/logo
 links:
   website:
-    - elementpay.net
+    - https://elementpay.net
   x:
-    - element_pay
+    - https://x.com/element_pay
   github:
-    - github.com/elementpayhq
-  discord: []
+    - https://github.com/elementpayhq
   telegram:
-    - t.me/elementpay
-  reddit: []
-  medium: []
+    - https://t.me/elementpay
   youtube:
-    - youtube.com/@elementpay
+    - https://youtube.com/@elementpay
   linkedin:
-    - linkedin.com/company/elementpay
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/elementpay
   blog:
-    - elementpay.net/blog
+    - https://elementpay.net/blog
   other:
-    - mboka.finance
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Financial Protocols
-  tags:
-    - Cross-Border Payments
-    - Payments
-    - Payouts
-    - Ramps
-    - Stablecoins
-  operating_region:
-    - Africa
-  based_in: Kenya
-images:
-  logo: https://media.lumenloop.com/projects/01a1da4d-0da2-72e1-aaeb-9e4e3e45d887/logo/67f11b6d5ec469a7/2026-12-06T09-10-25-821Z-d2388a8e0b78891e.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 44
-  awarded_total: 89999
-  submission_urls:
-    - communityfund.stellar.org/submissions/rech5LZCLUxZCNwaa
-  total_paid_usd: 89999
-funding: []
+    - https://mboka.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #44'
+    amount_usd: 89999
+    link: https://lumenloop.com/projects/elementpay
 parts:
   -
     slug: mboka
     name: Mboka
     kind: product
-    status: active
-    one_liner: A web app that gives businesses in Africa local bank accounts, USD virtual cards, collections, payouts and stablecoin balances in one place.
-    parent_part: null
-relations: []
+    tagline: African business app for accounts, cards, and stablecoins

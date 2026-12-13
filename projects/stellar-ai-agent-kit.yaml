@@ -1,51 +1,28 @@
-title: Stellar AI Agent Kit
+slug: stellar-ai-agent-kit
+name: Stellar AI Agent Kit
 type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Developer Tools
+  - SDKs
 status: operating
-page: lumenloop.com/projects/stellar-ai-agent-kit
-other_names: null
-parent: null
+based_in: United States
+regions:
+  - Global
 description: Developer toolkit enabling AI agents to interact with Stellar smart contracts, providing MCP integration and CLI tools for automated on-chain operations.
+tagline: MCP and CLI toolkit for on-chain AI agents
+page: https://lumenloop.com/projects/stellar-ai-agent-kit
 links:
-  website: []
-  x: []
   github:
-    - github.com/josectoscano/stellar-cli
-    - github.com/josectoscano/stellar-mcp
-  discord: []
-  telegram: []
-  reddit: []
-  medium: []
+    - https://github.com/josectoscano/stellar-cli
+    - https://github.com/josectoscano/stellar-mcp
   youtube:
-    - youtube.com/watch?v=8u84duwxC-4
-  linkedin: []
-  farcaster: []
-  docs: []
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Developer Tooling
-  tags:
-    - AI
-    - Developer Tools
-    - SDKs
-  operating_region:
-    - Global
-  based_in: United States
-images: null
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 37
-  awarded_total: 108000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recmbfFnpx6eVThqw
-  total_paid_usd: 108000
-funding: []
-parts: []
-relations: []
+    - https://youtube.com/watch?v=8u84duwxC-4
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #37'
+    amount_usd: 108000
+    link: https://lumenloop.com/projects/stellar-ai-agent-kit

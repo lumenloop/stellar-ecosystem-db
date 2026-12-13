@@ -1,58 +1,41 @@
-title: Legacy Suite
-type: project
-status: unknown
-page: lumenloop.com/projects/legacy-suite
-other_names:
+slug: legacy-suite
+name: Legacy Suite
+also_known_as:
   - Legacy Suite on Stellar
-parent: null
+type: project
+category: Applications
+tags:
+  - Identity
+  - Security
+status: unknown
+based_in: United States
+regions:
+  - North America
 description: Revolutionizing estate planning with blockchain, making it inclusive of digital assets and secure for all.
+tagline: Blockchain estate planning platform for digital assets
+page: https://lumenloop.com/projects/legacy-suite
+logo: https://lumenloop.com/projects/legacy-suite/logo
 links:
   website:
-    - legacysuite.com
+    - https://legacysuite.com
   x:
-    - legacy_suite
+    - https://x.com/legacy_suite
   github:
-    - github.com/avento-labs/legacy-suite-contracts
+    - https://github.com/avento-labs/legacy-suite-contracts
   discord:
-    - discord.gg/ne6defznt6
+    - https://discord.gg/ne6defznt6
   telegram:
-    - t.me/legacysuiteofficial
-  reddit: []
-  medium: []
+    - https://t.me/legacysuiteofficial
   youtube:
-    - youtube.com/channel/uc1mgbzhld9bnh57wmortaoa/videos
+    - https://youtube.com/channel/uc1mgbzhld9bnh57wmortaoa/videos
   linkedin:
-    - linkedin.com/company/legacysuite
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/legacysuite
   blog:
-    - legacysuite.com/blog
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Identity
-    - Security
-  operating_region:
-    - North America
-  based_in: United States
-images:
-  icon: https://media.lumenloop.com/projects/legacy-suite/favicon.ico
-  logo: https://media.lumenloop.com/projects/legacy-suite/logo.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 24
-  awarded_total: 49998
-  submission_urls:
-    - communityfund.stellar.org/submissions/recfvb645h7vv8HYG
-  total_paid_usd: 49998
-funding: []
-parts: []
-relations: []
+    - https://legacysuite.com/blog
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #24'
+    amount_usd: 49998
+    link: https://lumenloop.com/projects/legacy-suite

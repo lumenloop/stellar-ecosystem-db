@@ -1,62 +1,40 @@
-title: Boundless (Bounties)
+slug: boundless
+name: Boundless (Bounties)
 type: project
+category: Applications
+tags:
+  - Funding
 status: operating
-page: lumenloop.com/projects/boundless
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Global
 description: Platform where organisations run hackathons, bounties, grants and crowdfunding campaigns, with rewards held in escrow until milestones are met.
+tagline: Escrow-backed hackathons, grants, and crowdfunding
+page: https://lumenloop.com/projects/boundless
+logo: https://lumenloop.com/projects/boundless/logo
 links:
   website:
-    - boundlessfi.xyz
+    - https://boundlessfi.xyz
   x:
-    - boundless_fi
+    - https://x.com/boundless_fi
   github:
-    - github.com/boundlessfi
+    - https://github.com/boundlessfi
   discord:
-    - discord.gg/cNabHsV7PN
+    - https://discord.gg/cNabHsV7PN
   telegram:
-    - t.me/boundlessfi
-  reddit: []
-  medium: []
-  youtube: []
+    - https://t.me/boundlessfi
   linkedin:
-    - linkedin.com/company/boundlesshq
-  farcaster: []
+    - https://linkedin.com/company/boundlesshq
   docs:
-    - docs.boundlessfi.xyz
-  blog: []
-  other: []
-  instagram: []
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - Funding
-  operating_region:
-    - Global
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/boundless/github_avatar.png
-  icon: https://media.lumenloop.com/projects/boundless/favicon.ico
-  logo: https://media.lumenloop.com/projects/boundless/logo.png
-  og_image: https://media.lumenloop.com/projects/boundless/og.png
-mainnet:
-  tokens: []
-  audits: []
-is_scf: true
-scf:
-  awarded_round:
-    - 40
-  awarded_total: 110000
-  submission_urls:
-    - communityfund.stellar.org/submissions/recfC78Xt0enJyMa3
-  total_paid_usd: 110000
-funding: []
-parts: []
-relations:
+    - https://docs.boundlessfi.xyz
+funding:
   -
+    program: SCF
+    rounds:
+      - 'SCF #40'
+    amount_usd: 110000
+    link: https://lumenloop.com/projects/boundless
+related:
+  -
+    project: trustless-work
     relation: uses
-    source_part: null
-    target: trustless-work
-    target_part: null

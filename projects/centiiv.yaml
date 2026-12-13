@@ -1,64 +1,44 @@
-title: Centiiv
+slug: centiiv
+name: Centiiv
 type: project
+category: Applications
+tags:
+  - APIs
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
 status: operating
-page: lumenloop.com/projects/centiiv
-other_names: null
-parent: null
+based_in: Nigeria
+regions:
+  - Africa
 description: Centiiv empowers African businesses with tools to enable them scale operations by cutting losses, closing sales faster, and boosting customer retention whilst accepting payments locally and globally. It is a payment gateway that combines web2 and web3 technologies with inbuilt escrow, credit clawback and loyalty reward systems.
+tagline: African business payment gateway with built-in escrow
+page: https://lumenloop.com/projects/centiiv
+logo: https://lumenloop.com/projects/centiiv/logo
 links:
   website:
-    - centiiv.io
+    - https://centiiv.io
   x:
-    - _centiiv
+    - https://x.com/_centiiv
   github:
-    - github.com/centiiv/protocol-node
+    - https://github.com/centiiv/protocol-node
   discord:
-    - discord.gg/kKNPz7cB
-  telegram: []
-  reddit: []
-  medium: []
-  youtube: []
+    - https://discord.gg/kKNPz7cB
   linkedin:
-    - linkedin.com/company/centiiv
-  farcaster: []
-  docs: []
+    - https://linkedin.com/company/centiiv
   blog:
-    - blog.centiiv.io
-  other: []
+    - https://blog.centiiv.io
   instagram:
-    - centiiv_
-  tiktok: []
-  linktree: []
-attributes:
-  category: Applications
-  tags:
-    - APIs
-    - Cross-Border Payments
-    - Merchant Payments
-    - Payments
-  operating_region:
-    - Africa
-  based_in: Nigeria
-images:
-  avatar: https://media.lumenloop.com/projects/centiiv/github_avatar.png
-  icon: https://media.lumenloop.com/projects/centiiv/favicon.ico
-  og_image: https://media.lumenloop.com/projects/centiiv/og.jpg
-mainnet:
-  tokens: []
-  audits:
-    -
-      name: Centiiv Audit Report
-      url: sorobansecurity.com/report/81
-      date: '2026-04-13'
-      auditor: Veridise
-is_scf: true
-scf:
-  awarded_round:
-    - 36
-  awarded_total: 51300
-  submission_urls:
-    - communityfund.stellar.org/submissions/reckPm1IWpP2CJMgq
-  total_paid_usd: 51300
-funding: []
-parts: []
-relations: []
+    - https://instagram.com/centiiv_
+audits:
+  -
+    auditor: Veridise
+    date: '2026-04-13'
+    url: https://sorobansecurity.com/report/81
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #36'
+    amount_usd: 51300
+    link: https://lumenloop.com/projects/centiiv
