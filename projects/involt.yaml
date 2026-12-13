@@ -1,23 +1,21 @@
 slug: involt
-name: involt
+name: Involt
 also_known_as:
   - Ping
 type: project
 category: Applications
 tags:
   - Freelance
+  - Merchant Payments
   - Payments
 status: unknown
 based_in: Argentina
 regions:
   - Global
-description: Ping is a global neo-bank designed for contractors and freelancers, offering free U.S. dollar accounts, invoicing capabilities, and the option to receive payments in both fiat and cryptocurrencies.
+description: Involt is a global invoicing and payments platform for businesses, contractors, and remote workers. Users create customizable and recurring invoices and receive international payments in fiat and cryptocurrency.
+tagline: Global invoicing and payments for remote workers
 page: https://lumenloop.com/projects/involt
 logo: https://lumenloop.com/projects/involt/logo
 links:
   website:
     - https://getinvolt.com
-  x:
-    - https://x.com/holapinglatam
-  linkedin:
-    - https://linkedin.com/instagram.com/pinglatam

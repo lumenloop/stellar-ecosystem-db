@@ -40,11 +40,11 @@ Top 10 categories:
 | category | 973/973 | 100.0% |
 | based_in | 859/973 | 88.3% |
 | website | 849/973 | 87.3% |
-| x | 709/973 | 72.9% |
+| x | 708/973 | 72.8% |
 | github | 655/973 | 67.3% |
 | docs | 155/973 | 15.9% |
 | discord | 218/973 | 22.4% |
-| linkedin | 462/973 | 47.5% |
+| linkedin | 461/973 | 47.4% |
 
 ## Funding
 
@@ -86,7 +86,7 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
-| Projects followed | 565 | 514 |
+| Projects followed | 565 | 513 |
 | In the last week | 185 | 175 |
 | In the last month | 265 | 219 |
 | In the last 3 months | 346 | 310 |

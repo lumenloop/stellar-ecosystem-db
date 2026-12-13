@@ -3,17 +3,13 @@ name: Source of Tales
 type: project
 category: Applications
 tags:
-  - AI
   - Gaming
-  - Identity
-  - Indexing
-  - Security
-  - Trading
 status: unknown
 based_in: Germany
 regions:
   - Global
 description: Own your virtual self in a friendly retro world.
+tagline: Retro online RPG with player-owned characters
 page: https://lumenloop.com/projects/source-of-tales
 logo: https://lumenloop.com/projects/source-of-tales/logo
 links:
