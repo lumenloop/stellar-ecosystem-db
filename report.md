@@ -82,8 +82,8 @@ Of **730** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 565 | 513 |
-| Active last week | 183 | 177 |
-| Active last month | 264 | 223 |
+| Active last week | 182 | 177 |
+| Active last month | 264 | 221 |
 | Active last 3 months | 346 | 315 |
 | Active last year | 443 | 405 |
 
