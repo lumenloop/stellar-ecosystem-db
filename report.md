@@ -18,7 +18,7 @@ dropped_wire_keys: 0
 | website | 846/970 | 87.2% |
 | x | 706/970 | 72.8% |
 | github | 655/970 | 67.5% |
-| discord | 217/970 | 22.4% |
+| discord | 218/970 | 22.5% |
 | telegram | 168/970 | 17.3% |
 | reddit | 15/970 | 1.5% |
 | medium | 2/970 | 0.2% |
@@ -26,11 +26,11 @@ dropped_wire_keys: 0
 | linkedin | 461/970 | 47.5% |
 | farcaster | 0/970 | 0.0% |
 | docs | 153/970 | 15.8% |
-| blog | 293/970 | 30.2% |
+| blog | 292/970 | 30.1% |
 | other | 22/970 | 2.3% |
 | instagram | 109/970 | 11.2% |
 | tiktok | 23/970 | 2.4% |
-| linktree | 5/970 | 0.5% |
+| linktree | 6/970 | 0.6% |
 | category | 970/970 | 100.0% |
 | tags | 970/970 | 100.0% |
 | operating_region | 969/970 | 99.9% |
@@ -44,10 +44,10 @@ Per-project comparison of our **970** projects (incl. **236** community projects
 |-------|------:|------:|
 | description | +297 | 673 |
 | website | +264 | 582 |
-| github | +297 | 358 |
+| github | +298 | 357 |
 | x | +416 | 290 |
 | linkedin | +255 | 206 |
-| discord | +119 | 98 |
+| discord | +120 | 98 |
 | based_in | +379 | 478 |
 | telegram | +168 | 0 |
 | reddit | +15 | 0 |
@@ -55,11 +55,11 @@ Per-project comparison of our **970** projects (incl. **236** community projects
 | youtube | +177 | 0 |
 | farcaster | +0 | 0 |
 | docs | +153 | 0 |
-| blog | +293 | 0 |
+| blog | +292 | 0 |
 | other | +22 | 0 |
 | instagram | +109 | 0 |
 | tiktok | +23 | 0 |
-| linktree | +5 | 0 |
+| linktree | +6 | 0 |
 
 *"Added" = we filled a field SCF didn't have. "Modified" = SCF had a value, we store a different one.*
 
@@ -73,7 +73,7 @@ Of **730** SCF-funded projects:
 | total_paid_usd | 720/730 | 98.6% |
 | awarded_round | 730/730 | 100.0% |
 | website | 632/730 | 86.6% |
-| github | 542/730 | 74.2% |
+| github | 541/730 | 74.1% |
 
 ## Ecosystem Activity
 
@@ -81,11 +81,11 @@ Of **730** SCF-funded projects:
 
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
-| Tracked projects | 565 | 513 |
-| Active last week | 183 | 177 |
-| Active last month | 265 | 220 |
-| Active last 3 months | 346 | 311 |
-| Active last year | 443 | 405 |
+| Tracked projects | 565 | 514 |
+| Active last week | 183 | 176 |
+| Active last month | 265 | 219 |
+| Active last 3 months | 346 | 310 |
+| Active last year | 443 | 406 |
 
 ## Audit Data
 

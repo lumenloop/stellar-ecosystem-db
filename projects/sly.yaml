@@ -10,7 +10,8 @@ links:
     - getsly.ai
   x:
     - slyagentic
-  github: []
+  github:
+    - github.com/sly-devs
   discord: []
   telegram: []
   reddit: []

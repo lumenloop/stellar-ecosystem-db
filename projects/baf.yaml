@@ -26,7 +26,8 @@ links:
   other: []
   instagram: []
   tiktok: []
-  linktree: []
+  linktree:
+    - bafnetwork
 attributes:
   category: Education & Community
   tags:
