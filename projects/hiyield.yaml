@@ -58,6 +58,25 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recjwQ8Ebg6OIV4BT
   total_paid_usd: 150000
-funding: []
+funding:
+  -
+    id: 01a26f4b-a1e9-7c49-87bc-c094b338cc57
+    program: enterprise_fund
+    recipient: HiYield
+    title: $200K Matching Fund investment in HiYield
+    summary: HiYield (built by Lydia Labs) received a $200,000 Matching Fund investment from the Stellar Enterprise Fund in Q2 2024 to expand tokenized real-world asset liquidity and USDC settlement on Stellar.
+    track: matching_fund
+    instrument: null
+    amount_usd: 200000
+    undisclosed: false
+    announced_on: 2024-07
+    standing: active
+    acquirer: null
+    note: Q2 2024 Matching Fund investment; disbursed to operating entity Lydia Labs in the Q2 2024 mandate table.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
+      - veridise.com/audits-archive/company/lydia-labs/hiyield-2024-05-29/
+      - communityfund.stellar.org/submissions/recjwQ8Ebg6OIV4BT
+      - docs.hiyield.xyz/legal-structure
 parts: []
 relations: []

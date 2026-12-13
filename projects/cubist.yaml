@@ -45,6 +45,26 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-funding: []
+funding:
+  -
+    id: 01a26f4b-a8b3-7868-afbd-be2c50349aff
+    program: sdf_grant
+    recipient: Cubist
+    title: Stellar Bridge Bounty Program grant
+    summary: Cubist was selected as one of five finalists in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to add Soroban support to its cross-chain developer toolkit.
+    track: null
+    instrument: grant
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2022-10-10'
+    standing: active
+    acquirer: null
+    note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; listed in Q4 2022 Currency Support disbursements.
+    sources:
+      - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/27b9f3c9b3e1ad4e396d712ceaf1d3f3220c2da1.pdf
+      - lumenloop.com/news/building-developer-tools-cross-chain-world-insights-cubist
+      - meridian.stellar.org/sessions/2023/how-to-build-safer-cross-chain-dapps
+      - cubist.dev/
 parts: []
 relations: []

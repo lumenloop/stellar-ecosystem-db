@@ -53,6 +53,25 @@ scf:
   submission_urls:
     - communityfund.stellar.org/submissions/recy8e1hftkK8FIcE
   total_paid_usd: 98000
-funding: []
+funding:
+  -
+    id: 01a26f4b-1e4b-7722-8e5d-0f0155c80a29
+    program: enterprise_fund
+    recipient: Diameter Pay
+    title: Series A investment in Diameter Pay
+    summary: The Stellar Development Foundation invested via its Enterprise Fund in Diameter Pay's $10 million Series A round in September 2026 to expand regulated U.S. dollar accounts and Stellar USDC settlement rails.
+    track: core
+    instrument: equity
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2026-09-03'
+    standing: active
+    acquirer: null
+    note: SDF participated via the Enterprise Fund in Diameter Pay's $10M Series A co-led by CMT Digital and Lightspeed Faction; SDF's check size was not disclosed.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
+      - prnewswire.com/news-releases/diameter-pay-raises-10-million-to-expand-global-access-to-the-us-dollar-302869225.html
+      - communityfund.stellar.org/submissions/recy8e1hftkK8FIcE
+      - diameterpay.com/
 parts: []
 relations: []

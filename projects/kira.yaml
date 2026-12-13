@@ -1,0 +1,58 @@
+title: Kira
+type: project
+status: unknown
+page: lumenloop.com/projects/kira
+other_names: null
+parent: null
+description: Kira helps companies launch embedded AI fintech products, using Stellar for fast, low-cost payments.
+links:
+  website: []
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: null
+  tags: []
+  operating_region: []
+  based_in: United States
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+funding:
+  -
+    id: 01a26f4b-9928-7f12-9eea-2442247fc34b
+    program: enterprise_fund
+    recipient: Kira
+    title: Seed round participation in Latin American embedded payments platform
+    summary: The Stellar Development Foundation's Enterprise Fund participated in Miami-based payments startup Kira's $6.7 million seed round in August 2025 to expand stablecoin-powered embedded financial infrastructure across Latin America.
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2025-08-26'
+    standing: active
+    acquirer: null
+    note: Part of Kira's $6.7M seed round; listed as Ares/Kira (legal entity Ares Financial Technology, Inc.) in SDF's Q3 2025 report.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+      - prnewswire.com/news-releases/kira-raises-6-7m-to-help-companies-launch-embedded-ai-fintech-products-302538874.html
+      - refreshmiami.com/news/from-stealth-to-6-7m-seed-kira-sets-sights-on-latin-americas-fintech-future/
+      - kirafin.ai/terms-conditions
+      - kirafin.ai/
+parts: []
+relations: []

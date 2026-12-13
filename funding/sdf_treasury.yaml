@@ -17,3 +17,25 @@
     - stellar.org/blog/foundation-news/sdfs-investment-in-moneygram-international
   projects:
     - moneygram
+-
+  id: 01a26f4b-a55c-70df-ac53-a6078dc18214
+  program: sdf_treasury
+  recipient: Franklin Templeton
+  title: $20M treasury allocation to Franklin OnChain U.S. Government Money Fund (FOBXX)
+  summary: The Stellar Development Foundation allocated $20 million from its treasury into Franklin Templeton's Franklin OnChain U.S. Government Money Fund (FOBXX), a tokenized U.S. Treasury money market fund natively recorded on Stellar.
+  track: null
+  instrument: asset_allocation
+  amount_usd: 20000000
+  undisclosed: false
+  announced_on: '2023-04-24'
+  standing: active
+  acquirer: null
+  note: SDF operational treasury cash allocation into Franklin Templeton's FOBXX (BENJI) tokenized money market fund on Stellar.
+  sources:
+    - wealthmanagement.com/crypto/franklin-templeton-says-its-money-market-fund-is-attracting-crypto-assets
+    - lumenloop.com/news/stellar-foundation-head-still-bullish-us-stablecoin-law-2023
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/21209bc9698339b6cf1febd5ea5d2f5abecf2100.pdf
+    - lumenloop.com/news/franklin-templeton-stellar-development-foundation-mark-five
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
+  projects:
+    - benji

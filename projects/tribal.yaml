@@ -43,6 +43,26 @@ is_scf: false
 scf: null
 funding:
   -
+    id: 01a26f4b-3d9d-74ad-90a3-397b1245fb3d
+    program: sdf_assets_liquidity
+    recipient: Tribal Credit
+    title: $20M Stellar USDC Debt Fund loan
+    summary: Tribal Credit received a $20 million Stellar USDC loan from the Stellar Development Foundation's $150 million USDC Debt Fund as half of a $40 million hybrid debt round to expand emerging-market SMB credit and cross-border B2B payments.
+    track: null
+    instrument: debt
+    amount_usd: 20000000
+    undisclosed: false
+    announced_on: '2022-01-06'
+    standing: active
+    acquirer: null
+    note: First loan from SDF's $150M USDC Debt Fund, matching $20M in fiat debt from Partners for Growth in a $40M hybrid debt round; distinct from SDF's Apr 2021 $3M Enterprise Fund equity investment.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/a84978b245903ba09e5339eefa58241efb7597db.pdf
+      - lumenloop.com/news/b2b-payments-platform-tribal-raises-debt-round-including
+      - lumenloop.com/news/leveraging-chain-assets-support-stellar-ecosystem
+      - lumenloop.com/news/tribal-credit-raises-60-million-softbank-led-series-b-round
+      - latamlist.com/mexican-neobank-klar-acquires-tribal/
+  -
     id: 01a26beb-a416-7bd5-a22b-a34bf8c570fa
     program: enterprise_fund
     recipient: Tribal Credit

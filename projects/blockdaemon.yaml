@@ -45,6 +45,25 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-funding: []
+funding:
+  -
+    id: 01a26f4b-8f2e-7f5f-8482-25df307991a8
+    program: enterprise_fund
+    recipient: Blockdaemon
+    title: Enterprise Fund investment in Blockdaemon
+    summary: The Stellar Development Foundation made an undisclosed Enterprise Fund investment in institutional blockchain infrastructure provider Blockdaemon during Q2 2026, deepening its relationship with a long-standing Tier 1 Stellar validator.
+    track: core
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2026-07
+    standing: active
+    acquirer: null
+    note: Listed under Enterprise Fund Investments in SDF's Q2 2026 Quarter in Review (April to June 2026); amount and structure were not disclosed.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+      - blockdaemon.com/blog/announcing-support-for-soroban
+      - lumenloop.com/news/wallet-infrastructure-behind-dtcc-tokenization-milestone
 parts: []
 relations: []

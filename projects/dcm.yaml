@@ -45,6 +45,26 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-funding: []
+funding:
+  -
+    id: 01a26f4b-a311-74db-9331-25fe710b27c5
+    program: enterprise_fund
+    recipient: DCM Corp Limited
+    title: Enterprise Fund investment in DCM Corp
+    summary: DCM Corp Limited (operating as DCM Systems) received an undisclosed Stellar Enterprise Fund investment in Q2 2024 to support its blockchain-based bank clearing and instant payment infrastructure.
+    track: core
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2024-07
+    standing: active
+    acquirer: null
+    note: Disclosed in the Q2 2024 Enterprise Fund lumen distribution table; DCM Corp Limited operates as DCM Systems (dcm.systems).
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+      - lumenloop.com/news/ukraine-instant-transparent-payment-network-bridging
+      - dcm.systems/privacy-policy/
+      - dcm.systems/blog/dcm-joins-swift-partner-programme/
 parts: []
 relations: []

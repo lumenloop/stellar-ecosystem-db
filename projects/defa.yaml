@@ -42,6 +42,26 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-funding: []
+funding:
+  -
+    id: 01a26f4b-9808-715d-96bf-aa179fd6b8d1
+    program: enterprise_fund
+    recipient: InvoiceMate Tech
+    title: Enterprise Fund investment in invoice financing and PayFi operator
+    summary: UAE-based invoice financing company InvoiceMate Tech, creator of the DeFa by InvoiceMate PayFi protocol on Stellar, received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q3 2025.
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-10
+    standing: active
+    acquirer: null
+    note: Disclosed in SDF's Q3 2025 Quarterly Report (July to September 2025 distribution); operates DeFa by InvoiceMate on Stellar.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+      - invoicemate.net/
+      - imdefa.com/
+      - defillama.com/protocol/defa-by-invoicemate
+      - cvlabs.com/press-releases/cv-labs-unveils-elite-global-cohort-transforming-cross-border-finance
 parts: []
 relations: []

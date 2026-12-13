@@ -44,6 +44,23 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-funding: []
+funding:
+  -
+    id: 01a26f4b-905d-7038-a7da-d187d99f1a2a
+    program: enterprise_fund
+    recipient: Jia
+    title: Seed round participation in emerging-market SME lending platform
+    summary: The Stellar Development Foundation participated alongside Coinbase Ventures and A100x in a $3 million seed round for Jia in May 2026 to expand working capital and business banking tools for emerging-market SMEs.
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: '2026-05-21'
+    standing: active
+    acquirer: null
+    note: Part of Jia's $3M seed funding round with Coinbase Ventures and A100x; SDF's individual check size undisclosed.
+    sources:
+      - webwire.com/ViewPressRel.asp?aId=355028
+      - jia.xyz/
 parts: []
 relations: []

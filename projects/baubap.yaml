@@ -1,0 +1,58 @@
+title: Baubap
+type: project
+status: unknown
+page: lumenloop.com/projects/baubap
+other_names: null
+parent: null
+description: Baubap is a Mexican microlending app serving more than two million customers; it holds customer rewards as tokenized Mexican CETES on Etherfuse, settled on Stellar.
+links:
+  website: []
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: null
+  tags: []
+  operating_region: []
+  based_in: Mexico
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+funding:
+  -
+    id: 01a26f4b-9b49-7c6a-bd4d-33be37f4b30b
+    program: enterprise_fund
+    recipient: Baubap
+    title: Enterprise Fund investment in Mexican digital microlender
+    summary: Mexican digital microlending company Baubap (listed as BBP Baubap) received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2025.
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-08
+    standing: active
+    acquirer: null
+    note: Listed as BBP Baubap in SDF's Q2 2025 Quarterly Report (April to June 2025 distribution); individual check size undisclosed.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+      - baubap.com/
+      - etherfuse.com/products/fx
+      - financialit.net/news/fundraising-news/mexico-based-microlending-start-baubap-secures-120m-debt-financing
+      - latamlist.com/baubap-secures-23m-credit-facility-from-bbva-spark-and-sixpoint-capital/
+parts: []
+relations: []

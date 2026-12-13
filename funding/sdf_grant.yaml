@@ -1,4 +1,149 @@
 -
+  id: 01a26f4b-9184-7b2b-947b-91eb60a53349
+  program: sdf_grant
+  recipient: CV Labs
+  title: Stellar x CV Labs EMEA Accelerator funding partnership
+  summary: The Stellar Development Foundation partnered with CV Labs to launch a 12-week EMEA accelerator for 10 startups building on Stellar, committing up to $150,000 in XLM in initial development funding per selected team.
+  track: null
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2026-04-28'
+  standing: active
+  acquirer: null
+  note: Accelerator partnership operated by CV Labs where SDF committed up to $150,000 in XLM per startup across 10 selected EMEA teams (up to $1.5M total across the cohort).
+  sources:
+    - lumenloop.com/events/stellar-x-cv-labs-accelerator
+    - lumenloop.com/news/stellar-development-foundation-launches-x-cv-labs
+    - lumenloop.com/news/stellar-development-foundation-launches-emea-accelerator
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
+    - lumenloop.com/media/stellar-x-cv-labs-accelerator-demo-day-live-meridian2026
+  projects:
+    - cv-labs
+-
+  id: 01a26f4b-9fb1-79ff-830d-ab0f4eca9626
+  program: sdf_grant
+  recipient: Beans
+  title: $500K Marketing Support grant
+  summary: Beans received a $500,000 marketing grant from the Stellar Development Foundation in Q2 2025 to fund user acquisition campaigns for its Stellar-based payments and DeFi savings app.
+  track: null
+  instrument: grant
+  amount_usd: 500000
+  undisclosed: false
+  announced_on: '2025'
+  standing: active
+  acquirer: null
+  note: Awarded in Q2 2025 from SDF's Marketing Support mandate wallet and disclosed in SDF's Q3 2025 Quarterly Report (p. 23).
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a285464d16fb0c198e6b9c60085671c4657c4042.pdf
+    - lumenloop.com/news/stellar-i-awards-2025
+  projects:
+    - beans
+-
+  id: 01a26f4b-a687-71f8-b25c-8773d81a59fc
+  program: sdf_grant
+  recipient: Multichain
+  title: Stellar Bridge Bounty Program grant
+  summary: Multichain was selected as the fifth finalist in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to connect Stellar to its cross-chain router network before the protocol shut down in July 2023.
+  track: null
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-10-10'
+  standing: active
+  acquirer: null
+  note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; appeared in Q1 2023 Currency Support before ceasing operations in Jul 2023.
+  sources:
+    - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a285464d16fb0c198e6b9c60085671c4657c4042.pdf
+    - decrypt.co/148559/multichain-shutters-operations-chinese-police-take-ceo-sister-custody
+  projects: []
+-
+  id: 01a26f4b-a79f-7f3d-b713-fb290b45f78e
+  program: sdf_grant
+  recipient: Kaladin
+  title: Stellar Bridge Bounty Program grant
+  summary: Kaladin was selected as one of five finalists in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to build a non-custodial peer-to-peer cross-chain exchange protocol on Stellar.
+  track: null
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-10-10'
+  standing: active
+  acquirer: null
+  note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; no subsequent Stellar mainnet launch or SDF disbursement row was publicly reported.
+  sources:
+    - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+    - lumenloop.com/news/stellar-newsletter-soroban-futurenet-built-stellar-arf
+  projects: []
+-
+  id: 01a26f4b-a8b3-7868-afbd-be2c50349aff
+  program: sdf_grant
+  recipient: Cubist
+  title: Stellar Bridge Bounty Program grant
+  summary: Cubist was selected as one of five finalists in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to add Soroban support to its cross-chain developer toolkit.
+  track: null
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-10-10'
+  standing: active
+  acquirer: null
+  note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; listed in Q4 2022 Currency Support disbursements.
+  sources:
+    - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/27b9f3c9b3e1ad4e396d712ceaf1d3f3220c2da1.pdf
+    - lumenloop.com/news/building-developer-tools-cross-chain-world-insights-cubist
+    - meridian.stellar.org/sessions/2023/how-to-build-safer-cross-chain-dapps
+    - cubist.dev/
+  projects:
+    - cubist
+-
+  id: 01a26f4b-a9d8-7265-b922-bab86cfc56a3
+  program: sdf_grant
+  recipient: Axelar
+  title: Stellar Bridge Bounty Program grant
+  summary: Axelar was named one of five finalists in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to connect Stellar to its cross-chain messaging and token transfer network.
+  track: null
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-10-10'
+  standing: active
+  acquirer: null
+  note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; also listed in Q1 2023 Currency Support and Q2 2026 Product and Innovation tables.
+  sources:
+    - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a285464d16fb0c198e6b9c60085671c4657c4042.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+    - lumenloop.com/news/axelar-network-integrates-stellar-accelerate-onchain
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+  projects:
+    - axelar
+-
+  id: 01a26f4b-ab0a-7e62-aa7d-2c55e1d4e97b
+  program: sdf_grant
+  recipient: Allbridge
+  title: Stellar Bridge Bounty Program grant
+  summary: Allbridge was selected as one of five finalists in the Stellar Development Foundation's Stellar Bridge Bounty Program, qualifying for up to $1 million in XLM to connect Stellar with external DeFi blockchains.
+  track: null
+  instrument: grant
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-10-10'
+  standing: active
+  acquirer: null
+  note: One of five finalists in SDF's $5M Stellar Bridge Bounty Program, eligible for up to $1M in XLM; exact disbursed amount undisclosed.
+  sources:
+    - lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists
+    - lumenloop.com/news/stellar-allbridge-launch-connects-stellar-network-ethereum
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
+    - lumenloop.com/news/allbridge-core-now-live-cross-chain-explorer
+  projects:
+    - allbridge
+-
   id: 01a26c95-8601-7607-8d90-a2da5ddc7e41
   program: sdf_grant
   recipient: SatoshiPay

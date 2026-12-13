@@ -63,6 +63,27 @@ scf:
     - communityfund.stellar.org/submissions/recdQqHy4AR9ZBWyO
     - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
   total_paid_usd: 225360
-funding: []
+funding:
+  -
+    id: 01a26f4b-9e8a-74f5-bee8-9bb16a4603d1
+    program: enterprise_fund
+    recipient: Meru
+    title: Enterprise Fund investment in Meru (R3mit Solutions)
+    summary: Meru (operated by R3mit Solutions Inc.) received undisclosed Stellar Enterprise Fund investments in Q1 2025 and Q3 2025 to scale its self-custodial dollar account and stablecoin payment app across Latin America.
+    track: core
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-05
+    standing: active
+    acquirer: null
+    note: Disclosed as R3mit in the Q1 2025 Enterprise Fund table and as Meru in the Q3 2025 Enterprise Fund table; amounts were not disclosed.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+      - getmeru.com/terms-and-conditions/
+      - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
+      - lumenloop.com/media/lightning-talks-featuring-decaf-meru
 parts: []
 relations: []

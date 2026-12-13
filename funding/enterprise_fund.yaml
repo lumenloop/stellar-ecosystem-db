@@ -36,6 +36,27 @@
   projects:
     - marketnode
 -
+  id: 01a26f4b-1e4b-7722-8e5d-0f0155c80a29
+  program: enterprise_fund
+  recipient: Diameter Pay
+  title: Series A investment in Diameter Pay
+  summary: The Stellar Development Foundation invested via its Enterprise Fund in Diameter Pay's $10 million Series A round in September 2026 to expand regulated U.S. dollar accounts and Stellar USDC settlement rails.
+  track: core
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2026-09-03'
+  standing: active
+  acquirer: null
+  note: SDF participated via the Enterprise Fund in Diameter Pay's $10M Series A co-led by CMT Digital and Lightspeed Faction; SDF's check size was not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
+    - prnewswire.com/news-releases/diameter-pay-raises-10-million-to-expand-global-access-to-the-us-dollar-302869225.html
+    - communityfund.stellar.org/submissions/recy8e1hftkK8FIcE
+    - diameterpay.com/
+  projects:
+    - diameter
+-
   id: 01a26beb-d625-768d-9226-6f68832cbaa7
   program: enterprise_fund
   recipient: Kaiko
@@ -51,6 +72,7 @@
   note: Stellar took part in a $110M Series B extension.
   sources:
     - lumenloop.com/media/kaiko-110m-raise-nation-onchain-stablecoins-190-countries
+    - lumenloop.com/media/coindesk-live-stellar-meridian-2026-day-2?t=2554
   projects:
     - kaiko
 -
@@ -70,6 +92,47 @@
   sources:
     - lumenloop.com/media/coindesk-live-stellar-meridian-2026?t=453
   projects: []
+-
+  id: 01a26f4b-8e18-7695-a5d5-925aeb06bf6b
+  program: enterprise_fund
+  recipient: Smirk Health
+  title: Enterprise Fund investment in portable health benefits platform
+  summary: Austin-based portable health benefits startup Smirk Health received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2026.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-07
+  standing: active
+  acquirer: null
+  note: Disclosed in SDF's Q2 2026 Quarterly Report (April to June 2026 distribution); individual check size undisclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+    - smirkhealth.com/about
+    - smirkhealth.com/employers
+    - f4.fund/startups/smirk
+  projects: []
+-
+  id: 01a26f4b-8f2e-7f5f-8482-25df307991a8
+  program: enterprise_fund
+  recipient: Blockdaemon
+  title: Enterprise Fund investment in Blockdaemon
+  summary: The Stellar Development Foundation made an undisclosed Enterprise Fund investment in institutional blockchain infrastructure provider Blockdaemon during Q2 2026, deepening its relationship with a long-standing Tier 1 Stellar validator.
+  track: core
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-07
+  standing: active
+  acquirer: null
+  note: Listed under Enterprise Fund Investments in SDF's Q2 2026 Quarter in Review (April to June 2026); amount and structure were not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - blockdaemon.com/blog/announcing-support-for-soroban
+    - lumenloop.com/news/wallet-infrastructure-behind-dtcc-tokenization-milestone
+  projects:
+    - blockdaemon
 -
   id: 01a26beb-c20d-7e9c-abe3-3f21049b4822
   program: enterprise_fund
@@ -109,6 +172,25 @@
   projects:
     - okhi
 -
+  id: 01a26f4b-905d-7038-a7da-d187d99f1a2a
+  program: enterprise_fund
+  recipient: Jia
+  title: Seed round participation in emerging-market SME lending platform
+  summary: The Stellar Development Foundation participated alongside Coinbase Ventures and A100x in a $3 million seed round for Jia in May 2026 to expand working capital and business banking tools for emerging-market SMEs.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2026-05-21'
+  standing: active
+  acquirer: null
+  note: Part of Jia's $3M seed funding round with Coinbase Ventures and A100x; SDF's individual check size undisclosed.
+  sources:
+    - webwire.com/ViewPressRel.asp?aId=355028
+    - jia.xyz/
+  projects:
+    - jia
+-
   id: 01a26beb-d379-7918-bbe0-fd6f9a1ea9d3
   program: enterprise_fund
   recipient: Ascend
@@ -124,6 +206,7 @@
   note: null
   sources:
     - lumenloop.com/news/stellar-development-foundation-makes-strategic-investment
+    - lumenloop.com/media/stellar-april-monthly-recap-jayrome-raph?t=2076
   projects:
     - ascend
 -
@@ -142,6 +225,7 @@
   note: SDF co-led a strategic round at a $4M valuation.
   sources:
     - lumenloop.com/news/stellar-development-foundation-leads-strategic-investment
+    - lumenloop.com/media/state-stellar-q1-2026-beyond?t=1679
   projects:
     - normal-finance
 -
@@ -181,6 +265,132 @@
   projects:
     - cashlink
 -
+  id: 01a26f4b-92a8-7ea0-b985-b6bc5a822d3b
+  program: enterprise_fund
+  recipient: TClub Inc. (Abound)
+  title: Enterprise Fund investment in US-to-India remittance app operator
+  summary: TClub Inc., operator of the Abound US-to-India remittance and rewards application, received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q1 2026.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-04
+  standing: active
+  acquirer: null
+  note: Listed as TClub in SDF's Q1 2026 Quarterly Report (January to March 2026 distribution); TClub Inc. operates the Abound remittance app.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - techcrunch.com/2025/03/27/times-internet-spin-out-abound-raises-14m-to-let-more-indian-americans-send-money-home/
+    - apps.apple.com/us/app/abound-send-money-to-india/id1477331331
+    - joinabound.com/
+  projects: []
+-
+  id: 01a26f4b-93b9-7704-b791-e479620aaadd
+  program: enterprise_fund
+  recipient: Stable Sea
+  title: Enterprise Fund investment in corporate stablecoin treasury platform
+  summary: Corporate stablecoin treasury and off-ramping platform Stable Sea received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q1 2026.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-04
+  standing: active
+  acquirer: null
+  note: Listed as StableSea in SDF's Q1 2026 Quarterly Report (January to March 2026 distribution); individual check size undisclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - stablesea.com/blog/stable-sea-secures-3-5-million-funding-to-provide-global-stablecoin-offramping
+    - stablesea.com/blog/stable-sea-and-dlocal-join-forces-to-power-low-cost-b2b-cross-border-stablecoin-payments
+    - stablesea.com/blog/stable-sea-announces-strategic-relationship-with-wisdomtree-to-bring-tokenized-treasury-access-to-businesses
+    - stablesea.com/blog/stable-sea-expands-wisdomtree-relationship-with-two-new-tokenized-funds-for-business-cash
+    - lumenloop.com/events/building-onchain-capital-stack-sftechweek
+  projects: []
+-
+  id: 01a26f4b-94c9-77a3-a1d6-a16180daeab0
+  program: enterprise_fund
+  recipient: ParaFi Capital
+  title: Enterprise Fund LP commitment to ParaFi Venture Fund
+  summary: The Stellar Development Foundation committed capital to ParaFi Capital's venture fund as an Enterprise Fund limited partner across Q1 and Q2 2026, with SDF's commitment size undisclosed.
+  track: null
+  instrument: fund_lp
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-04
+  standing: active
+  acquirer: null
+  note: Listed under Enterprise Fund Investments as 'ParaFi' in Q1 2026 (with 'Parafi Venture' also in Product and Innovation) and 'ParaFi Venture Fund' in Q2 2026; SDF's commitment size was not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+    - parafi.com/
+    - theblock.co/news/deals/2026-03-23-parafi-raises-125-million-394785
+    - lumenloop.com/news/tokenization-startup-tradable-plans-bring-1-billion-worth
+  projects: []
+-
+  id: 01a26f4b-95dd-75f2-861e-d8a8b2789675
+  program: enterprise_fund
+  recipient: Pantera Capital
+  title: Enterprise Fund LP commitment to Pantera Fund
+  summary: The Stellar Development Foundation made an undisclosed Enterprise Fund limited partner commitment to Pantera Fund, with disbursements recorded in both Q1 2026 and Q2 2026 following a Meridian 2025 ecosystem investment partnership.
+  track: null
+  instrument: fund_lp
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-04
+  standing: active
+  acquirer: null
+  note: Listed as 'Pantera Fund' under Enterprise Fund Investments in both SDF's Q1 2026 (p. 12) and Q2 2026 (p. 10) quarterly reports; commitment size was not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4b4d30bf7f1db5ea5c383a51bff3e3912326a0d.pdf
+    - lumenloop.com/news/blueprint-comes-life-building-future-finance-meridian-2025
+    - panteracapital.com/funds/pantera-fund-v/
+    - lumenloop.com/media/first-future-pantera-pioneered-institutional-blockchain
+  projects: []
+-
+  id: 01a26f4b-96f8-7db2-aed7-56a811eafbde
+  program: enterprise_fund
+  recipient: Keyrock
+  title: Enterprise Fund investment in Keyrock
+  summary: The Stellar Development Foundation made an undisclosed Enterprise Fund investment in digital asset market maker Keyrock during Q1 2026, following an earlier Currency Support loan in Q3 2025.
+  track: core
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-04
+  standing: active
+  acquirer: null
+  note: Listed under Enterprise Fund Investments in SDF's Q1 2026 Quarter in Review (January to March 2026), separate from SDF's Q3 2025 Currency Support loan; amount and terms were not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+    - keyrock.com/keyrock-secures-series-c-funding-from-sc-ventures/
+  projects: []
+-
+  id: 01a26f4b-9808-715d-96bf-aa179fd6b8d1
+  program: enterprise_fund
+  recipient: InvoiceMate Tech
+  title: Enterprise Fund investment in invoice financing and PayFi operator
+  summary: UAE-based invoice financing company InvoiceMate Tech, creator of the DeFa by InvoiceMate PayFi protocol on Stellar, received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q3 2025.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2025-10
+  standing: active
+  acquirer: null
+  note: Disclosed in SDF's Q3 2025 Quarterly Report (July to September 2025 distribution); operates DeFa by InvoiceMate on Stellar.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+    - invoicemate.net/
+    - imdefa.com/
+    - defillama.com/protocol/defa-by-invoicemate
+    - cvlabs.com/press-releases/cv-labs-unveils-elite-global-cohort-transforming-cross-border-finance
+  projects:
+    - defa
+-
   id: 01a26c95-a965-741a-90fa-886104ff7f92
   program: enterprise_fund
   recipient: Onigiri Capital
@@ -198,6 +408,28 @@
     - stellar.org/enterprise-fund/portfolio
   projects: []
 -
+  id: 01a26f4b-9928-7f12-9eea-2442247fc34b
+  program: enterprise_fund
+  recipient: Kira
+  title: Seed round participation in Latin American embedded payments platform
+  summary: The Stellar Development Foundation's Enterprise Fund participated in Miami-based payments startup Kira's $6.7 million seed round in August 2025 to expand stablecoin-powered embedded financial infrastructure across Latin America.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2025-08-26'
+  standing: active
+  acquirer: null
+  note: Part of Kira's $6.7M seed round; listed as Ares/Kira (legal entity Ares Financial Technology, Inc.) in SDF's Q3 2025 report.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+    - prnewswire.com/news-releases/kira-raises-6-7m-to-help-companies-launch-embedded-ai-fintech-products-302538874.html
+    - refreshmiami.com/news/from-stealth-to-6-7m-seed-kira-sets-sights-on-latin-americas-fintech-future/
+    - kirafin.ai/terms-conditions
+    - kirafin.ai/
+  projects:
+    - kira
+-
   id: 01a26beb-b7f9-74b5-aee7-93ec4c56b447
   program: enterprise_fund
   recipient: Archax
@@ -213,6 +445,7 @@
   note: null
   sources:
     - lumenloop.com/news/archax-stellar-cement-strategic-collaboration-tokenised-rwas-2
+    - lumenloop.com/media/coindesk-live-stellar-meridian-2026-day-2?t=2845
   projects:
     - archax
 -
@@ -233,6 +466,114 @@
     - lumenloop.com/news/honeycoin-raises-4-9m-transform-stablecoin-powered-payments
   projects:
     - honeycoin
+-
+  id: 01a26f4b-9a3a-7be2-974a-ec23c419b0ea
+  program: enterprise_fund
+  recipient: Goodwall
+  title: Enterprise Fund investment in youth skills platform
+  summary: Goodwall received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2025, as disclosed in SDF's August 2025 quarterly report.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2025-08
+  standing: active
+  acquirer: null
+  note: Disclosed in SDF's Q2 2025 Quarterly Report (April to June 2025 distribution); individual check size undisclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+    - goodwall.io/about
+    - circle.com/pressroom/goodwall-and-circle-launch-goodforce-a-global-initiative-empowering-youth-with-usdc-to-create-impact-at-scale
+    - eu.vc/p/goodwall-receives-chf-400000-in-fif-growth-funding
+  projects: []
+-
+  id: 01a26f4b-9b49-7c6a-bd4d-33be37f4b30b
+  program: enterprise_fund
+  recipient: Baubap
+  title: Enterprise Fund investment in Mexican digital microlender
+  summary: Mexican digital microlending company Baubap (listed as BBP Baubap) received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2025.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2025-08
+  standing: active
+  acquirer: null
+  note: Listed as BBP Baubap in SDF's Q2 2025 Quarterly Report (April to June 2025 distribution); individual check size undisclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+    - baubap.com/
+    - etherfuse.com/products/fx
+    - financialit.net/news/fundraising-news/mexico-based-microlending-start-baubap-secures-120m-debt-financing
+    - latamlist.com/baubap-secures-23m-credit-facility-from-bbva-spark-and-sixpoint-capital/
+  projects:
+    - baubap
+-
+  id: 01a26f4b-9c57-781b-93e9-751962b3db2c
+  program: enterprise_fund
+  recipient: Akuna Wallet
+  title: Enterprise Fund backing for African creator payment wallet
+  summary: Akuna Wallet received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2025 to support its Stellar-based cross-border payment wallet for African creators.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2025-08
+  standing: active
+  acquirer: null
+  note: Disclosed in SDF's Q2 2025 Quarterly Report (April to June 2025 distribution); individual check size undisclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+    - akunawallet.com/terms
+    - lumenloop.com/news/akuna-wallet-enters-ghana-central-bank-vasp-regulatory
+    - blog.akunawallet.com/multi-currency-accounts-usd-gbp-eur/
+    - lumenloop.com/news/meridian-2026-lisbon-showed-us-future-global-finance-africa
+  projects:
+    - akuna
+-
+  id: 01a26f4b-9d7a-75d6-b587-decc8da78e8a
+  program: enterprise_fund
+  recipient: Montis
+  title: $1M strategic investment in Montis
+  summary: Montis, the digital post-trade and Central Securities Depository subsidiary of Archax Group, received a $1 million strategic investment from SDF in Q1 2025 to build EU-regulated CSD rails for tokenized securities on Stellar.
+  track: core
+  instrument: null
+  amount_usd: 1000000
+  undisclosed: false
+  announced_on: 2025-05
+  standing: active
+  acquirer: null
+  note: Disclosed in Q1 2025 report as a $1M strategic RWA infrastructure investment alongside Archax's separate $4M investment; Montis is Archax Group's dFMI/CSD subsidiary.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+    - montis.digital/about-us
+    - blog.montis.digital/news_and_insights/montis-group-confirms-bank-of-englands-digital-securities-sandbox-application
+    - blog.montis.digital/news_and_insights/sandbox-approval-notice-for-montis-digital-uk-limited
+  projects:
+    - montis
+-
+  id: 01a26f4b-9e8a-74f5-bee8-9bb16a4603d1
+  program: enterprise_fund
+  recipient: Meru
+  title: Enterprise Fund investment in Meru (R3mit Solutions)
+  summary: Meru (operated by R3mit Solutions Inc.) received undisclosed Stellar Enterprise Fund investments in Q1 2025 and Q3 2025 to scale its self-custodial dollar account and stablecoin payment app across Latin America.
+  track: core
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2025-05
+  standing: active
+  acquirer: null
+  note: Disclosed as R3mit in the Q1 2025 Enterprise Fund table and as Meru in the Q3 2025 Enterprise Fund table; amounts were not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf
+    - getmeru.com/terms-and-conditions/
+    - communityfund.stellar.org/submissions/recNGVuHLxCxlKmzw
+    - lumenloop.com/media/lightning-talks-featuring-decaf-meru
+  projects:
+    - meru
 -
   id: 01a26beb-c71b-75b7-9176-b719b1d9b2f4
   program: enterprise_fund
@@ -418,6 +759,29 @@
   projects:
     - shift-markets
 -
+  id: 01a26f4b-a0d9-7be9-b723-e296a95609b4
+  program: enterprise_fund
+  recipient: Kredete Inc
+  title: Enterprise Fund investment in Kredete
+  summary: Kredete Inc received an undisclosed Stellar Enterprise Fund investment in Q3 2024 to expand its stablecoin-powered cross-border payment and credit-building platform for African diaspora and emerging-market users.
+  track: core
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2024-11
+  standing: active
+  acquirer: null
+  note: Disclosed in the Q3 2024 Enterprise Fund lumen distribution table alongside Kredete's October 2024 $2.25M seed round; SDF's check size was not disclosed.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/8102e5b5b83d2c5a4a74c9dd189c892c418961fe.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - kredete.io/blog/announcing-kredetes-225m-raise/
+    - kredete.io/blog/series-a-22m/
+    - kredete.io/blog/kredete-launches-africas-first-stablecoin-backed-credit-card/
+    - lumenloop.com/media/lightning-talks-featuring-ondo-finance-etherfuse-kredete
+  projects:
+    - kredete
+-
   id: 01a26beb-bf93-7f15-a759-821628e11d7d
   program: enterprise_fund
   recipient: CashAbroad
@@ -492,6 +856,73 @@
   projects:
     - etherfuse
 -
+  id: 01a26f4b-a1e9-7c49-87bc-c094b338cc57
+  program: enterprise_fund
+  recipient: HiYield
+  title: $200K Matching Fund investment in HiYield
+  summary: HiYield (built by Lydia Labs) received a $200,000 Matching Fund investment from the Stellar Enterprise Fund in Q2 2024 to expand tokenized real-world asset liquidity and USDC settlement on Stellar.
+  track: matching_fund
+  instrument: null
+  amount_usd: 200000
+  undisclosed: false
+  announced_on: 2024-07
+  standing: active
+  acquirer: null
+  note: Q2 2024 Matching Fund investment; disbursed to operating entity Lydia Labs in the Q2 2024 mandate table.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
+    - veridise.com/audits-archive/company/lydia-labs/hiyield-2024-05-29/
+    - communityfund.stellar.org/submissions/recjwQ8Ebg6OIV4BT
+    - docs.hiyield.xyz/legal-structure
+  projects:
+    - hiyield
+-
+  id: 01a26f4b-a311-74db-9331-25fe710b27c5
+  program: enterprise_fund
+  recipient: DCM Corp Limited
+  title: Enterprise Fund investment in DCM Corp
+  summary: DCM Corp Limited (operating as DCM Systems) received an undisclosed Stellar Enterprise Fund investment in Q2 2024 to support its blockchain-based bank clearing and instant payment infrastructure.
+  track: core
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2024-07
+  standing: active
+  acquirer: null
+  note: Disclosed in the Q2 2024 Enterprise Fund lumen distribution table; DCM Corp Limited operates as DCM Systems (dcm.systems).
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+    - lumenloop.com/news/ukraine-instant-transparent-payment-network-bridging
+    - dcm.systems/privacy-policy/
+    - dcm.systems/blog/dcm-joins-swift-partner-programme/
+  projects:
+    - dcm
+-
+  id: 01a26f4b-a445-7586-b444-8d42eaa0c382
+  program: enterprise_fund
+  recipient: Draper University
+  title: Accelerator partnership and cohort SAFE deployments with Draper University
+  summary: The Stellar Enterprise Fund backed a two-year accelerator partnership with Draper University beginning in May 2024 to incubate up to 80 Stellar and Soroban startups, extending into cohort SAFE deployments reported as DraperFi SAFEs in Q1 2026.
+  track: null
+  instrument: null
+  amount_usd: 2400000
+  undisclosed: false
+  announced_on: '2024-05-14'
+  standing: active
+  acquirer: null
+  note: Two-year accelerator collaboration funded across Q2 2024, Q3 2024, Q1 2025, Q2 2025, Q3 2025, and Q1 2026 (DraperFi SAFEs).
+  sources:
+    - lumenloop.com/news/draper-university-invest-stellar-ecosystem-new-accelerator
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/44f653e2e4a172c56885e7b18d05c688aff7e7f0.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/8102e5b5b83d2c5a4a74c9dd189c892c418961fe.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+    - lumenloop.com/events/fintech-3-0-venture-summit
+  projects: []
+-
   id: 01a26c95-b89f-74b6-af68-fce675ebb73b
   program: enterprise_fund
   recipient: Arf
@@ -528,6 +959,27 @@
     - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
   projects:
     - chipper
+-
+  id: 01a26f4b-35a7-7d4f-aa5d-7a870a98d891
+  program: enterprise_fund
+  recipient: OwlTing Group
+  title: $3M Series C equity investment in OwlTing Group
+  summary: OwlTing Group received a $3 million Series C equity investment from the Stellar Enterprise Fund in Q4 2023 to integrate Stellar USDC into its OwlPay payment infrastructure and expand Asian cross-border payment interoperability.
+  track: core
+  instrument: equity
+  amount_usd: 3000000
+  undisclosed: false
+  announced_on: 2023-11
+  standing: active
+  acquirer: null
+  note: Q4 2023 Series C equity investment paired with a November 2023 commercial agreement; OwlTing later listed on Nasdaq as OWLS in October 2025.
+  sources:
+    - cdn.sanity.io/files/e2r40yh6/production-i18n/638a9ff85575bae3fe1856c06cb9af4c5a202513.pdf
+    - sec.gov/Archives/edgar/data/2025416/000119312526191909/owls-20251231.htm
+    - lumenloop.com/news/owlting-unveils-integration-stellar-support-usdc-stablecoin
+    - sec.gov/Archives/edgar/data/2025416/000119312526421071/owls-ex99_1.htm
+  projects:
+    - owlting
 -
   id: 01a26c95-9cfa-76aa-b91a-30082c05a43c
   program: enterprise_fund
@@ -709,6 +1161,7 @@
   note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
   sources:
     - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
+    - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
   projects:
     - bitwage
 -
@@ -746,6 +1199,7 @@
   note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
   sources:
     - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
+    - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
   projects:
     - afriex
 -
@@ -967,6 +1421,7 @@
     - stellar.org/press/stellar-development-foundation-invests-3-million-in-settle-network
     - stellar.org/enterprise-fund/portfolio
     - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2023?t=967
+    - lumenloop.com/media/growth-stellar-happens-next?t=111
   projects: []
 -
   id: 01a26c95-8374-7c73-ae47-e2bcf7f5bda7
@@ -1004,6 +1459,7 @@
     - stellar.org/enterprise-fund/portfolio
     - lumenloop.com/media/stellar-development-foundation-q2-review?t=91
     - lumenloop.com/media/fireside-chat-denelle-jed?t=786
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2020?t=2258
   projects: []
 -
   id: 01a26c95-b0c4-71a5-86e6-9f803b126aa8
@@ -1022,6 +1478,7 @@
   sources:
     - stellar.org/press/sdf-announces-strategic-investment-in-dstoq
     - stellar.org/enterprise-fund/portfolio
+    - lumenloop.com/media/craig-mc-gregor-dstoq-tokenization-non-currency-assets?t=24
   projects: []
 -
   id: 01a26beb-adc9-7572-9cc7-447b0551ccb4

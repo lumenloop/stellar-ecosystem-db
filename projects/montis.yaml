@@ -1,0 +1,57 @@
+title: Montis
+type: project
+status: unknown
+page: lumenloop.com/projects/montis
+other_names: null
+parent: null
+description: Montis builds regulated securities settlement and depository rails for conventional and tokenized securities, with digital representations on Stellar.
+links:
+  website: []
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: null
+  tags: []
+  operating_region: []
+  based_in: null
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+funding:
+  -
+    id: 01a26f4b-9d7a-75d6-b587-decc8da78e8a
+    program: enterprise_fund
+    recipient: Montis
+    title: $1M strategic investment in Montis
+    summary: Montis, the digital post-trade and Central Securities Depository subsidiary of Archax Group, received a $1 million strategic investment from SDF in Q1 2025 to build EU-regulated CSD rails for tokenized securities on Stellar.
+    track: core
+    instrument: null
+    amount_usd: 1000000
+    undisclosed: false
+    announced_on: 2025-05
+    standing: active
+    acquirer: null
+    note: Disclosed in Q1 2025 report as a $1M strategic RWA infrastructure investment alongside Archax's separate $4M investment; Montis is Archax Group's dFMI/CSD subsidiary.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/fdbbdd6293ccee3862c7d830af4dc76772cb0757.pdf
+      - montis.digital/about-us
+      - blog.montis.digital/news_and_insights/montis-group-confirms-bank-of-englands-digital-securities-sandbox-application
+      - blog.montis.digital/news_and_insights/sandbox-approval-notice-for-montis-digital-uk-limited
+parts: []
+relations: []

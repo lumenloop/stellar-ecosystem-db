@@ -43,6 +43,26 @@ mainnet:
   audits: []
 is_scf: false
 scf: null
-funding: []
+funding:
+  -
+    id: 01a26f4b-9c57-781b-93e9-751962b3db2c
+    program: enterprise_fund
+    recipient: Akuna Wallet
+    title: Enterprise Fund backing for African creator payment wallet
+    summary: Akuna Wallet received an undisclosed Enterprise Fund investment from the Stellar Development Foundation during Q2 2025 to support its Stellar-based cross-border payment wallet for African creators.
+    track: null
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2025-08
+    standing: active
+    acquirer: null
+    note: Disclosed in SDF's Q2 2025 Quarterly Report (April to June 2025 distribution); individual check size undisclosed.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/a66315c421f88c4ba1dea6d7fc0014e45ce46632.pdf
+      - akunawallet.com/terms
+      - lumenloop.com/news/akuna-wallet-enters-ghana-central-bank-vasp-regulatory
+      - blog.akunawallet.com/multi-currency-accounts-usd-gbp-eur/
+      - lumenloop.com/news/meridian-2026-lisbon-showed-us-future-global-finance-africa
 parts: []
 relations: []

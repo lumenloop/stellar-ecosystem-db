@@ -1,0 +1,59 @@
+title: Kredete
+type: project
+status: unknown
+page: lumenloop.com/projects/kredete
+other_names: null
+parent: null
+description: Kredete builds stablecoin payments and credit for Africans at home and abroad, including a stablecoin-backed credit card launched with Stellar, Visa and Rain across more than 40 African countries.
+links:
+  website: []
+  x: []
+  github: []
+  discord: []
+  telegram: []
+  reddit: []
+  medium: []
+  youtube: []
+  linkedin: []
+  farcaster: []
+  docs: []
+  blog: []
+  other: []
+  instagram: []
+  tiktok: []
+  linktree: []
+attributes:
+  category: null
+  tags: []
+  operating_region: []
+  based_in: null
+images: null
+mainnet:
+  tokens: []
+  audits: []
+is_scf: false
+scf: null
+funding:
+  -
+    id: 01a26f4b-a0d9-7be9-b723-e296a95609b4
+    program: enterprise_fund
+    recipient: Kredete Inc
+    title: Enterprise Fund investment in Kredete
+    summary: Kredete Inc received an undisclosed Stellar Enterprise Fund investment in Q3 2024 to expand its stablecoin-powered cross-border payment and credit-building platform for African diaspora and emerging-market users.
+    track: core
+    instrument: null
+    amount_usd: null
+    undisclosed: true
+    announced_on: 2024-11
+    standing: active
+    acquirer: null
+    note: Disclosed in the Q3 2024 Enterprise Fund lumen distribution table alongside Kredete's October 2024 $2.25M seed round; SDF's check size was not disclosed.
+    sources:
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/8102e5b5b83d2c5a4a74c9dd189c892c418961fe.pdf
+      - cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf
+      - kredete.io/blog/announcing-kredetes-225m-raise/
+      - kredete.io/blog/series-a-22m/
+      - kredete.io/blog/kredete-launches-africas-first-stablecoin-backed-credit-card/
+      - lumenloop.com/media/lightning-talks-featuring-ondo-finance-etherfuse-kredete
+parts: []
+relations: []

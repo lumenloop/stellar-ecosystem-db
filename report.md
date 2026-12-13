@@ -4,9 +4,9 @@
 
 | Metric | Count |
 |--------|------:|
-| Exported projects | **966** |
+| Exported projects | **970** |
 | SCF-funded projects | 730 |
-| Community projects | 236 |
+| Community projects | 240 |
 
 dropped_wire_keys: 0
 
@@ -14,41 +14,41 @@ dropped_wire_keys: 0
 
 | Field | Count | Coverage |
 |-------|------:|---------:|
-| description | 966/966 | 100.0% |
-| website | 842/966 | 87.2% |
-| x | 703/966 | 72.8% |
-| github | 652/966 | 67.5% |
-| discord | 214/966 | 22.2% |
-| telegram | 165/966 | 17.1% |
-| reddit | 15/966 | 1.6% |
-| medium | 2/966 | 0.2% |
-| youtube | 176/966 | 18.2% |
-| linkedin | 455/966 | 47.1% |
-| farcaster | 0/966 | 0.0% |
-| docs | 141/966 | 14.6% |
-| blog | 283/966 | 29.3% |
-| other | 18/966 | 1.9% |
-| instagram | 109/966 | 11.3% |
-| tiktok | 23/966 | 2.4% |
-| linktree | 5/966 | 0.5% |
-| category | 966/966 | 100.0% |
-| tags | 966/966 | 100.0% |
-| operating_region | 850/966 | 88.0% |
-| based_in | 855/966 | 88.5% |
+| description | 970/970 | 100.0% |
+| website | 842/970 | 86.8% |
+| x | 703/970 | 72.5% |
+| github | 652/970 | 67.2% |
+| discord | 214/970 | 22.1% |
+| telegram | 165/970 | 17.0% |
+| reddit | 15/970 | 1.5% |
+| medium | 2/970 | 0.2% |
+| youtube | 176/970 | 18.1% |
+| linkedin | 455/970 | 46.9% |
+| farcaster | 0/970 | 0.0% |
+| docs | 141/970 | 14.5% |
+| blog | 283/970 | 29.2% |
+| other | 18/970 | 1.9% |
+| instagram | 109/970 | 11.2% |
+| tiktok | 23/970 | 2.4% |
+| linktree | 5/970 | 0.5% |
+| category | 966/970 | 99.6% |
+| tags | 966/970 | 99.6% |
+| operating_region | 850/970 | 87.6% |
+| based_in | 857/970 | 88.4% |
 
 ## Enrichment vs SCF Airtable
 
-Per-project comparison of our **966** projects (incl. **232** community projects not in SCF) against **741** in SCF Airtable:
+Per-project comparison of our **970** projects (incl. **236** community projects not in SCF) against **741** in SCF Airtable:
 
 | Field | We Added | We Modified |
 |-------|------:|------:|
-| description | +293 | 673 |
+| description | +297 | 673 |
 | website | +260 | 582 |
 | github | +294 | 358 |
 | x | +413 | 290 |
 | linkedin | +249 | 206 |
 | discord | +116 | 98 |
-| based_in | +377 | 478 |
+| based_in | +379 | 478 |
 | telegram | +165 | 0 |
 | reddit | +15 | 0 |
 | medium | +2 | 0 |
@@ -82,8 +82,8 @@ Of **730** SCF-funded projects:
 | Period | GitHub | Twitter |
 |--------|------:|--------:|
 | Tracked projects | 564 | 513 |
-| Active last week | 183 | 177 |
-| Active last month | 263 | 224 |
+| Active last week | 182 | 177 |
+| Active last month | 263 | 223 |
 | Active last 3 months | 345 | 315 |
 | Active last year | 442 | 405 |
 
@@ -113,12 +113,12 @@ Of **730** SCF-funded projects:
 
 ## Funding Beyond SCF
 
-**61** records, **42** of them linked to an exported project.
+**92** records, **62** of them linked to an exported project.
 
 | Program | Records | Linked | Disclosed (USD) | Undisclosed |
 |---------|------:|------:|------:|------:|
-| Stellar Enterprise Fund | 57 | 39 | 127,915,000 | 23 |
-| SDF grant | 1 | 0 | 0 | 1 |
-| SDF operational treasury | 1 | 1 | 0 | 1 |
-| SDF Assets and Liquidity | 2 | 2 | 10,000,000 | 1 |
+| Stellar Enterprise Fund | 78 | 52 | 134,515,000 | 40 |
+| SDF grant | 8 | 5 | 500,000 | 7 |
+| SDF operational treasury | 2 | 2 | 20,000,000 | 1 |
+| SDF Assets and Liquidity | 4 | 3 | 30,000,000 | 2 |
 
