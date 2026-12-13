@@ -34,6 +34,7 @@ attributes:
     - Wallets
   operating_region:
     - Global
+    - Latin America
   based_in: United States
 images:
   icon: https://media.lumenloop.com/projects/vibrant/apple_touch.png

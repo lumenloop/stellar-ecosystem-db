@@ -1,6 +1,6 @@
 title: Haven
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/haven
 other_names: null
 parent: null
@@ -33,6 +33,7 @@ attributes:
     - Wallets
   operating_region:
     - Global
+    - Latin America
   based_in: Brazil
 images:
   logo: https://media.lumenloop.com/projects/01a252a7-2cb6-7e2b-a544-73fa6a76023c/logo/891bceb089fdc2b7/2026-12-07T22-39-53-198Z-d0f7c10349777757.png
