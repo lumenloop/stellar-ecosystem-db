@@ -2,12 +2,13 @@
   id: 01a26c95-8601-7607-8d90-a2da5ddc7e41
   program: sdf_grant
   recipient: SatoshiPay
-  title: Research and development grant
+  title: R&D grant for Pendulum
+  summary: The Stellar Development Foundation awarded an undisclosed research and development grant to SatoshiPay in June 2021 to build the Pendulum smart-contract network linking Stellar fiat assets to DeFi.
   track: rnd
   instrument: grant
   amount_usd: null
   undisclosed: true
-  announced_on: 2021-06
+  announced_on: '2021-06-06'
   standing: active
   acquirer: null
   note: To start work on the Pendulum network.

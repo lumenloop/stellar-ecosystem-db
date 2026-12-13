@@ -47,12 +47,13 @@ funding:
     id: 01a26beb-c4b0-7ee2-ae8d-1aa92ed3180e
     program: enterprise_fund
     recipient: OkHi
-    title: Co-investment with CV VC
+    title: Enterprise Fund co-investment with CV VC
+    summary: The Stellar Enterprise Fund co-invested alongside CV VC in OkHi, an African smart addressing and proof-of-address verification platform for banks and fintechs.
     track: null
     instrument: equity
     amount_usd: null
     undisclosed: true
-    announced_on: null
+    announced_on: '2026-06-18'
     standing: active
     acquirer: null
     note: Co-invested with CV VC.

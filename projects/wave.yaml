@@ -45,12 +45,13 @@ funding:
     id: 01a26beb-a18c-7270-ba64-a6ee42aef957
     program: enterprise_fund
     recipient: Wave
-    title: Investment
+    title: $5M Enterprise Fund investment
+    summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in African mobile money platform Wave in October 2022 to expand low-cost digital financial services.
     track: core
     instrument: null
     amount_usd: 5000000
     undisclosed: false
-    announced_on: 2022-10
+    announced_on: '2022-10-24'
     standing: active
     acquirer: null
     note: null

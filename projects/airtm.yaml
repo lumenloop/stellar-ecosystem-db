@@ -53,12 +53,13 @@ funding:
     id: 01a26beb-8829-724d-9b87-df3e8542848f
     program: enterprise_fund
     recipient: Airtm
-    title: Follow-on investment
+    title: Enterprise Fund follow-on investment in Airtm
+    summary: The Stellar Development Foundation disclosed a follow-on Enterprise Fund investment in digital wallet and payments platform Airtm during its Q2 2023 quarterly review, expanding on its $15 million May 2021 backing.
     track: core
     instrument: null
     amount_usd: 1250000
     undisclosed: false
-    announced_on: '2023'
+    announced_on: 2023-07
     standing: active
     acquirer: null
     note: Reinvestment named on the Q2 2023 quarterly review.
@@ -68,12 +69,13 @@ funding:
     id: 01a26beb-85bc-7266-abea-a5bec2dd1aa5
     program: enterprise_fund
     recipient: Airtm
-    title: Investment
+    title: $15M Enterprise Fund investment in Airtm
+    summary: The Stellar Development Foundation invested $15 million from its Enterprise Fund in Mexico City-based digital wallet and P2P exchange Airtm in May 2021 to fund its integration with Stellar.
     track: core
     instrument: null
     amount_usd: 15000000
     undisclosed: false
-    announced_on: 2021-05
+    announced_on: '2021-05-25'
     standing: active
     acquirer: null
     note: SDF's largest ecosystem investment at the time.

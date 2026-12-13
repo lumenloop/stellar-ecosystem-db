@@ -51,8 +51,9 @@ funding:
   -
     id: 01a26beb-ab5d-74cb-9332-5e0eb684b257
     program: enterprise_fund
-    recipient: Chipper
-    title: Investment
+    recipient: Chipper Cash
+    title: $5M Enterprise Fund Investment in Chipper Cash
+    summary: The Stellar Development Foundation invested $5 million through the Enterprise Fund in African payments platform Chipper Cash in Q4 2024 to support Stellar-powered cash-in and cash-out rails.
     track: core
     instrument: null
     amount_usd: 5000000

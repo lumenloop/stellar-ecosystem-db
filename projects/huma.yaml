@@ -57,30 +57,16 @@ scf:
   total_paid_usd: 50000
 funding:
   -
-    id: 01a26beb-b313-7aeb-8686-8cf2ba6385d3
-    program: sdf_assets_liquidity
-    recipient: Huma
-    title: Arf RWA tranche
-    track: null
-    instrument: asset_allocation
-    amount_usd: 10000000
-    undisclosed: false
-    announced_on: 2024-09
-    standing: active
-    acquirer: null
-    note: $10M into the Arf real-world-asset yield tranche on Huma.
-    sources:
-      - lumenloop.com/news/tokenized-rwa-platform-huma-finance-gets-38m-investment
-  -
     id: 01a26beb-b086-7590-abaa-41da2303b4ae
     program: enterprise_fund
     recipient: Huma
-    title: Investment in 00 Holdings (Arf and Huma)
+    title: $1M Enterprise Fund investment in 00 Holdings (Arf and Huma)
+    summary: The Stellar Development Foundation invested $1 million from its Enterprise Fund in Q3 2024 into 00 Holdings, the parent company formed by the merger of Huma Finance and Arf, to expand tokenized PayFi assets on Stellar.
     track: core
     instrument: null
     amount_usd: 1000000
     undisclosed: false
-    announced_on: '2024'
+    announced_on: '2024-11-07'
     standing: active
     acquirer: null
     note: Q3 2024, into 00 Holdings, the holding company of the merged Arf and Huma.
@@ -88,5 +74,21 @@ funding:
       - stellar.org/enterprise-fund/portfolio
       - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
       - theblock.co/post/288869
+  -
+    id: 01a26beb-b313-7aeb-8686-8cf2ba6385d3
+    program: sdf_assets_liquidity
+    recipient: Huma
+    title: $10M Arf RWA yield tranche allocation
+    summary: The Stellar Development Foundation allocated $10 million in September 2024 to the yield-bearing Arf real-world-asset tranche on Huma Finance to expand PayFi liquidity on Stellar's Soroban network.
+    track: null
+    instrument: asset_allocation
+    amount_usd: 10000000
+    undisclosed: false
+    announced_on: '2024-09-11'
+    standing: active
+    acquirer: null
+    note: $10M into the Arf real-world-asset yield tranche on Huma.
+    sources:
+      - lumenloop.com/news/tokenized-rwa-platform-huma-finance-gets-38m-investment
 parts: []
 relations: []

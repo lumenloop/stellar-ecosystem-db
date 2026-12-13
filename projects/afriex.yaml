@@ -50,12 +50,13 @@ funding:
     id: 01a26beb-9a01-7978-9037-0f3a4fe6e4db
     program: enterprise_fund
     recipient: Afriex
-    title: Matching Fund investment
+    title: Matching Fund investment in Afriex
+    summary: The Stellar Development Foundation backed African remittance platform Afriex in March 2022 as one of the first four investments from its $30 million Enterprise Fund Matching Fund.
     track: matching_fund
     instrument: equity
     amount_usd: null
     undisclosed: true
-    announced_on: 2022-03
+    announced_on: '2022-03-15'
     standing: active
     acquirer: null
     note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.

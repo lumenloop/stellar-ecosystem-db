@@ -2,7 +2,8 @@
   id: 01a26beb-d8bb-7c47-a604-d7a5db18f75b
   program: enterprise_fund
   recipient: Pontoro
-  title: Investment
+  title: Enterprise Fund Investment in Pontoro
+  summary: The Stellar Development Foundation invested an undisclosed amount in Pontoro through the Enterprise Fund to support tokenized liquidity infrastructure for private market funds on Stellar.
   track: null
   instrument: null
   amount_usd: null
@@ -19,7 +20,8 @@
   id: 01a26beb-db3b-7a7b-aa2e-fb92efadffed
   program: enterprise_fund
   recipient: Marketnode
-  title: Strategic investment
+  title: Strategic Investment in Marketnode for Asia-Pacific Tokenized RWAs
+  summary: The Stellar Development Foundation announced an undisclosed strategic investment in Marketnode at Meridian 2026 to expand institutional tokenized fund and credit distribution on Stellar across Asia-Pacific.
   track: null
   instrument: null
   amount_usd: null
@@ -34,26 +36,11 @@
   projects:
     - marketnode
 -
-  id: 01a26c95-a6e0-73f2-b1b8-235ea3a4fe85
-  program: enterprise_fund
-  recipient: FGV Capital
-  title: Fund LP commitment
-  track: null
-  instrument: fund_lp
-  amount_usd: null
-  undisclosed: true
-  announced_on: 2026-10
-  standing: active
-  acquirer: null
-  note: Backed an oversubscribed $35M fund.
-  sources:
-    - lumenloop.com/media/coindesk-live-stellar-meridian-2026?t=453
-  projects: []
--
   id: 01a26beb-d625-768d-9226-6f68832cbaa7
   program: enterprise_fund
   recipient: Kaiko
-  title: Series B extension
+  title: Strategic Participation in Kaiko Series B Extension
+  summary: The Stellar Development Foundation participated via the Enterprise Fund in Kaiko's S&P Global-led strategic investment that extended Kaiko's Series B to $110 million total.
   track: null
   instrument: null
   amount_usd: null
@@ -67,10 +54,66 @@
   projects:
     - kaiko
 -
+  id: 01a26c95-a6e0-73f2-b1b8-235ea3a4fe85
+  program: enterprise_fund
+  recipient: FGV Capital
+  title: LP Commitment to FGV Capital $35M Fund II
+  summary: The Stellar Development Foundation committed an undisclosed amount as a limited partner in FGV Capital's oversubscribed $35 million Fund II backing early-stage fintech, financial access, and AI startups.
+  track: null
+  instrument: fund_lp
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2026-08
+  standing: active
+  acquirer: null
+  note: Backed an oversubscribed $35M fund.
+  sources:
+    - lumenloop.com/media/coindesk-live-stellar-meridian-2026?t=453
+  projects: []
+-
+  id: 01a26beb-c20d-7e9c-abe3-3f21049b4822
+  program: enterprise_fund
+  recipient: Turnstay
+  title: Enterprise Fund co-investment with CV VC
+  summary: The Stellar Enterprise Fund co-invested alongside CV VC in South African travel payments startup TurnStay to expand stablecoin-settled cross-border travel payments in Africa.
+  track: null
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2026-06-18'
+  standing: active
+  acquirer: null
+  note: Co-invested with CV VC.
+  sources:
+    - lumenloop.com/media/stellar-x-cv-labs-founders-funds
+    - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
+  projects:
+    - turnstay
+-
+  id: 01a26beb-c4b0-7ee2-ae8d-1aa92ed3180e
+  program: enterprise_fund
+  recipient: OkHi
+  title: Enterprise Fund co-investment with CV VC
+  summary: The Stellar Enterprise Fund co-invested alongside CV VC in OkHi, an African smart addressing and proof-of-address verification platform for banks and fintechs.
+  track: null
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2026-06-18'
+  standing: active
+  acquirer: null
+  note: Co-invested with CV VC.
+  sources:
+    - lumenloop.com/media/stellar-x-cv-labs-founders-funds
+    - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
+  projects:
+    - okhi
+-
   id: 01a26beb-d379-7918-bbe0-fd6f9a1ea9d3
   program: enterprise_fund
   recipient: Ascend
-  title: Strategic investment
+  title: $1M Strategic Investment in Ascend for Compliant RWA Credit
+  summary: The Stellar Development Foundation made a $1 million direct strategic investment in Ascend, built by PSG Digital Labs, to deploy compliant ERC-3643 credit infrastructure for tokenized real-world assets on Stellar.
   track: null
   instrument: null
   amount_usd: 1000000
@@ -87,7 +130,8 @@
   id: 01a26beb-cc1b-7536-bfc4-911454326271
   program: enterprise_fund
   recipient: Normal Finance
-  title: Strategic investment
+  title: Strategic Investment in Normal Finance
+  summary: The Stellar Development Foundation co-led an undisclosed strategic investment in Normal Finance at a $4 million valuation through the Enterprise Fund to scale its self-custodial investing and savings app on Stellar.
   track: null
   instrument: null
   amount_usd: null
@@ -104,7 +148,8 @@
   id: 01a26beb-cea7-709e-9d7f-e15904bd15b8
   program: enterprise_fund
   recipient: Splyce Finance
-  title: Strategic investment
+  title: Strategic Investment in Splyce Finance Fixed-Rate RWA Credit
+  summary: The Stellar Development Foundation joined the Sui and Solana foundations in an undisclosed strategic round for Splyce Finance to build fixed-rate onchain credit markets for tokenized real-world assets.
   track: null
   instrument: null
   amount_usd: null
@@ -121,7 +166,8 @@
   id: 01a26beb-d114-731f-afe2-024a5d427894
   program: enterprise_fund
   recipient: Cashlink
-  title: Strategic stake
+  title: Strategic Equity Stake in Cashlink Technologies
+  summary: The Stellar Development Foundation acquired an undisclosed strategic equity stake in German regulated crypto securities registrar Cashlink Technologies to advance tokenized European capital market infrastructure on Stellar.
   track: null
   instrument: equity
   amount_usd: null
@@ -135,14 +181,32 @@
   projects:
     - cashlink
 -
+  id: 01a26c95-a965-741a-90fa-886104ff7f92
+  program: enterprise_fund
+  recipient: Onigiri Capital
+  title: Onigiri Capital fund commitment
+  summary: The Stellar Enterprise Fund made an undisclosed fund commitment to Onigiri Capital, a $50 million blockchain venture fund launched by Credit Saison's Saison Capital in September 2025.
+  track: null
+  instrument: fund_lp
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2025-09
+  standing: active
+  acquirer: null
+  note: On the Enterprise Fund portfolio page; a Credit Saison fund.
+  sources:
+    - stellar.org/enterprise-fund/portfolio
+  projects: []
+-
   id: 01a26beb-b7f9-74b5-aee7-93ec4c56b447
   program: enterprise_fund
   recipient: Archax
-  title: Strategic investment
+  title: $4M Strategic Investment in Archax Group
+  summary: The Stellar Development Foundation invested $4 million in UK-regulated digital asset exchange Archax Group to scale institutional real-world asset tokenization on Stellar.
   track: null
   instrument: null
-  amount_usd: null
-  undisclosed: true
+  amount_usd: 4000000
+  undisclosed: false
   announced_on: 2025-08
   standing: active
   acquirer: null
@@ -154,8 +218,9 @@
 -
   id: 01a26beb-c9c2-7926-994c-8c408a6e77f1
   program: enterprise_fund
-  recipient: Honeycoin
-  title: Seed investment
+  recipient: HoneyCoin
+  title: Seed Investment in HoneyCoin
+  summary: The Stellar Development Foundation participated via the Enterprise Fund in HoneyCoin's $4.9 million seed round to expand stablecoin-powered cross-border payment rails across Africa and global markets.
   track: null
   instrument: null
   amount_usd: null
@@ -171,12 +236,13 @@
 -
   id: 01a26beb-c71b-75b7-9176-b719b1d9b2f4
   program: enterprise_fund
-  recipient: Coca
-  title: Strategic investment
+  recipient: COCA
+  title: $1M Series A Strategic Investment in COCA
+  summary: The Stellar Development Foundation led COCA's Series A strategic round with a $1 million Enterprise Fund investment to expand non-custodial stablecoin card payments and Stellar integrations.
   track: null
   instrument: null
-  amount_usd: null
-  undisclosed: true
+  amount_usd: 1000000
+  undisclosed: false
   announced_on: 2025-03
   standing: active
   acquirer: null
@@ -188,10 +254,64 @@
   projects:
     - coca
 -
+  id: 01a26beb-e561-7345-9e95-407e432adc54
+  program: enterprise_fund
+  recipient: Alfred
+  title: $150K Matching Fund investment
+  summary: The Stellar Development Foundation invested $150,000 from its Matching Fund in Latin American payments startup Alfred during Q4 2024 to expand USDC on- and off-ramps across the region.
+  track: matching_fund
+  instrument: equity
+  amount_usd: 150000
+  undisclosed: false
+  announced_on: '2025-02-04'
+  standing: active
+  acquirer: null
+  note: Named on the Q4 2024 quarterly review.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
+  projects:
+    - alfred
+-
+  id: 01a26c95-a1ee-7b93-ae5f-e06d4a8394ff
+  program: enterprise_fund
+  recipient: Atlas
+  title: $250K Matching Fund investment
+  summary: The Stellar Development Foundation invested $250,000 from its Matching Fund in Atlas (Atlas Web3 Abundance) during Q4 2024 to streamline rental payments and property management with USDC on Stellar.
+  track: matching_fund
+  instrument: equity
+  amount_usd: 250000
+  undisclosed: false
+  announced_on: '2025-02-04'
+  standing: active
+  acquirer: null
+  note: Named on the Q4 2024 quarterly review.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
+  projects: []
+-
+  id: 01a26beb-9ef8-7ad0-95da-3fcba616a381
+  program: enterprise_fund
+  recipient: Cedar Money
+  title: Seed round participation ($9.9M round)
+  summary: The Stellar Enterprise Fund participated in Cedar Money's $9.9 million seed round in January 2025 to scale stablecoin-settled cross-border B2B payments across emerging markets.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2025-01-30'
+  standing: active
+  acquirer: null
+  note: On the Enterprise Fund portfolio page (#18).
+  sources:
+    - stellar.org/enterprise-fund/portfolio
+  projects:
+    - cedar
+-
   id: 01a26beb-ba5d-70d4-8df2-ece0add71b48
   program: enterprise_fund
   recipient: Sentora
-  title: Investment
+  title: Enterprise Fund Investment in Sentora
+  summary: The Stellar Development Foundation backed institutional DeFi curator Sentora through the Enterprise Fund in 2025, with disbursement recorded under merger entity Trident Digital in Q3 2025.
   track: null
   instrument: null
   amount_usd: null
@@ -208,7 +328,8 @@
   id: 01a26beb-bcf9-793b-b834-6edd25000285
   program: enterprise_fund
   recipient: VNX
-  title: Investment
+  title: Enterprise Fund Investment in VNX
+  summary: The Stellar Development Foundation invested an undisclosed amount in regulated stablecoin and precious-metals issuer VNX through the Enterprise Fund in Q2 2025.
   track: null
   instrument: null
   amount_usd: null
@@ -222,10 +343,141 @@
   projects:
     - vnx
 -
+  id: 01a26c95-a473-70a4-9971-c658057294b8
+  program: enterprise_fund
+  recipient: Nomyx
+  title: $250K Matching Fund investment
+  summary: The Stellar Development Foundation invested $250,000 from its Matching Fund in real-world asset tokenization platform Nomyx in Q4 2024 as part of its $1.75 million seed round.
+  track: matching_fund
+  instrument: equity
+  amount_usd: 250000
+  undisclosed: false
+  announced_on: 2024-12
+  standing: active
+  acquirer: null
+  note: Named on the Q4 2024 quarterly review.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
+  projects: []
+-
+  id: 01a26beb-b086-7590-abaa-41da2303b4ae
+  program: enterprise_fund
+  recipient: Huma
+  title: $1M Enterprise Fund investment in 00 Holdings (Arf and Huma)
+  summary: The Stellar Development Foundation invested $1 million from its Enterprise Fund in Q3 2024 into 00 Holdings, the parent company formed by the merger of Huma Finance and Arf, to expand tokenized PayFi assets on Stellar.
+  track: core
+  instrument: null
+  amount_usd: 1000000
+  undisclosed: false
+  announced_on: '2024-11-07'
+  standing: active
+  acquirer: null
+  note: Q3 2024, into 00 Holdings, the holding company of the merged Arf and Huma.
+  sources:
+    - stellar.org/enterprise-fund/portfolio
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
+    - theblock.co/post/288869
+  projects:
+    - huma
+-
+  id: 01a26beb-e2e2-7204-96b8-7a5a28091a2f
+  program: enterprise_fund
+  recipient: Blaze
+  title: $250K Matching Fund investment
+  summary: The Stellar Development Foundation invested $250,000 from its Matching Fund in Blaze during Q3 2024 to support USDC-based global payments on Stellar.
+  track: matching_fund
+  instrument: equity
+  amount_usd: 250000
+  undisclosed: false
+  announced_on: '2024-11-07'
+  standing: active
+  acquirer: null
+  note: Named on the Q3 2024 quarterly review.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
+  projects:
+    - blaze
+-
+  id: 01a26beb-a67d-7d10-b8c5-af2fe4a2b4b6
+  program: enterprise_fund
+  recipient: Shift Markets
+  title: $4M Series A Lead Investment in Shift Markets
+  summary: The Stellar Development Foundation led Shift Markets' Series A round with a $4 million Enterprise Fund investment to accelerate SaaS infrastructure bringing foreign exchange markets onchain.
+  track: core
+  instrument: null
+  amount_usd: 4000000
+  undisclosed: false
+  announced_on: 2024-11
+  standing: active
+  acquirer: null
+  note: SDF led the round; named on the Q3 2024 quarterly review.
+  sources:
+    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
+    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024?t=1110
+  projects:
+    - shift-markets
+-
+  id: 01a26beb-bf93-7f15-a759-821628e11d7d
+  program: enterprise_fund
+  recipient: CashAbroad
+  title: Enterprise Fund investment
+  summary: CashAbroad was featured as a Stellar Enterprise Fund portfolio company at Meridian 2024 for its stablecoin trade finance and supplier payments platform serving Latin American importers.
+  track: null
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: 2024-10
+  standing: active
+  acquirer: null
+  note: An Enterprise Fund portfolio company on the Meridian 2024 panel.
+  sources:
+    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024
+    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024?t=0
+  projects:
+    - cashabroad
+-
+  id: 01a26c95-9f7f-7993-a2f4-f307c16b3d1a
+  program: enterprise_fund
+  recipient: Aku Fintech
+  title: $1.25M Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $1.25 million from its Enterprise Fund in Nigerian digital bank and payments provider Aku Fintech during Q2 2024 to expand financial inclusion.
+  track: core
+  instrument: null
+  amount_usd: 1250000
+  undisclosed: false
+  announced_on: '2024-07-31'
+  standing: active
+  acquirer: null
+  note: A tier-two microfinance bank licensed in Nigeria.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
+  projects: []
+-
+  id: 01a26c95-b609-7566-ac20-1fa6b6311a67
+  program: enterprise_fund
+  recipient: Puntored
+  title: $3.75M Enterprise Fund investment
+  summary: The Stellar Development Foundation invested in Colombian payment network Puntored from its Enterprise Fund in 2024 ($3.75 million in SDF's Q2 2024 report; $2 million reported in September 2024 press) to add Stellar cross-border remittances.
+  track: core
+  instrument: null
+  amount_usd: 3750000
+  undisclosed: false
+  announced_on: '2024-07-31'
+  standing: active
+  acquirer: null
+  note: SDF's Q2 2024 review gives $3.75M, matching that quarter's $7.8M total; press reported $2M.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
+    - lumenloop.com/news/puntored-raises-2m-stellar-development-foundation
+  projects:
+    - puntored
+-
   id: 01a26beb-a8f3-74e1-80e9-bea067f6fe1e
   program: enterprise_fund
   recipient: Etherfuse
-  title: Seed investment
+  title: $200K Seed Investment in Etherfuse
+  summary: The Stellar Development Foundation invested $200,000 through the Enterprise Fund in Etherfuse's $3 million seed round to support tokenized sovereign government bonds on Stellar.
   track: core
   instrument: null
   amount_usd: 200000
@@ -240,29 +492,29 @@
   projects:
     - etherfuse
 -
-  id: 01a26beb-a67d-7d10-b8c5-af2fe4a2b4b6
+  id: 01a26c95-b89f-74b6-af68-fce675ebb73b
   program: enterprise_fund
-  recipient: Shift Markets
-  title: Investment
+  recipient: Arf
+  title: $1M Enterprise Fund equity investment
+  summary: The Stellar Development Foundation made a $1 million Enterprise Fund equity investment in Arf in Q1 2024, shortly before Arf merged with Huma Finance, to expand Stellar USDC usage in cross-border settlement.
   track: core
-  instrument: null
-  amount_usd: 4000000
+  instrument: equity
+  amount_usd: 1000000
   undisclosed: false
-  announced_on: '2024'
+  announced_on: '2024-04-30'
   standing: active
   acquirer: null
-  note: SDF led the round; named on the Q3 2024 quarterly review.
+  note: Q1 2024, before Arf merged with Huma.
   sources:
-    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
-    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024?t=1110
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2024?t=775
   projects:
-    - shift-markets
+    - arf
 -
   id: 01a26beb-ab5d-74cb-9332-5e0eb684b257
   program: enterprise_fund
-  recipient: Chipper
-  title: Investment
+  recipient: Chipper Cash
+  title: $5M Enterprise Fund Investment in Chipper Cash
+  summary: The Stellar Development Foundation invested $5 million through the Enterprise Fund in African payments platform Chipper Cash in Q4 2024 to support Stellar-powered cash-in and cash-out rails.
   track: core
   instrument: null
   amount_usd: 5000000
@@ -277,169 +529,33 @@
   projects:
     - chipper
 -
-  id: 01a26beb-b086-7590-abaa-41da2303b4ae
+  id: 01a26c95-9cfa-76aa-b91a-30082c05a43c
   program: enterprise_fund
-  recipient: Huma
-  title: Investment in 00 Holdings (Arf and Huma)
-  track: core
-  instrument: null
-  amount_usd: 1000000
-  undisclosed: false
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: Q3 2024, into 00 Holdings, the holding company of the merged Arf and Huma.
-  sources:
-    - stellar.org/enterprise-fund/portfolio
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
-    - theblock.co/post/288869
-  projects:
-    - huma
--
-  id: 01a26beb-bf93-7f15-a759-821628e11d7d
-  program: enterprise_fund
-  recipient: CashAbroad
-  title: Investment
-  track: null
-  instrument: null
-  amount_usd: null
-  undisclosed: true
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: An Enterprise Fund portfolio company on the Meridian 2024 panel.
-  sources:
-    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024
-    - lumenloop.com/media/meet-stellar-portfolio-companies-meridian-2024?t=0
-  projects:
-    - cashabroad
--
-  id: 01a26beb-e2e2-7204-96b8-7a5a28091a2f
-  program: enterprise_fund
-  recipient: Blaze
-  title: Matching Fund investment
+  recipient: Credora
+  title: $500K Matching Fund investment
+  summary: The Stellar Development Foundation invested $500,000 from its Matching Fund in private credit ratings platform Credora in Q3 2023; Credora was later acquired by oracle provider RedStone in September 2025.
   track: matching_fund
   instrument: equity
-  amount_usd: 250000
+  amount_usd: 500000
   undisclosed: false
-  announced_on: '2024'
+  announced_on: '2023-10-30'
   standing: active
   acquirer: null
-  note: Named on the Q3 2024 quarterly review.
+  note: A Matching Fund follow-on. Credora was later acquired by RedStone; no stake in RedStone is recorded.
   sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2024?t=904
-  projects:
-    - blaze
--
-  id: 01a26beb-e561-7345-9e95-407e432adc54
-  program: enterprise_fund
-  recipient: Alfred
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: Named on the Q4 2024 quarterly review.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
-  projects:
-    - alfred
--
-  id: 01a26c95-9f7f-7993-a2f4-f307c16b3d1a
-  program: enterprise_fund
-  recipient: Aku Fintech
-  title: Investment
-  track: core
-  instrument: null
-  amount_usd: 1250000
-  undisclosed: false
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: A tier-two microfinance bank licensed in Nigeria.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2023?t=967
   projects: []
--
-  id: 01a26c95-a1ee-7b93-ae5f-e06d4a8394ff
-  program: enterprise_fund
-  recipient: Atlas
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: Named on the Q4 2024 quarterly review.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
-  projects: []
--
-  id: 01a26c95-a473-70a4-9971-c658057294b8
-  program: enterprise_fund
-  recipient: Nomyx
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: Named on the Q4 2024 quarterly review.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q4-2024?t=1058
-  projects: []
--
-  id: 01a26c95-b609-7566-ac20-1fa6b6311a67
-  program: enterprise_fund
-  recipient: Puntored
-  title: Investment
-  track: core
-  instrument: null
-  amount_usd: 3750000
-  undisclosed: false
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: SDF's Q2 2024 review gives $3.75M, matching that quarter's $7.8M total; press reported $2M.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q2-2024?t=1093
-    - lumenloop.com/news/puntored-raises-2m-stellar-development-foundation
-  projects:
-    - puntored
--
-  id: 01a26c95-b89f-74b6-af68-fce675ebb73b
-  program: enterprise_fund
-  recipient: Arf
-  title: Equity investment
-  track: core
-  instrument: equity
-  amount_usd: 1000000
-  undisclosed: false
-  announced_on: '2024'
-  standing: active
-  acquirer: null
-  note: Q1 2024, before Arf merged with Huma.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2024?t=775
-  projects:
-    - arf
 -
   id: 01a26beb-8829-724d-9b87-df3e8542848f
   program: enterprise_fund
   recipient: Airtm
-  title: Follow-on investment
+  title: Enterprise Fund follow-on investment in Airtm
+  summary: The Stellar Development Foundation disclosed a follow-on Enterprise Fund investment in digital wallet and payments platform Airtm during its Q2 2023 quarterly review, expanding on its $15 million May 2021 backing.
   track: core
   instrument: null
   amount_usd: 1250000
   undisclosed: false
-  announced_on: '2023'
+  announced_on: 2023-07
   standing: active
   acquirer: null
   note: Reinvestment named on the Q2 2023 quarterly review.
@@ -448,168 +564,16 @@
   projects:
     - airtm
 -
-  id: 01a26c95-9a8d-7e37-a061-419e3cd99f18
-  program: enterprise_fund
-  recipient: Latamex
-  title: Investment
-  track: core
-  instrument: null
-  amount_usd: 3000000
-  undisclosed: false
-  announced_on: '2023'
-  standing: active
-  acquirer: null
-  note: Paid out in tranches; the last in Q3 2023.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2023?t=967
-  projects: []
--
-  id: 01a26c95-9cfa-76aa-b91a-30082c05a43c
-  program: enterprise_fund
-  recipient: Credora
-  title: Follow-on investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: 500000
-  undisclosed: false
-  announced_on: '2023'
-  standing: active
-  acquirer: null
-  note: A Matching Fund follow-on. Credora was later acquired by RedStone; no stake in RedStone is recorded.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2023?t=967
-  projects: []
--
-  id: 01a26beb-a18c-7270-ba64-a6ee42aef957
-  program: enterprise_fund
-  recipient: Wave
-  title: Investment
-  track: core
-  instrument: null
-  amount_usd: 5000000
-  undisclosed: false
-  announced_on: 2022-10
-  standing: active
-  acquirer: null
-  note: null
-  sources:
-    - lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-5
-    - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
-  projects:
-    - wave
--
-  id: 01a26beb-b592-79f7-b2d0-3c521d98ecfb
-  program: enterprise_fund
-  recipient: Arf
-  title: Seed investment
-  track: core
-  instrument: null
-  amount_usd: null
-  undisclosed: true
-  announced_on: 2022-10
-  standing: active
-  acquirer: null
-  note: Part of a $13M seed round; Arf later merged with Huma.
-  sources:
-    - lumenloop.com/news/arf-raises-13m-investors-including-circle-ventures-hard
-  projects:
-    - arf
--
-  id: 01a26beb-9c78-7571-8b4d-17253c6be884
-  program: enterprise_fund
-  recipient: Stablecorp
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: 300000
-  undisclosed: false
-  announced_on: 2022-07
-  standing: active
-  acquirer: null
-  note: null
-  sources:
-    - lumenloop.com/news/stellar-development-foundation-q2-2022-review
-    - lumenloop.com/media/stellar-development-foundation-quarter-review-q2-2022?t=1025
-  projects:
-    - stablecorp
--
-  id: 01a26beb-950c-75b8-b278-36407fba9a50
-  program: enterprise_fund
-  recipient: Bitwage
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: 2022-03
-  standing: active
-  acquirer: null
-  note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
-  sources:
-    - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
-  projects:
-    - bitwage
--
-  id: 01a26beb-9773-7435-9dbb-0aa7bb9442a5
-  program: enterprise_fund
-  recipient: Trace
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: 2022-03
-  standing: active
-  acquirer: null
-  note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
-  sources:
-    - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
-    - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
-  projects:
-    - trace
--
-  id: 01a26beb-9a01-7978-9037-0f3a4fe6e4db
-  program: enterprise_fund
-  recipient: Afriex
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: 2022-03
-  standing: active
-  acquirer: null
-  note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
-  sources:
-    - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
-  projects:
-    - afriex
--
-  id: 01a26c95-97c6-7866-a531-f5879d36c5f3
-  program: enterprise_fund
-  recipient: Techstars
-  title: Payments accelerator co-investment
-  track: null
-  instrument: fund_lp
-  amount_usd: null
-  undisclosed: true
-  announced_on: 2022-03
-  standing: active
-  acquirer: null
-  note: Co-invested with MoneyGram in a Techstars payments accelerator program.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2023?t=711
-  projects: []
--
   id: 01a26beb-8d2d-778d-a990-f8633bba636d
   program: enterprise_fund
   recipient: Securrency
-  title: Investment
+  title: Enterprise Fund investment in Securrency
+  summary: The Stellar Development Foundation invested in institutional tokenization platform Securrency in Q3 2022 through its Enterprise Fund; DTCC later acquired Securrency in December 2023 and rebranded it as DTCC Digital Assets.
   track: core
   instrument: null
   amount_usd: 5000000
   undisclosed: false
-  announced_on: '2022'
+  announced_on: '2022-10-31'
   standing: exited
   acquirer: DTCC
   note: Named on the Q3 2022 quarterly review; Securrency was acquired by DTCC in 2023.
@@ -622,12 +586,13 @@
   id: 01a26beb-8fb6-7039-b946-00b3f084ac60
   program: enterprise_fund
   recipient: DFS Ventures
-  title: Accelerator fund commitment
+  title: Enterprise Fund commitment to DFS Lab Stellar Africa Fund I
+  summary: The Stellar Development Foundation backed DFS Lab (now DFS Ventures) through its Enterprise Fund in Q3 2022 to anchor the DFS Lab Stellar Africa Fund I for early-stage African startups building on Stellar.
   track: null
   instrument: fund_lp
   amount_usd: 2000000
   undisclosed: false
-  announced_on: '2022'
+  announced_on: '2022-10-31'
   standing: active
   acquirer: null
   note: Into an accelerator fund through DFS Labs, named on the Q3 2022 quarterly review.
@@ -637,31 +602,16 @@
   projects:
     - dfs-ventures
 -
-  id: 01a26c95-8d7f-7f56-8031-75bf970f0765
-  program: enterprise_fund
-  recipient: FanVestor
-  title: Matching Fund investment
-  track: matching_fund
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: '2022'
-  standing: active
-  acquirer: null
-  note: One of the Matching Fund's first four investments, which totalled $1.5M.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
-  projects: []
--
   id: 01a26c95-9001-7fbf-9e59-6afb550ce3c3
   program: enterprise_fund
   recipient: NetXD
-  title: Investment
+  title: $10M Enterprise Fund investment in NetXD
+  summary: The Stellar Development Foundation invested $10 million from its Enterprise Fund in NetXD Inc. in 2022 to build asset securitization and digital asset custody capabilities on Stellar.
   track: core
   instrument: null
   amount_usd: 10000000
   undisclosed: false
-  announced_on: '2022'
+  announced_on: '2022-10-28'
   standing: active
   acquirer: null
   note: Made in Q2 2022 and named in Q3 2022 after a rebrand.
@@ -670,15 +620,53 @@
     - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
   projects: []
 -
+  id: 01a26beb-b592-79f7-b2d0-3c521d98ecfb
+  program: enterprise_fund
+  recipient: Arf
+  title: Seed round participation ($13M round)
+  summary: The Stellar Development Foundation participated in Arf's $13 million seed equity and debt round in October 2022 to fund USDC-based working capital credit lines for cross-border payment firms.
+  track: core
+  instrument: null
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-10-26'
+  standing: active
+  acquirer: null
+  note: Part of a $13M seed round; Arf later merged with Huma.
+  sources:
+    - lumenloop.com/news/arf-raises-13m-investors-including-circle-ventures-hard
+  projects:
+    - arf
+-
+  id: 01a26beb-a18c-7270-ba64-a6ee42aef957
+  program: enterprise_fund
+  recipient: Wave
+  title: $5M Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in African mobile money platform Wave in October 2022 to expand low-cost digital financial services.
+  track: core
+  instrument: null
+  amount_usd: 5000000
+  undisclosed: false
+  announced_on: '2022-10-24'
+  standing: active
+  acquirer: null
+  note: null
+  sources:
+    - lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-5
+    - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
+  projects:
+    - wave
+-
   id: 01a26c95-92aa-72d6-9a88-f5e4c5903b69
   program: enterprise_fund
   recipient: Stax
-  title: Matching Fund investment
+  title: $500K Matching Fund investment in Stax (Hover Developer Services)
+  summary: The Stellar Development Foundation invested $500,000 from its Matching Fund in September 2022 into Hover Developer Services, Inc. (Stax) to add a non-custodial Stellar USDC wallet to its African USSD payments app; Stax ceased operations in mid-2023.
   track: matching_fund
   instrument: equity
   amount_usd: 500000
   undisclosed: false
-  announced_on: '2022'
+  announced_on: '2022-09-16'
   standing: active
   acquirer: null
   note: Named on the Q3 2022 quarterly review.
@@ -687,10 +675,138 @@
     - lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022?t=804
   projects: []
 -
+  id: 01a26beb-9c78-7571-8b4d-17253c6be884
+  program: enterprise_fund
+  recipient: Stablecorp
+  title: $300K Matching Fund investment
+  summary: The Stellar Development Foundation invested $300,000 from its Matching Fund in Canadian stablecoin issuer Stablecorp in Q2 2022 to bring bank-backed Canadian dollar stablecoin flows onto Stellar.
+  track: matching_fund
+  instrument: equity
+  amount_usd: 300000
+  undisclosed: false
+  announced_on: '2022-07-25'
+  standing: active
+  acquirer: null
+  note: null
+  sources:
+    - lumenloop.com/news/stellar-development-foundation-q2-2022-review
+    - lumenloop.com/media/stellar-development-foundation-quarter-review-q2-2022?t=1025
+  projects:
+    - stablecorp
+-
+  id: 01a26beb-950c-75b8-b278-36407fba9a50
+  program: enterprise_fund
+  recipient: Bitwage
+  title: Matching Fund investment (inaugural cohort)
+  summary: The Stellar Development Foundation backed crypto payroll provider Bitwage in March 2022 as part of the inaugural $1.5 million Matching Fund cohort; Bitwage was acquired by Paystand in November 2025.
+  track: matching_fund
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-03-15'
+  standing: active
+  acquirer: null
+  note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
+  sources:
+    - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
+  projects:
+    - bitwage
+-
+  id: 01a26beb-9773-7435-9dbb-0aa7bb9442a5
+  program: enterprise_fund
+  recipient: Trace Finance
+  title: Matching Fund investment ($4.3M seed round)
+  summary: The Stellar Development Foundation invested in Brazilian cross-border payments startup Trace Finance in March 2022 as part of the inaugural Matching Fund cohort and Trace's $4.3 million seed round.
+  track: matching_fund
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-03-15'
+  standing: active
+  acquirer: null
+  note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
+  sources:
+    - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
+    - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
+  projects:
+    - trace
+-
+  id: 01a26beb-9a01-7978-9037-0f3a4fe6e4db
+  program: enterprise_fund
+  recipient: Afriex
+  title: Matching Fund investment in Afriex
+  summary: The Stellar Development Foundation backed African remittance platform Afriex in March 2022 as one of the first four investments from its $30 million Enterprise Fund Matching Fund.
+  track: matching_fund
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-03-15'
+  standing: active
+  acquirer: null
+  note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.
+  sources:
+    - lumenloop.com/news/stellar-development-foundation-launches-30-million-fund
+  projects:
+    - afriex
+-
+  id: 01a26c95-8d7f-7f56-8031-75bf970f0765
+  program: enterprise_fund
+  recipient: FanVestor
+  title: Matching Fund investment in FanVestor
+  summary: The Stellar Development Foundation backed creator crowdfunding and NFT platform FanVestor in March 2022 as one of the first four investments from its $30 million Matching Fund.
+  track: matching_fund
+  instrument: equity
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-03-15'
+  standing: active
+  acquirer: null
+  note: One of the Matching Fund's first four investments, which totalled $1.5M.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
+  projects: []
+-
+  id: 01a26c95-97c6-7866-a531-f5879d36c5f3
+  program: enterprise_fund
+  recipient: Techstars
+  title: Techstars Payments accelerator co-investment with MoneyGram
+  summary: The Stellar Development Foundation partnered with MoneyGram International and Techstars in March 2022 to co-back a three-year payments accelerator targeting blockchain and fintech startups focused on Latin America.
+  track: null
+  instrument: fund_lp
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2022-03-11'
+  standing: active
+  acquirer: null
+  note: Co-invested with MoneyGram in a Techstars payments accelerator program.
+  sources:
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2023?t=711
+  projects: []
+-
+  id: 01a26beb-8ab0-7753-ba33-7596672ba0c0
+  program: enterprise_fund
+  recipient: Bitt
+  title: $5M Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in Bitt in late 2021 to support digital currency infrastructure for central banks and financial institutions.
+  track: core
+  instrument: null
+  amount_usd: 5000000
+  undisclosed: false
+  announced_on: '2022-01-25'
+  standing: active
+  acquirer: null
+  note: Named on the Q4 2021 quarterly review.
+  sources:
+    - stellar.org/enterprise-fund/portfolio
+    - lumenloop.com/media/stellar-development-foundation-q4-2021-review?t=0
+  projects:
+    - bitt
+-
   id: 01a26c95-953d-7b74-9bf6-b00d546bc25b
   program: enterprise_fund
   recipient: Abed Ventures
-  title: Accelerator fund commitment
+  title: Enterprise Fund commitment to Abed Ventures
+  summary: The Stellar Development Foundation committed capital from its Enterprise Fund in 2022 to Abed Ventures, a Caribbean-focused early-stage investment vehicle backing regional founders.
   track: null
   instrument: fund_lp
   amount_usd: 1500000
@@ -706,12 +822,13 @@
   id: 01a26beb-833b-7056-98e7-b26343a09410
   program: enterprise_fund
   recipient: Tala
-  title: Series E
+  title: $40M Enterprise Fund Series E investment in Tala
+  summary: The Stellar Development Foundation invested $40 million from its Enterprise Fund in emerging-markets fintech Tala in October 2021 as part of Tala's $145 million Series E round to expand Stellar-based digital banking services.
   track: core
   instrument: equity
   amount_usd: 40000000
   undisclosed: false
-  announced_on: 2021-10
+  announced_on: '2021-10-14'
   standing: active
   acquirer: null
   note: SDF's part of a $145M Series E.
@@ -724,7 +841,8 @@
   id: 01a26beb-928a-775f-aeff-d4f56096dc07
   program: enterprise_fund
   recipient: Rehive
-  title: Investment
+  title: $750K Enterprise Fund investment in Rehive
+  summary: The Stellar Development Foundation invested $750,000 from its Enterprise Fund in white-label fintech infrastructure provider Rehive in October 2021 to support Stellar wallet and payment app launches.
   track: core
   instrument: null
   amount_usd: 750000
@@ -742,12 +860,13 @@
   id: 01a26beb-85bc-7266-abea-a5bec2dd1aa5
   program: enterprise_fund
   recipient: Airtm
-  title: Investment
+  title: $15M Enterprise Fund investment in Airtm
+  summary: The Stellar Development Foundation invested $15 million from its Enterprise Fund in Mexico City-based digital wallet and P2P exchange Airtm in May 2021 to fund its integration with Stellar.
   track: core
   instrument: null
   amount_usd: 15000000
   undisclosed: false
-  announced_on: 2021-05
+  announced_on: '2021-05-25'
   standing: active
   acquirer: null
   note: SDF's largest ecosystem investment at the time.
@@ -759,13 +878,14 @@
 -
   id: 01a26beb-a416-7bd5-a22b-a34bf8c570fa
   program: enterprise_fund
-  recipient: Tribal
-  title: Investment
+  recipient: Tribal Credit
+  title: $3M Enterprise Fund Series A investment in Tribal Credit
+  summary: The Stellar Development Foundation invested $3 million from its Enterprise Fund in Tribal Credit in April 2021 to fund Stellar-based B2B cross-border payment products for Latin American SMBs; Mexican neobank Klar acquired Tribal's assets in December 2024.
   track: core
   instrument: equity
   amount_usd: 3000000
   undisclosed: false
-  announced_on: 2021-04
+  announced_on: '2021-04-21'
   standing: active
   acquirer: null
   note: null
@@ -775,33 +895,33 @@
   projects:
     - tribal
 -
-  id: 01a26beb-8ab0-7753-ba33-7596672ba0c0
+  id: 01a26c95-b376-740b-85d1-c92b9c389173
   program: enterprise_fund
-  recipient: Bitt
-  title: Investment
+  recipient: DSTOQ
+  title: Q1 2021 Enterprise Fund follow-on investment
+  summary: The Stellar Development Foundation made an undisclosed Q1 2021 Enterprise Fund follow-on investment in DSTOQ, separate from its initial $715,000 backing in February 2020.
   track: core
   instrument: null
-  amount_usd: 5000000
-  undisclosed: false
-  announced_on: '2021'
+  amount_usd: null
+  undisclosed: true
+  announced_on: '2021-04-13'
   standing: active
   acquirer: null
-  note: Named on the Q4 2021 quarterly review.
+  note: A Q1 2021 follow-on to the 2020 investment; its amount was not disclosed.
   sources:
-    - stellar.org/enterprise-fund/portfolio
-    - lumenloop.com/media/stellar-development-foundation-q4-2021-review?t=0
-  projects:
-    - bitt
+    - lumenloop.com/media/stellar-development-foundation-q1-2021-review?t=75
+  projects: []
 -
   id: 01a26c95-8ae2-7993-a75c-c5f0657c1771
   program: enterprise_fund
   recipient: Cowrie Integrated Systems
-  title: Investment
+  title: $750K Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $750,000 from its Enterprise Fund in Cowrie Integrated Systems in March 2021 to expand cross-border payment corridors across Africa, starting with Nigeria.
   track: core
   instrument: null
   amount_usd: 750000
   undisclosed: false
-  announced_on: '2021'
+  announced_on: '2021-03-15'
   standing: active
   acquirer: null
   note: Named on the Q1 2021 quarterly review; initial focus on Nigeria.
@@ -813,12 +933,13 @@
   id: 01a26c95-ae44-7f09-aabb-a6bf5989ccce
   program: enterprise_fund
   recipient: Wyre
-  title: Investment
+  title: $5M Series B2 Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in Wyre in January 2021 to bring payment APIs and Stellar USDC ramps to the network; Wyre wound down in June 2023.
   track: core
   instrument: null
   amount_usd: 5000000
   undisclosed: false
-  announced_on: '2021'
+  announced_on: '2021-01-26'
   standing: wound_down
   acquirer: null
   note: Bolt's $1.5B acquisition, announced Apr 2022, was terminated Sep 2022; Wyre wound down Jun 2023.
@@ -829,48 +950,35 @@
     - lumenloop.com/media/stellar-development-foundation-quarter-review-q1-2022?t=836
   projects: []
 -
-  id: 01a26c95-b376-740b-85d1-c92b9c389173
+  id: 01a26c95-abd8-7a05-b0bd-117fcf2a94b8
   program: enterprise_fund
-  recipient: DSTOQ
-  title: Follow-on investment
+  recipient: Settle Network
+  title: $3M Enterprise Fund investment in Settle Network
+  summary: The Stellar Development Foundation invested up to $3 million paid in lumens (XLM) from its Enterprise Fund into Argentina-based Settle Network in December 2020 to scale Latin American stablecoin and fiat-ramp infrastructure.
   track: core
   instrument: null
-  amount_usd: null
-  undisclosed: true
-  announced_on: '2021'
-  standing: active
-  acquirer: null
-  note: A Q1 2021 follow-on to the 2020 investment; its amount was not disclosed.
-  sources:
-    - lumenloop.com/media/stellar-development-foundation-q1-2021-review?t=75
-  projects: []
--
-  id: 01a26c95-b0c4-71a5-86e6-9f803b126aa8
-  program: enterprise_fund
-  recipient: DSTOQ
-  title: Investment
-  track: core
-  instrument: null
-  amount_usd: 715000
+  amount_usd: 3000000
   undisclosed: false
-  announced_on: 2020-03
+  announced_on: '2020-12-17'
   standing: active
   acquirer: null
-  note: Paid in lumens; the first Enterprise Fund investment.
+  note: Up to $3M paid in XLM; the last tranche was paid in Q3 2023 under its Latamex brand.
   sources:
-    - stellar.org/press/sdf-announces-strategic-investment-in-dstoq
+    - stellar.org/press/stellar-development-foundation-invests-3-million-in-settle-network
     - stellar.org/enterprise-fund/portfolio
+    - lumenloop.com/media/stellar-development-foundation-quarterly-review-q3-2023?t=967
   projects: []
 -
   id: 01a26c95-8374-7c73-ae47-e2bcf7f5bda7
   program: enterprise_fund
   recipient: SatoshiPay
-  title: Investment
+  title: $550K Enterprise Fund convertible loan
+  summary: The Stellar Development Foundation invested $550,000 in lumens via convertible loan notes in SatoshiPay in May 2020 to support its B2B cross-border payments expansion.
   track: core
   instrument: null
   amount_usd: 550000
   undisclosed: false
-  announced_on: '2020'
+  announced_on: '2020-05-28'
   standing: active
   acquirer: null
   note: Named on the Q2 2020 quarterly review; its wallet is listed as Solar Wallet.
@@ -882,12 +990,13 @@
   id: 01a26c95-8877-71f0-957d-091b9cfabde4
   program: enterprise_fund
   recipient: Abra
-  title: Investment
+  title: $5M Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in Abra in May 2020 to integrate Stellar as a backend for crypto banking and global financial services.
   track: core
   instrument: null
   amount_usd: 5000000
   undisclosed: false
-  announced_on: '2020'
+  announced_on: '2020-05-06'
   standing: active
   acquirer: null
   note: The Enterprise Fund's second investment.
@@ -897,27 +1006,29 @@
     - lumenloop.com/media/fireside-chat-denelle-jed?t=786
   projects: []
 -
-  id: 01a26beb-9ef8-7ad0-95da-3fcba616a381
+  id: 01a26c95-b0c4-71a5-86e6-9f803b126aa8
   program: enterprise_fund
-  recipient: CEDAR
-  title: Investment
-  track: null
+  recipient: DSTOQ
+  title: $715K Enterprise Fund investment
+  summary: The Stellar Development Foundation invested $715,000 in lumens in DSTOQ Group AG in February 2020 as the Stellar Enterprise Fund's first investment.
+  track: core
   instrument: null
-  amount_usd: null
-  undisclosed: true
-  announced_on: null
+  amount_usd: 715000
+  undisclosed: false
+  announced_on: '2020-02-26'
   standing: active
   acquirer: null
-  note: On the Enterprise Fund portfolio page (#18).
+  note: Paid in lumens; the first Enterprise Fund investment.
   sources:
+    - stellar.org/press/sdf-announces-strategic-investment-in-dstoq
     - stellar.org/enterprise-fund/portfolio
-  projects:
-    - cedar
+  projects: []
 -
   id: 01a26beb-adc9-7572-9cc7-447b0551ccb4
   program: enterprise_fund
   recipient: Bitwave
-  title: Investment
+  title: Enterprise Fund investment
+  summary: The Stellar Enterprise Fund holds an undisclosed investment in enterprise digital asset accounting and payments platform Bitwave, separate from Bitwave's $150,000 in Stellar Community Fund grants.
   track: null
   instrument: null
   amount_usd: null
@@ -930,71 +1041,3 @@
     - stellar.org/enterprise-fund/portfolio
   projects:
     - bitwave
--
-  id: 01a26beb-c20d-7e9c-abe3-3f21049b4822
-  program: enterprise_fund
-  recipient: Turnstay
-  title: Co-investment with CV VC
-  track: null
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: null
-  standing: active
-  acquirer: null
-  note: Co-invested with CV VC.
-  sources:
-    - lumenloop.com/media/stellar-x-cv-labs-founders-funds
-    - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
-  projects:
-    - turnstay
--
-  id: 01a26beb-c4b0-7ee2-ae8d-1aa92ed3180e
-  program: enterprise_fund
-  recipient: OkHi
-  title: Co-investment with CV VC
-  track: null
-  instrument: equity
-  amount_usd: null
-  undisclosed: true
-  announced_on: null
-  standing: active
-  acquirer: null
-  note: Co-invested with CV VC.
-  sources:
-    - lumenloop.com/media/stellar-x-cv-labs-founders-funds
-    - lumenloop.com/media/stellar-x-cv-labs-founders-funds?t=868
-  projects:
-    - okhi
--
-  id: 01a26c95-a965-741a-90fa-886104ff7f92
-  program: enterprise_fund
-  recipient: Onigiri Capital
-  title: Fund commitment
-  track: null
-  instrument: fund_lp
-  amount_usd: null
-  undisclosed: true
-  announced_on: null
-  standing: active
-  acquirer: null
-  note: On the Enterprise Fund portfolio page; a Credit Saison fund.
-  sources:
-    - stellar.org/enterprise-fund/portfolio
-  projects: []
--
-  id: 01a26c95-abd8-7a05-b0bd-117fcf2a94b8
-  program: enterprise_fund
-  recipient: Settle Network
-  title: Investment
-  track: core
-  instrument: null
-  amount_usd: 3000000
-  undisclosed: false
-  announced_on: null
-  standing: active
-  acquirer: null
-  note: null
-  sources:
-    - stellar.org/enterprise-fund/portfolio
-  projects: []

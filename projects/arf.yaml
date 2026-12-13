@@ -49,12 +49,13 @@ funding:
     id: 01a26c95-b89f-74b6-af68-fce675ebb73b
     program: enterprise_fund
     recipient: Arf
-    title: Equity investment
+    title: $1M Enterprise Fund equity investment
+    summary: The Stellar Development Foundation made a $1 million Enterprise Fund equity investment in Arf in Q1 2024, shortly before Arf merged with Huma Finance, to expand Stellar USDC usage in cross-border settlement.
     track: core
     instrument: equity
     amount_usd: 1000000
     undisclosed: false
-    announced_on: '2024'
+    announced_on: '2024-04-30'
     standing: active
     acquirer: null
     note: Q1 2024, before Arf merged with Huma.
@@ -64,12 +65,13 @@ funding:
     id: 01a26beb-b592-79f7-b2d0-3c521d98ecfb
     program: enterprise_fund
     recipient: Arf
-    title: Seed investment
+    title: Seed round participation ($13M round)
+    summary: The Stellar Development Foundation participated in Arf's $13 million seed equity and debt round in October 2022 to fund USDC-based working capital credit lines for cross-border payment firms.
     track: core
     instrument: null
     amount_usd: null
     undisclosed: true
-    announced_on: 2022-10
+    announced_on: '2022-10-26'
     standing: active
     acquirer: null
     note: Part of a $13M seed round; Arf later merged with Huma.

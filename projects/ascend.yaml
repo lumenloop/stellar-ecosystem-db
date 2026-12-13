@@ -47,7 +47,8 @@ funding:
     id: 01a26beb-d379-7918-bbe0-fd6f9a1ea9d3
     program: enterprise_fund
     recipient: Ascend
-    title: Strategic investment
+    title: $1M Strategic Investment in Ascend for Compliant RWA Credit
+    summary: The Stellar Development Foundation made a $1 million direct strategic investment in Ascend, built by PSG Digital Labs, to deploy compliant ERC-3643 credit infrastructure for tokenized real-world assets on Stellar.
     track: null
     instrument: null
     amount_usd: 1000000

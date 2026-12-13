@@ -46,7 +46,8 @@ funding:
     id: 01a26beb-d8bb-7c47-a604-d7a5db18f75b
     program: enterprise_fund
     recipient: Pontoro
-    title: Investment
+    title: Enterprise Fund Investment in Pontoro
+    summary: The Stellar Development Foundation invested an undisclosed amount in Pontoro through the Enterprise Fund to support tokenized liquidity infrastructure for private market funds on Stellar.
     track: null
     instrument: null
     amount_usd: null

@@ -46,12 +46,13 @@ funding:
     id: 01a26beb-8ab0-7753-ba33-7596672ba0c0
     program: enterprise_fund
     recipient: Bitt
-    title: Investment
+    title: $5M Enterprise Fund investment
+    summary: The Stellar Development Foundation invested $5 million from its Enterprise Fund in Bitt in late 2021 to support digital currency infrastructure for central banks and financial institutions.
     track: core
     instrument: null
     amount_usd: 5000000
     undisclosed: false
-    announced_on: '2021'
+    announced_on: '2022-01-25'
     standing: active
     acquirer: null
     note: Named on the Q4 2021 quarterly review.

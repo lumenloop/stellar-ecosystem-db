@@ -47,12 +47,13 @@ funding:
     id: 01a26beb-a67d-7d10-b8c5-af2fe4a2b4b6
     program: enterprise_fund
     recipient: Shift Markets
-    title: Investment
+    title: $4M Series A Lead Investment in Shift Markets
+    summary: The Stellar Development Foundation led Shift Markets' Series A round with a $4 million Enterprise Fund investment to accelerate SaaS infrastructure bringing foreign exchange markets onchain.
     track: core
     instrument: null
     amount_usd: 4000000
     undisclosed: false
-    announced_on: '2024'
+    announced_on: 2024-11
     standing: active
     acquirer: null
     note: SDF led the round; named on the Q3 2024 quarterly review.

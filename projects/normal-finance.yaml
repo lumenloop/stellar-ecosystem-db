@@ -68,7 +68,8 @@ funding:
     id: 01a26beb-cc1b-7536-bfc4-911454326271
     program: enterprise_fund
     recipient: Normal Finance
-    title: Strategic investment
+    title: Strategic Investment in Normal Finance
+    summary: The Stellar Development Foundation co-led an undisclosed strategic investment in Normal Finance at a $4 million valuation through the Enterprise Fund to scale its self-custodial investing and savings app on Stellar.
     track: null
     instrument: null
     amount_usd: null

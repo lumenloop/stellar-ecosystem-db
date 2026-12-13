@@ -51,7 +51,8 @@ funding:
     id: 01a26beb-bcf9-793b-b834-6edd25000285
     program: enterprise_fund
     recipient: VNX
-    title: Investment
+    title: Enterprise Fund Investment in VNX
+    summary: The Stellar Development Foundation invested an undisclosed amount in regulated stablecoin and precious-metals issuer VNX through the Enterprise Fund in Q2 2025.
     track: null
     instrument: null
     amount_usd: null

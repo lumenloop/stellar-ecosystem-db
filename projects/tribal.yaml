@@ -45,13 +45,14 @@ funding:
   -
     id: 01a26beb-a416-7bd5-a22b-a34bf8c570fa
     program: enterprise_fund
-    recipient: Tribal
-    title: Investment
+    recipient: Tribal Credit
+    title: $3M Enterprise Fund Series A investment in Tribal Credit
+    summary: The Stellar Development Foundation invested $3 million from its Enterprise Fund in Tribal Credit in April 2021 to fund Stellar-based B2B cross-border payment products for Latin American SMBs; Mexican neobank Klar acquired Tribal's assets in December 2024.
     track: core
     instrument: equity
     amount_usd: 3000000
     undisclosed: false
-    announced_on: 2021-04
+    announced_on: '2021-04-21'
     standing: active
     acquirer: null
     note: null

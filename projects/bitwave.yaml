@@ -63,7 +63,8 @@ funding:
     id: 01a26beb-adc9-7572-9cc7-447b0551ccb4
     program: enterprise_fund
     recipient: Bitwave
-    title: Investment
+    title: Enterprise Fund investment
+    summary: The Stellar Enterprise Fund holds an undisclosed investment in enterprise digital asset accounting and payments platform Bitwave, separate from Bitwave's $150,000 in Stellar Community Fund grants.
     track: null
     instrument: null
     amount_usd: null

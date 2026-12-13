@@ -48,13 +48,14 @@ funding:
   -
     id: 01a26beb-9ef8-7ad0-95da-3fcba616a381
     program: enterprise_fund
-    recipient: CEDAR
-    title: Investment
+    recipient: Cedar Money
+    title: Seed round participation ($9.9M round)
+    summary: The Stellar Enterprise Fund participated in Cedar Money's $9.9 million seed round in January 2025 to scale stablecoin-settled cross-border B2B payments across emerging markets.
     track: null
     instrument: null
     amount_usd: null
     undisclosed: true
-    announced_on: null
+    announced_on: '2025-01-30'
     standing: active
     acquirer: null
     note: On the Enterprise Fund portfolio page (#18).

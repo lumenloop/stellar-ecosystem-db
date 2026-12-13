@@ -83,7 +83,7 @@ Of **730** SCF-funded projects:
 |--------|------:|--------:|
 | Tracked projects | 564 | 513 |
 | Active last week | 183 | 176 |
-| Active last month | 263 | 224 |
+| Active last month | 263 | 223 |
 | Active last 3 months | 345 | 315 |
 | Active last year | 442 | 405 |
 
@@ -113,11 +113,11 @@ Of **730** SCF-funded projects:
 
 ## Funding Beyond SCF
 
-**62** records, **42** of them linked to an exported project.
+**61** records, **42** of them linked to an exported project.
 
 | Program | Records | Linked | Disclosed (USD) | Undisclosed |
 |---------|------:|------:|------:|------:|
-| Stellar Enterprise Fund | 58 | 39 | 125,265,000 | 28 |
+| Stellar Enterprise Fund | 57 | 39 | 127,915,000 | 23 |
 | SDF grant | 1 | 0 | 0 | 1 |
 | SDF operational treasury | 1 | 1 | 0 | 1 |
 | SDF Assets and Liquidity | 2 | 2 | 10,000,000 | 1 |

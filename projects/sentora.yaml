@@ -45,7 +45,8 @@ funding:
     id: 01a26beb-ba5d-70d4-8df2-ece0add71b48
     program: enterprise_fund
     recipient: Sentora
-    title: Investment
+    title: Enterprise Fund Investment in Sentora
+    summary: The Stellar Development Foundation backed institutional DeFi curator Sentora through the Enterprise Fund in 2025, with disbursement recorded under merger entity Trident Digital in Q3 2025.
     track: null
     instrument: null
     amount_usd: null

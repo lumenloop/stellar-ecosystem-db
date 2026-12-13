@@ -50,13 +50,14 @@ funding:
   -
     id: 01a26beb-9773-7435-9dbb-0aa7bb9442a5
     program: enterprise_fund
-    recipient: Trace
-    title: Matching Fund investment
+    recipient: Trace Finance
+    title: Matching Fund investment ($4.3M seed round)
+    summary: The Stellar Development Foundation invested in Brazilian cross-border payments startup Trace Finance in March 2022 as part of the inaugural Matching Fund cohort and Trace's $4.3 million seed round.
     track: matching_fund
     instrument: equity
     amount_usd: null
     undisclosed: true
-    announced_on: 2022-03
+    announced_on: '2022-03-15'
     standing: active
     acquirer: null
     note: Matching Fund checks run up to $500K; its first four investments totalled $1.5M.

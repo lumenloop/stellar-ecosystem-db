@@ -57,8 +57,9 @@ funding:
   -
     id: 01a26beb-c9c2-7926-994c-8c408a6e77f1
     program: enterprise_fund
-    recipient: Honeycoin
-    title: Seed investment
+    recipient: HoneyCoin
+    title: Seed Investment in HoneyCoin
+    summary: The Stellar Development Foundation participated via the Enterprise Fund in HoneyCoin's $4.9 million seed round to expand stablecoin-powered cross-border payment rails across Africa and global markets.
     track: null
     instrument: null
     amount_usd: null

@@ -62,12 +62,13 @@ funding:
     id: 01a26beb-e561-7345-9e95-407e432adc54
     program: enterprise_fund
     recipient: Alfred
-    title: Matching Fund investment
+    title: $150K Matching Fund investment
+    summary: The Stellar Development Foundation invested $150,000 from its Matching Fund in Latin American payments startup Alfred during Q4 2024 to expand USDC on- and off-ramps across the region.
     track: matching_fund
     instrument: equity
-    amount_usd: null
-    undisclosed: true
-    announced_on: '2024'
+    amount_usd: 150000
+    undisclosed: false
+    announced_on: '2025-02-04'
     standing: active
     acquirer: null
     note: Named on the Q4 2024 quarterly review.

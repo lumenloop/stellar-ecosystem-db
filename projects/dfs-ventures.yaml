@@ -57,12 +57,13 @@ funding:
     id: 01a26beb-8fb6-7039-b946-00b3f084ac60
     program: enterprise_fund
     recipient: DFS Ventures
-    title: Accelerator fund commitment
+    title: Enterprise Fund commitment to DFS Lab Stellar Africa Fund I
+    summary: The Stellar Development Foundation backed DFS Lab (now DFS Ventures) through its Enterprise Fund in Q3 2022 to anchor the DFS Lab Stellar Africa Fund I for early-stage African startups building on Stellar.
     track: null
     instrument: fund_lp
     amount_usd: 2000000
     undisclosed: false
-    announced_on: '2022'
+    announced_on: '2022-10-31'
     standing: active
     acquirer: null
     note: Into an accelerator fund through DFS Labs, named on the Q3 2022 quarterly review.

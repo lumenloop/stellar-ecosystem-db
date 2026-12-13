@@ -47,12 +47,13 @@ funding:
     id: 01a26beb-9c78-7571-8b4d-17253c6be884
     program: enterprise_fund
     recipient: Stablecorp
-    title: Matching Fund investment
+    title: $300K Matching Fund investment
+    summary: The Stellar Development Foundation invested $300,000 from its Matching Fund in Canadian stablecoin issuer Stablecorp in Q2 2022 to bring bank-backed Canadian dollar stablecoin flows onto Stellar.
     track: matching_fund
     instrument: equity
     amount_usd: 300000
     undisclosed: false
-    announced_on: 2022-07
+    announced_on: '2022-07-25'
     standing: active
     acquirer: null
     note: null

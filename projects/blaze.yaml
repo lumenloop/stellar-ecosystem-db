@@ -61,12 +61,13 @@ funding:
     id: 01a26beb-e2e2-7204-96b8-7a5a28091a2f
     program: enterprise_fund
     recipient: Blaze
-    title: Matching Fund investment
+    title: $250K Matching Fund investment
+    summary: The Stellar Development Foundation invested $250,000 from its Matching Fund in Blaze during Q3 2024 to support USDC-based global payments on Stellar.
     track: matching_fund
     instrument: equity
     amount_usd: 250000
     undisclosed: false
-    announced_on: '2024'
+    announced_on: '2024-11-07'
     standing: active
     acquirer: null
     note: Named on the Q3 2024 quarterly review.

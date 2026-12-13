@@ -59,7 +59,8 @@ funding:
     id: 01a26beb-a8f3-74e1-80e9-bea067f6fe1e
     program: enterprise_fund
     recipient: Etherfuse
-    title: Seed investment
+    title: $200K Seed Investment in Etherfuse
+    summary: The Stellar Development Foundation invested $200,000 through the Enterprise Fund in Etherfuse's $3 million seed round to support tokenized sovereign government bonds on Stellar.
     track: core
     instrument: null
     amount_usd: 200000

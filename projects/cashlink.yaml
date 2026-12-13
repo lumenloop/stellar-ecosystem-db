@@ -46,7 +46,8 @@ funding:
     id: 01a26beb-d114-731f-afe2-024a5d427894
     program: enterprise_fund
     recipient: Cashlink
-    title: Strategic stake
+    title: Strategic Equity Stake in Cashlink Technologies
+    summary: The Stellar Development Foundation acquired an undisclosed strategic equity stake in German regulated crypto securities registrar Cashlink Technologies to advance tokenized European capital market infrastructure on Stellar.
     track: null
     instrument: equity
     amount_usd: null

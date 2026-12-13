@@ -60,12 +60,13 @@ funding:
   -
     id: 01a26beb-c71b-75b7-9176-b719b1d9b2f4
     program: enterprise_fund
-    recipient: Coca
-    title: Strategic investment
+    recipient: COCA
+    title: $1M Series A Strategic Investment in COCA
+    summary: The Stellar Development Foundation led COCA's Series A strategic round with a $1 million Enterprise Fund investment to expand non-custodial stablecoin card payments and Stellar integrations.
     track: null
     instrument: null
-    amount_usd: null
-    undisclosed: true
+    amount_usd: 1000000
+    undisclosed: false
     announced_on: 2025-03
     standing: active
     acquirer: null

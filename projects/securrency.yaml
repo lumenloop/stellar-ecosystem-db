@@ -44,12 +44,13 @@ funding:
     id: 01a26beb-8d2d-778d-a990-f8633bba636d
     program: enterprise_fund
     recipient: Securrency
-    title: Investment
+    title: Enterprise Fund investment in Securrency
+    summary: The Stellar Development Foundation invested in institutional tokenization platform Securrency in Q3 2022 through its Enterprise Fund; DTCC later acquired Securrency in December 2023 and rebranded it as DTCC Digital Assets.
     track: core
     instrument: null
     amount_usd: 5000000
     undisclosed: false
-    announced_on: '2022'
+    announced_on: '2022-10-31'
     standing: exited
     acquirer: DTCC
     note: Named on the Q3 2022 quarterly review; Securrency was acquired by DTCC in 2023.

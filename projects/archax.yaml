@@ -48,11 +48,12 @@ funding:
     id: 01a26beb-b7f9-74b5-aee7-93ec4c56b447
     program: enterprise_fund
     recipient: Archax
-    title: Strategic investment
+    title: $4M Strategic Investment in Archax Group
+    summary: The Stellar Development Foundation invested $4 million in UK-regulated digital asset exchange Archax Group to scale institutional real-world asset tokenization on Stellar.
     track: null
     instrument: null
-    amount_usd: null
-    undisclosed: true
+    amount_usd: 4000000
+    undisclosed: false
     announced_on: 2025-08
     standing: active
     acquirer: null

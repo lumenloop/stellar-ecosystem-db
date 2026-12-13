@@ -3,11 +3,12 @@
   program: sdf_assets_liquidity
   recipient: Matrixdock
   title: XAUm allocation
+  summary: The Stellar Development Foundation made an undisclosed treasury allocation into Matrixdock's XAUm tokenized gold in June 2026 as the asset launched on the Stellar network.
   track: null
   instrument: asset_allocation
   amount_usd: null
   undisclosed: true
-  announced_on: 2026-06
+  announced_on: '2026-06-24'
   standing: active
   acquirer: null
   note: Treasury diversification into tokenized gold (XAUm).
@@ -20,12 +21,13 @@
   id: 01a26beb-b313-7aeb-8686-8cf2ba6385d3
   program: sdf_assets_liquidity
   recipient: Huma
-  title: Arf RWA tranche
+  title: $10M Arf RWA yield tranche allocation
+  summary: The Stellar Development Foundation allocated $10 million in September 2024 to the yield-bearing Arf real-world-asset tranche on Huma Finance to expand PayFi liquidity on Stellar's Soroban network.
   track: null
   instrument: asset_allocation
   amount_usd: 10000000
   undisclosed: false
-  announced_on: 2024-09
+  announced_on: '2024-09-11'
   standing: active
   acquirer: null
   note: $10M into the Arf real-world-asset yield tranche on Huma.

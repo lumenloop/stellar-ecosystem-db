@@ -44,7 +44,8 @@ funding:
     id: 01a26beb-928a-775f-aeff-d4f56096dc07
     program: enterprise_fund
     recipient: Rehive
-    title: Investment
+    title: $750K Enterprise Fund investment in Rehive
+    summary: The Stellar Development Foundation invested $750,000 from its Enterprise Fund in white-label fintech infrastructure provider Rehive in October 2021 to support Stellar wallet and payment app launches.
     track: core
     instrument: null
     amount_usd: 750000

@@ -47,12 +47,13 @@ funding:
     id: 01a26beb-c20d-7e9c-abe3-3f21049b4822
     program: enterprise_fund
     recipient: Turnstay
-    title: Co-investment with CV VC
+    title: Enterprise Fund co-investment with CV VC
+    summary: The Stellar Enterprise Fund co-invested alongside CV VC in South African travel payments startup TurnStay to expand stablecoin-settled cross-border travel payments in Africa.
     track: null
     instrument: equity
     amount_usd: null
     undisclosed: true
-    announced_on: null
+    announced_on: '2026-06-18'
     standing: active
     acquirer: null
     note: Co-invested with CV VC.

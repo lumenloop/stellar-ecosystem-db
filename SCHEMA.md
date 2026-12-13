@@ -20,7 +20,7 @@ Every exported entry has a top-level `type` immediately after `title`: its activ
 
 ## Funding
 
-`scf` carries a project's Stellar Community Fund awards, as before. Funding from every other program is a funding record: a project's `funding` list holds the records linked to it, and `funding/<program>.yaml` holds every standing record of that program, linked or not, each with the `projects` it is linked to. No SCF award appears in `funding`, so the two never count the same money twice. A record names its `recipient` as its sources do, and a recipient the directory does not list has `projects: []`. An undisclosed amount is `amount_usd: null` with `undisclosed: true`, never 0. The records are the ones Lumen Loop's funding search shows anyone, with the same fields; their `sources` are the public addresses of their citations, so a citation with no public page is left out.
+`scf` carries a project's Stellar Community Fund awards, as before. Funding from every other program is a funding record: a project's `funding` list holds the records linked to it, and `funding/<program>.yaml` holds every standing record of that program, linked or not, each with the `projects` it is linked to. No SCF award appears in `funding`, so the two never count the same money twice. A record names its `recipient` as its sources do, and a recipient the directory does not list has `projects: []`. An undisclosed amount is `amount_usd: null` with `undisclosed: true`, never 0. A record's `summary` is the one or two sentences Lumen Loop's lists show, or null; its full text is read from Lumen Loop and not carried here. The records are the ones Lumen Loop's funding search shows anyone, with the same fields except the body; their `sources` are the public addresses of their citations, so a citation with no public page is left out.
 
 | Program | Name | Tracks |
 |---------|------|--------|
@@ -454,6 +454,13 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
           "title": {
             "type": "string"
           },
+          "summary": {
+            "description": "One or two sentences on what it was; null until one is written.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "track": {
             "description": "The track within the program, or null.",
             "type": [
@@ -542,6 +549,7 @@ The public, timestamp-free `report.md` records only the bare `dropped_wire_keys:
           "program",
           "recipient",
           "title",
+          "summary",
           "track",
           "instrument",
           "amount_usd",
@@ -775,6 +783,13 @@ Each funding file is an array with this schema:
       "title": {
         "type": "string"
       },
+      "summary": {
+        "description": "One or two sentences on what it was; null until one is written.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
       "track": {
         "description": "The track within the program, or null.",
         "type": [
@@ -870,6 +885,7 @@ Each funding file is an array with this schema:
       "program",
       "recipient",
       "title",
+      "summary",
       "track",
       "instrument",
       "amount_usd",

@@ -3,11 +3,12 @@
   program: sdf_treasury
   recipient: MoneyGram
   title: Minority stake and board seat
+  summary: The Stellar Development Foundation took an undisclosed minority equity stake and board seat in MoneyGram International in August 2023 using its operational cash treasury during Madison Dearborn Partners' buyout.
   track: null
   instrument: equity
   amount_usd: null
   undisclosed: true
-  announced_on: 2023-08
+  announced_on: '2023-08-15'
   standing: active
   acquirer: null
   note: From SDF's operational treasury during the Madison Dearborn Partners buyout.

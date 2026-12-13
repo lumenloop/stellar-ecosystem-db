@@ -57,11 +57,12 @@ funding:
     program: sdf_assets_liquidity
     recipient: Matrixdock
     title: XAUm allocation
+    summary: The Stellar Development Foundation made an undisclosed treasury allocation into Matrixdock's XAUm tokenized gold in June 2026 as the asset launched on the Stellar network.
     track: null
     instrument: asset_allocation
     amount_usd: null
     undisclosed: true
-    announced_on: 2026-06
+    announced_on: '2026-06-24'
     standing: active
     acquirer: null
     note: Treasury diversification into tokenized gold (XAUm).

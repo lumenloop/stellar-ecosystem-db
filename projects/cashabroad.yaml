@@ -61,12 +61,13 @@ funding:
     id: 01a26beb-bf93-7f15-a759-821628e11d7d
     program: enterprise_fund
     recipient: CashAbroad
-    title: Investment
+    title: Enterprise Fund investment
+    summary: CashAbroad was featured as a Stellar Enterprise Fund portfolio company at Meridian 2024 for its stablecoin trade finance and supplier payments platform serving Latin American importers.
     track: null
     instrument: null
     amount_usd: null
     undisclosed: true
-    announced_on: '2024'
+    announced_on: 2024-10
     standing: active
     acquirer: null
     note: An Enterprise Fund portfolio company on the Meridian 2024 panel.

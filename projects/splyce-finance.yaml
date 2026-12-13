@@ -68,7 +68,8 @@ funding:
     id: 01a26beb-cea7-709e-9d7f-e15904bd15b8
     program: enterprise_fund
     recipient: Splyce Finance
-    title: Strategic investment
+    title: Strategic Investment in Splyce Finance Fixed-Rate RWA Credit
+    summary: The Stellar Development Foundation joined the Sui and Solana foundations in an undisclosed strategic round for Splyce Finance to build fixed-rate onchain credit markets for tokenized real-world assets.
     track: null
     instrument: null
     amount_usd: null

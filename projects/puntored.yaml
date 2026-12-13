@@ -50,12 +50,13 @@ funding:
     id: 01a26c95-b609-7566-ac20-1fa6b6311a67
     program: enterprise_fund
     recipient: Puntored
-    title: Investment
+    title: $3.75M Enterprise Fund investment
+    summary: The Stellar Development Foundation invested in Colombian payment network Puntored from its Enterprise Fund in 2024 ($3.75 million in SDF's Q2 2024 report; $2 million reported in September 2024 press) to add Stellar cross-border remittances.
     track: core
     instrument: null
     amount_usd: 3750000
     undisclosed: false
-    announced_on: '2024'
+    announced_on: '2024-07-31'
     standing: active
     acquirer: null
     note: SDF's Q2 2024 review gives $3.75M, matching that quarter's $7.8M total; press reported $2M.
