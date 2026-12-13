@@ -20,7 +20,8 @@ links:
     - linkedin.com/company/spiko-tech
   farcaster: []
   docs: []
-  blog: []
+  blog:
+    - spiko.io/blog
   other: []
   instagram: []
   tiktok: []

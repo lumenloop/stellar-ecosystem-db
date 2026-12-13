@@ -6,7 +6,7 @@ An open dataset of the projects building on [Stellar](https://stellar.org), as l
 
 | Path | What it holds |
 |------|---------------|
-| `projects/<slug>.yaml` | One file per listed project: **965** projects, **730** of them funded by the Stellar Community Fund. |
+| `projects/<slug>.yaml` | One file per listed project: **967** projects, **730** of them funded by the Stellar Community Fund. |
 | `contracts/<slug>.yaml` | The Soroban contracts of each project that has any. |
 | `funding/<program>.yaml` | Every standing record of each program beyond SCF: **62** records, **42** of them linked to a listed project. |
 | `SCHEMA.md` | Every field, what it means and its vocabulary. |

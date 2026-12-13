@@ -4,9 +4,9 @@
 
 | Metric | Count |
 |--------|------:|
-| Exported projects | **965** |
+| Exported projects | **967** |
 | SCF-funded projects | 730 |
-| Community projects | 235 |
+| Community projects | 237 |
 
 dropped_wire_keys: 0
 
@@ -14,48 +14,48 @@ dropped_wire_keys: 0
 
 | Field | Count | Coverage |
 |-------|------:|---------:|
-| description | 965/965 | 100.0% |
-| website | 841/965 | 87.2% |
-| x | 704/965 | 73.0% |
-| github | 652/965 | 67.6% |
-| discord | 214/965 | 22.2% |
-| telegram | 165/965 | 17.1% |
-| reddit | 15/965 | 1.6% |
-| medium | 2/965 | 0.2% |
-| youtube | 176/965 | 18.2% |
-| linkedin | 453/965 | 46.9% |
-| farcaster | 0/965 | 0.0% |
-| docs | 134/965 | 13.9% |
-| blog | 282/965 | 29.2% |
-| other | 18/965 | 1.9% |
-| instagram | 109/965 | 11.3% |
-| tiktok | 23/965 | 2.4% |
-| linktree | 5/965 | 0.5% |
-| category | 965/965 | 100.0% |
-| tags | 965/965 | 100.0% |
-| operating_region | 848/965 | 87.9% |
-| based_in | 854/965 | 88.5% |
+| description | 967/967 | 100.0% |
+| website | 843/967 | 87.2% |
+| x | 704/967 | 72.8% |
+| github | 652/967 | 67.4% |
+| discord | 214/967 | 22.1% |
+| telegram | 165/967 | 17.1% |
+| reddit | 15/967 | 1.6% |
+| medium | 2/967 | 0.2% |
+| youtube | 176/967 | 18.2% |
+| linkedin | 455/967 | 47.1% |
+| farcaster | 0/967 | 0.0% |
+| docs | 136/967 | 14.1% |
+| blog | 283/967 | 29.3% |
+| other | 18/967 | 1.9% |
+| instagram | 109/967 | 11.3% |
+| tiktok | 23/967 | 2.4% |
+| linktree | 5/967 | 0.5% |
+| category | 967/967 | 100.0% |
+| tags | 967/967 | 100.0% |
+| operating_region | 851/967 | 88.0% |
+| based_in | 856/967 | 88.5% |
 
 ## Enrichment vs SCF Airtable
 
-Per-project comparison of our **965** projects (incl. **231** community projects not in SCF) against **741** in SCF Airtable:
+Per-project comparison of our **967** projects (incl. **233** community projects not in SCF) against **741** in SCF Airtable:
 
 | Field | We Added | We Modified |
 |-------|------:|------:|
-| description | +292 | 673 |
-| website | +259 | 582 |
+| description | +294 | 673 |
+| website | +261 | 582 |
 | github | +294 | 358 |
 | x | +414 | 290 |
-| linkedin | +247 | 206 |
+| linkedin | +249 | 206 |
 | discord | +116 | 98 |
-| based_in | +376 | 478 |
+| based_in | +378 | 478 |
 | telegram | +165 | 0 |
 | reddit | +15 | 0 |
 | medium | +2 | 0 |
 | youtube | +176 | 0 |
 | farcaster | +0 | 0 |
-| docs | +134 | 0 |
-| blog | +282 | 0 |
+| docs | +136 | 0 |
+| blog | +283 | 0 |
 | other | +18 | 0 |
 | instagram | +109 | 0 |
 | tiktok | +23 | 0 |

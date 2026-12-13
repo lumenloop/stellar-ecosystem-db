@@ -1,6 +1,6 @@
 title: Excellar
 type: project
-status: unknown
+status: operating
 page: lumenloop.com/projects/excellar
 other_names: null
 parent: null
@@ -33,7 +33,8 @@ attributes:
     - Real-World Assets
     - Tokenization
     - Yield
-  operating_region: []
+  operating_region:
+    - Global
   based_in: India
 images:
   avatar: https://media.lumenloop.com/projects/excellar/github_avatar.png
