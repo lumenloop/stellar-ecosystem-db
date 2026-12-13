@@ -83,8 +83,8 @@ Of **730** SCF-funded projects:
 |--------|------:|--------:|
 | Tracked projects | 565 | 513 |
 | Active last week | 182 | 177 |
-| Active last month | 264 | 221 |
-| Active last 3 months | 346 | 315 |
+| Active last month | 264 | 220 |
+| Active last 3 months | 346 | 311 |
 | Active last year | 443 | 405 |
 
 ## Audit Data
