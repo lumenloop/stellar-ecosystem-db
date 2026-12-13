@@ -33,7 +33,7 @@ dropped_wire_keys: 0
 | linktree | 5/965 | 0.5% |
 | category | 965/965 | 100.0% |
 | tags | 965/965 | 100.0% |
-| operating_region | 847/965 | 87.8% |
+| operating_region | 848/965 | 87.9% |
 | based_in | 854/965 | 88.5% |
 
 ## Enrichment vs SCF Airtable
@@ -83,7 +83,7 @@ Of **730** SCF-funded projects:
 |--------|------:|--------:|
 | Tracked projects | 564 | 513 |
 | Active last week | 183 | 176 |
-| Active last month | 263 | 225 |
+| Active last month | 263 | 224 |
 | Active last 3 months | 345 | 315 |
 | Active last year | 442 | 405 |
 

@@ -37,7 +37,9 @@ attributes:
     - Institutions
     - Real-World Assets
     - Trading
-  operating_region: []
+  operating_region:
+    - Europe
+    - Global
   based_in: Austria
 images:
   logo: https://media.lumenloop.com/projects/01a1da4c-b8c0-79e2-a663-a3cf306cd3fc/logo/1cfdb55368799d75/2026-12-06T08-27-04-481Z-65333f8b639515c5.png
