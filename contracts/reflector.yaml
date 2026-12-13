@@ -28,3 +28,7 @@
   tags:
     - custodian
     - infra
+- id: CCRVIC2R4W5XZTVBPQR4UNGZAFSVIFDLD64B6RPX2262F36P4ISEE2F7
+  label: Reflector Beam Oracle
+  is_pool: false
+  tags: []

@@ -10,7 +10,8 @@ links:
     - merkl.xyz
   x:
     - merkl_xyz
-  github: []
+  github:
+    - github.com/angleprotocol/merkl-contracts
   discord: []
   telegram: []
   reddit: []
@@ -18,8 +19,10 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
-  blog: []
+  docs:
+    - docs.merkl.xyz
+  blog:
+    - merkl.xyz/blog
   other: []
   instagram: []
   tiktok: []
@@ -37,7 +40,12 @@ images:
   og_image: https://media.lumenloop.com/projects/merkl/merkl-og-tgb2nt.webp
 mainnet:
   tokens: []
-  audits: []
+  audits:
+    -
+      name: 'Merkl Stellar Contracts: Smart Contract Assessment'
+      url: developers.merkl.xyz/merkl-stellar-audit-halborn-2026.pdf
+      date: '2026-05-06'
+      auditor: Halborn
 is_scf: false
 scf: null
 funding: []

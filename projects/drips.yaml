@@ -20,8 +20,10 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
-  blog: []
+  docs:
+    - docs.drips.network
+  blog:
+    - drips.network/blog
   other: []
   instagram: []
   tiktok: []

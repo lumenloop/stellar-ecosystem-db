@@ -23,7 +23,8 @@ links:
     - youtube.com/@aqua.network
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs.aqua.network
   blog:
     - medium.com/aquarius-aqua
   other: []

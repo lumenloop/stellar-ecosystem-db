@@ -4,7 +4,7 @@ status: operating
 page: lumenloop.com/projects/backyard
 other_names: null
 parent: null
-description: Backyard is a yield platform where users build stablecoin strategies by allocating across yield vaults, and can mint a liquid dollar token against their strategy positions.
+description: Backyard is a stablecoin yield platform on Stellar where users build their own strategies by allocating across yield vaults.
 links:
   website:
     - backyard.finance
@@ -20,7 +20,8 @@ links:
   farcaster: []
   docs: []
   blog: []
-  other: []
+  other:
+    - stellar.backyard.finance
   instagram: []
   tiktok: []
   linktree: []

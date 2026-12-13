@@ -20,7 +20,8 @@ links:
   youtube: []
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - reflector.network/docs
   blog:
     - medium.com/@reflector-network
   other: []

@@ -22,7 +22,8 @@ links:
     - youtube.com/@rangoexchange
   linkedin: []
   farcaster: []
-  docs: []
+  docs:
+    - docs.rango.exchange
   blog:
     - medium.com/@rangoexchange
   other: []

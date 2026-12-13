@@ -10,7 +10,8 @@ links:
     - tokenterminal.com
   x:
     - tokenterminal
-  github: []
+  github:
+    - github.com/token-terminal
   discord:
     - discord.gg/tokenterminal
   telegram: []
