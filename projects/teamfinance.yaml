@@ -11,7 +11,7 @@ tags:
   - NFTs
   - Security
   - Tokenization
-status: unknown
+status: operating
 based_in: Germany
 regions:
   - Global
@@ -22,6 +22,8 @@ logo: https://lumenloop.com/projects/teamfinance/logo
 links:
   website:
     - https://team.finance
+  other:
+    - https://stellar.team.finance/
 funding:
   -
     program: SCF

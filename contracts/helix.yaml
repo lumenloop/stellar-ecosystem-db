@@ -1,0 +1,5 @@
+project: helix
+contracts:
+  -
+    address: CDLABPAIJIFYDFPHE5TMWWRJAKEG4W2WDC3IIRU6JVX63URJS2X33TMO
+    label: hstXDC pilot token

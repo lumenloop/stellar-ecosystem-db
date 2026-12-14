@@ -16,9 +16,7 @@ page: https://lumenloop.com/projects/providencia-onchain
 logo: https://lumenloop.com/projects/providencia-onchain/logo
 links:
   website:
-    - https://viio.me
-  github:
-    - https://github.com/itrmachines/viio_poc
+    - https://transparency.ayra.haus
 funding:
   -
     program: SCF

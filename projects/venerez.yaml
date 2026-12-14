@@ -6,7 +6,7 @@ tags:
   - Automation
   - Payments
   - Wallet Infrastructure
-status: unknown
+status: operating
 based_in: Bahamas
 regions:
   - Global
@@ -21,6 +21,8 @@ links:
     - https://github.com/venerezhugo
   linkedin:
     - https://linkedin.com/company/venerez
+  other:
+    - https://stellar.venerez.com
 funding:
   -
     program: SCF
