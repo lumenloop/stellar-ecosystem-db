@@ -25,3 +25,10 @@ links:
     - https://github.com/tryoutbounder/anchor-go
   linkedin:
     - https://linkedin.com/company/tryoutbounder
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #33'
+    amount_usd: 38000
+    link: https://lumenloop.com/projects/outbounder
