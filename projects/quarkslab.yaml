@@ -4,8 +4,8 @@ type: service-provider
 category: Infrastructure & Services
 tags:
   - Security
-status: unknown
-based_in: Argentina
+status: operating
+based_in: France
 regions:
   - Global
 description: Cybersecurity firm providing offensive and defensive security solutions, research, and software to protect applications and infrastructure.
@@ -23,3 +23,5 @@ links:
     - https://youtube.com/channel/UC9pmXUZLuOr1d90rsf8zesw
   linkedin:
     - https://linkedin.com/company/quarkslab
+  blog:
+    - https://blog.quarkslab.com/tag/stellar.html

@@ -1,5 +1,5 @@
-slug: utoken
-name: Utoken
+slug: upesa
+name: Upesa
 also_known_as:
   - Upesa (formerly utoken)
   - Liquid by Upesa
@@ -10,7 +10,7 @@ tags:
   - Freelance
   - Payments
   - Stablecoins
-status: unknown
+status: operating
 based_in: Nigeria
 regions:
   - Africa
@@ -18,15 +18,13 @@ regions:
   - North America
 description: Utoken is a mobile app that enables users to pay for services like airtime, utilities, and subscriptions using stablecoins across multiple blockchain networks with instant settlement and no off-ramping fees.
 tagline: Mobile app for paying bills and airtime with stablecoins
-page: https://lumenloop.com/projects/utoken
-logo: https://lumenloop.com/projects/utoken/logo
+page: https://lumenloop.com/projects/upesa
+logo: https://lumenloop.com/projects/upesa/logo
 links:
   website:
     - https://upesa.app
   x:
     - https://x.com/upesahq
-  github:
-    - https://github.com/utokens
   telegram:
     - https://t.me/upesaapp
   linkedin:
@@ -43,4 +41,4 @@ funding:
       - 'SCF #35'
       - 'SCF #42'
     amount_usd: 145979
-    link: https://lumenloop.com/projects/utoken
+    link: https://lumenloop.com/projects/upesa

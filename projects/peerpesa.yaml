@@ -6,7 +6,7 @@ tags:
   - Cross-Border Payments
   - Payments
   - Remittances
-status: unknown
+status: operating
 based_in: Uganda
 regions:
   - Africa
@@ -19,8 +19,6 @@ links:
     - https://peerpesa.co
   x:
     - https://x.com/peer_pesa
-  github:
-    - https://github.com/peerpesa-dapp/peerpesa-web3
   discord:
     - https://discord.gg/hxzdqsEx
   telegram:

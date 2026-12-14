@@ -6,7 +6,7 @@ type: service-provider
 category: Education & Community
 tags:
   - Education
-status: unknown
+status: operating
 based_in: United Kingdom
 regions:
   - Global
@@ -25,8 +25,6 @@ links:
     - https://youtube.com/channel/uc8mwfizu_2gyh_lugwjom6a
   linkedin:
     - https://linkedin.com/company/encode-club
-  blog:
-    - https://blog.encode.club
 funding:
   -
     program: SCF

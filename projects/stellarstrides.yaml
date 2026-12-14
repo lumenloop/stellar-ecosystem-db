@@ -5,15 +5,12 @@ category: Education & Community
 tags:
   - Community
   - Partnerships
-status: unknown
+status: shut_down
 regions:
   - Global
 description: Simplifying the complexities of branding and marketing in the blockchain realm to empower projects within the Stellar ecosystem.
 tagline: Branding and marketing organization for ecosystem projects
 page: https://lumenloop.com/projects/stellarstrides
-links:
-  website:
-    - https://stellarstrides.xyz
 funding:
   -
     program: SCF
