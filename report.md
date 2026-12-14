@@ -18,8 +18,8 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 | Status | Projects |
 |---|---:|
 | operating | 448 |
-| unknown | 446 |
-| shut_down | 71 |
+| unknown | 444 |
+| shut_down | 73 |
 | acquired | 8 |
 
 Top 10 categories:
@@ -42,7 +42,7 @@ Top 10 categories:
 | website | 849/973 | 87.3% |
 | x | 708/973 | 72.8% |
 | github | 654/973 | 67.2% |
-| docs | 156/973 | 16.0% |
+| docs | 158/973 | 16.2% |
 | discord | 218/973 | 22.4% |
 | linkedin | 461/973 | 47.4% |
 
@@ -86,8 +86,8 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
-| Projects followed | 565 | 513 |
+| Projects followed | 566 | 513 |
 | In the last week | 186 | 175 |
-| In the last month | 265 | 219 |
-| In the last 3 months | 346 | 310 |
-| In the last year | 442 | 406 |
+| In the last month | 266 | 219 |
+| In the last 3 months | 347 | 310 |
+| In the last year | 443 | 406 |

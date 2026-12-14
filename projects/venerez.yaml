@@ -16,13 +16,11 @@ page: https://lumenloop.com/projects/venerez
 logo: https://lumenloop.com/projects/venerez/logo
 links:
   website:
-    - https://venerez.com
+    - https://stellar.venerez.com
   github:
     - https://github.com/venerezhugo
   linkedin:
     - https://linkedin.com/company/venerez
-  other:
-    - https://stellar.venerez.com
 funding:
   -
     program: SCF

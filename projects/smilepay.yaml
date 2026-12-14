@@ -16,7 +16,7 @@ based_in: Ethiopia
 regions:
   - Africa
   - North America
-description: Peer-to-Peer mobile app and USSD that helps African diasporas send money, buy airtime and pay utility bills for friends and family in Africa, in real-time and free of charge.
+description: SmilePay is an app for people in the United States to buy airtime and mobile data for phones in Ethiopia, Kenya, Ghana and Nigeria, paying by card or with USDC or PYUSD. It is built on Stellar.
 tagline: Remittance, airtime, and bill-pay app for Africa
 page: https://lumenloop.com/projects/smilepay
 logo: https://lumenloop.com/projects/smilepay/logo

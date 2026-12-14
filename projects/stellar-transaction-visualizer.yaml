@@ -14,7 +14,7 @@ tagline: Developer and auditor tool for transaction flow analysis
 page: https://lumenloop.com/projects/stellar-transaction-visualizer
 links:
   website:
-    - https://stellarvisualizer.vercel.app
+    - https://www.stellarviz.xyz
   github:
     - https://github.com/nibrasd/stellar-transaction-visualizer
 funding:

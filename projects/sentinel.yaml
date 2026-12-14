@@ -24,6 +24,8 @@ links:
     - https://x.com/sentinel_fi
   github:
     - https://github.com/sentinelfi
+  docs:
+    - https://sentinelfi.github.io/sentinel_soroban_v3/
 funding:
   -
     program: SCF
