@@ -29,5 +29,6 @@ funding:
     program: SCF
     rounds:
       - 'SCF #42'
-    amount_usd: 64900
+      - 'SCF Kickstart #11'
+    amount_usd: 79900
     link: https://lumenloop.com/projects/vaquita

@@ -50,7 +50,7 @@ Top 10 categories:
 
 | Program | Projects | Entries | Disclosed (USD) | Undisclosed |
 |---|---:|---:|---:|---:|
-| SCF | 730 | 730 | 74,177,618 | 0 |
+| SCF | 730 | 730 | 74,222,618 | 0 |
 | Stellar Enterprise Fund | 50 | 52 | 102,850,000 | 28 |
 | SDF grant | 5 | 5 | 500,000 | 4 |
 | SDF operational treasury | 2 | 2 | 20,000,000 | 1 |
@@ -87,7 +87,7 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
 | Projects followed | 565 | 513 |
-| In the last week | 185 | 175 |
+| In the last week | 186 | 175 |
 | In the last month | 265 | 219 |
 | In the last 3 months | 346 | 310 |
 | In the last year | 443 | 406 |

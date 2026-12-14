@@ -25,6 +25,10 @@ links:
     - https://x.com/blntprotocol
   github:
     - https://github.com/blnt-protocol
+tokens:
+  -
+    code: BLNT
+    issuer: GAP2ACGH3O6TRFAERGM4USJ6XWU3U2BFIK224JPV6NI3CUNEEEGTBTFB
 related:
   -
     project: blend

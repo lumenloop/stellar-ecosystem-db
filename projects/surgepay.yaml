@@ -29,5 +29,6 @@ funding:
     program: SCF
     rounds:
       - 'SCF #41'
-    amount_usd: 115000
+      - 'SCF Kickstart #10'
+    amount_usd: 130000
     link: https://lumenloop.com/projects/surgepay

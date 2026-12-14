@@ -21,3 +21,7 @@ links:
     - https://x.com/usdt0_to
   docs:
     - https://docs.usdt0.to
+tokens:
+  -
+    code: USDT0
+    issuer: GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q

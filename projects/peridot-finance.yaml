@@ -40,5 +40,6 @@ funding:
     rounds:
       - 'SCF #38'
       - Liquidity Award - '26 Q2
-    amount_usd: 141750
+      - 'SCF Kickstart #11'
+    amount_usd: 156750
     link: https://lumenloop.com/projects/peridot-finance
