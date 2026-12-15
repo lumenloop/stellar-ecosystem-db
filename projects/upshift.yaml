@@ -20,6 +20,10 @@ links:
     - https://upshift.finance
   x:
     - https://x.com/upshift_fi
+  github:
+    - https://github.com/upshift-protocol/stellar-upshift-vault-contracts
+  docs:
+    - https://docs.upshift.finance/vault-architecture/stellar
 related:
   -
     project: gami-labs
