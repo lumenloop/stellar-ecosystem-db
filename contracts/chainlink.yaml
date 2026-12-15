@@ -1,0 +1,8 @@
+project: chainlink
+contracts:
+  -
+    address: CAKA3NBYPC6OBEUEGNIYGNYG3ES2GPQK736B5SR7ASGUXRDAKXI2JCQI
+    label: Chainlink - Verifier
+  -
+    address: CDQBHEUGLDHMSUHG4IH33RJBUTMNCZOT4JIAQR4WZFRDZW6DR6S32ZLZ
+    label: ChainLink Oracle

@@ -1,5 +1,8 @@
 project: normal-finance
 contracts:
   -
+    address: CASIVPOHIUDNW2Q6H4EFJXUB6FCB3CYNFIQCISRCS6DTQY3RENHJEILH
+    label: Normal
+  -
     address: CAWM7NKSYG2ITJW2MYYJWJ5ULGCJLDB6MXZIWPL3VPRG5TDVLJ66IMWR
     label: Normal Finance | DeFindex USDC Vault
