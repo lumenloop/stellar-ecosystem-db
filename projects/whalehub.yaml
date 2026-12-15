@@ -25,3 +25,10 @@ links:
     - https://discord.gg/DmGKxgSdTP
   docs:
     - https://whalehub-1.gitbook.io/whalehub
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 98000
+    link: https://lumenloop.com/projects/whalehub
