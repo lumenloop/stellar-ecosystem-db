@@ -1,0 +1,31 @@
+slug: nostro
+name: Nostro
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Institutions
+  - Ramps
+  - Remittances
+status: operating
+regions:
+  - Africa
+  - Europe
+description: Nostro is a diaspora banking and cross-border settlement platform that helps West African banks onboard customers abroad and route hard-currency collections into local XOF accounts without opening foreign branches.
+tagline: Diaspora banking and cross-border rails for African banks
+page: https://lumenloop.com/projects/nostro
+logo: https://lumenloop.com/projects/nostro/logo
+links:
+  website:
+    - https://nostro.finance
+  github:
+    - https://github.com/laminesabodala/nostro-anchor-demo
+  docs:
+    - https://nostro.gitbook.io/nostro
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 115000
+    link: https://lumenloop.com/projects/nostro

@@ -1,0 +1,29 @@
+slug: ipsa
+name: ipsa
+also_known_as:
+  - IPSA
+type: project
+category: Infrastructure & Services
+tags:
+  - Bridges
+  - Security
+  - Smart Contracts
+status: operating
+regions:
+  - Global
+description: ipsa is a trust-minimized IBC v2 interoperability protocol implementing on-chain light clients, a packet router, ICS-20 token transfers, and ICS-27 cross-chain message passing through Soroban smart contracts.
+tagline: Trust-minimized IBC v2 light clients and cross-chain router
+page: https://lumenloop.com/projects/ipsa
+logo: https://lumenloop.com/projects/ipsa/logo
+links:
+  website:
+    - https://ipsa.dev
+  github:
+    - https://github.com/ipsadev
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 130000
+    link: https://lumenloop.com/projects/ipsa

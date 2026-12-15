@@ -13,7 +13,7 @@ tags:
 status: operating
 regions:
   - Africa
-description: Rift is a stablecoin payments and trade settlement platform for East African businesses and wallets. On Stellar, it combines a daily Soroban netting contract, a USDC liquidity pool, passkey smart accounts with sponsored fees, Kenyan and Tanzanian shilling anchor rails, and Circle CCTP transfers from Base.
+description: Rift is a stablecoin payments and trade settlement platform for East African businesses and wallets, combining netted USDC settlement, passkey smart accounts with sponsored fees, and Kenyan and Tanzanian shilling anchor rails.
 tagline: Stablecoin payments and settlement for East Africa
 page: https://lumenloop.com/projects/rift
 logo: https://lumenloop.com/projects/rift/logo

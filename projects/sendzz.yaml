@@ -1,0 +1,31 @@
+slug: sendzz
+name: Sendzz
+type: project
+category: Applications
+tags:
+  - Payouts
+  - Ramps
+  - Remittances
+  - Wallets
+status: operating
+regions:
+  - Africa
+  - Global
+description: Sendzz is a cross-border stablecoin payments app that links email addresses to non-custodial wallets for remittances, client invoicing, and local bank or mobile-money payouts across Africa.
+tagline: Email-linked cross-border stablecoin payments for Africa
+page: https://lumenloop.com/projects/sendzz
+logo: https://lumenloop.com/projects/sendzz/logo
+links:
+  website:
+    - https://sendzz.io
+  x:
+    - https://x.com/use_sendzz
+  telegram:
+    - https://t.me/+rzueiyafi1jmoty0
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 77000
+    link: https://lumenloop.com/projects/sendzz

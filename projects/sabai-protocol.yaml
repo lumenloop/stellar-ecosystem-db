@@ -1,0 +1,35 @@
+slug: sabai-protocol
+name: Sabai Protocol
+also_known_as:
+  - Sabai
+type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Real-World Assets
+  - Smart Contracts
+  - Tokenization
+status: operating
+based_in: Singapore
+regions:
+  - Global
+description: Sabai Protocol is a real-world asset tokenization and lifecycle platform for mid-market issuers across hospitality, private credit, and regulated funds, covering compliance gating, primary issuance, secondary transfers, and income distribution.
+tagline: Tokenization and lifecycle stack for mid-market RWAs
+page: https://lumenloop.com/projects/sabai-protocol
+logo: https://lumenloop.com/projects/sabai-protocol/logo
+links:
+  website:
+    - https://sabaiprotocol.com
+  x:
+    - https://x.com/sabaiecoverse
+  github:
+    - https://github.com/sabaiprotocol
+  telegram:
+    - https://t.me/sabaiecoverse
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 95000
+    link: https://lumenloop.com/projects/sabai-protocol

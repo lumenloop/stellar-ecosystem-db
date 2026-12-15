@@ -4,11 +4,11 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 ## Projects
 
-**972** projects are listed.
+**976** projects are listed.
 
 | Type | Projects |
 |---|---:|
-| project | 876 |
+| project | 880 |
 | service-provider | 43 |
 | institution | 27 |
 | chapter | 16 |
@@ -17,7 +17,7 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 | Status | Projects |
 |---|---:|
-| operating | 467 |
+| operating | 471 |
 | unknown | 424 |
 | shut_down | 73 |
 | acquired | 8 |
@@ -26,9 +26,9 @@ Top 10 categories:
 
 | Category | Projects |
 |---|---:|
-| Applications | 393 |
-| Financial Protocols | 186 |
-| Infrastructure & Services | 181 |
+| Applications | 395 |
+| Financial Protocols | 187 |
+| Infrastructure & Services | 182 |
 | Developer Tooling | 161 |
 | Education & Community | 51 |
 
@@ -36,21 +36,21 @@ Top 10 categories:
 
 | Field | Projects | Coverage |
 |---|---:|---:|
-| description | 972/972 | 100.0% |
-| category | 972/972 | 100.0% |
-| based_in | 859/972 | 88.4% |
-| website | 846/972 | 87.0% |
-| x | 707/972 | 72.7% |
-| github | 649/972 | 66.8% |
-| docs | 160/972 | 16.5% |
-| discord | 218/972 | 22.4% |
-| linkedin | 460/972 | 47.3% |
+| description | 976/976 | 100.0% |
+| category | 976/976 | 100.0% |
+| based_in | 860/976 | 88.1% |
+| website | 850/976 | 87.1% |
+| x | 709/976 | 72.6% |
+| github | 652/976 | 66.8% |
+| docs | 161/976 | 16.5% |
+| discord | 218/976 | 22.3% |
+| linkedin | 460/976 | 47.1% |
 
 ## Funding
 
 | Program | Projects | Entries | Disclosed (USD) | Undisclosed |
 |---|---:|---:|---:|---:|
-| SCF | 730 | 730 | 74,222,618 | 0 |
+| SCF | 734 | 734 | 74,639,618 | 0 |
 | Stellar Enterprise Fund | 50 | 52 | 102,850,000 | 28 |
 | SDF grant | 5 | 5 | 500,000 | 4 |
 | SDF operational treasury | 2 | 2 | 20,000,000 | 1 |
@@ -86,8 +86,8 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
-| Projects followed | 560 | 512 |
+| Projects followed | 561 | 512 |
 | In the last week | 184 | 166 |
-| In the last month | 261 | 218 |
-| In the last 3 months | 339 | 309 |
-| In the last year | 435 | 405 |
+| In the last month | 262 | 218 |
+| In the last 3 months | 340 | 309 |
+| In the last year | 436 | 405 |

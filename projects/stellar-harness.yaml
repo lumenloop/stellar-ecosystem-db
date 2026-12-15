@@ -11,7 +11,7 @@ tags:
 status: operating
 regions:
   - Global
-description: Stellar Harness is an operations agent for teams running payouts, treasuries, assets, or smart contracts on Stellar. It monitors accounts and contracts, detects failures or expiring state, simulates fixes, and executes them under onchain spending rules enforced by an OpenZeppelin smart account with passkey approvals, an SDK, CLI, and MCP server.
+description: Stellar Harness is an operations agent for teams managing payouts, treasuries, assets, or smart contracts. It monitors accounts and contracts, simulates fixes for failures or expiring state, and executes them under on-chain spending rules with passkey approvals.
 tagline: Automated operations agent for accounts and contracts
 page: https://lumenloop.com/projects/stellar-harness
 links:

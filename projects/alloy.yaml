@@ -14,7 +14,7 @@ status: operating
 based_in: United States
 regions:
   - Global
-description: Alloy is an onchain portfolio and fund management platform where managers define target asset weights and issue a single fund token priced at net asset value. Investors buy and redeem funds in USDC in one transaction on Stellar, with Soroban contracts integrating Soroswap, Stellar Broker, Etherfuse, DeFindex, Centrifuge assets, Bridge, and Circle CCTP.
+description: Alloy is an on-chain portfolio and fund management platform where managers define target asset weights and issue a single fund token priced at net asset value. Investors buy and redeem fund tokens in USDC in a single transaction.
 tagline: On-chain fund management platform with NAV fund tokens
 page: https://lumenloop.com/projects/alloy
 logo: https://lumenloop.com/projects/alloy/logo

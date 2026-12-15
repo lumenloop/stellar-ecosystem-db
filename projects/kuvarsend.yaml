@@ -12,7 +12,7 @@ tags:
 status: operating
 regions:
   - Africa
-description: KuvarSend is a mobile money transfer app for sending funds across borders into bank accounts and mobile money wallets in Kenya, Rwanda, Uganda, Tanzania, Cameroon, Ghana, and South Africa. It settles corridors in USDC on Stellar using the Anchor Platform, Circle CCTP, KuvarTag federation addresses, payment requests, and claimable balances.
+description: KuvarSend is a cross-border mobile money transfer app for sending USDC into bank accounts and mobile money wallets across Kenya, Rwanda, Uganda, Tanzania, Cameroon, Ghana, and South Africa.
 tagline: Cross-border USDC money transfer app for Africa
 page: https://lumenloop.com/projects/kuvarsend
 logo: https://lumenloop.com/projects/kuvarsend/logo

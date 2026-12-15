@@ -15,7 +15,7 @@ based_in: Canada
 regions:
   - Africa
   - Global
-description: Bullring Finance is a global trade payment and financing platform operated by Teso Pay Inc. It connects African importers and exporters with suppliers across 11 currencies through licensed sponsor banks and settles corridors outside Nigeria in USDC on Stellar using the Anchor Platform, Circle CCTP, and DFNS policy wallets.
+description: Bullring Finance is a global trade payment and financing platform operated by Teso Pay Inc. It connects African importers and exporters with suppliers across 11 currencies through licensed sponsor banks and stablecoin settlement rails.
 tagline: Cross-border trade payments and financing for Africa
 page: https://lumenloop.com/projects/bullring-finance
 logo: https://lumenloop.com/projects/bullring-finance/logo
