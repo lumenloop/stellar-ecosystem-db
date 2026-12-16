@@ -3,6 +3,7 @@ name: ChainPatrol
 type: service-provider
 category: Infrastructure & Services
 tags:
+  - Multichain
   - Security
 status: operating
 based_in: Canada

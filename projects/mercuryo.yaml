@@ -4,6 +4,7 @@ type: service-provider
 category: Infrastructure & Services
 tags:
   - APIs
+  - Multichain
   - Payments
   - Ramps
   - Wallet Infrastructure
