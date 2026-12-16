@@ -3,6 +3,7 @@ name: Gateway.fm
 type: project
 category: Infrastructure & Services
 tags:
+  - Multichain
   - RPC
 status: unknown
 based_in: Netherlands
