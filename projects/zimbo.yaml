@@ -1,0 +1,34 @@
+slug: zimbo
+name: Zimbo
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
+  - Wallets
+status: unknown
+regions:
+  - Angola
+  - Brazil
+  - Cape Verde
+  - Mozambique
+  - Portugal
+description: Zimbo is a non-custodial digital account for Lusophone Africa serving Cabo Verde, Angola, and Mozambique. Users hold and swap USDC and EURC, send instant transfers by ZimboTag or email and phone claimable balances, receive USD and EUR bank transfers through Bridge, and cash in or out via MoneyGram Access and Pix.
+tagline: Digital dollar and euro wallet for Lusophone Africa
+page: https://lumenloop.com/projects/zimbo
+logo: https://lumenloop.com/projects/zimbo/logo
+links:
+  website:
+    - https://www.zimbo.africa
+  linkedin:
+    - https://linkedin.com/company/zimbo-africa
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 85000
+    link: https://lumenloop.com/projects/zimbo

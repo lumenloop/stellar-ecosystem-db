@@ -1,0 +1,36 @@
+slug: kobotai
+name: KobotAI
+type: project
+category: Applications
+tags:
+  - AI
+  - Cross-Border Payments
+  - Merchant Payments
+  - Payments
+  - Payouts
+  - Stablecoins
+status: unknown
+based_in: Nigeria
+regions:
+  - Africa
+  - Nigeria
+description: KobotAI is a conversational commerce and settlement platform for informal retailers and small businesses in Africa. Merchants manage product catalogs and orders through WhatsApp, Instagram, and TikTok, accept direct USDC payments and Bridge USD virtual-account deposits settled in USDC, and reconcile or withdraw funds on-chain.
+tagline: WhatsApp commerce and USDC settlement for African SMEs
+page: https://lumenloop.com/projects/kobotai
+logo: https://lumenloop.com/projects/kobotai/logo
+links:
+  website:
+    - https://kobotai.co
+  x:
+    - https://x.com/kobotaico
+  github:
+    - https://github.com/kobotai
+  linkedin:
+    - https://linkedin.com/company/kobotai
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 49000
+    link: https://lumenloop.com/projects/kobotai

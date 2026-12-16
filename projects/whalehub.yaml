@@ -14,6 +14,7 @@ regions:
 description: WhaleHub is a yield-optimization and liquid staking protocol built on Stellar and Soroban. Users deposit AQUA to receive BLUB, a liquid staking token, while WhaleHub pools ICE voting power to vote on Aquarius markets and distribute voting rewards back to stakers in AQUA with optional Auto-Restake compounding.
 tagline: AQUA liquid staking and Aquarius yield optimizer
 page: https://lumenloop.com/projects/whalehub
+logo: https://lumenloop.com/projects/whalehub/logo
 links:
   website:
     - https://whalehub.io
@@ -23,6 +24,8 @@ links:
     - https://github.com/whalehubdev
   discord:
     - https://discord.gg/DmGKxgSdTP
+  telegram:
+    - https://t.me/whalehubdefi
   docs:
     - https://whalehub-1.gitbook.io/whalehub
 funding:

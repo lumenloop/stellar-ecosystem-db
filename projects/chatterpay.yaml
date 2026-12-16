@@ -1,0 +1,38 @@
+slug: chatterpay
+name: ChatterPay
+type: project
+category: Applications
+tags:
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
+  - Trading
+  - Wallets
+status: unknown
+based_in: Argentina
+regions:
+  - Argentina
+  - Brazil
+  - Colombia
+  - Latin America
+description: ChatterPay is a WhatsApp-based stablecoin wallet and peer-to-peer marketplace for Latin America. Users hold, send, and receive USDC by phone number with sponsored account creation and fees, execute in-chat token swaps through Soroswap, and trade USDC for local fiat through Trustless Work smart-contract escrow.
+tagline: WhatsApp stablecoin wallet, swaps, and P2P marketplace
+page: https://lumenloop.com/projects/chatterpay
+logo: https://lumenloop.com/projects/chatterpay/logo
+links:
+  website:
+    - https://chatterpay.net
+  x:
+    - https://x.com/chatterpay
+  github:
+    - https://github.com/chatterpay
+  discord:
+    - https://discord.gg/5VHk28uUeq
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 80000
+    link: https://lumenloop.com/projects/chatterpay
