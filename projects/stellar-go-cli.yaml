@@ -1,0 +1,21 @@
+slug: stellar-go-cli
+name: Stellar Go CLI
+type: project
+category: Developer Tooling
+tags:
+  - AI
+  - Developer Tools
+  - Identity
+  - SDKs
+  - Security
+  - Smart Contracts
+status: unknown
+based_in: Austria
+regions:
+  - Global
+description: Stellar Go CLI is an open-source Go command-line toolkit and reusable package library developed by OG Technologies EU. It includes a pure-Go Soroban RPC client, wallet, payment, and DEX swap commands, a Unix-socket custodian signer daemon, and an MCP server for AI assistants, alongside W3C DID, Verifiable Credential, and ISO 20022 reporting modules.
+tagline: Open-source Go CLI, packages, and MCP server
+page: https://lumenloop.com/projects/stellar-go-cli
+links:
+  github:
+    - https://github.com/stellar-go-cli/stellar-go-cli

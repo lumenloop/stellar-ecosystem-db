@@ -50,6 +50,9 @@ related:
     project: moonlight
     relation: has_part
   -
+    project: nido
+    relation: has_part
+  -
     project: stellar-registry
     relation: has_part
   -

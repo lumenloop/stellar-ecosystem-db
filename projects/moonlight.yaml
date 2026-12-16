@@ -12,17 +12,19 @@ status: operating
 based_in: France
 regions:
   - Global
-description: Non-custodial privacy solution on Stellar using zero-knowledge proofs to enable confidential transactions while preserving compliance capabilities.
-tagline: Non-custodial zero-knowledge privacy protocol
+description: Moonlight is an open-source, non-custodial privacy protocol built by The Aha Company. It routes bundled payments across one-time UTXO keys through single-asset Soroban privacy channels and regulated privacy providers, hiding counterparty identities on-chain while preserving auditability without zero-knowledge proofs.
+tagline: Compliant non-custodial UTXO privacy protocol
 page: https://lumenloop.com/projects/moonlight
 logo: https://lumenloop.com/projects/moonlight/logo
 links:
   website:
-    - https://moonlight-10.gitbook.io/moonlight-docs
+    - https://moonlightprotocol.io
   github:
     - https://github.com/moonlight-protocol
   linkedin:
     - https://linkedin.com/company/aha-labs-dev
+  docs:
+    - https://docs.moonlightprotocol.io
 audits:
   -
     auditor: Runtime Verification

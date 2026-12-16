@@ -1,0 +1,29 @@
+slug: nido
+name: Nido
+type: project
+category: Applications
+tags:
+  - Security
+  - Smart Contracts
+  - Wallet Infrastructure
+  - Wallets
+status: unknown
+regions:
+  - Global
+description: Nido is an open-source smart-account wallet built by The Aha Company on Perch smart accounts. Users control contract accounts with device passkeys instead of seed phrases, enforcing onchain spending limits, time-bounded app session keys, and guardian or zero-knowledge account recovery.
+tagline: Open-source passkey and post-quantum smart wallet
+page: https://lumenloop.com/projects/nido
+logo: https://lumenloop.com/projects/nido/logo
+links:
+  website:
+    - https://nido.fyi
+  github:
+    - https://github.com/nidohq/nido
+  telegram:
+    - https://t.me/+gru6-ra1_ngwnzc5
+  docs:
+    - https://nido.fyi/docs/
+related:
+  -
+    project: aha-labs
+    relation: part_of
