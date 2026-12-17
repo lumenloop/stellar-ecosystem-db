@@ -12,8 +12,8 @@ status: operating
 based_in: Bolivia
 regions:
   - Latin America
-description: Pollar is an embedded wallet and payments SDK for Latin American applications. It provides email and Google sign-in, gas and reserve sponsorship, automatic USDC trustlines, and local bank QR and Pix ramps.
-tagline: Embedded wallet and payments SDK for Latin America
+description: 'Pollar is the payments layer for your app. One SDK adds wallets, local payments and identity checks, so users pay in local currency the way they already do and the money lands in their own wallet inside your app. Live payment rails: Pix in Brazil, bank QR in Bolivia and bank transfer in Argentina. Built for developers and AI agents; teams can take a first payment on testnet.'
+tagline: The payments layer for your app
 page: https://lumenloop.com/projects/pollar
 logo: https://lumenloop.com/projects/pollar/logo
 links:
