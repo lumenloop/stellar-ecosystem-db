@@ -1,0 +1,31 @@
+slug: genghis
+name: Genghis
+type: project
+category: Applications
+tags:
+  - AI
+  - Merchant Payments
+  - Payments
+  - Stablecoins
+status: operating
+based_in: United Kingdom
+description: Genghis is a digital commerce marketplace for gift cards, prepaid cards, and game keys with instant stablecoin checkout and no KYC required. It supports browser wallet payments and automated x402 API purchasing for AI agents.
+tagline: Crypto gift card and game key checkout for shoppers and AI
+page: https://lumenloop.com/projects/genghis
+logo: https://lumenloop.com/projects/genghis/logo
+links:
+  website:
+    - https://www.genghis.pro
+  x:
+    - https://x.com/shopwithgenghis
+  github:
+    - https://github.com/genghisecommerce
+  telegram:
+    - https://t.me/genghis_market
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 75100
+    link: https://lumenloop.com/projects/genghis

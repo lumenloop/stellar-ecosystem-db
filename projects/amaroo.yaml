@@ -1,0 +1,27 @@
+slug: amaroo
+name: Amaroo
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - Privacy
+  - Smart Contracts
+status: operating
+description: Amaroo builds cryptography and zero-knowledge proving infrastructure, including an open-source proving engine and Soroban verifier that generate succinct proofs of ledger finality, transaction inclusion, and execution results for light clients and smart contracts.
+tagline: Open-source zero-knowledge proving engine and verifier
+page: https://lumenloop.com/projects/amaroo
+logo: https://lumenloop.com/projects/amaroo/logo
+links:
+  website:
+    - https://amaroo.com
+  x:
+    - https://x.com/amaroo
+  github:
+    - https://github.com/amaroohq
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 150000
+    link: https://lumenloop.com/projects/amaroo

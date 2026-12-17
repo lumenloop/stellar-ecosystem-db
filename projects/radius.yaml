@@ -1,0 +1,27 @@
+slug: radius
+name: Radius
+type: project
+category: Financial Protocols
+tags:
+  - DeFi
+  - Institutions
+  - Lending
+  - Real-World Assets
+status: operating
+based_in: Singapore
+description: Radius builds execution, credit, and institutional repo infrastructure for tokenized real-world assets and money market funds. Its vault connector enables fixed-rate borrowing against issuer-approved collateral vaults with automated settlement and collateral reuse.
+tagline: Institutional repo and liquidity infrastructure for RWAs
+page: https://lumenloop.com/projects/radius
+logo: https://lumenloop.com/projects/radius/logo
+links:
+  website:
+    - https://theradius.xyz
+  github:
+    - https://github.com/radiusxyz
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 130000
+    link: https://lumenloop.com/projects/radius

@@ -1,0 +1,36 @@
+slug: c-payroll
+name: C-Payroll
+also_known_as:
+  - JamGroup
+  - JAM
+  - JAM Card
+type: project
+category: Financial Protocols
+tags:
+  - Payments
+  - Payouts
+  - Stablecoins
+  - Wallets
+status: operating
+description: C-Payroll is a non-custodial stablecoin payroll and invoicing platform paired with the JAM mobile wallet and payment card by JamGroup. Businesses batch contractor and employee payouts in a single smart-contract transaction while recipients receive, swap, or spend funds via card.
+tagline: Non-custodial stablecoin payroll and companion card app
+page: https://lumenloop.com/projects/c-payroll
+logo: https://lumenloop.com/projects/c-payroll/logo
+links:
+  website:
+    - https://c-payroll.com
+  x:
+    - https://x.com/c_payroll_com
+  github:
+    - https://github.com/c-payments/batch-contract-stellar
+  telegram:
+    - https://t.me/c_payroll
+  other:
+    - https://jamcard.io
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 95000
+    link: https://lumenloop.com/projects/c-payroll

@@ -1,0 +1,33 @@
+slug: openfi
+name: OpenFi
+type: project
+category: Financial Protocols
+tags:
+  - AI
+  - DeFi
+  - Lending
+  - Payments
+  - Ramps
+status: operating
+description: OpenFi connects licensed open banking infrastructure with programmable onchain spending mandates for treasury workflows, procurement agents, and DeFi lenders. Built on Flick's regulated payment network, it routes bank transfers into smart-contract pools and returns withdrawals to bank accounts under auditable limits.
+tagline: Open banking and onchain mandate rails for AI and DeFi
+page: https://lumenloop.com/projects/openfi
+logo: https://lumenloop.com/projects/openfi/logo
+links:
+  website:
+    - https://openfi.co
+  x:
+    - https://x.com/openfi_co
+  github:
+    - https://github.com/openfi-co
+  discord:
+    - https://discord.gg/kjMZTGWBtr
+  docs:
+    - https://docs.openfi.co/api-reference
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 90000
+    link: https://lumenloop.com/projects/openfi

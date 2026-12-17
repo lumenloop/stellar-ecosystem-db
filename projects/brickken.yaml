@@ -1,0 +1,33 @@
+slug: brickken
+name: Brickken
+type: project
+category: Financial Protocols
+tags:
+  - Compliance
+  - Institutions
+  - Real-World Assets
+  - Tokenization
+status: operating
+based_in: Spain
+description: Brickken is a SaaS platform for issuing, distributing, and managing compliant tokenized real-world assets and security tokens. It supports investor onboarding, onchain compliance rules, cap-table administration, and automated corporate actions for private-market issuers.
+tagline: Institutional platform for tokenizing real-world assets
+page: https://lumenloop.com/projects/brickken
+logo: https://lumenloop.com/projects/brickken/logo
+links:
+  website:
+    - https://www.brickken.com
+  x:
+    - https://x.com/brickken
+  github:
+    - https://github.com/brickken
+  discord:
+    - https://discord.gg/brickken
+  telegram:
+    - https://t.me/brickken
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 147000
+    link: https://lumenloop.com/projects/brickken
