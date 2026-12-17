@@ -37,6 +37,7 @@ tokens:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: 2024-07
     amount_usd: 200000
     link: https://lumenloop.com/news/etherfuse-raises-3m-bring-emerging-market-debt-chain

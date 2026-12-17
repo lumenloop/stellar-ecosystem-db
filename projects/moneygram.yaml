@@ -34,7 +34,8 @@ tokens:
     issuer: GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ
 funding:
   -
-    program: SDF operational treasury
+    program: SDF treasury and liquidity
+    track: Operational treasury
     date: '2023-08-15'
     amount_usd: null
     link: https://lumenloop.com/news/stellar-invests-moneygram-gets-seat-board

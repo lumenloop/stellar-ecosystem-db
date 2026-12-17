@@ -56,7 +56,8 @@ funding:
     amount_usd: 252000
     link: https://lumenloop.com/projects/allbridge
   -
-    program: SDF grant
+    program: SDF grants
+    track: Bridge Bounty
     date: '2022-10-10'
     amount_usd: null
     link: https://lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists

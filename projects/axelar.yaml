@@ -38,7 +38,8 @@ audits:
     url: https://sorobansecurity.com/report/45
 funding:
   -
-    program: SDF grant
+    program: SDF grants
+    track: Bridge Bounty
     date: '2022-10-10'
     amount_usd: null
     link: https://lumenloop.com/news/stellar-bridge-bounty-program-grants-5-million-finalists

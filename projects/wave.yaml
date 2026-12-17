@@ -22,6 +22,7 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2022-10-24'
     amount_usd: 5000000
     link: https://lumenloop.com/news/stellar-development-foundation-enterprise-fund-invests-5

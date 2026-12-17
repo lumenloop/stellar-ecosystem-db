@@ -36,6 +36,7 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2021-10-14'
     amount_usd: 40000000
     link: https://lumenloop.com/news/tala-joins-stellar-ecosystem-build-digital-banking

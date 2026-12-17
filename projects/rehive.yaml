@@ -21,6 +21,7 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: 2021-10
     amount_usd: 750000
     link: https://lumenloop.com/media/stellar-development-foundation-q3-2021-review

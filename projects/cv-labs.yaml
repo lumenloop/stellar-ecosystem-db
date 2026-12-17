@@ -23,7 +23,8 @@ links:
     - https://github.com/cv-labs
 funding:
   -
-    program: SDF grant
+    program: SDF grants
+    track: Accelerator
     date: '2026-04-28'
     amount_usd: null
     link: https://lumenloop.com/events/stellar-x-cv-labs-accelerator

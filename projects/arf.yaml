@@ -25,11 +25,13 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2024-04-30'
     amount_usd: 1000000
     link: https://lumenloop.com/media/stellar-development-foundation-quarterly-review-q1-2024?t=775
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2022-10-26'
     amount_usd: null
     link: https://lumenloop.com/news/arf-raises-13m-investors-including-circle-ventures-hard

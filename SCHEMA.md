@@ -20,7 +20,7 @@ Every project listed on Lumen Loop, except networks. Hidden and test entries are
 
 ## Funding
 
-A project's `funding` starts with one entry for its Stellar Community Fund awards: program `SCF`, the rounds it was awarded in, the total awarded, and a link to its Lumen Loop page, which lists each award. Every other entry is one award from another program, with the date it was announced, its amount and one public source, newest first. The programs are SCF, Stellar Enterprise Fund, SDF grant, SDF operational treasury, SDF Assets and Liquidity.
+A project's `funding` starts with one entry for its Stellar Community Fund awards: program `SCF`, the rounds it was awarded in, the total awarded, and a link to its Lumen Loop page, which lists each award. Every other entry is one award from another program, with the date it was announced, its amount and one public source, newest first, with its track when its program has one. The programs are SCF, Stellar Enterprise Fund, SDF grants, SDF treasury and liquidity. A marketing grant (track Marketing) is listed on its project but left out of report.md's program tallies.
 
 ## Relations
 
@@ -296,6 +296,10 @@ A part is a product, service, program, team, initiative or event series within a
             "items": {
               "type": "string"
             }
+          },
+          "track": {
+            "description": "Every other program: the track within it, present when it has one; a Marketing grant is left out of report.md's program tallies.",
+            "type": "string"
           },
           "date": {
             "description": "Every other program: when it was announced, YYYY, YYYY-MM or YYYY-MM-DD.",

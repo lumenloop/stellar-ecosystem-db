@@ -27,6 +27,7 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: 2026-07
     amount_usd: null
     link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/0da602cf8d9aacb3ecb1444978460a2dfce8772f.pdf

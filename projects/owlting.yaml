@@ -32,6 +32,7 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: 2023-11
     amount_usd: 3000000
     link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/638a9ff85575bae3fe1856c06cb9af4c5a202513.pdf

@@ -25,12 +25,14 @@ links:
     - https://linkedin.com/company/tribalcredit
 funding:
   -
-    program: SDF Assets and Liquidity
+    program: SDF treasury and liquidity
+    track: Assets and Liquidity
     date: '2022-01-06'
     amount_usd: 20000000
     link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/a84978b245903ba09e5339eefa58241efb7597db.pdf
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2021-04-21'
     amount_usd: 3000000
     link: https://lumenloop.com/news/stellar-development-foundation-invests-3-million-tribal

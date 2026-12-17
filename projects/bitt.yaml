@@ -26,6 +26,7 @@ links:
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2022-01-25'
     amount_usd: 5000000
     link: https://stellar.org/enterprise-fund/portfolio

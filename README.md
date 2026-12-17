@@ -44,6 +44,7 @@ funding:
     link: https://lumenloop.com/projects/example-wallet
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: 2024-05
     amount_usd: 500000
     link: https://stellar.org/enterprise-fund/portfolio

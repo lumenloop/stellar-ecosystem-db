@@ -31,7 +31,8 @@ audits:
     url: https://sorobansecurity.com/report/80
 funding:
   -
-    program: SDF Assets and Liquidity
+    program: SDF treasury and liquidity
+    track: Assets and Liquidity
     date: '2026-06-24'
     amount_usd: null
     link: https://lumenloop.com/news/stellar-development-foundation-allocates-xaum-as-matrixdock

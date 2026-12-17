@@ -45,11 +45,13 @@ funding:
     link: https://lumenloop.com/projects/huma
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2024-11-07'
     amount_usd: 1000000
     link: https://stellar.org/enterprise-fund/portfolio
   -
-    program: SDF Assets and Liquidity
+    program: SDF treasury and liquidity
+    track: Assets and Liquidity
     date: '2024-09-11'
     amount_usd: 10000000
     link: https://lumenloop.com/news/tokenized-rwa-platform-huma-finance-gets-38m-investment

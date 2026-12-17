@@ -47,7 +47,8 @@ funding:
     amount_usd: 490160
     link: https://lumenloop.com/projects/beans
   -
-    program: SDF grant
+    program: SDF grants
+    track: Marketing
     date: '2025'
     amount_usd: 500000
     link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/e4e3f596c54de116b1fc8ae73420362147cd2228.pdf

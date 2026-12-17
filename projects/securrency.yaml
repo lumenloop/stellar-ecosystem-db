@@ -19,6 +19,7 @@ logo: https://lumenloop.com/projects/securrency/logo
 funding:
   -
     program: Stellar Enterprise Fund
+    track: Core
     date: '2022-10-31'
     amount_usd: 5000000
     link: https://lumenloop.com/media/stellar-development-foundation-quarter-review-q3-2022
