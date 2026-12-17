@@ -1,5 +1,7 @@
 slug: latch
 name: Latch
+also_known_as:
+  - uselatch
 type: project
 category: Developer Tooling
 tags:
@@ -9,7 +11,7 @@ tags:
 status: operating
 regions:
   - Global
-description: Latch is a smart account wallet and developer toolkit that uses passkeys instead of seed phrases. It includes a reference wallet, a funding bridge that routes deposits to C-addresses, and SDKs for adding smart account support to apps.
+description: Latch is an open-source passkey smart account wallet for Stellar. Sign in with Face ID or Touch ID instead of a seed phrase, with spending rules that live in the account itself. It includes a reference wallet, a funding bridge that routes deposits to C-addresses, and SDKs for adding smart account support to apps. The code is on GitHub under MIT and Apache-2.0 licences. A testnet demo with a post-quantum (ML-DSA) account signer is live now. Mainnet soon.
 tagline: Passkey smart account wallet and developer toolkit
 page: https://lumenloop.com/projects/latch
 logo: https://lumenloop.com/projects/latch/logo
