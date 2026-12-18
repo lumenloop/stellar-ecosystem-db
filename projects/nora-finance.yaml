@@ -1,0 +1,31 @@
+slug: nora-finance
+name: Nora Finance
+type: project
+category: Financial Protocols
+tags:
+  - Payments
+  - Ramps
+  - Real-World Assets
+  - Stablecoins
+  - Tokenization
+status: unknown
+description: Nora Finance operates the BRS Brazilian real stablecoin network and RWA settlement infrastructure, combining PIX on-ramps and off-ramps, reserve yield sharing for fintech partners, and institutional payout tooling.
+tagline: Brazilian real stablecoin network and RWA settlement rails
+page: https://lumenloop.com/projects/nora-finance
+logo: https://lumenloop.com/projects/nora-finance/logo
+links:
+  website:
+    - https://www.nora.finance
+  x:
+    - https://x.com/norafinancexyz
+  github:
+    - https://github.com/nora-finance
+  docs:
+    - https://docs.nora.finance
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 120000
+    link: https://lumenloop.com/projects/nora-finance
