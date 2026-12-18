@@ -4,11 +4,11 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 ## Projects
 
-**987** projects are listed.
+**990** projects are listed.
 
 | Type | Projects |
 |---|---:|
-| project | 891 |
+| project | 894 |
 | service-provider | 43 |
 | institution | 27 |
 | chapter | 16 |
@@ -18,7 +18,7 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 | Status | Projects |
 |---|---:|
 | operating | 477 |
-| unknown | 429 |
+| unknown | 432 |
 | shut_down | 73 |
 | acquired | 8 |
 
@@ -26,9 +26,9 @@ Top 10 categories:
 
 | Category | Projects |
 |---|---:|
-| Applications | 400 |
-| Financial Protocols | 191 |
-| Infrastructure & Services | 182 |
+| Applications | 401 |
+| Financial Protocols | 192 |
+| Infrastructure & Services | 183 |
 | Developer Tooling | 163 |
 | Education & Community | 51 |
 
@@ -36,21 +36,21 @@ Top 10 categories:
 
 | Field | Projects | Coverage |
 |---|---:|---:|
-| description | 987/987 | 100.0% |
-| category | 987/987 | 100.0% |
-| based_in | 866/987 | 87.7% |
-| website | 860/987 | 87.1% |
-| x | 716/987 | 72.5% |
-| github | 662/987 | 67.1% |
-| docs | 164/987 | 16.6% |
-| discord | 221/987 | 22.4% |
-| linkedin | 462/987 | 46.8% |
+| description | 990/990 | 100.0% |
+| category | 990/990 | 100.0% |
+| based_in | 866/990 | 87.5% |
+| website | 863/990 | 87.2% |
+| x | 719/990 | 72.6% |
+| github | 664/990 | 67.1% |
+| docs | 166/990 | 16.8% |
+| discord | 222/990 | 22.4% |
+| linkedin | 463/990 | 46.8% |
 
 ## Funding
 
 | Program | Projects | Entries | Disclosed (USD) | Undisclosed |
 |---|---:|---:|---:|---:|
-| SCF | 744 | 744 | 75,638,718 | 0 |
+| SCF | 747 | 747 | 75,888,718 | 0 |
 | Stellar Enterprise Fund | 50 | 52 | 102,850,000 | 28 |
 | SDF grants | 4 | 4 | 0 | 4 |
 | SDF treasury and liquidity | 5 | 5 | 50,000,000 | 2 |
@@ -86,7 +86,7 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
 | Projects followed | 565 | 513 |
-| In the last week | 173 | 198 |
+| In the last week | 174 | 198 |
 | In the last month | 266 | 225 |
 | In the last 3 months | 338 | 307 |
 | In the last year | 441 | 406 |

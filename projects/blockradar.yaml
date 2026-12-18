@@ -1,0 +1,31 @@
+slug: blockradar
+name: Blockradar
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Payments
+  - Ramps
+  - Stablecoins
+  - Wallet Infrastructure
+status: unknown
+description: Blockradar provides stablecoin wallet and payments API infrastructure for fintechs, enabling automated wallet creation, treasury sweeps, gasless transfers, and local-currency on-ramps and off-ramps across emerging and global markets.
+tagline: Stablecoin wallet and ramp API infrastructure for fintechs
+page: https://lumenloop.com/projects/blockradar
+logo: https://lumenloop.com/projects/blockradar/logo
+links:
+  website:
+    - https://www.blockradar.co
+  x:
+    - https://x.com/blockradarhq
+  github:
+    - https://github.com/blockradar
+  docs:
+    - https://docs.blockradar.co
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 110000
+    link: https://lumenloop.com/projects/blockradar

@@ -1,0 +1,35 @@
+slug: trakx
+name: Trakx
+type: project
+category: Financial Protocols
+tags:
+  - Asset Management
+  - Compliance
+  - DeFi
+  - Real-World Assets
+  - Tokenization
+status: unknown
+description: Trakx builds regulated crypto tradable indices and compliant tokenization rails for strategy-based investment products, combining on-chain net asset value feeds, subscription escrow, and investor KYC controls.
+tagline: Regulated crypto indices and tokenized strategy products
+page: https://lumenloop.com/projects/trakx
+logo: https://lumenloop.com/projects/trakx/logo
+links:
+  website:
+    - https://trakx.io
+  x:
+    - https://x.com/official_trakx
+  github:
+    - https://github.com/trakx
+  discord:
+    - https://discord.gg/YC2yf69Rpf
+  linkedin:
+    - https://linkedin.com/company/trakx-io
+  docs:
+    - https://trakx-1.gitbook.io/trakx/
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 110000
+    link: https://lumenloop.com/projects/trakx

@@ -24,3 +24,7 @@ funding:
       - SCF Public Goods - Q2 '26
     amount_usd: 17500
     link: https://lumenloop.com/projects/soropg
+related:
+  -
+    project: inferera
+    relation: foundation_for

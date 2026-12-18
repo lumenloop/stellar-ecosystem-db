@@ -40,5 +40,8 @@ funding:
     link: https://lumenloop.com/projects/inferera
 related:
   -
+    project: soropg
+    relation: built_on
+  -
     project: stellar-security-portal
     relation: has_part

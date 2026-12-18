@@ -1,0 +1,27 @@
+slug: xboard
+name: xBoard
+type: project
+category: Applications
+tags:
+  - Analytics
+  - DeFi
+  - Wallets
+status: unknown
+description: xBoard is a non-custodial portfolio dashboard that tracks wallet balances, DeFi liquidity positions, vaults, and claimable rewards alongside optional wallet-signed transactions.
+tagline: Non-custodial portfolio tracker and DeFi actions dashboard
+page: https://lumenloop.com/projects/xboard
+logo: https://lumenloop.com/projects/xboard/logo
+links:
+  website:
+    - https://xboard.run
+  x:
+    - https://x.com/xboard_app
+  telegram:
+    - https://t.me/xboard_app
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 30000
+    link: https://lumenloop.com/projects/xboard
