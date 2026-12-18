@@ -8,11 +8,11 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 | Type | Projects |
 |---|---:|
-| project | 894 |
+| project | 893 |
 | service-provider | 43 |
 | institution | 27 |
 | chapter | 16 |
-| studio | 8 |
+| studio | 9 |
 | foundation | 2 |
 
 | Status | Projects |
