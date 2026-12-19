@@ -1,0 +1,17 @@
+slug: flyn
+name: Flyn
+type: project
+category: Applications
+tags:
+  - Payments
+  - Payouts
+  - Stablecoins
+  - Wallets
+status: unknown
+description: Flyn provides white-label non-custodial business payouts software that enables wallets, anchors, payment providers, and companies to run bulk disbursements with passkey approvals, recipient checks, and payout tracking.
+tagline: White-label non-custodial business payouts platform
+page: https://lumenloop.com/projects/flyn
+logo: https://lumenloop.com/projects/flyn/logo
+links:
+  website:
+    - https://flyn.money

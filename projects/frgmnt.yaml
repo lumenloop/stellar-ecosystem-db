@@ -1,0 +1,25 @@
+slug: frgmnt
+name: Frgmnt
+type: project
+category: Financial Protocols
+tags:
+  - Asset Management
+  - DeFi
+  - Stablecoins
+  - Yield
+status: unknown
+description: Frgmnt builds open cross-chain asset management infrastructure that lets independent asset managers, protocols, and institutions launch investment vaults, coordinate permissions and accounting, and connect liquidity across networks.
+tagline: Cross-chain asset management and investment vault platform
+page: https://lumenloop.com/projects/frgmnt
+logo: https://lumenloop.com/projects/frgmnt/logo
+links:
+  website:
+    - https://frgmnt.fi
+  x:
+    - https://x.com/frgmnt
+  github:
+    - https://github.com/frgmnt-dao
+  discord:
+    - https://discord.gg/NJPgfeQp6A
+  docs:
+    - https://docs.frgmnt.fi

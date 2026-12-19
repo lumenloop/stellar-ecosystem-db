@@ -4,11 +4,11 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 ## Projects
 
-**991** projects are listed.
+**998** projects are listed.
 
 | Type | Projects |
 |---|---:|
-| project | 894 |
+| project | 901 |
 | service-provider | 43 |
 | institution | 27 |
 | chapter | 16 |
@@ -18,7 +18,7 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 | Status | Projects |
 |---|---:|
 | operating | 477 |
-| unknown | 433 |
+| unknown | 440 |
 | shut_down | 73 |
 | acquired | 8 |
 
@@ -26,8 +26,8 @@ Top 10 categories:
 
 | Category | Projects |
 |---|---:|
-| Applications | 401 |
-| Financial Protocols | 193 |
+| Applications | 406 |
+| Financial Protocols | 195 |
 | Infrastructure & Services | 183 |
 | Developer Tooling | 163 |
 | Education & Community | 51 |
@@ -36,21 +36,21 @@ Top 10 categories:
 
 | Field | Projects | Coverage |
 |---|---:|---:|
-| description | 991/991 | 100.0% |
-| category | 991/991 | 100.0% |
-| based_in | 866/991 | 87.4% |
-| website | 864/991 | 87.2% |
-| x | 720/991 | 72.7% |
-| github | 665/991 | 67.1% |
-| docs | 167/991 | 16.9% |
-| discord | 222/991 | 22.4% |
-| linkedin | 463/991 | 46.7% |
+| description | 998/998 | 100.0% |
+| category | 998/998 | 100.0% |
+| based_in | 866/998 | 86.8% |
+| website | 871/998 | 87.3% |
+| x | 723/998 | 72.4% |
+| github | 668/998 | 66.9% |
+| docs | 168/998 | 16.8% |
+| discord | 223/998 | 22.3% |
+| linkedin | 463/998 | 46.4% |
 
 ## Funding
 
 | Program | Projects | Entries | Disclosed (USD) | Undisclosed |
 |---|---:|---:|---:|---:|
-| SCF | 748 | 748 | 76,008,718 | 0 |
+| SCF | 749 | 749 | 76,054,318 | 0 |
 | Stellar Enterprise Fund | 50 | 52 | 102,850,000 | 28 |
 | SDF grants | 4 | 4 | 0 | 4 |
 | SDF treasury and liquidity | 5 | 5 | 50,000,000 | 2 |

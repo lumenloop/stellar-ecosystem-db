@@ -1,0 +1,27 @@
+slug: tazipay
+name: TaziPay
+type: project
+category: Applications
+tags:
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
+  - Wallets
+status: unknown
+description: TaziPay is a crypto-to-cash payments app for Africa supporting digital asset deposits and local fiat payouts via Nigerian bank transfers and Kenyan M-Pesa, with plans to add stablecoin settlement, cash pickup, and opt-in savings.
+tagline: Crypto-to-cash payments and local payout app for Africa
+page: https://lumenloop.com/projects/tazipay
+logo: https://lumenloop.com/projects/tazipay/logo
+links:
+  website:
+    - https://tazipay.com
+  github:
+    - https://github.com/tazipay
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 45600
+    link: https://lumenloop.com/projects/tazipay

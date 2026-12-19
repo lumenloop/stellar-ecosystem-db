@@ -1,0 +1,20 @@
+slug: anyenk
+name: Anyenk
+type: project
+category: Applications
+tags:
+  - Compliance
+  - Cross-Border Payments
+  - Payments
+  - Ramps
+  - Stablecoins
+status: unknown
+description: Anyenk provides compliance-first, non-custodial stablecoin payment infrastructure enabling importers and exporters in Chile and Peru to pay foreign suppliers and collect cross-border invoices with local fiat on-ramps and off-ramps.
+tagline: Non-custodial stablecoin B2B payments for Latin America
+page: https://lumenloop.com/projects/anyenk
+logo: https://lumenloop.com/projects/anyenk/logo
+links:
+  website:
+    - https://anyenk.com
+  x:
+    - https://x.com/anyenklatam

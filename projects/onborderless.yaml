@@ -1,0 +1,22 @@
+slug: onborderless
+name: Borderless Wallet
+type: project
+category: Applications
+tags:
+  - Cross-Border Payments
+  - Identity
+  - Payouts
+  - Stablecoins
+  - Wallets
+status: unknown
+description: Borderless is a co-investment platform enabling diaspora investors in the United Kingdom, Ireland, Canada, and the United States to participate in private real estate, venture, debt, and startup collectives with reusable KYC and non-custodial wallets.
+tagline: Diaspora private-market co-investment wallet platform
+page: https://lumenloop.com/projects/onborderless
+logo: https://lumenloop.com/projects/onborderless/logo
+links:
+  website:
+    - https://www.onborderless.com
+  x:
+    - https://x.com/onborderless
+  github:
+    - https://github.com/pltfm-engineering

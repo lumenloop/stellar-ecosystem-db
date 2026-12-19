@@ -1,0 +1,17 @@
+slug: saldo
+name: Saldo
+type: project
+category: Applications
+tags:
+  - Payments
+  - Ramps
+  - Remittances
+  - Stablecoins
+  - Wallets
+status: unknown
+description: Saldo operates a mobile financial account and cross-border bill payment app for migrant workers sending funds and paying household bills in Mexico, combining local biller networks, SPEI bank transfers, and cash-in and cash-out rails.
+tagline: Cross-border bill pay and migrant mobile financial account
+page: https://lumenloop.com/projects/saldo
+links:
+  website:
+    - https://www.saldo.mx
