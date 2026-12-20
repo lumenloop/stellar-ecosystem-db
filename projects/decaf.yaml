@@ -15,7 +15,7 @@ status: operating
 based_in: Mexico
 regions:
   - Global
-description: Decaf is a non-custodial wallet operating on the Solana and Stellar blockchains, designed to facilitate seamless transitions between fiat and cryptocurrency across nearly 200 countries. It offers features such as global onramps and offramps, multi-currency support, currency conversion, and investment opportunities in tokenized government bonds.
+description: Decaf is a non-custodial wallet supporting Solana and Stellar with fiat on-ramps and off-ramps across nearly 200 countries. It supports multi-currency transfers, currency conversion, and access to tokenized government bonds.
 tagline: Non-custodial wallet with global fiat on- and off-ramps
 page: https://lumenloop.com/projects/decaf
 logo: https://lumenloop.com/projects/decaf/logo

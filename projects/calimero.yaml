@@ -12,7 +12,7 @@ status: unknown
 based_in: Croatia
 regions:
   - Global
-description: Calimero Network is an innovative framework for building Self-Sovereign Application protocols and private data sharing.
+description: Calimero is an open-source confidential compute platform for building and deploying applications that process sensitive data on attested hardware with customer-held keys. It provides passkey authentication, replicated databases, Rust functions, real-time event streaming, and sealed storage so users can verify node attestation before sending data and infrastructure operators cannot read it.
 tagline: Framework for self-sovereign apps and private data
 page: https://lumenloop.com/projects/calimero
 logo: https://lumenloop.com/projects/calimero/logo

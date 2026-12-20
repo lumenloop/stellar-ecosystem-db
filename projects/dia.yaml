@@ -10,7 +10,7 @@ status: operating
 based_in: Germany
 regions:
   - Global
-description: Elevate functionality and innovation across Soroban’s smart contract ecosystem with DIA’s robust, open-source cross-chain oracles.
+description: DIA is an open-source, cross-chain blockchain oracle network providing verifiable digital asset and real-world asset price feeds, proof-of-reserve and valuation data, and on-chain randomness. It maintains open-source oracle feeder tooling and customizable price feeds for smart contracts on Stellar's Soroban platform.
 tagline: Open-source cross-chain data oracles for Soroban
 page: https://lumenloop.com/projects/dia
 logo: https://lumenloop.com/projects/dia/logo

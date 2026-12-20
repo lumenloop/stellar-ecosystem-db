@@ -8,7 +8,7 @@ tags:
 status: shut_down
 regions:
   - Global
-description: Bringing developers from zero to hero in their Soroban smart contract development journey.
+description: Soroban Learn is a browser-based learning management system and developer education tool for building Soroban smart contracts on Stellar. It allows developers to learn and write smart contracts online without installing or configuring a local development environment.
 tagline: Developer education platform for Soroban smart contracts
 page: https://lumenloop.com/projects/soroban-learn
 logo: https://lumenloop.com/projects/soroban-learn/logo

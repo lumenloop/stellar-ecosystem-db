@@ -7,7 +7,7 @@ tags:
 status: unknown
 regions:
   - Global
-description: Paysapp is a platform that enables users to send Stellar assets via popular messaging apps like WhatsApp, Telegram, and others, using simple text commands for seamless transactions.
+description: Paysapp is a chat-based payment platform that lets users send Stellar assets through messaging apps such as WhatsApp and Telegram using text commands.
 tagline: Text-command asset transfers via WhatsApp and Telegram
 page: https://lumenloop.com/projects/paysapp
 links:

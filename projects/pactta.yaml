@@ -12,7 +12,7 @@ tags:
 status: unknown
 regions:
   - Latin America
-description: Pactta enhances anchor interoperability by providing a single API that enables any fintech in LatAm to offer seamless money transfers.
+description: Pactta is a cross-border payment API that connects SEP-6 fiat on- and off-ramps for fintechs in Latin America. It routes fiat-to-fiat transfers across regional currencies using USDC settlement, and provides KYC coordination, an embeddable conversion widget, and a business dashboard.
 tagline: Unified anchor interoperability API for LatAm fintechs
 page: https://lumenloop.com/projects/pactta
 funding:

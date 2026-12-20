@@ -9,7 +9,7 @@ status: unknown
 based_in: Germany
 regions:
   - Global
-description: Phoenix's AMM enables decentralized swaps of crypto assets and is the first of a full suite of synergistic DeFi protocols.
+description: Phoenix is an open-source Soroban automated market maker and decentralized exchange protocol. Its smart contracts support constant-product, stableswap, and yield-delegating liquidity pools, multi-hop token swaps, and liquidity provider staking.
 tagline: Decentralized AMM protocol for token swaps
 page: https://lumenloop.com/projects/phoenix
 logo: https://lumenloop.com/projects/phoenix/logo

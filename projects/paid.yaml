@@ -18,7 +18,7 @@ status: shut_down
 based_in: Netherlands
 regions:
   - Global
-description: P'aid provides easy and affordable payroll solutions with blockchain technology seamlessly abstracted, simplifying global payments and payroll management.
+description: P'aid is an international payroll and aid disbursement platform built on top of the Stellar Disbursement Platform. It enables businesses and aid organizations to fund payouts in local currency, manage account security via SEP-30, and distribute stablecoin payments through integrated wallet partners.
 tagline: Global stablecoin payroll and payments platform
 page: https://lumenloop.com/projects/paid
 links:

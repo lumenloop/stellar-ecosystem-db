@@ -10,7 +10,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: Transfuse offers a secure bridge for Stellar users to swap unwrapped assets with Ethereum using non-custodial wallets via Soroban smart contracts. Stellar makes true decentralized cross-chain stable asset bridging a possibility. One that is secure, fast, reliable and trustless.
+description: Transfuse is a non-custodial Soroban smart contract bridge for swapping unwrapped assets between Stellar and Ethereum.
 tagline: Non-custodial Soroban bridge for unwrapped Ethereum swaps
 page: https://lumenloop.com/projects/transfuse
 logo: https://lumenloop.com/projects/transfuse/logo

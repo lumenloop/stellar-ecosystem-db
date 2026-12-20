@@ -8,7 +8,7 @@ tags:
 status: unknown
 regions:
   - Global
-description: Schedule payments on the Stellar network!
+description: Timed Transactions API is a developer API for scheduling future payments on the Stellar network.
 tagline: API for scheduling future network payments
 page: https://lumenloop.com/projects/timed-transactions-api
 funding:

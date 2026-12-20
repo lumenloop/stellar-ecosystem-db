@@ -9,7 +9,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: StellarPay is a payment gateway that enables Shopify merchants to accept Stellar (XLM) and any Stellar-based token payments without fees, facilitating seamless integration and management of digital assets.
+description: StellarPay is a Shopify payment gateway that lets merchants accept XLM and Stellar-based tokens without gateway fees.
 tagline: Zero-fee XLM and token payment gateway for Shopify
 page: https://lumenloop.com/projects/stellarpay
 links:

@@ -8,7 +8,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: SNNAC users engage in seamless transactions using Stellar Lumens, Non-Fungible Tokens (NFTs) & Near Field Communications (NFC).
+description: SNNAC (Stellar NFT NFC Access) is an open-source software and hardware system for NFT-gated access control using the Stellar network and Near Field Communication (NFC). It verifies ownership of Stellar NFTs to grant entry for use cases such as event tickets, club memberships, and physical security.
 tagline: NFC-enabled transactions with XLM and NFTs
 page: https://lumenloop.com/projects/snnac
 links:

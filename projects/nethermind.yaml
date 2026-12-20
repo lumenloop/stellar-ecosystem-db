@@ -9,7 +9,7 @@ status: operating
 based_in: United Kingdom
 regions:
   - Global
-description: Nethermind is a leading blockchain research and software engineering company building core infrastructure for decentralized systems. On Stellar, Nethermind delivers ZK infrastructure including Stellar Private Payments (SPP) — a privacy-preserving payment protocol — a Stellar ↔ Wormhole cross-chain bridge, and a RISC Zero ZK verifier.
+description: Nethermind is a blockchain research and software engineering firm building core infrastructure for decentralized networks. On Stellar, Nethermind develops Stellar Private Payments, a Stellar-Wormhole bridge, and a RISC Zero zero-knowledge verifier.
 tagline: Blockchain engineering firm building ZK and bridge tech
 page: https://lumenloop.com/projects/nethermind
 logo: https://lumenloop.com/projects/nethermind/logo

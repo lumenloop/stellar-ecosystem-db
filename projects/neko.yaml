@@ -20,7 +20,7 @@ based_in: Costa Rica
 regions:
   - Global
   - Latin America
-description: Neko is a capital routing layer for real-world assets and stablecoins. Users discover tokenized treasuries, private credit and other RWAs, buy, sell and swap them, use them as collateral, and earn yield on them through vaults, all in one app.
+description: Neko is a capital routing app for real-world assets and stablecoins. Users can browse, buy, sell, and swap tokenized treasuries, private credit, and other RWAs, post them as collateral, and deposit into yield vaults.
 tagline: RWA and stablecoin trading, collateral, and yield app
 page: https://lumenloop.com/projects/neko
 logo: https://lumenloop.com/projects/neko/logo

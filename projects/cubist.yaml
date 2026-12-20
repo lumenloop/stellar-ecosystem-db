@@ -9,7 +9,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: Cubist is a developer toolkit for building cross-chain and multi-chain Web3 applications, automating bridge code generation for seamless blockchain interactions. It supports popular blockchains like Ethereum and offers secure transaction signing with CubeSigner.
+description: Cubist is a developer toolkit for cross-chain and multi-chain applications that automates bridge code generation. It supports blockchains such as Ethereum and provides key management and transaction signing through CubeSigner.
 tagline: Cross-chain developer toolkit and secure key signing
 page: https://lumenloop.com/projects/cubist
 logo: https://lumenloop.com/projects/cubist/logo

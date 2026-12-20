@@ -10,7 +10,7 @@ status: operating
 based_in: Uganda
 regions:
   - Africa
-description: PeerPesa is a P2P blockchain-based remittance platform that enables fast, affordable cross-border payments using Stellar's XLM, with direct integration to mobile money and bank accounts across East Africa.
+description: PeerPesa is a peer-to-peer remittance platform using XLM for cross-border payments with direct integration to mobile money and bank accounts across East Africa.
 tagline: P2P remittance platform for East Africa mobile money
 page: https://lumenloop.com/projects/peerpesa
 logo: https://lumenloop.com/projects/peerpesa/logo

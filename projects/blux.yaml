@@ -10,7 +10,7 @@ status: operating
 based_in: Türkiye
 regions:
   - Global
-description: Connect kit for Stellar dApps supporting wallet, email, phone, and OAuth authentication, with customizable modals for seamless user onboarding.
+description: Blux is a connection kit for Stellar dApps supporting wallet, email, phone, and OAuth authentication with customizable onboarding modals.
 tagline: Wallet, email, and OAuth onboarding kit for dApps
 page: https://lumenloop.com/projects/blux
 logo: https://lumenloop.com/projects/blux/logo

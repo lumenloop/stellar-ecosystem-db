@@ -11,7 +11,7 @@ status: unknown
 based_in: South Africa
 regions:
   - Africa
-description: RemittEase is a cross-border remittance platform designed for fast, low-cost money transfers across Africa.
+description: RemittEase is a cross-border remittance platform for individuals and businesses sending money across Africa. It uses stablecoin settlement, Soroban escrow contracts, voice-assisted transfer commands, and local fiat on- and off-ramps to convert and deliver funds.
 tagline: Cross-border remittance platform for Africa
 page: https://lumenloop.com/projects/remittease
 logo: https://lumenloop.com/projects/remittease/logo

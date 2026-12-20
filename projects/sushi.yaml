@@ -11,7 +11,7 @@ status: operating
 based_in: Japan
 regions:
   - Global
-description: Sushi (formerly SushiSwap) is a multi-chain DeFi super app offering AMM-based token swaps, perpetuals trading, and liquidity provision. One of the most established DeFi protocols in the space, Sushi is now live on Stellar, bringing battle-tested decentralized exchange infrastructure with 5-second finality and sub-cent transaction fees.
+description: Sushi is a multi-chain decentralized exchange offering automated market maker token swaps, perpetuals trading, and liquidity provision across multiple networks, including Stellar.
 tagline: Multi-chain AMM for token swaps and perpetuals
 page: https://lumenloop.com/projects/sushi
 logo: https://lumenloop.com/projects/sushi/logo

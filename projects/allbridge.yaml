@@ -11,7 +11,7 @@ status: operating
 based_in: Portugal
 regions:
   - Global
-description: Allbridge enables users to seamlessly access the Stellar ecosystem through crossbridge swaps.
+description: Allbridge is a cross-chain bridge and swap protocol connecting EVM and non-EVM blockchains, including Stellar. Through Allbridge Core and Allbridge Next, users and applications can transfer stablecoins, native USDC via Circle CCTP, and other native assets between Stellar and supported networks in a single transaction.
 tagline: Cross-chain token bridge and swap protocol
 page: https://lumenloop.com/projects/allbridge
 logo: https://lumenloop.com/projects/allbridge/logo

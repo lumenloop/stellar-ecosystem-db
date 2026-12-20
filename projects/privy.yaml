@@ -9,7 +9,7 @@ status: operating
 based_in: United States
 regions:
   - Global
-description: Wallet infrastructure platform providing low-level APIs for onboarding, authentication, and asset management. Privy powers 120M+ accounts with embedded wallets and multi-chain support — including Stellar Tier 2 — enabling developers to build seamless onchain payment and user management experiences.
+description: Privy is a wallet infrastructure platform offering APIs for embedded wallets, user authentication, onboarding, and asset management across multiple blockchains, including Stellar.
 tagline: Embedded wallet and authentication API platform
 page: https://lumenloop.com/projects/privy
 logo: https://lumenloop.com/projects/privy/logo

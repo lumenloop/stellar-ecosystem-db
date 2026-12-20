@@ -7,7 +7,7 @@ tags:
 status: shut_down
 regions:
   - Global
-description: NiceTrade is a powerful trading terminal with multi-account, social trading, competitions, and more.
+description: NiceTrade is a non-custodial web trading terminal and multi-account manager for the Stellar decentralized exchange (SDEX). It lets users authenticate via SEP-10, trade asset pairs across order books, monitor balances, and transfer assets between linked accounts.
 tagline: Multi-account trading terminal with social trading
 page: https://lumenloop.com/projects/nicetrade
 links:

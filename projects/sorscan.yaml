@@ -7,7 +7,7 @@ tags:
 status: shut_down
 regions:
   - Global
-description: Empowering Soroban Network Exploration and Analytics.
+description: Sorscan is a Soroban network explorer and analytics platform for Stellar. It indexes transaction details, wallet activity, and network metrics from a Soroban node, offering developer APIs and data exploration dashboards built with Apache Superset.
 tagline: Soroban network explorer and analytics tool
 page: https://lumenloop.com/projects/sorscan
 links:

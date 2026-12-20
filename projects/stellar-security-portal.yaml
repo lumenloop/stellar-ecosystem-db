@@ -11,7 +11,7 @@ status: unknown
 based_in: Japan
 regions:
   - Global
-description: 'Soroban Security Portal is a go-to hub for all things secure in the world of Soroban - Soroban''s smart contract platform. Think of it as your safety compass: audit history, tools, tips and top-tier experts who''ve put Soroban projects through their paces.'
+description: Stellar Security Portal is an open-source, searchable database of Stellar and Soroban smart contract security audits, verified vulnerabilities, protocols, and auditors maintained by Inferara. It organizes audit reports and findings by severity and status alongside ratings, discussion threads, and browser-based developer tools for inspecting deployed Soroban WebAssembly bytecode.
 tagline: Smart contract audit directory and security resource hub
 page: https://lumenloop.com/projects/stellar-security-portal
 logo: https://lumenloop.com/projects/stellar-security-portal/logo

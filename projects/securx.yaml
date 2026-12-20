@@ -11,7 +11,7 @@ status: unknown
 based_in: France
 regions:
   - Global
-description: SecuRx makes medical prescriptions safer, easier and more reliable than any previous solution for all healthcare systems worldwide.
+description: SecuRx is a digital medical prescription verification platform built on Stellar for healthcare providers, pharmacists, and patients. It uses smart contracts and QR codes to authenticate prescriptions and curb forgery without storing personal health data on-chain.
 tagline: Digital medical prescription platform for healthcare
 page: https://lumenloop.com/projects/securx
 links:

@@ -13,7 +13,7 @@ status: operating
 based_in: Netherlands
 regions:
   - Global
-description: Beans is a non-custodial payments and savings app built on the Stellar blockchain, designed to provide the general public with a seamless banking experience that leverages blockchain technology. By abstracting complex blockchain elements, Beans offers instant, free, and secure international money transfers, currency conversions at competitive rates and savings accounts.
+description: Beans is a non-custodial payments and savings app built on Stellar. It supports international money transfers, currency conversion, and savings accounts with abstracted wallet management.
 tagline: Non-custodial global payments and savings app
 page: https://lumenloop.com/projects/beans
 logo: https://lumenloop.com/projects/beans/logo

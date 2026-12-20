@@ -11,7 +11,7 @@ status: unknown
 based_in: Netherlands
 regions:
   - Global
-description: An easy to use tool to develop smart contracts on soroban for use-case builders with secure and vetted code.
+description: Sorosorcerer is a guided developer tool for generating custom smart contracts on Stellar and Soroban from functional and business requirements. It combines a library of reusable smart contract components with Stellar native asset features to compile fungible asset, non-fungible asset, and governor contracts.
 tagline: Vetted smart contract development tool for Soroban
 page: https://lumenloop.com/projects/sorosorcerer
 links:

@@ -10,7 +10,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: The first global crypto payments network, enabling merchants and digital wallets to accept crypto from 300+ exchanges and wallets (170M+ users) and settle in stablecoins or local currency. Integrates with Stellar via SEP-24 as anchor infrastructure for seamless on/off-ramps.
+description: Mesh is a crypto payments network that lets merchants and digital wallets accept transfers from more than 300 exchanges and wallets and settle in stablecoins or local currency. It integrates with Stellar via SEP-24 for on- and off-ramp infrastructure.
 tagline: Global crypto payments network and SEP-24 ramp
 page: https://lumenloop.com/projects/mesh
 logo: https://lumenloop.com/projects/mesh/logo

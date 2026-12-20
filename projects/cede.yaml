@@ -12,7 +12,7 @@ status: unknown
 based_in: France
 regions:
   - Global
-description: Cede Labs streamlines liquidity flow between Centralized Exchanges (CEX) and Decentralized Finance, offering seamless connectivity with over 15 CEX APIs for asset management since 2021.
+description: Cede Labs provides connectivity between centralized exchanges and decentralized finance through integrations with more than 15 exchange APIs for asset management.
 tagline: CEX-to-DeFi liquidity connectivity across 15+ exchanges
 page: https://lumenloop.com/projects/cede
 logo: https://lumenloop.com/projects/cede/logo

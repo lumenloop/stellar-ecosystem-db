@@ -11,7 +11,7 @@ status: unknown
 based_in: New Zealand
 regions:
   - Global
-description: SubQuery is a leading blockchain data indexer that provides developers with fast, flexible, universal, and decentralized APIs for web3 projects, supporting over 200 ecosystems including Stellar, Ethereum, and Polkadot.
+description: SubQuery is a decentralized blockchain data indexer providing query APIs across more than 200 networks, including Stellar, Ethereum, and Polkadot.
 tagline: Multi-chain blockchain data indexer and query API
 page: https://lumenloop.com/projects/subquery
 logo: https://lumenloop.com/projects/subquery/logo

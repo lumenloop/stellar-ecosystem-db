@@ -11,7 +11,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: Build a KYC token with Soroban to accelerate the adoption of Real World Assets on Stellar for Financial Service Providers.
+description: KYC Token is a Soroban smart contract and web interface for issuing revocable, non-monetary identity verification tokens tied to verified wallets. It provides financial service providers with on-chain KYC validation for compliant real-world asset and stablecoin distribution.
 tagline: Soroban-based identity verification token for RWAs
 page: https://lumenloop.com/projects/kyc-token
 links:

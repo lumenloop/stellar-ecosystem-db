@@ -9,7 +9,7 @@ status: unknown
 based_in: France
 regions:
   - Global
-description: Empowering indie developers with tools to create and share innovative online games using Web3 and Stellar technologies.
+description: Kata.Games is a web platform and developer toolkit for creating, hosting, and playing open-source 2D browser games. It provides indie developers with the KataSDK and gives players wallet-based identities, blockchain-backed virtual items, and a shared in-game currency.
 tagline: Web3 tools for indie developers to build and share games
 page: https://lumenloop.com/projects/kata-games
 logo: https://lumenloop.com/projects/kata-games/logo

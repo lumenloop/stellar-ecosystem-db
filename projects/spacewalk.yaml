@@ -11,7 +11,7 @@ status: shut_down
 based_in: Germany
 regions:
   - Global
-description: 'The first bridge to Polkadot: giving Stellar users more access to the DeFi world.'
+description: Spacewalk is a vault-based cross-chain bridge developed by Pendulum and SatoshiPay to connect Stellar with Polkadot and Kusama parachains. Built with Substrate pallets, it uses collateralized vaults and on-chain Stellar Consensus Protocol (SCP) verification to issue and redeem wrapped Stellar assets across both ecosystems.
 tagline: Cross-chain asset bridge connecting to Polkadot
 page: https://lumenloop.com/projects/spacewalk
 logo: https://lumenloop.com/projects/spacewalk/logo

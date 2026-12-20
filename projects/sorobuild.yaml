@@ -10,7 +10,7 @@ status: unknown
 based_in: France
 regions:
   - Global
-description: Revolutionizing Dapp creation on Soroban with a user-friendly Bubbl.io no-code plugin.
+description: SoroBuild is a no-code plugin for Bubble.io designed to build decentralized applications on Stellar's Soroban smart contract platform.
 tagline: No-code Bubble plugin for building Soroban dApps
 page: https://lumenloop.com/projects/sorobuild
 links:

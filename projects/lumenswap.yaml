@@ -7,7 +7,7 @@ tags:
 status: shut_down
 regions:
   - Global
-description: Lumenswap is a decentralized exchange built on the Stellar network, enabling users to swap and trade assets through a user-friendly interface. It leverages Stellar's scalability and low fees to provide fast, cost-effective transactions, and supports popular wallets like Rabet, Freighter, and Albedo for seamless accessibility.
+description: Lumenswap is a decentralized exchange interface on Stellar for swapping and trading assets directly from non-custodial wallets such as Rabet, Freighter, and Albedo.
 tagline: Decentralized exchange for asset swaps and trading
 page: https://lumenloop.com/projects/lumenswap
 logo: https://lumenloop.com/projects/lumenswap/logo

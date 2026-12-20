@@ -12,7 +12,7 @@ status: unknown
 based_in: Luxembourg
 regions:
   - Global
-description: Scorechain for Stellar Compliance will integrate the Stellar blockchain into Scorechain’s enterprise-grade crypto compliance platform. The objective is to support Stellar with the same level of advanced KYT (Know-Your-Transaction), risk scoring, and AML tools we currently offer for 15+ blockchains including Bitcoin, Ethereum, and Ripple.
+description: Scorechain is a blockchain analytics and anti-money laundering (AML) compliance platform with support for the Stellar network. It provides wallet screening, Know Your Transaction (KYT) monitoring, risk scoring, and visual transaction tracing across native XLM, issued assets, and path payments through a web interface and API.
 tagline: Enterprise KYT, AML, and blockchain risk compliance
 page: https://lumenloop.com/projects/scorechain
 logo: https://lumenloop.com/projects/scorechain/logo

@@ -10,7 +10,7 @@ status: unknown
 based_in: France
 regions:
   - Global
-description: AI assistant for Soroban Q&A, smart-contract code writing & rigorous testing to elevate your smart-contract projects.
+description: Soroban Assistant is an AI developer tool for Soroban smart contract Q&A, code generation, and contract testing.
 tagline: AI coding, Q&A, and testing helper for Soroban contracts
 page: https://lumenloop.com/projects/soroban-assistant
 links:

@@ -13,7 +13,7 @@ status: operating
 based_in: United Kingdom
 regions:
   - Africa
-description: The Freedom Pay Wallet is a non custodial wallet that makes payments accessible for all, we provide both low cost remittance and payment services. Our mission is about building something that makes a difference for real people. Our digital wallet empowers people in rural Africa by providing the unbanked with essential access to goods and services.
+description: Freedom Pay Wallet is a non-custodial Stellar mobile wallet for iOS and Android focused on cross-border remittances, everyday payments, and humanitarian aid disbursements in rural Africa. It uses SEP-30 passkey sign-in and integrates the Stellar Disbursement Platform for USDC payouts alongside MoneyGram Access for cash-in and cash-out. Users can also swap digital assets, pay utility bills, buy mobile top-ups and gift cards, and spend online with virtual Visa cards.
 tagline: Non-custodial remittance wallet for rural Africa
 page: https://lumenloop.com/projects/freedom-pay-wallet
 logo: https://lumenloop.com/projects/freedom-pay-wallet/logo

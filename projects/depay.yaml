@@ -10,7 +10,7 @@ status: unknown
 based_in: Argentina
 regions:
   - Latin America
-description: Enabling crypto payments in inflation-hit economies, connecting consumers and merchants via Stellar, hassle-free.
+description: Depay is a cross-border payment infrastructure API connecting banks, digital wallets, and merchant acquirers across Latin America and international payment rails with local-currency settlement. Its products support cross-border QR payments and transfers, international QR acceptance for merchants, and USD and EUR virtual accounts with ACH and SEPA inflows.
 tagline: Merchant crypto payments for high-inflation economies
 page: https://lumenloop.com/projects/depay
 links:

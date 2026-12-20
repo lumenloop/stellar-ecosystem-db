@@ -9,7 +9,7 @@ status: shut_down
 based_in: Georgia
 regions:
   - Global
-description: Streamlining Horizon API and Soroban RPC node deployment and management.
+description: Forge is a Stellar infrastructure platform providing managed Horizon API and Soroban RPC node deployment and hosting.
 tagline: Horizon API and Soroban RPC node deployment tool
 page: https://lumenloop.com/projects/forge
 links:

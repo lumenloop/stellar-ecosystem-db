@@ -8,7 +8,7 @@ status: unknown
 based_in: India
 regions:
   - Global
-description: An online IDE to compile, deploy, invoke and debug Soroban Smart Contracts on-the-fly using a browser without any local setup!.
+description: Sorobix is a browser-based IDE for compiling, deploying, invoking, and debugging Soroban smart contracts without local setup.
 tagline: Browser IDE to compile, deploy, and debug Soroban code
 page: https://lumenloop.com/projects/sorobix
 links:

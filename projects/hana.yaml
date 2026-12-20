@@ -12,7 +12,7 @@ status: operating
 based_in: Australia
 regions:
   - Global
-description: 'Hana Wallet: Simple multi-chain crypto on-the-go, Like MetaMask, Polkadot.js, ICONex, Keplr, all in one, for everybody.'
+description: Hana is a non-custodial multi-chain crypto wallet available as a Chrome extension and mobile app. It supports asset management, cross-chain swaps, dApp connections, stablecoin yield, and virtual card spending across multiple blockchain networks.
 tagline: Multi-chain crypto and DeFi wallet
 page: https://lumenloop.com/projects/hana
 logo: https://lumenloop.com/projects/hana/logo

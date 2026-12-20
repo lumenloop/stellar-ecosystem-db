@@ -10,7 +10,7 @@ status: operating
 based_in: Ghana
 regions:
   - Africa
-description: Akuna Wallet is built for creators. Receive payments globally, withdraw locally, and grow your craft without borders.
+description: Akuna is a self-custodial Stellar USDC wallet and creator payment platform for African creators, freelancers, and businesses. Users can receive international payments via Stellar transfers or USD, GBP, and EUR virtual accounts and withdraw to local currency rails. Its companion platform, Akuna Stage, lets creators publish portfolios, accept tips and project funding, and host ticketed events with payouts to Akuna Wallet.
 tagline: Global payment and payout wallet for creators
 page: https://lumenloop.com/projects/akuna
 logo: https://lumenloop.com/projects/akuna/logo

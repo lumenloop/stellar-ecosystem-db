@@ -10,7 +10,7 @@ status: unknown
 based_in: Portugal
 regions:
   - Global
-description: 'Revolutionizing DEXs: Stellar''s CLOB combines decentralized assets with a centralized orderbook, redefining trading efficiency.'
+description: CLOB is a permissionless decentralized perpetual exchange protocol on Stellar built with Soroban smart contracts. It combines a central limit order book, automated order execution, risk and matching engines, and shared asset pools with on-chain deposit, withdrawal, and trade settlement.
 tagline: Centralized orderbook DEX for decentralized assets
 page: https://lumenloop.com/projects/clob
 links:

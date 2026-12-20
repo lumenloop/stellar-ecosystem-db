@@ -10,7 +10,7 @@ status: operating
 based_in: Türkiye
 regions:
   - Global
-description: Offers merchants effortless reception and management of crypto payments and easy checkout for the buyers.
+description: Wagent is an open-source merchant payment gateway and checkout suite built by Luan Labs on Stellar and Soroban. It enables online merchants to accept and manage cryptocurrency payments with direct, streaming, and vesting options alongside automated token conversion.
 tagline: Crypto payment checkout and management for merchants
 page: https://lumenloop.com/projects/wagent
 logo: https://lumenloop.com/projects/wagent/logo

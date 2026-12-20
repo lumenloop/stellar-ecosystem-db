@@ -11,7 +11,7 @@ status: operating
 based_in: Türkiye
 regions:
   - Global
-description: Offers businesses and individuals unprecedented payment customizability through a precision-crafted token streaming platform.
+description: Fluxity is a programmable token-streaming platform built by Luan Labs on Stellar and Soroban. It enables businesses and individuals to schedule and automate continuous on-chain token streams for payroll, token vesting, and subscription payments through its web interface, API, and Soroban smart contracts.
 tagline: Customizable token streaming platform for payments
 page: https://lumenloop.com/projects/fluxity
 logo: https://lumenloop.com/projects/fluxity/logo

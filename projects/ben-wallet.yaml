@@ -10,7 +10,7 @@ status: unknown
 based_in: Venezuela
 regions:
   - Global
-description: The first android native wallet for the KALE ecosystem, offering an intuitive, better and easier to use UX.
+description: Ben Wallet is an open-source Android and web smart wallet built by Ben Platform for the KALE ecosystem on Stellar. It uses passkey authentication and a transaction relayer proxy, alongside supporting Ben Platform services including the MyBen account portal, dedicated RPC infrastructure, and remote compute offloading for KALE farming cycles.
 tagline: Native Android wallet for the KALE ecosystem
 page: https://lumenloop.com/projects/ben-wallet
 logo: https://lumenloop.com/projects/ben-wallet/logo

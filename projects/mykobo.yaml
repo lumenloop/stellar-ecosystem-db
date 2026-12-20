@@ -14,7 +14,7 @@ regions:
   - Asia Pacific
   - Europe
   - North America
-description: MYKOBO is a financial platform that facilitates seamless Euro transactions through EURC, a Euro-backed stablecoin issued by Circle, enabling individuals and businesses to deposit, withdraw, and swap EURC for other supported currencies like XLM and USDC.
+description: MYKOBO is a European financial platform providing euro on- and off-ramps using Circle's EURC stablecoin. Individuals and businesses can deposit, withdraw, and swap EURC alongside supported assets such as XLM and USDC.
 tagline: Euro ramp and swap platform powered by EURC
 page: https://lumenloop.com/projects/mykobo
 logo: https://lumenloop.com/projects/mykobo/logo

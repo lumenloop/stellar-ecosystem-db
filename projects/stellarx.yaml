@@ -8,7 +8,7 @@ status: operating
 based_in: Estonia
 regions:
   - Global
-description: StellarX is a decentralized trading platform built on the Stellar network, enabling users to trade a wide range of assets directly from their wallets. It offers access to Automated Market Makers (AMMs) for liquidity provision and supports seamless on and off-ramp services for various cryptocurrencies.
+description: StellarX is a decentralized trading interface for Stellar that lets users trade assets directly from their wallets, provide liquidity to Automated Market Makers, and use on- and off-ramp services.
 tagline: Decentralized trading interface with AMMs and ramps
 page: https://lumenloop.com/projects/stellarx
 logo: https://lumenloop.com/projects/stellarx/logo

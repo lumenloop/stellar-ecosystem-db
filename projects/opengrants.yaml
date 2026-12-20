@@ -8,7 +8,7 @@ tags:
 status: operating
 regions:
   - Global
-description: OpenGrants is the open-source grants data stack — an intelligence layer for Web3 grant programs that unlocks real-time analytics, streamlines reporting, reduces risk, and improves decision-making and coordination across the broader funding ecosystem. Built by DAOstar.
+description: OpenGrants is an open-source data stack and analytics layer for Web3 grant programs built by DAOstar. It standardizes grant reporting, tracking, and program coordination across funding ecosystems.
 tagline: Open-source data stack and analytics for Web3 grants
 page: https://lumenloop.com/projects/opengrants
 links:

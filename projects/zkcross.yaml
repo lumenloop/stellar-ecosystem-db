@@ -13,7 +13,7 @@ status: operating
 based_in: United Arab Emirates
 regions:
   - Global
-description: zkCrossDEX enables seamless cross-chain liquidity transfers from leading EVM chains to Stellar with a single click.
+description: zkCross Network is a cross-chain DeFi execution infrastructure that powers SurfLiquid's automated yield vaults. Its architecture combines a pre-execution Guardian validation layer, isolated per-user vault contracts, multi-party computation (MPC) transaction signing, and an on-chain audit trail for cross-chain lending and liquidity strategies.
 tagline: One-click cross-chain DEX for EVM liquidity transfers
 page: https://lumenloop.com/projects/zkcross
 logo: https://lumenloop.com/projects/zkcross/logo

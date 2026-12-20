@@ -12,7 +12,7 @@ status: unknown
 based_in: Spain
 regions:
   - Global
-description: Flashback is the world's first multi-cloud storage platform that enables companies to diversify and orchestrate their data storage with Agentic AI recommendations and smart contracts across both centralized (AWS, Google Cloud, etc.) and DePIN cloud (Filecoin, Siacoin, etc.) providers.
+description: Flashback is a multi-cloud storage platform that orchestrates data across centralized cloud providers such as AWS and Google Cloud and decentralized storage networks such as Filecoin and Siacoin using AI recommendations and smart contracts.
 tagline: AI-orchestrated multi-cloud and DePIN storage platform
 page: https://lumenloop.com/projects/flashback
 logo: https://lumenloop.com/projects/flashback/logo

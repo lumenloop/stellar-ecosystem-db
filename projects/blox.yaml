@@ -13,7 +13,7 @@ status: unknown
 based_in: United States
 regions:
   - Global
-description: Developing a user-friendly fiat-to-crypto platform for seamless converting between LATAM fiat and stellar listed assets.
+description: Blox is a digital asset financial infrastructure platform offering cross-border mass payments, fiat-to-crypto conversion, and institutional treasury custody through a unified API. It routes fiat, crypto, and stablecoin payouts across international rails and provides programmable wallets and spend controls for AI agents.
 tagline: Fiat-to-crypto conversion platform for Latin America
 page: https://lumenloop.com/projects/blox
 logo: https://lumenloop.com/projects/blox/logo

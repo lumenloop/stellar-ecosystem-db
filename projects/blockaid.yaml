@@ -8,7 +8,7 @@ status: operating
 based_in: United States
 regions:
   - Global
-description: Blockaid is an onchain security platform that provides real-time detection and response for Web3 builders and operators. The platform monitors, detects, and responds to fraud, scams, phishing, and exploits before they happen. Founded in 2022 by former Israeli cyber intelligence operatives, Blockaid is trusted by leading Web3 companies including Coinbase, MetaMask, Stellar, Polymarket, and World.org.
+description: Blockaid is an onchain security platform providing real-time detection and response for Web3 wallets, applications, and networks. It monitors and blocks fraud, scams, phishing, and exploits before transactions execute.
 tagline: Real-time fraud, phishing, and exploit detection
 page: https://lumenloop.com/projects/blockaid
 logo: https://lumenloop.com/projects/blockaid/logo

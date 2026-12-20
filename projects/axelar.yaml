@@ -8,7 +8,7 @@ status: operating
 based_in: United States
 regions:
   - Global
-description: Axelar is a decentralized interoperability network that connects multiple blockchains, enabling seamless cross-chain communication and asset transfers. It employs a hub-and-spoke architecture, allowing developers to build cross-chain applications with ease, and utilizes a proof-of-stake consensus mechanism to ensure network security.
+description: Axelar is a decentralized interoperability network connecting multiple blockchains for cross-chain messaging and asset transfers. It uses a hub-and-spoke architecture secured by proof-of-stake validators.
 tagline: Decentralized cross-chain messaging and bridge network
 page: https://lumenloop.com/projects/axelar
 logo: https://lumenloop.com/projects/axelar/logo
