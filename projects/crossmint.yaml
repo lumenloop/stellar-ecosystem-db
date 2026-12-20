@@ -25,6 +25,8 @@ links:
     - https://youtube.com/channel/UCVTP_Pdjx1hJujWtY_zdPBQ
   linkedin:
     - https://linkedin.com/company/crossmint-io
+  docs:
+    - https://docs.crossmint.com
 audits:
   -
     auditor: Halborn

@@ -19,6 +19,8 @@ links:
     - https://circle.com
   x:
     - https://x.com/circle
+  docs:
+    - https://developers.circle.com
 tokens:
   -
     code: EURC

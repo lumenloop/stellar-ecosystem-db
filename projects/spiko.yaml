@@ -18,8 +18,12 @@ links:
     - https://spiko.io
   x:
     - https://x.com/spiko_finance
+  github:
+    - https://github.com/spiko-tech
   linkedin:
     - https://linkedin.com/company/spiko-tech
+  docs:
+    - https://docs.spiko.io
   blog:
     - https://www.spiko.io/blog
 audits:
