@@ -16,6 +16,7 @@ regions:
 description: Yield.xyz is a non-custodial Web3 yield infrastructure platform offering unified APIs and an MCP server for discovering, entering, exiting, and tracking on-chain lending, vault, and staking yields across 85+ networks. On Stellar, Yield.xyz integrates Blend Soroban lending pools with Fee Vault routing and the Sentora vault, returning unsigned transactions for wallets and applications to sign.
 tagline: Unified non-custodial DeFi yield API and MCP server
 page: https://lumenloop.com/projects/yield-xyz
+logo: https://lumenloop.com/projects/yield-xyz/logo
 links:
   website:
     - https://yield.xyz

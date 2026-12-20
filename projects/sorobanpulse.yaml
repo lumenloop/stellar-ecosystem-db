@@ -13,8 +13,6 @@ tagline: Data and metrics showcase for real-world Soroban dApps
 page: https://lumenloop.com/projects/sorobanpulse
 logo: https://lumenloop.com/projects/sorobanpulse/logo
 links:
-  x:
-    - https://x.com/sorobanpulse
   github:
     - https://github.com/crosschainlabs-stellar/sorobanpulse-webapp
     - https://github.com/crosschainlabs-stellar/sorobanpulse-webapp-v2

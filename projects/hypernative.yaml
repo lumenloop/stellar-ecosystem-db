@@ -18,8 +18,12 @@ links:
     - https://hypernative.io
   x:
     - https://x.com/hypernativelabs
+  github:
+    - https://github.com/hypernative-labs
   linkedin:
     - https://linkedin.com/company/hypernative
+  docs:
+    - https://docs.hypernative.xyz
   blog:
     - https://hypernative.io/blog
 funding:
