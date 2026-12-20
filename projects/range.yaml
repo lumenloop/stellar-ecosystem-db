@@ -27,6 +27,8 @@ links:
     - https://github.com/rangesecurity
   linkedin:
     - https://linkedin.com/company/range-org
+  docs:
+    - https://docs.range.org
 funding:
   -
     program: SCF
