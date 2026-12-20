@@ -6,7 +6,7 @@ tags:
   - Security
   - Wallets
 status: operating
-based_in: United States
+based_in: Czechia
 regions:
   - Global
 description: Trezor is a hardware wallet designed to securely store and manage cryptocurrencies offline, protecting assets from online threats. It supports a wide range of cryptocurrencies, including Bitcoin (BTC), Ethereum (ETH), and Stellar (XLM).
@@ -26,6 +26,8 @@ links:
     - https://youtube.com/@TrezorWallet
   linkedin:
     - https://linkedin.com/company/trezor
+  docs:
+    - https://docs.trezor.io
   blog:
     - https://blog.trezor.io
   instagram:

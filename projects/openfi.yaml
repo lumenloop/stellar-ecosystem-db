@@ -9,6 +9,10 @@ tags:
   - Payments
   - Ramps
 status: operating
+regions:
+  - Canada
+  - United Kingdom
+  - United States
 description: OpenFi connects licensed open banking infrastructure with programmable onchain spending mandates for treasury workflows, procurement agents, and DeFi lenders. Built on Flick's regulated payment network, it routes bank transfers into smart-contract pools and returns withdrawals to bank accounts under auditable limits.
 tagline: Open banking and onchain mandate rails for AI and DeFi
 page: https://lumenloop.com/projects/openfi

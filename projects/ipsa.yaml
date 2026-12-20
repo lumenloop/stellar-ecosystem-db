@@ -20,6 +20,8 @@ links:
     - https://ipsa.dev
   github:
     - https://github.com/ipsadev
+  docs:
+    - https://app.ipsa.dev/docs
 funding:
   -
     program: SCF

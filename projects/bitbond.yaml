@@ -6,7 +6,7 @@ tags:
   - Compliance
   - Tokenization
 status: operating
-based_in: United Kingdom
+based_in: Germany
 regions:
   - Global
 description: Bitbond is a fintech platform that facilitates the issuance of tokenized securities and offers a Stellar-based token creation tool on Soroban. It incorporates regulatory and compliance features to streamline global digital asset issuance.
@@ -26,5 +26,7 @@ links:
     - https://youtube.com/c/BitbondNet
   linkedin:
     - https://linkedin.com/company/bitbond
+  docs:
+    - https://docs.bitbond.com/asset-tokenization-suite/token-tool/intro-token-tool
   blog:
     - https://bitbond.com/resources
