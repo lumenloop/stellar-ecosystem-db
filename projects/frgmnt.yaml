@@ -23,3 +23,10 @@ links:
     - https://discord.gg/NJPgfeQp6A
   docs:
     - https://docs.frgmnt.fi
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 132400
+    link: https://lumenloop.com/projects/frgmnt
