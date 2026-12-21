@@ -14,7 +14,7 @@ status: operating
 based_in: Türkiye
 regions:
   - Global
-description: SAFU is a shared USDC pool that pays out when crypto is stolen. Members stake $1–$10 and register wallets on Ethereum, Solana or Stellar; if one is drained through phishing, a bad approval or a stolen key, or a loan in it is liquidated at a false price, an oracle-checked claim pays automatically, up to 15x the stake and never more than the loss.
+description: SAFU repays crypto stolen from covered wallets. Members stake USDC in one pool on Stellar and cover up to three wallets on Ethereum, Solana or Stellar; if one is drained, rules set in code pay out automatically, up to 15x the stake and never more than the loss.
 tagline: Shared USDC protection pool against wallet theft
 page: https://lumenloop.com/projects/safu
 logo: https://lumenloop.com/projects/safu/logo
