@@ -6,12 +6,12 @@ type: project
 category: Infrastructure & Services
 tags:
   - Privacy
-status: operating
+status: paused
 based_in: United States
 regions:
   - Global
-description: Boundless is a universal verifiable compute layer designed to offload heavy blockchain computations to an off-chain network of provers. It uses the RISC Zero zkVM to generate zero-knowledge proofs that are verified on-chain, allowing developers to scale applications across networks like Stellar and Ethereum.
-tagline: Zero-knowledge verifiable compute network on RISC Zero
+description: Boundless ran a network of provers that generated zero-knowledge proofs off-chain with the RISC Zero zkVM and let applications verify them on-chain. Its verifier, built with Nethermind, launched on Stellar in February 2026. The Boundless Foundation announced a pause of the proving network from November 5, 2026, and the company now focuses on AI inference.
+tagline: Zero-knowledge proving network, paused in November 2026
 page: https://lumenloop.com/projects/boundlessxyz
 logo: https://lumenloop.com/projects/boundlessxyz/logo
 links:

@@ -17,10 +17,11 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 | Status | Projects |
 |---|---:|
-| operating | 483 |
-| unknown | 441 |
-| shut_down | 75 |
+| operating | 482 |
+| unknown | 436 |
+| shut_down | 80 |
 | acquired | 8 |
+| paused | 1 |
 
 Top 10 categories:
 
@@ -86,7 +87,7 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
 | Projects followed | 568 | 517 |
-| In the last week | 171 | 209 |
+| In the last week | 171 | 208 |
 | In the last month | 268 | 239 |
 | In the last 3 months | 341 | 310 |
 | In the last year | 444 | 409 |
