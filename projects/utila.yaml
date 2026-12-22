@@ -1,0 +1,37 @@
+slug: utila
+name: Utila
+type: service-provider
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Compliance
+  - Custody
+  - Institutions
+  - Multichain
+  - Stablecoins
+  - Tokenization
+  - Wallet Infrastructure
+status: unknown
+based_in: Israel
+regions:
+  - Global
+  - Israel
+  - Middle East
+  - United States
+description: Utila provides institutional MPC wallet, treasury, and stablecoin infrastructure for fintechs, payment providers, banks, and enterprises. Its platform combines custody, policy and approval workflows, compliance integrations, tokenization tooling, and developer APIs.
+tagline: MPC wallet and stablecoin infrastructure for institutions
+page: https://lumenloop.com/projects/utila
+logo: https://lumenloop.com/projects/utila/logo
+links:
+  website:
+    - https://utila.io
+  x:
+    - https://x.com/utila_io
+  github:
+    - https://github.com/utila-io
+  youtube:
+    - https://youtube.com/@utila_inc
+  linkedin:
+    - https://linkedin.com/company/utila-io
+  docs:
+    - https://docs.utila.io/reference/api-overview

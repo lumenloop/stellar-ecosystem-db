@@ -15,6 +15,7 @@ regions:
 description: Introducing WageLink, the app that allows employees in the US to receive their wages up to 5 days early in fiat or crypto.
 tagline: Early wage access app in fiat or crypto for US workers
 page: https://lumenloop.com/projects/wagelink
+logo: https://lumenloop.com/projects/wagelink/logo
 links:
   website:
     - https://wagelink.io

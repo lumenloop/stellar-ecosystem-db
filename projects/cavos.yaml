@@ -1,0 +1,29 @@
+slug: cavos
+name: Cavos
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Developer Tools
+  - Multichain
+  - SDKs
+  - Wallet Infrastructure
+status: unknown
+based_in: Costa Rica
+regions:
+  - Global
+description: Cavos provides an embedded wallet SDK (@cavos/kit) that provisions classic Stellar accounts with social login and no seed phrase. Apps can sponsor transaction fees and XLM reserves through a relayer while signing stays on the user's device, paired with hardware-enclave backup recovery.
+tagline: Embedded wallet SDK with social login and fee sponsorship
+page: https://lumenloop.com/projects/cavos
+logo: https://lumenloop.com/projects/cavos/logo
+links:
+  website:
+    - https://cavos.xyz
+  x:
+    - https://x.com/cavosxyz
+  github:
+    - https://github.com/cavos-labs
+  docs:
+    - https://docs.cavos.xyz
+  blog:
+    - https://cavos.xyz/blog

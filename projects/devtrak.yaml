@@ -15,8 +15,6 @@ tagline: Gamified smart contract learning platform for Africa
 page: https://lumenloop.com/projects/devtrak
 logo: https://lumenloop.com/projects/devtrak/logo
 links:
-  website:
-    - https://mowblox.com
   x:
     - https://x.com/mowblox
   github:
@@ -25,8 +23,6 @@ links:
     - https://t.me/mowblox
   linkedin:
     - https://linkedin.com/company/mowblox
-  blog:
-    - https://mowblox.com/blog
 funding:
   -
     program: SCF

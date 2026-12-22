@@ -1,0 +1,27 @@
+slug: local402
+name: Local402
+type: project
+category: Developer Tooling
+tags:
+  - AI
+  - APIs
+  - Developer Tools
+  - Payments
+  - SDKs
+  - Smart Contracts
+  - Stablecoins
+status: unknown
+based_in: Chile
+regions:
+  - Global
+description: Local402 extends the x402 HTTP payment protocol so API providers can price routes in 24 local currencies supported by the Reflector oracle plus the Chilean UF. Payers settle in USDC, XLM, or EURC through the FxPay Soroban contract, which swaps non-USDC payments via Soroswap so sellers receive the exact quoted USDC amount in one transaction.
+tagline: Local-currency HTTP 402 payment SDK settling in USDC
+page: https://lumenloop.com/projects/local402
+logo: https://lumenloop.com/projects/local402/logo
+links:
+  website:
+    - https://local402.xyz
+  x:
+    - https://x.com/local402dev
+  github:
+    - https://github.com/diegopoveda01/local402

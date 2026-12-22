@@ -12,6 +12,7 @@ regions:
 description: A Portfolio Balancer for Stellar.
 tagline: On-chain portfolio balancing tool
 page: https://lumenloop.com/projects/equilibre
+logo: https://lumenloop.com/projects/equilibre/logo
 links:
   website:
     - https://equilibre.io

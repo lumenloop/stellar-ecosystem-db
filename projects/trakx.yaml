@@ -8,7 +8,7 @@ tags:
   - DeFi
   - Real-World Assets
   - Tokenization
-status: unknown
+status: operating
 description: Trakx builds regulated crypto tradable indices and compliant tokenization rails for strategy-based investment products, combining on-chain net asset value feeds, subscription escrow, and investor KYC controls.
 tagline: Regulated crypto indices and tokenized strategy products
 page: https://lumenloop.com/projects/trakx
@@ -24,8 +24,8 @@ links:
     - https://discord.gg/YC2yf69Rpf
   linkedin:
     - https://linkedin.com/company/trakx-io
-  docs:
-    - https://trakx-1.gitbook.io/trakx/
+  other:
+    - https://app.trakx.io/
 funding:
   -
     program: SCF

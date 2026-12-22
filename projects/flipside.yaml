@@ -14,8 +14,6 @@ tagline: Blockchain data science and community growth platform
 page: https://lumenloop.com/projects/flipside
 logo: https://lumenloop.com/projects/flipside/logo
 links:
-  website:
-    - https://flipsidecrypto.xyz
   x:
     - https://x.com/flipsidecrypto
   github:
@@ -26,5 +24,3 @@ links:
     - https://youtube.com/flipsidecrypto
   linkedin:
     - https://linkedin.com/company/flipside-crypto
-  blog:
-    - https://blog.flipsidecrypto.com

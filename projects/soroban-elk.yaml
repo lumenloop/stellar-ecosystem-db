@@ -16,6 +16,7 @@ regions:
 description: A real-time monitoring and visualization system for Soroban CLI commands on the Stellar network, powered by the ELK stack.
 tagline: Real-time ELK stack monitoring for Soroban CLI commands
 page: https://lumenloop.com/projects/soroban-elk
+logo: https://lumenloop.com/projects/soroban-elk/logo
 links:
   website:
     - https://voluble-fairy-844611.netlify.app

@@ -1,0 +1,29 @@
+slug: blocksmith
+name: BlockSmith
+type: project
+category: Developer Tooling
+tags:
+  - APIs
+  - Developer Tools
+  - Security
+  - Smart Contracts
+status: unknown
+regions:
+  - Global
+description: BlockSmith is a Rust-native development and verification toolkit for Soroban smart contracts built by 57Blocks. It unifies localnet management, testing across an in-memory VM or live RPC, resource profiling, deployment, and hosted contract source verification in one workflow.
+tagline: Rust development and verification toolkit for Soroban
+page: https://lumenloop.com/projects/blocksmith
+logo: https://lumenloop.com/projects/blocksmith/logo
+links:
+  website:
+    - https://www.blocksmith.co
+  github:
+    - https://github.com/57blocks/soroban-verification-service
+  discord:
+    - https://discord.gg/ETvKvZpfnj
+  other:
+    - https://sv.blocksmith.co
+related:
+  -
+    project: 57-blocks
+    relation: part_of

@@ -1,0 +1,36 @@
+slug: tokenforge
+name: tokenforge
+also_known_as:
+  - TokenForge
+type: service-provider
+category: Infrastructure & Services
+tags:
+  - Compliance
+  - Institutions
+  - Multichain
+  - Payouts
+  - Real-World Assets
+  - Smart Contracts
+  - Tokenization
+status: unknown
+based_in: Germany
+regions:
+  - Europe
+  - Germany
+description: tokenforge builds software infrastructure for issuing and managing regulated digital securities and tokenized real-world assets. Its modular TokenSuite platform serves financial institutions and asset managers operating under European frameworks including Germany's Electronic Securities Act (eWpG).
+tagline: Infrastructure for regulated digital securities
+page: https://lumenloop.com/projects/tokenforge
+logo: https://lumenloop.com/projects/tokenforge/logo
+links:
+  website:
+    - https://www.tokenforge.io
+  x:
+    - https://x.com/tokenforge
+  github:
+    - https://github.com/tokenforge
+  telegram:
+    - https://t.me/tokenforgeofficialcommunity
+  linkedin:
+    - https://linkedin.com/company/tokenforge
+  docs:
+    - https://docs.tokenforge.io/tokensuite-docs

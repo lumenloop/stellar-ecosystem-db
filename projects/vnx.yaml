@@ -24,10 +24,11 @@ links:
     - https://vnx.io
   x:
     - https://x.com/vnx_global
-  github:
-    - https://github.com/vnx
   docs:
+    - https://docs.vnx.community
     - https://vnx.gitbook.io/vnx-global
+  blog:
+    - https://vnx.io/blog
 funding:
   -
     program: Stellar Enterprise Fund

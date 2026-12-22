@@ -1,0 +1,33 @@
+slug: onafriq
+name: Onafriq
+also_known_as:
+  - MFS Africa
+type: institution
+category: Infrastructure & Services
+tags:
+  - Cross-Border Payments
+  - Partnerships
+  - Payments
+  - Payouts
+  - Ramps
+  - Remittances
+  - Stablecoins
+status: unknown
+based_in: United Kingdom
+regions:
+  - Africa
+description: Onafriq (formerly MFS Africa) is a pan-African digital payments network connecting mobile money wallets and bank accounts across more than 40 African markets. It provides regulated payment rails enabling fintechs and digital asset wallet providers to deliver local currency mobile money and bank payouts.
+tagline: Pan-African payments network for mobile money and banks
+page: https://lumenloop.com/projects/onafriq
+logo: https://lumenloop.com/projects/onafriq/logo
+links:
+  website:
+    - https://onafriq.com
+  x:
+    - https://x.com/onafriq
+  youtube:
+    - https://youtube.com/@onafriq
+  linkedin:
+    - https://linkedin.com/company/onafriq1
+  docs:
+    - https://developers.onafriq.com

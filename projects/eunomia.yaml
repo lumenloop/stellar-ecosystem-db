@@ -1,0 +1,30 @@
+slug: eunomia
+name: Eunomia
+also_known_as:
+  - PRISM
+type: project
+category: Financial Protocols
+tags:
+  - AI
+  - Automation
+  - Payments
+  - Security
+  - Smart Contracts
+  - Stablecoins
+status: unknown
+based_in: Türkiye
+regions:
+  - Global
+description: Eunomia is a non-custodial Soroban treasury contract that lets owners fund bounded budgets for AI agents with contract-enforced payee allowlists and per-payment, daily, and monthly spending limits. Agents sign via revocable, capped session keys called Leashes, connect through the eunomia-mcp package, and request task budgets approved by passkey.
+tagline: Non-custodial Soroban spending treasury for AI agents
+page: https://lumenloop.com/projects/eunomia
+logo: https://lumenloop.com/projects/eunomia/logo
+links:
+  website:
+    - https://eunomia.finance
+  x:
+    - https://x.com/eunomiafi
+  github:
+    - https://github.com/eunomia-finance/eunomia
+  docs:
+    - https://eunomia.finance/docs/

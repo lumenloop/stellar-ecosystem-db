@@ -1,0 +1,31 @@
+slug: dws
+name: Deutsche Asset Management
+also_known_as:
+  - DWS
+  - DWS Group
+type: institution
+category: Financial Protocols
+tags:
+  - Asset Management
+  - Institutions
+  - Multichain
+  - Real-World Assets
+  - Regulation
+  - Tokenization
+status: unknown
+based_in: Germany
+regions:
+  - Europe
+  - Germany
+  - Global
+description: Deutsche Asset Management (DWS Group) is a global asset manager offering active, passive, and alternative investment strategies to institutional and private clients. It has received Luxembourg regulatory approval for its tokenized euro money market fund structure and co-founded the MiCAR-regulated EURAU stablecoin issuer AllUnity.
+tagline: Global asset manager across active, passive, and RWA funds
+page: https://lumenloop.com/projects/dws
+logo: https://lumenloop.com/projects/dws/logo
+links:
+  website:
+    - https://group.deutsche-am.com
+  youtube:
+    - https://youtube.com/@deutsche-am
+  linkedin:
+    - https://linkedin.com/company/deutsche-am

@@ -36,6 +36,9 @@ related:
     project: autoaction
     relation: has_part
   -
+    project: blocksmith
+    relation: has_part
+  -
     project: soroban-resource-usage-reporter
     relation: has_part
   -

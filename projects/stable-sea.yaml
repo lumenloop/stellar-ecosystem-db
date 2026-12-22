@@ -1,0 +1,40 @@
+slug: stable-sea
+name: Stable Sea
+type: project
+category: Applications
+tags:
+  - APIs
+  - Compliance
+  - Cross-Border Payments
+  - Institutions
+  - Ramps
+  - Real-World Assets
+  - Stablecoins
+  - Tokenization
+status: unknown
+based_in: United States
+regions:
+  - Global
+description: Stable Sea builds corporate treasury management and stablecoin off-ramping software for businesses and institutions. Its Stable Sea Terminal and Enterprise API let eligible clients hold stablecoins, convert to local fiat currencies, and subscribe to or redeem tokenized SEC-registered money market funds.
+tagline: Corporate stablecoin treasury and tokenized fund platform
+page: https://lumenloop.com/projects/stable-sea
+logo: https://lumenloop.com/projects/stable-sea/logo
+links:
+  website:
+    - https://www.stablesea.com
+  x:
+    - https://x.com/stableseahq
+  github:
+    - https://github.com/stablesea
+  linkedin:
+    - https://linkedin.com/company/stablesea
+  docs:
+    - https://docs.stablesea.com
+  blog:
+    - https://www.stablesea.com/blog
+funding:
+  -
+    program: Stellar Enterprise Fund
+    date: 2026-04
+    amount_usd: null
+    link: https://cdn.sanity.io/files/e2r40yh6/production-i18n/b2b9d0848840e8c08b05cb925dce05944d9f4b5d.pdf

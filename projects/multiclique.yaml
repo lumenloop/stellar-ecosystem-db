@@ -12,6 +12,7 @@ regions:
 description: MultiClique is an open-source policy framework and multisignature wallet for Soroban smart accounts, supporting customizable signing thresholds and council governance workflows for DAOs and teams.
 tagline: Multisig wallet and policy framework for Soroban accounts
 page: https://lumenloop.com/projects/multiclique
+logo: https://lumenloop.com/projects/multiclique/logo
 links:
   website:
     - https://multiclique.org

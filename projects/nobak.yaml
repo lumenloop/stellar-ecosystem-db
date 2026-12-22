@@ -14,6 +14,7 @@ regions:
 description: Non-custodial wallet signer for the Stellar network with DeFi lending capabilities powered by Soroban.
 tagline: Non-custodial wallet signer with Soroban DeFi lending
 page: https://lumenloop.com/projects/nobak
+logo: https://lumenloop.com/projects/nobak/logo
 links:
   website:
     - https://nobak.net

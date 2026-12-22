@@ -13,14 +13,8 @@ description: Scalps is a social payments network offering merchant discovery, pa
 tagline: Social payments network with on-chain merchant loyalty
 page: https://lumenloop.com/projects/scalps
 links:
-  website:
-    - https://scalps.co
   x:
     - https://x.com/scalpsfinance
-  github:
-    - https://github.com/imobi/scalps-core-api
-  discord:
-    - https://discord.gg/zepshzbr
   telegram:
     - https://t.me/scalpsannouncements
   youtube:

@@ -9,7 +9,7 @@ tags:
   - Remittances
   - Stablecoins
   - Wallets
-status: unknown
+status: operating
 regions:
   - Angola
   - Brazil
@@ -23,6 +23,8 @@ logo: https://lumenloop.com/projects/zimbo/logo
 links:
   website:
     - https://www.zimbo.africa
+  github:
+    - https://github.com/zimbo-africa
   linkedin:
     - https://linkedin.com/company/zimbo-africa
 funding:
