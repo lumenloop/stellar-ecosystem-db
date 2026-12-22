@@ -1,6 +1,7 @@
 slug: usdt0
-name: USDT0
+name: TENET
 also_known_as:
+  - USDT0
   - Everdawn Labs
 type: project
 category: Financial Protocols
@@ -10,17 +11,19 @@ tags:
 status: operating
 regions:
   - Global
-description: USDT0 brings Tether's USDT to multiple blockchains through LayerZero's OFT standard and is issued by Everdawn Labs. On Stellar, USDT0 has been live on mainnet since September 2026 as the USDT0 asset (issuer GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q), with Soroban OFT contracts connecting it to USDT0 on other networks.
-tagline: Omnichain Tether USDT bridged via LayerZero OFT
+description: TENET (formerly USDT0) is Everdawn Labs' cross-chain infrastructure connecting Tether tokens including USDT, Tether Gold (XAUT), and USAT across blockchains via LayerZero's OFT standard. On Stellar, its mainnet asset remains USDT0 (issuer GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q), live since September 2026 with Soroban OFT contracts.
+tagline: Omnichain Tether token infrastructure via LayerZero OFT
 page: https://lumenloop.com/projects/usdt0
 logo: https://lumenloop.com/projects/usdt0/logo
 links:
   website:
-    - https://usdt0.to
+    - https://tenet.network
   x:
-    - https://x.com/usdt0_to
+    - https://x.com/tenet_network
   docs:
-    - https://docs.usdt0.to
+    - https://docs.tenet.network
+  blog:
+    - https://blog.usdt0.to
 tokens:
   -
     code: USDT0
