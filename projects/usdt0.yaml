@@ -12,7 +12,7 @@ status: operating
 regions:
   - Global
 description: TENET (formerly USDT0) is Everdawn Labs' cross-chain infrastructure connecting Tether tokens including USDT, Tether Gold (XAUT), and USAT across blockchains via LayerZero's OFT standard. On Stellar, its mainnet asset remains USDT0 (issuer GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q), live since September 2026 with Soroban OFT contracts.
-tagline: Omnichain Tether token infrastructure via LayerZero OFT
+tagline: Moves Tether tokens between blockchains
 page: https://lumenloop.com/projects/usdt0
 logo: https://lumenloop.com/projects/usdt0/logo
 links:
