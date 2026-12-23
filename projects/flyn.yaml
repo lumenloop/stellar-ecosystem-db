@@ -15,3 +15,10 @@ logo: https://lumenloop.com/projects/flyn/logo
 links:
   website:
     - https://flyn.money
+funding:
+  -
+    program: SCF
+    rounds:
+      - 'SCF #46'
+    amount_usd: 119000
+    link: https://lumenloop.com/projects/flyn
