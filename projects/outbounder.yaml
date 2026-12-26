@@ -22,9 +22,11 @@ links:
   x:
     - https://x.com/tryoutbounder
   github:
+    - https://github.com/cordilleradev
     - https://github.com/tryoutbounder/anchor-go
   linkedin:
     - https://linkedin.com/company/tryoutbounder
+    - https://linkedin.com/in/amrith-srinivas-8a4b06262
 funding:
   -
     program: SCF

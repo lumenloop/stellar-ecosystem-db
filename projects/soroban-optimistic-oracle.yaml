@@ -16,6 +16,7 @@ page: https://lumenloop.com/projects/soroban-optimistic-oracle
 links:
   github:
     - https://github.com/stackman27/soo
+    - https://github.com/stackman27/soroban-opt-oracle
 funding:
   -
     program: SCF
