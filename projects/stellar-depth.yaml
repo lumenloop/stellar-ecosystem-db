@@ -1,0 +1,19 @@
+slug: stellar-depth
+name: Stellar Depth
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - DeFi
+  - Trading
+status: operating
+description: Stellar Depth shows how much can be traded on Stellar's markets before the price moves. It checks pools and order books on the Stellar DEX, Aquarius, Soroswap, Sushi and Curve at increasing trade sizes, rates each market's depth, and compares venues and swap routes. Its API serves the same market data and history, with each request paid in USDC or XLM through x402 and no subscription.
+tagline: Compare trading liquidity and price impact across markets
+page: https://lumenloop.com/projects/stellar-depth
+logo: https://lumenloop.com/projects/stellar-depth/logo
+links:
+  website:
+    - https://www.stellardepth.live
+  docs:
+    - https://www.stellardepth.live/api
