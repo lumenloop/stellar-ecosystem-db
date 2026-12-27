@@ -11,7 +11,7 @@ status: operating
 based_in: Costa Rica
 regions:
   - Global
-description: LumenWipe closes an account and returns the XLM locked in its reserves to a wallet of the user's choice. It clears trustlines, offers, data entries and signers, exits DeFi positions, converts leftover tokens to XLM and merges the account, with every transaction signed in the browser. Wallets and platforms can use its API and SDK.
+description: LumenWipe is a non-custodial tool, REST API and TypeScript SDK to close a Stellar account and recover the XLM locked in its reserves. It removes trustlines, offers, data entries and extra signers, exits DeFi positions on Blend, Soroswap, Aquarius and Phoenix, revokes token allowances, converts leftover tokens to XLM and merges the account into a wallet or exchange. Every transaction from the account is signed by the user. Wallets and platforms can integrate the same close flow.
 tagline: Account closing and XLM reserve recovery tool and SDK
 page: https://lumenloop.com/projects/lumenwipe
 logo: https://lumenloop.com/projects/lumenwipe/logo
