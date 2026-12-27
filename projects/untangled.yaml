@@ -71,3 +71,8 @@ parts:
     links:
       docs:
         - https://docs.untangled.finance/docs/octopos
+related:
+  -
+    project: lumenwipe
+    relation: used_by
+    part: octopos

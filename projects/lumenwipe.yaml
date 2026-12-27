@@ -31,3 +31,8 @@ funding:
       - 'SCF #44'
     amount_usd: 120000
     link: https://lumenloop.com/projects/lumenwipe
+related:
+  -
+    project: untangled
+    relation: uses
+    project_part: octopos
