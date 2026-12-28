@@ -53,5 +53,8 @@ funding:
     link: https://lumenloop.com/projects/soroswap
 related:
   -
+    project: lumenwipe
+    relation: integrates_with
+  -
     project: paltalabs
     relation: part_of

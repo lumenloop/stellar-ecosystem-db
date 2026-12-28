@@ -67,6 +67,9 @@ related:
     project: blnt-protocol
     relation: has_fork
   -
+    project: lumenwipe
+    relation: integrates_with
+  -
     project: script3
     relation: affiliated_with
   -

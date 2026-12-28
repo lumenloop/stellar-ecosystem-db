@@ -37,3 +37,7 @@ funding:
       - Liquidity Award - '24 Q1
     amount_usd: 394500
     link: https://lumenloop.com/projects/phoenix
+related:
+  -
+    project: lumenwipe
+    relation: integrates_with

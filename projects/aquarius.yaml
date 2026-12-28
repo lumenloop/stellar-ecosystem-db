@@ -54,3 +54,7 @@ funding:
       - 'SCF #27'
     amount_usd: 291000
     link: https://lumenloop.com/projects/aquarius
+related:
+  -
+    project: lumenwipe
+    relation: integrates_with

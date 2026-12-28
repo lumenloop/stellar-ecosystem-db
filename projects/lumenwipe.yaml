@@ -33,6 +33,18 @@ funding:
     link: https://lumenloop.com/projects/lumenwipe
 related:
   -
+    project: aquarius
+    relation: integrates_with
+  -
+    project: blend
+    relation: integrates_with
+  -
+    project: phoenix
+    relation: integrates_with
+  -
+    project: soroswap
+    relation: integrates_with
+  -
     project: untangled
     relation: uses
     project_part: octopos
