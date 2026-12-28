@@ -1,6 +1,7 @@
 slug: safu
-name: SAFU
+name: Roof
 also_known_as:
+  - SAFU
   - SAFU Staking
   - SAFU Protocol
 type: project
@@ -14,15 +15,15 @@ status: operating
 based_in: Türkiye
 regions:
   - Global
-description: SAFU repays crypto stolen from covered wallets. Members stake USDC in one pool on Stellar and cover up to three wallets on Ethereum, Solana or Stellar; if one is drained, rules set in code pay out automatically, up to 15x the stake and never more than the loss.
+description: Roof repays crypto stolen from covered wallets. Members stake USDC in one pool on Stellar and cover up to three wallets on Ethereum, Solana or Stellar; if one is drained, rules set in code pay out automatically, up to 15x the stake and never more than the loss.
 tagline: Shared USDC protection pool against wallet theft
 page: https://lumenloop.com/projects/safu
 logo: https://lumenloop.com/projects/safu/logo
 links:
   website:
-    - https://safustaking.com
+    - https://roof.money
   x:
-    - https://x.com/safu_staking
+    - https://x.com/roofdotmoney
   github:
     - https://github.com/mrkanchwala/safu-soroban
     - https://github.com/mrkanchwala/safu_multichain
