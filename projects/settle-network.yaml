@@ -16,9 +16,14 @@ regions:
 description: Settle Network provides fiat on and off ramps that let exchanges, wallets, and other businesses in Latin America offer crypto purchases and sales paid by local bank transfer. It also runs Latamex, where individuals buy and sell crypto. On Stellar, it operates an anchor that moves USDC in and out of local money.
 tagline: Fiat on and off ramps for businesses in Latin America
 page: https://lumenloop.com/projects/settle-network
+logo: https://lumenloop.com/projects/settle-network/logo
 links:
   website:
     - https://settlenetwork.com
+  github:
+    - https://github.com/settlenetwork
+  linkedin:
+    - https://linkedin.com/company/settle-network
   other:
     - https://www.latamex.com
 funding:

@@ -10,6 +10,7 @@ regions:
 description: Veil is an open source wallet that people open with the face, fingerprint, or PIN that already unlocks their phone or laptop, with no recovery phrase to write down. It lets them hold and send digital dollars, and can pay network fees for new users. Each wallet is a smart account, available on the web and Android.
 tagline: Passkey wallet for everyday digital dollars
 page: https://lumenloop.com/projects/veil
+logo: https://lumenloop.com/projects/veil/logo
 links:
   website:
     - https://www.useveilapp.xyz
@@ -17,3 +18,5 @@ links:
     - https://x.com/veilonstellar
   github:
     - https://github.com/miracle656/veil
+  docs:
+    - https://docs.useveilapp.xyz

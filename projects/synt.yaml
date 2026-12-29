@@ -1,0 +1,29 @@
+slug: synt
+name: Synt
+also_known_as:
+  - synt.tech
+type: project
+category: Applications
+tags:
+  - DeFi
+  - Trading
+status: operating
+regions:
+  - Global
+description: Synt builds synt_dex, a swap app that compares prices across exchanges on Stellar and lists their trading pools. It also issues sUSD, a synthetic token that follows the price of the US dollar and trades on Stellar's exchange and in Aquarius pools.
+tagline: Swap app and issuer of the sUSD synthetic dollar
+page: https://lumenloop.com/projects/synt
+logo: https://lumenloop.com/projects/synt/logo
+links:
+  website:
+    - https://synt.tech
+  x:
+    - https://x.com/synt_tech
+  github:
+    - https://github.com/synt-tech
+  other:
+    - https://synt.tech/dex/
+tokens:
+  -
+    code: sUSD
+    issuer: GCHW7CWI7GMIYQYFXMFJNJX5645XGWIINIAEQK3SABQO6CAYL5T7JYIH
