@@ -53,12 +53,12 @@ Top 10 categories:
 |---|---:|---:|---:|---:|
 | SCF | 751 | 751 | 76,305,718 | 0 |
 | Stellar Enterprise Fund | 51 | 53 | 102,850,000 | 29 |
-| SDF grants | 4 | 4 | 0 | 4 |
+| SDF grants | 5 | 5 | 0 | 5 |
 | SDF treasury and liquidity | 5 | 5 | 50,000,000 | 2 |
 
 ## Audits
 
-**58** projects audited, with **87** reports.
+**58** projects audited, with **88** reports.
 
 *Audit data provided by [Soroban Security](https://sorobansecurity.com).*
 
@@ -75,10 +75,10 @@ Top 10 categories:
 | Quarkslab | 3 |
 | Zellic | 3 |
 | CoinFabrik | 2 |
+| Сoinspect | 2 |
 | Cantina | 1 |
 | Hacken | 1 |
 | Hashlock | 1 |
-| Сoinspect | 1 |
 
 ## Activity
 

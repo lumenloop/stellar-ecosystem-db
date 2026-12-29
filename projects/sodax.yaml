@@ -37,6 +37,10 @@ links:
     - https://instagram.com/gosodax
 audits:
   -
+    auditor: Сoinspect
+    date: '2024-09-30'
+    url: https://sorobansecurity.com/report/11
+  -
     auditor: Hashlock
     date: '2026-08-01'
     url: https://sorobansecurity.com/report/82

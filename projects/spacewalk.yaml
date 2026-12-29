@@ -42,3 +42,9 @@ funding:
       - 'SCF #11'
     amount_usd: 100000
     link: https://lumenloop.com/projects/spacewalk
+  -
+    program: SDF grants
+    track: Research and development
+    date: '2021-06-06'
+    amount_usd: null
+    link: https://lumenloop.com/media/stellar-development-foundation-q2-2021-review?t=77
