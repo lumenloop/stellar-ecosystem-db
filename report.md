@@ -88,6 +88,6 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 |---|---:|---:|
 | Projects followed | 568 | 518 |
 | In the last week | 174 | 200 |
-| In the last month | 258 | 248 |
+| In the last month | 257 | 248 |
 | In the last 3 months | 340 | 302 |
 | In the last year | 444 | 409 |
