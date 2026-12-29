@@ -2,7 +2,7 @@ project: xbull
 contracts:
   -
     address: CB3JAPDEIMA3OOSALUHLYRGM2QTXGVD3EASALPFMVEU2POLLULJBT2XN
-    label: xBull Router
+    label: xBull Router (earlier)
   -
     address: CCKXBE5GKJOCE7IKL64HLYKW3IJSUPVOLC4CS77GQT5QQHDZLDYV3DFT
     label: xBullSwap

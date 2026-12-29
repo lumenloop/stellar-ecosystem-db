@@ -22,6 +22,10 @@ links:
     - https://x.com/paxos
   docs:
     - https://docs.paxos.com
+tokens:
+  -
+    code: PYUSD
+    issuer: GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5
 parts:
   -
     slug: pyusd

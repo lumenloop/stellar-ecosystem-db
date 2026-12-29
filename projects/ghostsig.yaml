@@ -1,0 +1,17 @@
+slug: ghostsig
+name: GhostSig
+type: project
+category: Applications
+tags:
+  - Wallets
+status: operating
+based_in: Austria
+regions:
+  - Global
+description: GhostSig is an open source web wallet for Stellar and the XRP Ledger that people open with a passkey, with nothing to install. It derives the signing key from the passkey each time and never stores it. Apps can offer it through Stellar Wallets Kit, where it is the default passkey option.
+tagline: Passkey web wallet that never stores a key
+page: https://lumenloop.com/projects/ghostsig
+logo: https://lumenloop.com/projects/ghostsig/logo
+links:
+  website:
+    - https://ghostsig.dev

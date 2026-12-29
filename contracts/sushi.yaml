@@ -47,7 +47,7 @@ contracts:
     label: Sushi Pool
   -
     address: CD3YDAM5QV235R4PNPJB4J2STZRJGMSB6KR3R2VATKULSLHZNI5KWLPH
-    label: Sushi Router
+    label: Sushi Router (earlier)
   -
     address: CDE7JINIXVRPRCW7Q3BLJQGYU56DAHKJME4GCX23XXGDGQVFNMBUB7WS
     label: Sushi Pool
@@ -57,6 +57,9 @@ contracts:
   -
     address: CDLGYT54YBJM77M7D34SEVB2SAVOZEYZQTHX5QE6QXLKZ5ODQNENBXHB
     label: Sushi Pool
+  -
+    address: CDMIM23WOUL5CZBKX3GOA3V5R5AMVIMTCP52KCDQORWELAPLJ27WZCHL
+    label: Sushi Router
   -
     address: CDO72KPBBFISWYBCH2Q3KUNGRF7B6TPDW3V3RFGUPK72S2LDFTIBNHDJ
     label: Sushi Pool

@@ -1,0 +1,20 @@
+slug: gaudy
+name: Gaudy
+type: project
+category: Applications
+tags:
+  - Identity
+  - NFTs
+status: operating
+based_in: Austria
+regions:
+  - Global
+description: Gaudy sells Stellar account and contract addresses that contain a word the buyer chooses. The search runs in the buyer's own browser, and one signed transaction pays for the address and makes the buyer its only signer. Addresses can also come with a name in the Stellar Registry and a collectible picture tied to them.
+tagline: Shop for Stellar addresses that spell a word
+page: https://lumenloop.com/projects/gaudy
+logo: https://lumenloop.com/projects/gaudy/logo
+links:
+  website:
+    - https://gaudy.dev
+  github:
+    - https://github.com/tupui/gaudy
