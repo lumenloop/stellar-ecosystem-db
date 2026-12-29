@@ -1,0 +1,20 @@
+slug: stratum
+name: Stratum
+also_known_as:
+  - Stellar Stratum
+type: project
+category: Applications
+tags:
+  - Wallets
+status: operating
+based_in: Austria
+regions:
+  - Global
+description: Stratum is an open source web app for Stellar accounts that several people control together. They build a transaction, review what it does before signing, and collect signatures online or by QR code on offline devices. It works with hardware wallets and popular Stellar wallets, and supports payments, contract calls, and swaps.
+tagline: Multi-signature wallet app for shared accounts
+page: https://lumenloop.com/projects/stratum
+links:
+  website:
+    - https://stellar-stratum.xyz
+  github:
+    - https://github.com/tupui/stellar-stratum
