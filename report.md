@@ -4,11 +4,11 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 ## Projects
 
-**1015** projects are listed.
+**1016** projects are listed.
 
 | Type | Projects |
 |---|---:|
-| project | 914 |
+| project | 915 |
 | service-provider | 45 |
 | institution | 29 |
 | chapter | 16 |
@@ -17,7 +17,7 @@ Lumen Loop rewrites this report with every export. Each project's page on [lumen
 
 | Status | Projects |
 |---|---:|
-| operating | 490 |
+| operating | 491 |
 | unknown | 435 |
 | shut_down | 81 |
 | acquired | 8 |
@@ -29,7 +29,7 @@ Top 10 categories:
 |---|---:|
 | Applications | 414 |
 | Financial Protocols | 197 |
-| Infrastructure & Services | 188 |
+| Infrastructure & Services | 189 |
 | Developer Tooling | 165 |
 | Education & Community | 51 |
 
@@ -37,15 +37,15 @@ Top 10 categories:
 
 | Field | Projects | Coverage |
 |---|---:|---:|
-| description | 1015/1015 | 100.0% |
-| category | 1015/1015 | 100.0% |
-| based_in | 880/1015 | 86.7% |
-| website | 881/1015 | 86.8% |
-| x | 724/1015 | 71.3% |
-| github | 683/1015 | 67.3% |
-| docs | 206/1015 | 20.3% |
-| discord | 221/1015 | 21.8% |
-| linkedin | 470/1015 | 46.3% |
+| description | 1016/1016 | 100.0% |
+| category | 1016/1016 | 100.0% |
+| based_in | 881/1016 | 86.7% |
+| website | 882/1016 | 86.8% |
+| x | 725/1016 | 71.4% |
+| github | 684/1016 | 67.3% |
+| docs | 207/1016 | 20.4% |
+| discord | 221/1016 | 21.8% |
+| linkedin | 470/1016 | 46.3% |
 
 ## Funding
 
@@ -86,8 +86,8 @@ Projects that pushed code to GitHub, or posted on X, from the accounts Lumen Loo
 
 | When | Pushed to GitHub | Posted on X |
 |---|---:|---:|
-| Projects followed | 571 | 518 |
-| In the last week | 168 | 199 |
-| In the last month | 258 | 249 |
-| In the last 3 months | 341 | 300 |
-| In the last year | 447 | 409 |
+| Projects followed | 572 | 518 |
+| In the last week | 170 | 199 |
+| In the last month | 259 | 249 |
+| In the last 3 months | 342 | 300 |
+| In the last year | 448 | 409 |

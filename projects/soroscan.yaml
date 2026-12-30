@@ -1,0 +1,26 @@
+slug: soroscan
+name: Soroscan
+type: project
+category: Infrastructure & Services
+tags:
+  - APIs
+  - Analytics
+  - Developer Tools
+  - Indexing
+status: operating
+based_in: Indonesia
+regions:
+  - Global
+description: Soroscan is an open-source block explorer for Stellar. It explains transactions, accounts, tokens and smart contracts in plain words, including why a transaction failed, and offers the same data through a free API for developers and AI agents. It also keeps an open directory that names the projects behind addresses and collects scam reports with evidence. It is separate from Soroban Scan by Rumble Fish.
+tagline: Open-source block explorer and free data API
+page: https://lumenloop.com/projects/soroscan
+logo: https://lumenloop.com/projects/soroscan/logo
+links:
+  website:
+    - https://soroscan.io
+  x:
+    - https://x.com/soroscan_io
+  github:
+    - https://github.com/soroscan-io/soroscan
+  docs:
+    - https://api.soroscan.io
