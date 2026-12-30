@@ -12,7 +12,7 @@ status: operating
 based_in: Nigeria
 regions:
   - Africa
-description: Sendra lets people in Africa buy, sell, send and receive digital dollars in a WhatsApp chat, with an account tied to their phone number and payouts to Nigerian bank accounts in naira. It runs on several networks. On Stellar, it holds and moves USDC in contract wallets without the user paying network fees, offers wallets secured with a passkey, and lets AI agents pay for things within limits their owner sets.
+description: Sendra lets people in Africa buy, send and receive digital dollars in a WhatsApp chat, and cash out to Nigerian bank accounts.
 tagline: Dollar payments in WhatsApp for people in Africa
 page: https://lumenloop.com/projects/sendra
 logo: https://lumenloop.com/projects/sendra/logo
