@@ -33,3 +33,7 @@ links:
     - https://figure.com/blog
   other:
     - https://www.ylds.com
+tokens:
+  -
+    code: YLDS
+    issuer: GAC7MOPTQLQUM3KC24AW4GHS3RLF72LPEZO54AH7EZ6TSMGRB5SOAVH3

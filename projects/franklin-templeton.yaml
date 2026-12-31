@@ -22,6 +22,10 @@ links:
     - https://x.com/fti_us
   github:
     - https://github.com/franklintempleton
+tokens:
+  -
+    code: BENJI
+    issuer: GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5
 related:
   -
     project: benji

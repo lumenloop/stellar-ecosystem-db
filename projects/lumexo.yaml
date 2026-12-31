@@ -27,6 +27,10 @@ links:
     - https://discord.gg/lumexodapp
   docs:
     - https://docs.lumexo.io
+tokens:
+  -
+    code: LMX
+    issuer: GCJF4534PAFBOQ6R7QLVMRKUQV2AMNGEXGGDDN2ISYAIN5XPKTLUMEXO
 funding:
   -
     program: SCF

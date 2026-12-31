@@ -21,6 +21,10 @@ links:
     - https://societegenerale.com
   x:
     - https://x.com/societegenerale
+tokens:
+  -
+    code: EURCV
+    issuer: GCEYGIVOLAVBF2TG2RUSGTUJCIN75KEX3NGLMY4VPL4GFE5L355AXW3G
 parts:
   -
     slug: eurcv

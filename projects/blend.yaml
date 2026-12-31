@@ -30,6 +30,7 @@ tokens:
   -
     code: BLND
     issuer: GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY
+    primary: true
 audits:
   -
     auditor: certora

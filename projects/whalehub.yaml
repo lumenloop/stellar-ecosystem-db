@@ -28,6 +28,10 @@ links:
     - https://t.me/whalehubdefi
   docs:
     - https://whalehub-1.gitbook.io/whalehub
+tokens:
+  -
+    code: BLUB
+    issuer: GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK
 funding:
   -
     program: SCF

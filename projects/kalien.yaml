@@ -15,3 +15,7 @@ logo: https://lumenloop.com/projects/kalien/logo
 links:
   website:
     - https://kalien.xyz
+tokens:
+  -
+    code: KALIEN
+    issuer: GB53F5Y2DC5ZNRVMTVNUECM5DVTGY2SFJMHE3DWO53CGL62OXKKALIEN

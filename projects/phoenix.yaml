@@ -22,6 +22,11 @@ links:
     - https://github.com/phoenix-protocol-group
   discord:
     - https://discord.gg/yWqJwJ4yza
+tokens:
+  -
+    code: PHO
+    issuer: GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO
+    primary: true
 audits:
   -
     auditor: Veridise

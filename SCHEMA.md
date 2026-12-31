@@ -14,6 +14,8 @@ A key with no value is left out: there are no empty lists, empty strings or null
 
 Every project listed on Lumen Loop, except networks. Hidden and test entries are left out, with their parts, tokens and contracts. A relation to a project that is not listed is left out.
 
+The tokens are every token tied to a listed project on Lumen Loop, except those flagged as scams. Until January 2027 only tokens on a public token list were here, so many appeared at once. A token being here says whose it is, nothing about its value or safety.
+
 ## Projects
 
 `status` is the project's operating status as its team or Lumen Loop staff stated it: one of `operating`, `paused`, `shut_down`, `acquired`, `became_another`, `unknown`. A project whose status no one has stated is `unknown`. `page` is its page on Lumen Loop, and `logo` is its logo's stable address there, present when it has a logo. Links are full URLs.
@@ -248,6 +250,11 @@ A part is a product, service, program, team, initiative or event series within a
           },
           "issuer": {
             "type": "string"
+          },
+          "primary": {
+            "description": "The token the project’s page on Lumen Loop leads with; left out on the others.",
+            "type": "boolean",
+            "const": true
           }
         },
         "required": [

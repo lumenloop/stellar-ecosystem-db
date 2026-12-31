@@ -20,6 +20,10 @@ links:
     - https://usdm1.com
   x:
     - https://x.com/usdm1
+tokens:
+  -
+    code: USDM1
+    issuer: GDM5QWWXCMDTQMZAKMYTCI52LA7FWBHAZMU5NJLMIFHDJISJRP2ZWPKC
 related:
   -
     project: m1x-global

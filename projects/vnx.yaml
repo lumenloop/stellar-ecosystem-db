@@ -29,6 +29,10 @@ links:
     - https://vnx.gitbook.io/vnx-global
   blog:
     - https://vnx.io/blog
+tokens:
+  -
+    code: VCHF
+    issuer: GDXLSLCOPPHTWOQXLLKSVN4VN3G67WD2ENU7UMVAROEYVJLSPSEWXIZN
 funding:
   -
     program: Stellar Enterprise Fund

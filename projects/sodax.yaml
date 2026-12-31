@@ -35,6 +35,13 @@ links:
     - https://sodax.com/news
   instagram:
     - https://instagram.com/gosodax
+tokens:
+  -
+    code: SODA
+    issuer: GDYUTHY75A7WUZJQDPOP66FB32BOYGZRXHWTWO4Q6LQTANT5X3V5HNFA
+  -
+    code: bnUSD
+    issuer: GDYUTHY75A7WUZJQDPOP66FB32BOYGZRXHWTWO4Q6LQTANT5X3V5HNFA
 audits:
   -
     auditor: Сoinspect

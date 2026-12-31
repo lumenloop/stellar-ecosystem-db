@@ -27,3 +27,7 @@ links:
     - https://github.com/wrappedcbdc
   docs:
     - https://docs.cngn.co
+tokens:
+  -
+    code: CNGN
+    issuer: GCDDBNX6SIZSQPJ6V6C2J4QV5ZF5M4APYHVPWY5HGL6333REPJ6B6LKY

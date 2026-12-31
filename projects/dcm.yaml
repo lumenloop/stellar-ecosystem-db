@@ -26,6 +26,10 @@ links:
     - https://linkedin.com/company/dcmsystems
   blog:
     - https://dcm.systems/blog
+tokens:
+  -
+    code: UAH
+    issuer: GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS
 funding:
   -
     program: Stellar Enterprise Fund

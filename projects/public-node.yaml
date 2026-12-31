@@ -23,6 +23,10 @@ links:
     - https://discord.gg/pVR29p5NxK
   blog:
     - https://publicnode.org/blog
+tokens:
+  -
+    code: NODE
+    issuer: GA7G44QLBUFKR36BWZN3ZC2IOFE4YAVU7DUOTFUKDDVMHG6VFA4SX4AJ
 funding:
   -
     program: SCF

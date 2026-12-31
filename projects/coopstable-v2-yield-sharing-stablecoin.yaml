@@ -23,3 +23,7 @@ links:
     - https://github.com/breadchaincoop/coopstable-contracts
   discord:
     - https://discord.gg/cuQTfZ5v
+tokens:
+  -
+    code: CUSD
+    issuer: GB4E4EA26SXUJSFJTMFCVGVNEKWGNQ44MLFRHHXWQHQ54RD7KQTYBNSR

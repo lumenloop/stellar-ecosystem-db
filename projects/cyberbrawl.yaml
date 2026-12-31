@@ -17,6 +17,10 @@ links:
     - https://cyberbrawl.io
   x:
     - https://x.com/cyberbrawlio
+tokens:
+  -
+    code: CREDIT
+    issuer: GBAKUWF2HTJ325PH6VATZQ3UNTK2AGTATR43U52WQCYJ25JNSCF5OFUN
 related:
   -
     project: litemint
