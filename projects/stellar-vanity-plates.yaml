@@ -1,0 +1,24 @@
+slug: stellar-vanity-plates
+name: Stellar Vanity Plates
+also_known_as:
+  - Vanity Plates
+  - VNTY
+type: project
+category: Applications
+tags:
+  - Identity
+  - NFTs
+status: operating
+regions:
+  - Global
+description: Stellar Vanity Plates is a place to find, buy and trade Stellar addresses that end in a chosen word.
+tagline: Addresses that end in a name you choose
+page: https://lumenloop.com/projects/stellar-vanity-plates
+logo: https://lumenloop.com/projects/stellar-vanity-plates/logo
+links:
+  website:
+    - https://www.stellarvanityplates.com
+  github:
+    - https://github.com/stellar-vanity-plates
+  docs:
+    - https://www.stellarvanityplates.com/docs/
