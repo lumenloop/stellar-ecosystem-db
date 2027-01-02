@@ -1,0 +1,23 @@
+slug: colibri
+name: Colibri
+also_known_as:
+  - '@colibri'
+  - Colibri for Rust
+type: project
+category: Developer Tooling
+tags:
+  - Developer Tools
+  - SDKs
+  - Smart Contracts
+status: operating
+regions:
+  - Global
+description: Colibri is an open-source toolkit for developers who build and test Stellar apps in TypeScript or Rust.
+tagline: TypeScript and Rust toolkit for app developers
+page: https://lumenloop.com/projects/colibri
+logo: https://lumenloop.com/projects/colibri/logo
+links:
+  website:
+    - https://fifo-docs.gitbook.io/colibri
+  github:
+    - https://github.com/fazzatti/colibri
