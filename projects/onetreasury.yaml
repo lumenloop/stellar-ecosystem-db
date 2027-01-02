@@ -1,0 +1,32 @@
+title: OneTreasury
+other_names: null
+parent: null
+description: On-chain treasury for owners who run several small businesses. Each business gets its own ledger inside one Soroban contract, with daily payout caps, multi-sig approvals for large payouts, payment streams and team roles. Each business can keep a set amount of cash liquid and sweep the rest into a DeFindex vault; payouts pull money back from the vault automatically when cash runs short. Cash in and out through SEP-24 anchors. Open source, live on testnet.
+links:
+  website:
+    - onetreasury-stellar.vercel.app
+  blog: []
+  x: []
+  linkedin: []
+  discord: []
+  telegram: []
+  youtube: []
+  instagram: []
+  reddit: []
+  tiktok: []
+  linktree: []
+  github:
+    - github.com/ibrahimchokko/onetreasury-stellar
+attributes:
+  category: Applications
+  tags:
+    - Payments
+    - B2B
+    - Yield
+    - Merchant
+  operating_region:
+    - Sub-Saharan Africa
+  based_in: null
+mainnet:
+  audits: []
+  tokens: []
